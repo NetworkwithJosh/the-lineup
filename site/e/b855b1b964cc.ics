@@ -5,15 +5,15 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:b855b1b964cc@the-lineup
-DTSTAMP:20261128T033423Z
+DTSTAMP:20261128T181741Z
 SEQUENCE:0
 DTSTART:20261202T220000Z
 DTEND:20261203T003000Z
 SUMMARY:AI Open Mic and Networking (w/ The AI Collective)
 LOCATION:Missing Falls Brewery\, Akron\, United States
-DESCRIPTION:Address: Missing Falls Brewery Akron\, OH United States https://luma.com/genai-collective
+DESCRIPTION:Address: Missing Falls Brewery Akron\, OH United States https://luma.com/aic-cl-12-2
 STATUS:CONFIRMED
-URL:https://luma.com/genai-collective
+URL:https://luma.com/aic-cl-12-2
 BEGIN:VALARM
 TRIGGER:-P1D
 ACTION:DISPLAY

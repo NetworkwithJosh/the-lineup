@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Lineup//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:e5d8b695570c@the-lineup
+DTSTAMP:20261128T181741Z
+SEQUENCE:0
+DTSTART:20270120T013000Z
+DTEND:20270120T043000Z
+SUMMARY:The Future of Cybersecurity & Operating Enterprise AI at Scale
+LOCATION:Location on listing\, Los Angeles\, United States
+DESCRIPTION:ISSA Los Angeles You must purchase tickets on Eventbrite to attend: PURCHASE TICKETS HERE: \\ Please note: Listed ticket prices do not include standard Eventbrite processing fees\, which will be added at checkout. Kick… https://www.meetup.com/issa-la/events/317619315/
+STATUS:CONFIRMED
+URL:https://www.meetup.com/issa-la/events/317619315/
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Tomorrow
+END:VALARM
+END:VEVENT
+END:VCALENDAR

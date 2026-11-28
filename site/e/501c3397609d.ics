@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Lineup//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:501c3397609d@the-lineup
+DTSTAMP:20261128T181741Z
+SEQUENCE:0
+DTSTART:20270115T230000Z
+DTEND:20270116T020000Z
+SUMMARY:Third Friday Lockpicking Workshop
+LOCATION:Location on listing\, Philadelphia\, United States
+DESCRIPTION:DC215 Come join us for our monthly Third Friday Lockpicking Workshop at Wooden Shoe Books! Whether you're a novice who just stumbled upon LockpickingLawyer\, a seasoned safecracker\, or somewhere in between\, come join us… https://www.meetup.com/dc_215/events/tgsrztykccbtb/
+STATUS:CONFIRMED
+URL:https://www.meetup.com/dc_215/events/tgsrztykccbtb/
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Tomorrow
+END:VALARM
+END:VEVENT
+END:VCALENDAR
