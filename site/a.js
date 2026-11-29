@@ -41,3 +41,16 @@
   var ios = /iphone|ipad|ipod/i.test(navigator.userAgent) && /safari/i.test(navigator.userAgent) && !/crios|fxios/i.test(navigator.userAgent);
   if (ios) setTimeout(function () { show("Add to Home Screen: tap Share, then \u201cAdd to Home Screen\u201d"); }, 25000);
 })();
+
+// Private page counter for the owner's /admin/ dashboard. Anonymous: page path + referring site only. No cookies, no IP, no ids.
+(function () {
+  if (location.hostname !== "thelineup.dev" || /^\/admin\//.test(location.pathname)) return;
+  var ref = "";
+  try { var r = document.referrer && new URL(document.referrer); if (r && r.hostname !== location.hostname) ref = r.hostname; } catch (e) {}
+  if (!ref) { var u = new URLSearchParams(location.search).get("source") || new URLSearchParams(location.search).get("utm_source"); if (u) ref = u; }
+  try {
+    fetch("https://pwthxugduzlcceedxqwk.supabase.co/rest/v1/rpc/hit", { method: "POST", keepalive: true,
+      headers: { "apikey": "sb_publishable_Xx5NcuHzeKpRc_D9l8eSOQ_t_sGck7r", "Content-Type": "application/json" },
+      body: JSON.stringify({ p: location.pathname, r: ref }) }).catch(function () {});
+  } catch (e) {}
+})();

@@ -187,7 +187,7 @@ m.textContent=r.ok?"Thanks, we'll check it.":"Couldn't send that, try again late
         .replace("SBURL", SB_URL).replace("SBKEY", SB_KEY))
 
 PRIVACY = """<h1>Privacy</h1><p class="lede">Plain-English version. Last updated November 26, 2026.</p>
-<h2>What we collect</h2><p>Browsing The Lineup needs no account. If you make one, we store your email, first and last name, role, experience level, optional company, which events you mark as going, and your connect requests, blocks and reports. We use privacy-friendly analytics (no ad cookies). If you use "Near me", your location stays in your browser and is never sent to us.</p>
+<h2>What we collect</h2><p>Browsing The Lineup needs no account. If you make one, we store your email, first and last name, role, experience level, optional company, which events you mark as going, and your connect requests, blocks and reports. We count page views anonymously (page and referring site only, no cookies or IP addresses) and use privacy-friendly analytics with no ad cookies. If you use "Near me", your location stays in your browser and is never sent to us.</p>
 <h2>Who sees what</h2><p>Anyone can see how many people are going to an event. Only signed-in people who are also going can see who: first name, last initial, role and experience. Your email and full last name are shared only with someone after you both accept a connect request. Your company is shown only to connections, and only if you turn it on.</p>
 <h2>Emails</h2><p>With an account you get sign-in links, and (if you leave them on) an email when someone wants to connect or accepts, plus a Monday email with your home state's events. Every email has a one-click unsubscribe, and you can change these any time on your account page.</p>
 <h2>Where it lives</h2><p>Account data is stored with Supabase (our database provider). Emails are sent through Resend (our email provider). We don't sell or rent your data, and we don't share it with advertisers or recruiters.</p>
@@ -228,10 +228,22 @@ def build_static(site: Path) -> None:
          '<h1>Email settings</h1><p class="lede" id="unsub">Working on it…</p><script src="/acct.js?v=8" defer></script>'
          '<p class="meta"><a href="/account/">Account</a> · <a href="/">All events</a></p>'),
         ("organizers", "List your meetup free | The Lineup", "Run a cybersecurity, AI or IT meetup? Get it on The Lineup's map, state pages and Monday email, free.", ORGANIZERS),
+        ("admin", "Dashboard | The Lineup", "Private dashboard.",
+         '<h1>Dashboard</h1><div id="admin"><p class="lede">Loading…</p></div>'
+         '<style>.kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:10px;margin:16px 0 26px}'
+         '.kpi{border:1px solid var(--line);border-radius:10px;background:var(--card);padding:14px}.kpi b{display:block;font-size:1.8rem}'
+         '.kpi span{color:var(--soft);font-size:.85rem}.kpi small{display:block;color:var(--acc);font-size:.78rem;margin-top:4px}'
+         '.chart{width:100%;height:160px;fill:var(--acc)}.two{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:24px}'
+         'table{width:100%;border-collapse:collapse;font-size:.88rem}td{padding:6px 0;border-top:1px solid var(--line)}td.num{text-align:right;color:var(--acc)}'
+         '.muted{color:var(--dim);font-size:.82rem}.seg button{background:transparent;color:var(--ink);border:1px solid var(--line);border-radius:999px;padding:4px 12px;margin-right:6px;cursor:pointer}'
+         '.seg button[aria-pressed=true]{background:var(--acc);color:#17120a}</style><script src="/admin.js" defer></script>'),
         ("privacy", "Privacy | The Lineup", "What The Lineup collects and who can see it.", PRIVACY),
         ("terms", "Terms | The Lineup", "Rules for using The Lineup.", TERMS)]:
         (site / path).mkdir(parents=True, exist_ok=True)
-        (site / path / "index.html").write_text(page(title, desc, f"{BASE}/{path}/", body))
+        out = page(title, desc, f"{BASE}/{path}/", body)
+        if path in ("admin", "unsubscribe"):  # keep private/utility pages out of search engines
+            out = out.replace('<meta charset="utf-8">', '<meta charset="utf-8"><meta name="robots" content="noindex,nofollow">', 1)
+        (site / path / "index.html").write_text(out)
 
 
 def build(events: list[dict], state_names: dict, write_ics, now: datetime, site: Path) -> list[str]:
