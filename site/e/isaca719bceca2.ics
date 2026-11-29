@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Lineup//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:isaca719bceca2@the-lineup
+DTSTAMP:20261129T054219Z
+SEQUENCE:0
+DTSTART:20270114T220000Z
+DTEND:20270115T000000Z
+SUMMARY:January 2027 ISACA Winter Social
+LOCATION:Cunningham's\, Omaha\, United States
+DESCRIPTION:ISACA Omaha Chapter event. ISACA chapters are where GRC\, audit and risk people meet\; most offer CPEs. https://engage.isaca.org/omahachapter/events/eventdescription?CalendarEventKey=c20330c5-3529-4732-9055-01a0c5a59942&CommunityKey=0765f2ba-6414-4c10-8bb1-a7d8cf18218a&Home=%2fomahachapter%2fevents%2fcalendar
+STATUS:CONFIRMED
+URL:https://engage.isaca.org/omahachapter/events/eventdescription?CalendarEventKey=c20330c5-3529-4732-9055-01a0c5a59942&CommunityKey=0765f2ba-6414-4c10-8bb1-a7d8cf18218a&Home=%2fomahachapter%2fevents%2fcalendar
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Tomorrow
+END:VALARM
+END:VEVENT
+END:VCALENDAR

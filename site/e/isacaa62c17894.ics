@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Lineup//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:isacaa62c17894@the-lineup
+DTSTAMP:20261129T054219Z
+SEQUENCE:0
+DTSTART:20270407T160000Z
+DTEND:20270407T170000Z
+SUMMARY:Rewriting the Rules: How Gen Z is Shaping the Future of Cybersecurity
+LOCATION:Location on listing\, Pittsburgh\, United States
+DESCRIPTION:ISACA Pittsburgh Chapter event. ISACA chapters are where GRC\, audit and risk people meet\; most offer CPEs. https://engage.isaca.org/pittsburghchapter/events/eventdescription?CalendarEventKey=0207fcbe-ad58-437a-b98e-01a18d22209e&CommunityKey=c3d40fb7-d507-4788-908d-a62b1f529d32&Home=%2fpittsburghchapter%2fevents%2fcalendar
+STATUS:CONFIRMED
+URL:https://engage.isaca.org/pittsburghchapter/events/eventdescription?CalendarEventKey=0207fcbe-ad58-437a-b98e-01a18d22209e&CommunityKey=c3d40fb7-d507-4788-908d-a62b1f529d32&Home=%2fpittsburghchapter%2fevents%2fcalendar
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Tomorrow
+END:VALARM
+END:VEVENT
+END:VCALENDAR

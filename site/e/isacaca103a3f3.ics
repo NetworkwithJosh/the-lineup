@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Lineup//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:isacaca103a3f3@the-lineup
+DTSTAMP:20261129T054219Z
+SEQUENCE:0
+DTSTART:20261201T170000Z
+DTEND:20261201T180000Z
+SUMMARY:Leading with Confidence: Turning Cyber Risk into Business Influence
+LOCATION:Location on listing\, New York\, United States
+DESCRIPTION:ISACA New York Metropolitan Chapter event. ISACA chapters are where GRC\, audit and risk people meet\; most offer CPEs. https://engage.isaca.org/newyorkmetropolitanchapter/events/eventdescription?CalendarEventKey=7d35de09-6840-46d3-ab72-01a21ec871c7&CommunityKey=bf8a8e3e-101f-4880-a2db-69da2ff823cf&Home=%2fnewyorkmetropolitanchapter%2fevents%2fcalendar
+STATUS:CONFIRMED
+URL:https://engage.isaca.org/newyorkmetropolitanchapter/events/eventdescription?CalendarEventKey=7d35de09-6840-46d3-ab72-01a21ec871c7&CommunityKey=bf8a8e3e-101f-4880-a2db-69da2ff823cf&Home=%2fnewyorkmetropolitanchapter%2fevents%2fcalendar
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Tomorrow
+END:VALARM
+END:VEVENT
+END:VCALENDAR

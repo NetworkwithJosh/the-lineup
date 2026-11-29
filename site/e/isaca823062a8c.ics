@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Lineup//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:isaca823062a8c@the-lineup
+DTSTAMP:20261129T054219Z
+SEQUENCE:0
+DTSTART:20261209T140000Z
+DTEND:20261209T220000Z
+SUMMARY:Managing Resilience for Artificial Intelligence Systems
+LOCATION:Location on listing\, New York\, United States
+DESCRIPTION:ISACA New York Metropolitan Chapter event. ISACA chapters are where GRC\, audit and risk people meet\; most offer CPEs. https://engage.isaca.org/newyorkmetropolitanchapter/events/eventdescription?CalendarEventKey=f4bef038-e93c-474b-a6f7-01a1e0f6dba3&CommunityKey=bf8a8e3e-101f-4880-a2db-69da2ff823cf&Home=%2fnewyorkmetropolitanchapter%2fevents%2fcalendar
+STATUS:CONFIRMED
+URL:https://engage.isaca.org/newyorkmetropolitanchapter/events/eventdescription?CalendarEventKey=f4bef038-e93c-474b-a6f7-01a1e0f6dba3&CommunityKey=bf8a8e3e-101f-4880-a2db-69da2ff823cf&Home=%2fnewyorkmetropolitanchapter%2fevents%2fcalendar
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Tomorrow
+END:VALARM
+END:VEVENT
+END:VCALENDAR

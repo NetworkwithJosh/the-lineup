@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Lineup//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:isaca3194e63ae@the-lineup
+DTSTAMP:20261129T054219Z
+SEQUENCE:0
+DTSTART:20270512T163000Z
+DTEND:20270512T180000Z
+SUMMARY:May 2027 Membership Lunch
+LOCATION:Scott Center\, Omaha\, United States
+DESCRIPTION:ISACA Omaha Chapter event. ISACA chapters are where GRC\, audit and risk people meet\; most offer CPEs. https://engage.isaca.org/omahachapter/events/eventdescription?CalendarEventKey=08c1adf8-1ce0-4ce7-9ec8-01a0c576fa20&CommunityKey=0765f2ba-6414-4c10-8bb1-a7d8cf18218a&Home=%2fomahachapter%2fevents%2fcalendar
+STATUS:CONFIRMED
+URL:https://engage.isaca.org/omahachapter/events/eventdescription?CalendarEventKey=08c1adf8-1ce0-4ce7-9ec8-01a0c576fa20&CommunityKey=0765f2ba-6414-4c10-8bb1-a7d8cf18218a&Home=%2fomahachapter%2fevents%2fcalendar
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Tomorrow
+END:VALARM
+END:VEVENT
+END:VCALENDAR

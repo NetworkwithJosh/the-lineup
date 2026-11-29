@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Lineup//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:isacae4b98d864@the-lineup
+DTSTAMP:20261129T054219Z
+SEQUENCE:0
+DTSTART:20261218T000000Z
+DTEND:20261218T040000Z
+SUMMARY:Cyber Community Holiday Party & Toy Drive 2026
+LOCATION:Museum of Discovery & Science (MODS)\, Ft. Lauderdale\, United States
+DESCRIPTION:ISACA South Florida Chapter event. ISACA chapters are where GRC\, audit and risk people meet\; most offer CPEs. https://engage.isaca.org/southfloridachapter/events/eventdescription?CalendarEventKey=e41ccd44-207f-428b-9bd5-01a166568f98&CommunityKey=c56280ed-ff83-4619-9f2d-d02f68767b7a&Home=%2fsouthfloridachapter%2fevents%2fcalendar
+STATUS:CONFIRMED
+URL:https://engage.isaca.org/southfloridachapter/events/eventdescription?CalendarEventKey=e41ccd44-207f-428b-9bd5-01a166568f98&CommunityKey=c56280ed-ff83-4619-9f2d-d02f68767b7a&Home=%2fsouthfloridachapter%2fevents%2fcalendar
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Tomorrow
+END:VALARM
+END:VEVENT
+END:VCALENDAR

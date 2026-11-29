@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Lineup//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:isaca6cfdfaf15@the-lineup
+DTSTAMP:20261129T054219Z
+SEQUENCE:0
+DTSTART:20270130T000000Z
+DTEND:20270130T040000Z
+SUMMARY:Inaugural Cyber Gala & Awards
+LOCATION:Zoo Miami\, Miami\, United States
+DESCRIPTION:ISACA South Florida Chapter event. ISACA chapters are where GRC\, audit and risk people meet\; most offer CPEs. https://engage.isaca.org/southfloridachapter/events/eventdescription?CalendarEventKey=01737e49-96e3-4acf-a67d-01a21d3c9b28&CommunityKey=c56280ed-ff83-4619-9f2d-d02f68767b7a&Home=%2fsouthfloridachapter%2fevents%2fcalendar
+STATUS:CONFIRMED
+URL:https://engage.isaca.org/southfloridachapter/events/eventdescription?CalendarEventKey=01737e49-96e3-4acf-a67d-01a21d3c9b28&CommunityKey=c56280ed-ff83-4619-9f2d-d02f68767b7a&Home=%2fsouthfloridachapter%2fevents%2fcalendar
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Tomorrow
+END:VALARM
+END:VEVENT
+END:VCALENDAR

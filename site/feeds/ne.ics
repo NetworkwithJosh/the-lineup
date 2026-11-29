@@ -1,0 +1,81 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Lineup//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:The Lineup: cyber, AI + IT meetups
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:isaca380b8495f@the-lineup
+DTSTAMP:20261129T054219Z
+SEQUENCE:0
+DTSTART:20261210T173000Z
+DTEND:20261210T190000Z
+SUMMARY:December 2026 Membership Lunch
+LOCATION:Scott Center\, Omaha\, United States
+DESCRIPTION:ISACA Omaha Chapter event. ISACA chapters are where GRC\, audit and risk people meet\; most offer CPEs. https://engage.isaca.org/omahachapter/events/eventdescription?CalendarEventKey=1de36b86-85a4-4ce9-90f8-01a0c59a7f02&CommunityKey=0765f2ba-6414-4c10-8bb1-a7d8cf18218a&Home=%2fomahachapter%2fevents%2fcalendar
+STATUS:CONFIRMED
+URL:https://engage.isaca.org/omahachapter/events/eventdescription?CalendarEventKey=1de36b86-85a4-4ce9-90f8-01a0c59a7f02&CommunityKey=0765f2ba-6414-4c10-8bb1-a7d8cf18218a&Home=%2fomahachapter%2fevents%2fcalendar
+END:VEVENT
+BEGIN:VEVENT
+UID:isaca719bceca2@the-lineup
+DTSTAMP:20261129T054219Z
+SEQUENCE:0
+DTSTART:20270114T220000Z
+DTEND:20270115T000000Z
+SUMMARY:January 2027 ISACA Winter Social
+LOCATION:Cunningham's\, Omaha\, United States
+DESCRIPTION:ISACA Omaha Chapter event. ISACA chapters are where GRC\, audit and risk people meet\; most offer CPEs. https://engage.isaca.org/omahachapter/events/eventdescription?CalendarEventKey=c20330c5-3529-4732-9055-01a0c5a59942&CommunityKey=0765f2ba-6414-4c10-8bb1-a7d8cf18218a&Home=%2fomahachapter%2fevents%2fcalendar
+STATUS:CONFIRMED
+URL:https://engage.isaca.org/omahachapter/events/eventdescription?CalendarEventKey=c20330c5-3529-4732-9055-01a0c5a59942&CommunityKey=0765f2ba-6414-4c10-8bb1-a7d8cf18218a&Home=%2fomahachapter%2fevents%2fcalendar
+END:VEVENT
+BEGIN:VEVENT
+UID:isaca4186f50c6@the-lineup
+DTSTAMP:20261129T054219Z
+SEQUENCE:0
+DTSTART:20270211T173000Z
+DTEND:20270211T190000Z
+SUMMARY:February 2027 Membership Lunch
+LOCATION:Scott Center\, Omaha\, United States
+DESCRIPTION:ISACA Omaha Chapter event. ISACA chapters are where GRC\, audit and risk people meet\; most offer CPEs. https://engage.isaca.org/omahachapter/events/eventdescription?CalendarEventKey=6a4cff42-69a2-4922-b4c0-01a0c5912f61&CommunityKey=0765f2ba-6414-4c10-8bb1-a7d8cf18218a&Home=%2fomahachapter%2fevents%2fcalendar
+STATUS:CONFIRMED
+URL:https://engage.isaca.org/omahachapter/events/eventdescription?CalendarEventKey=6a4cff42-69a2-4922-b4c0-01a0c5912f61&CommunityKey=0765f2ba-6414-4c10-8bb1-a7d8cf18218a&Home=%2fomahachapter%2fevents%2fcalendar
+END:VEVENT
+BEGIN:VEVENT
+UID:isaca128847d7d@the-lineup
+DTSTAMP:20261129T054219Z
+SEQUENCE:0
+DTSTART:20270311T173000Z
+DTEND:20270311T190000Z
+SUMMARY:March 2027 Membership Lunch
+LOCATION:Scott Center\, Omaha\, United States
+DESCRIPTION:ISACA Omaha Chapter event. ISACA chapters are where GRC\, audit and risk people meet\; most offer CPEs. https://engage.isaca.org/omahachapter/events/eventdescription?CalendarEventKey=ced5b779-cbcd-4087-bd50-01a0c5854160&CommunityKey=0765f2ba-6414-4c10-8bb1-a7d8cf18218a&Home=%2fomahachapter%2fevents%2fcalendar
+STATUS:CONFIRMED
+URL:https://engage.isaca.org/omahachapter/events/eventdescription?CalendarEventKey=ced5b779-cbcd-4087-bd50-01a0c5854160&CommunityKey=0765f2ba-6414-4c10-8bb1-a7d8cf18218a&Home=%2fomahachapter%2fevents%2fcalendar
+END:VEVENT
+BEGIN:VEVENT
+UID:isacab20cf29f3@the-lineup
+DTSTAMP:20261129T054219Z
+SEQUENCE:0
+DTSTART:20270415T133000Z
+DTEND:20270415T210000Z
+SUMMARY:April 2027 Annual ISACA Omaha Spring Seminar
+LOCATION:Bellevue University\, Bellevue\, United States
+DESCRIPTION:ISACA Omaha Chapter event. ISACA chapters are where GRC\, audit and risk people meet\; most offer CPEs. https://engage.isaca.org/omahachapter/events/eventdescription?CalendarEventKey=3d585954-f143-412c-8557-01a0c5aec96f&CommunityKey=0765f2ba-6414-4c10-8bb1-a7d8cf18218a&Home=%2fomahachapter%2fevents%2fcalendar
+STATUS:CONFIRMED
+URL:https://engage.isaca.org/omahachapter/events/eventdescription?CalendarEventKey=3d585954-f143-412c-8557-01a0c5aec96f&CommunityKey=0765f2ba-6414-4c10-8bb1-a7d8cf18218a&Home=%2fomahachapter%2fevents%2fcalendar
+END:VEVENT
+BEGIN:VEVENT
+UID:isaca3194e63ae@the-lineup
+DTSTAMP:20261129T054219Z
+SEQUENCE:0
+DTSTART:20270512T163000Z
+DTEND:20270512T180000Z
+SUMMARY:May 2027 Membership Lunch
+LOCATION:Scott Center\, Omaha\, United States
+DESCRIPTION:ISACA Omaha Chapter event. ISACA chapters are where GRC\, audit and risk people meet\; most offer CPEs. https://engage.isaca.org/omahachapter/events/eventdescription?CalendarEventKey=08c1adf8-1ce0-4ce7-9ec8-01a0c576fa20&CommunityKey=0765f2ba-6414-4c10-8bb1-a7d8cf18218a&Home=%2fomahachapter%2fevents%2fcalendar
+STATUS:CONFIRMED
+URL:https://engage.isaca.org/omahachapter/events/eventdescription?CalendarEventKey=08c1adf8-1ce0-4ce7-9ec8-01a0c576fa20&CommunityKey=0765f2ba-6414-4c10-8bb1-a7d8cf18218a&Home=%2fomahachapter%2fevents%2fcalendar
+END:VEVENT
+END:VCALENDAR

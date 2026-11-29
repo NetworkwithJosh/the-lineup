@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Lineup//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:isacac23de644c@the-lineup
+DTSTAMP:20261129T054219Z
+SEQUENCE:0
+DTSTART:20270217T213000Z
+DTEND:20270218T003000Z
+SUMMARY:February 2027 Virtual Meeting
+LOCATION:Online
+DESCRIPTION:ISACA Detroit Chapter event. ISACA chapters are where GRC\, audit and risk people meet\; most offer CPEs. https://engage.isaca.org/detroitchapter/events/eventdescription?CalendarEventKey=8517c7a8-7943-4263-bef4-01a11cfce1ac&CommunityKey=797e18bb-6902-4274-b01e-eb3c345a2e53&Home=%2fdetroitchapter%2fevents%2fcalendar
+STATUS:CONFIRMED
+URL:https://engage.isaca.org/detroitchapter/events/eventdescription?CalendarEventKey=8517c7a8-7943-4263-bef4-01a11cfce1ac&CommunityKey=797e18bb-6902-4274-b01e-eb3c345a2e53&Home=%2fdetroitchapter%2fevents%2fcalendar
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Tomorrow
+END:VALARM
+END:VEVENT
+END:VCALENDAR

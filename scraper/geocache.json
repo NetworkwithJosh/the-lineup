@@ -35,6 +35,10 @@
 44.818,
 20.457
 ],
+"Bellevue|NE|United States": [
+41.137,
+-95.894
+],
 "Berlin||Germany": [
 52.517,
 13.395
@@ -62,6 +66,10 @@
 "Brussels||Belgium": [
 50.847,
 4.352
+],
+"CONCORD|NC|United States": [
+35.409,
+-80.58
 ],
 "Charleston|WV|United States": [
 38.351,
@@ -127,6 +135,10 @@
 40.692,
 -75.21
 ],
+"Englewood|CO|United States": [
+39.648,
+-104.988
+],
 "Fort Lauderdale|FL|United States": [
 26.122,
 -80.143
@@ -138,6 +150,10 @@
 "Frankfurt am Main||Germany": [
 50.111,
 8.682
+],
+"Ft. Lauderdale|FL|United States": [
+26.122,
+-80.143
 ],
 "Fullerton|CA|United States": [
 33.871,
@@ -186,6 +202,10 @@
 "Iselin|NJ|United States": [
 40.572,
 -74.316
+],
+"Jacksonville|FL|United States": [
+30.326,
+-81.658
 ],
 "Just Join IT||Poland": null,
 "Kathmandu||Nepal": [
@@ -316,6 +336,10 @@
 35.473,
 -97.517
 ],
+"Omaha|NE|United States": [
+41.259,
+-95.938
+],
 "Oracle Austria GmbH||Austria": null,
 "Orlando|FL|United States": [
 28.542,
@@ -397,6 +421,10 @@
 30.509,
 -97.679
 ],
+"Sacramento|CA|United States": [
+38.581,
+-121.494
+],
 "Saint Paul|MN|United States": [
 44.95,
 -93.093
@@ -437,6 +465,10 @@
 1.29,
 103.852
 ],
+"Somerset|NJ|United States": [
+40.498,
+-74.488
+],
 "South Bend|IN|United States": [
 41.683,
 -86.25
@@ -476,6 +508,10 @@
 "Toronto||Canada": [
 43.653,
 -79.384
+],
+"Troy|MI|United States": [
+42.606,
+-83.15
 ],
 "Tunis||Tunisia": [
 36.8,

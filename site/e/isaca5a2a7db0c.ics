@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Lineup//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:isaca5a2a7db0c@the-lineup
+DTSTAMP:20261129T054219Z
+SEQUENCE:0
+DTSTART:20270122T160000Z
+DTEND:20270123T010000Z
+SUMMARY:SheLeadsTech Conference
+LOCATION:The Inverness Denver Resort & Spa\, Englewood\, United States
+DESCRIPTION:ISACA Denver Chapter event. ISACA chapters are where GRC\, audit and risk people meet\; most offer CPEs. https://engage.isaca.org/denverchapter/events/eventdescription?CalendarEventKey=187e9382-2a5e-4350-b9eb-01a184ad33ee&CommunityKey=9809e7d6-9c42-4cbb-ae66-87d804f3eb48&Home=%2fdenverchapter%2fevents%2fcalendar
+STATUS:CONFIRMED
+URL:https://engage.isaca.org/denverchapter/events/eventdescription?CalendarEventKey=187e9382-2a5e-4350-b9eb-01a184ad33ee&CommunityKey=9809e7d6-9c42-4cbb-ae66-87d804f3eb48&Home=%2fdenverchapter%2fevents%2fcalendar
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Tomorrow
+END:VALARM
+END:VEVENT
+END:VCALENDAR

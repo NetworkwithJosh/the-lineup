@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Lineup//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:isaca295004129@the-lineup
+DTSTAMP:20261129T054219Z
+SEQUENCE:0
+DTSTART:20261202T200000Z
+DTEND:20261202T210000Z
+SUMMARY:Connect and Learn: Saying Yes to AI\, Safely: From Shadow-AI Audit to Sanctioned Enablement
+LOCATION:Location on listing\, Sacramento\, United States
+DESCRIPTION:ISACA Sacramento Chapter event. ISACA chapters are where GRC\, audit and risk people meet\; most offer CPEs. https://engage.isaca.org/sacramentochapter/events/eventdescription?CalendarEventKey=5286bdc0-e814-430b-876e-01a1eae07ede&CommunityKey=74265d4f-ab12-4b3e-a92b-bd7647620209&Home=%2fsacramentochapter%2fevents%2fcalendar
+STATUS:CONFIRMED
+URL:https://engage.isaca.org/sacramentochapter/events/eventdescription?CalendarEventKey=5286bdc0-e814-430b-876e-01a1eae07ede&CommunityKey=74265d4f-ab12-4b3e-a92b-bd7647620209&Home=%2fsacramentochapter%2fevents%2fcalendar
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Tomorrow
+END:VALARM
+END:VEVENT
+END:VCALENDAR

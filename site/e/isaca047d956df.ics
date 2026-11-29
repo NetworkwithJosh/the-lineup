@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Lineup//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:isaca047d956df@the-lineup
+DTSTAMP:20261129T054219Z
+SEQUENCE:0
+DTSTART:20261202T183000Z
+DTEND:20261202T200000Z
+SUMMARY:December Toys for Tots In-person CPE Event - AI 101 with a Hint of Cyber Impacts
+LOCATION:The Cottonwood Grille\, Boise\, United States
+DESCRIPTION:ISACA Boise Chapter event. ISACA chapters are where GRC\, audit and risk people meet\; most offer CPEs. https://engage.isaca.org/boisechapter/events/eventdescription?CalendarEventKey=4d6207e4-2fce-4ade-b268-01a1e673ed64&CommunityKey=23ca1115-2ab8-4dcf-be20-d87000702b73&Home=%2fboisechapter%2fevents%2fcalendar
+STATUS:CONFIRMED
+URL:https://engage.isaca.org/boisechapter/events/eventdescription?CalendarEventKey=4d6207e4-2fce-4ade-b268-01a1e673ed64&CommunityKey=23ca1115-2ab8-4dcf-be20-d87000702b73&Home=%2fboisechapter%2fevents%2fcalendar
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Tomorrow
+END:VALARM
+END:VEVENT
+END:VCALENDAR

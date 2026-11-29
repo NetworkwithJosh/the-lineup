@@ -8,7 +8,7 @@ REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
 UID:fad5e8275c0a@the-lineup
-DTSTAMP:20261129T025039Z
+DTSTAMP:20261129T054219Z
 SEQUENCE:0
 DTSTART:20261204T230000Z
 DTEND:20261205T010000Z
@@ -19,8 +19,20 @@ STATUS:CONFIRMED
 URL:https://2600.com/meetings/mtg.html
 END:VEVENT
 BEGIN:VEVENT
+UID:isaca5f9aaa6ca@the-lineup
+DTSTAMP:20261129T054219Z
+SEQUENCE:0
+DTSTART:20261209T213000Z
+DTEND:20261210T003000Z
+SUMMARY:December 2026 Hybrid Meeting
+LOCATION:MSU Management Education Center\, Troy\, United States
+DESCRIPTION:ISACA Detroit Chapter event. ISACA chapters are where GRC\, audit and risk people meet\; most offer CPEs. https://engage.isaca.org/detroitchapter/events/eventdescription?CalendarEventKey=8d274715-23f2-41a1-ade2-01a11cf98bec&CommunityKey=797e18bb-6902-4274-b01e-eb3c345a2e53&Home=%2fdetroitchapter%2fevents%2fcalendar
+STATUS:CONFIRMED
+URL:https://engage.isaca.org/detroitchapter/events/eventdescription?CalendarEventKey=8d274715-23f2-41a1-ade2-01a11cf98bec&CommunityKey=797e18bb-6902-4274-b01e-eb3c345a2e53&Home=%2fdetroitchapter%2fevents%2fcalendar
+END:VEVENT
+BEGIN:VEVENT
 UID:7120533a190d@the-lineup
-DTSTAMP:20261129T025039Z
+DTSTAMP:20261129T054219Z
 SEQUENCE:0
 DTSTART:20270101T230000Z
 DTEND:20270102T010000Z
@@ -32,7 +44,7 @@ URL:https://2600.com/meetings/mtg.html
 END:VEVENT
 BEGIN:VEVENT
 UID:43bdc0374f4d@the-lineup
-DTSTAMP:20261129T025039Z
+DTSTAMP:20261129T054219Z
 SEQUENCE:0
 DTSTART:20270205T230000Z
 DTEND:20270206T010000Z
@@ -44,7 +56,7 @@ URL:https://2600.com/meetings/mtg.html
 END:VEVENT
 BEGIN:VEVENT
 UID:e77a09343034@the-lineup
-DTSTAMP:20261129T025039Z
+DTSTAMP:20261129T054219Z
 SEQUENCE:0
 DTSTART:20270305T230000Z
 DTEND:20270306T010000Z
@@ -55,8 +67,20 @@ STATUS:CONFIRMED
 URL:https://2600.com/meetings/mtg.html
 END:VEVENT
 BEGIN:VEVENT
+UID:isacafe7417ff4@the-lineup
+DTSTAMP:20261129T054219Z
+SEQUENCE:0
+DTSTART:20270317T203000Z
+DTEND:20270317T233000Z
+SUMMARY:March 2027 Hybrid Meeting
+LOCATION:Italian American Banquet & Conference Center\, Location on listing\, United States
+DESCRIPTION:ISACA Detroit Chapter event. ISACA chapters are where GRC\, audit and risk people meet\; most offer CPEs. https://engage.isaca.org/detroitchapter/events/eventdescription?CalendarEventKey=16e47906-87bf-4698-b95f-01a11d02d350&CommunityKey=797e18bb-6902-4274-b01e-eb3c345a2e53&Home=%2fdetroitchapter%2fevents%2fcalendar
+STATUS:CONFIRMED
+URL:https://engage.isaca.org/detroitchapter/events/eventdescription?CalendarEventKey=16e47906-87bf-4698-b95f-01a11d02d350&CommunityKey=797e18bb-6902-4274-b01e-eb3c345a2e53&Home=%2fdetroitchapter%2fevents%2fcalendar
+END:VEVENT
+BEGIN:VEVENT
 UID:8c83e27defcc@the-lineup
-DTSTAMP:20261129T025039Z
+DTSTAMP:20261129T054219Z
 SEQUENCE:0
 DTSTART:20270402T220000Z
 DTEND:20270403T000000Z
@@ -67,8 +91,20 @@ STATUS:CONFIRMED
 URL:https://2600.com/meetings/mtg.html
 END:VEVENT
 BEGIN:VEVENT
+UID:isaca64487651b@the-lineup
+DTSTAMP:20261129T054219Z
+SEQUENCE:0
+DTSTART:20270421T203000Z
+DTEND:20270421T233000Z
+SUMMARY:April  2027 Hybrid Meeting
+LOCATION:MSU Management Education Center\, Troy\, United States
+DESCRIPTION:ISACA Detroit Chapter event. ISACA chapters are where GRC\, audit and risk people meet\; most offer CPEs. https://engage.isaca.org/detroitchapter/events/eventdescription?CalendarEventKey=7369863c-0280-4be1-9758-01a11d04ce7e&CommunityKey=797e18bb-6902-4274-b01e-eb3c345a2e53&Home=%2fdetroitchapter%2fevents%2fcalendar
+STATUS:CONFIRMED
+URL:https://engage.isaca.org/detroitchapter/events/eventdescription?CalendarEventKey=7369863c-0280-4be1-9758-01a11d04ce7e&CommunityKey=797e18bb-6902-4274-b01e-eb3c345a2e53&Home=%2fdetroitchapter%2fevents%2fcalendar
+END:VEVENT
+BEGIN:VEVENT
 UID:ab95521bab0d@the-lineup
-DTSTAMP:20261129T025039Z
+DTSTAMP:20261129T054219Z
 SEQUENCE:0
 DTSTART:20270507T220000Z
 DTEND:20270508T000000Z

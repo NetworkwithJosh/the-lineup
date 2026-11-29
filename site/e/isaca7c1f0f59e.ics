@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Lineup//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:isaca7c1f0f59e@the-lineup
+DTSTAMP:20261129T054219Z
+SEQUENCE:0
+DTSTART:20261209T000000Z
+DTEND:20261209T010000Z
+SUMMARY:Implementing ISO 42001: A Law Firm's Path to AI Governance Certification
+LOCATION:Location on listing\, Newark\, United States
+DESCRIPTION:ISACA New Jersey Chapter event. ISACA chapters are where GRC\, audit and risk people meet\; most offer CPEs. https://engage.isaca.org/newjerseychapter/events/eventdescription?CalendarEventKey=05e5e460-7471-4f9b-a393-01a10906e0d6&CommunityKey=3de06995-136a-4983-8ad6-433ba10225ff&Home=%2fnewjerseychapter%2fevents%2fcalendar
+STATUS:CONFIRMED
+URL:https://engage.isaca.org/newjerseychapter/events/eventdescription?CalendarEventKey=05e5e460-7471-4f9b-a393-01a10906e0d6&CommunityKey=3de06995-136a-4983-8ad6-433ba10225ff&Home=%2fnewjerseychapter%2fevents%2fcalendar
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Tomorrow
+END:VALARM
+END:VEVENT
+END:VCALENDAR

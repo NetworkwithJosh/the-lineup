@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Lineup//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:isaca628de3625@the-lineup
+DTSTAMP:20261129T054219Z
+SEQUENCE:0
+DTSTART:20261210T180000Z
+DTEND:20261210T190000Z
+SUMMARY:Virtual: When IT Meets OT: Practical Risk Discussions for Security Professionals
+LOCATION:Online
+DESCRIPTION:ISACA Austin Chapter event. ISACA chapters are where GRC\, audit and risk people meet\; most offer CPEs. https://engage.isaca.org/austinchapter/events/eventdescription?CalendarEventKey=a96dea77-7d0b-4177-bcce-01a054f180df&CommunityKey=1cb84d21-5119-48d6-8801-3dcb8ebb5c1c&Home=%2faustinchapter%2fevents%2fcalendar
+STATUS:CONFIRMED
+URL:https://engage.isaca.org/austinchapter/events/eventdescription?CalendarEventKey=a96dea77-7d0b-4177-bcce-01a054f180df&CommunityKey=1cb84d21-5119-48d6-8801-3dcb8ebb5c1c&Home=%2faustinchapter%2fevents%2fcalendar
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Tomorrow
+END:VALARM
+END:VEVENT
+END:VCALENDAR

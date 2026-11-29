@@ -1,13 +1,13 @@
 {
- "generatedAt": "2026-11-28T21:48-05:00",
+ "generatedAt": "2026-11-29T00:38-05:00",
  "baselineAt": "2026-11-25T12:56-05:00",
  "scraperVersion": "2.6",
  "windowDays": 180,
- "count": 543,
+ "count": 576,
  "changes": {
   "updated": 27,
-  "new": 184,
-  "cancelled": 10
+  "new": 219,
+  "cancelled": 7
  },
  "sources": [
   {
@@ -1294,7 +1294,7 @@
   {
    "source": "confs.tech: security",
    "ok": true,
-   "events": 9
+   "events": 8
   },
   {
    "source": "confs.tech: data",
@@ -1319,13 +1319,18 @@
   {
    "source": "confs.tech: networking",
    "ok": true,
-   "events": 5
+   "events": 4
+  },
+  {
+   "source": "ISACA chapters",
+   "ok": true,
+   "events": 35
   },
   {
    "source": "Eventbrite",
    "ok": true,
    "events": 18,
-   "note": "search failed for AL/Huntsville, AL/Birmingham, AZ/Phoenix, AZ/Tucson, CO/Denver, CO/Colorado Springs, DC/Washington, FL/Miami, FL/Tampa, HI/Honolulu, ID/Boise, IN/Indianapolis, KY/Louisville, KY/Lexington, MA/Boston, ME/Portland, MN/Minneapolis, MS/Jackson, NC/Charlotte, NC/Raleigh, NE/Omaha, NE/Lincoln, NJ/Newark, NJ/Princeton, NV/Las Vegas, NV/Reno, OH/Columbus, OH/Cleveland, OR/Portland, RI/Providence, SD/Sioux Falls, TX/Austin, TX/Dallas, VA/Arlington, VA/Richmond, WA/Seattle, WV/Charleston"
+   "note": "search failed for AK/Anchorage, AR/Little Rock, AR/Fayetteville, CA/San Francisco, CA/Los Angeles, CT/Hartford, CT/New Haven, DE/Wilmington, DE/Dover, GA/Atlanta, GA/Augusta, IA/Des Moines, IL/Chicago, KS/Wichita, KS/Kansas City, LA/New Orleans, LA/Baton Rouge, MD/Baltimore, MD/Columbia, MI/Detroit, MI/Grand Rapids, MO/St. Louis, MO/Kansas City, MT/Billings, MT/Missoula, ND/Fargo, NH/Manchester, NM/Albuquerque, NY/New York, NY/Albany, OK/Oklahoma City, OK/Tulsa, PA/Philadelphia, PA/Pittsburgh, SC/Columbia, SC/Charleston, TN/Nashville, TN/Knoxville, UT/Salt Lake City, VT/Burlington, WI/Milwaukee, WI/Madison, WY/Cheyenne"
   }
  ],
  "events": [
@@ -1420,174 +1425,6 @@
    "seq": 0
   },
   {
-   "id": "1409518c5659",
-   "title": "Workplace Ninjas India",
-   "start": "2026-11-27",
-   "end": "2026-11-28",
-   "allDay": true,
-   "tz": null,
-   "venue": "Delhi",
-   "online": false,
-   "city": "Delhi",
-   "country": "India",
-   "metro": "Delhi",
-   "state": "",
-   "format": "In person",
-   "cost": "Check listing",
-   "tags": [
-    "cyber"
-   ],
-   "kind": "Conference",
-   "url": "https://www.wpninjas-india.com",
-   "about": "",
-   "source": "confs.tech",
-   "status": "listed",
-   "tracks": [],
-   "lat": 28.666,
-   "lng": 77.217,
-   "firstSeen": "2026-11-15T12:04-05:00",
-   "seq": 0
-  },
-  {
-   "id": "1ba7c64995ab",
-   "title": "FOSS for All Conference",
-   "start": "2026-11-28",
-   "end": "2026-11-28",
-   "allDay": true,
-   "tz": null,
-   "venue": "Seoul",
-   "online": false,
-   "city": "Seoul",
-   "country": "South Korea",
-   "metro": "Seoul",
-   "state": "",
-   "format": "In person",
-   "cost": "Check listing",
-   "tags": [
-    "it"
-   ],
-   "kind": "Event",
-   "url": "https://2026.fossforall.org",
-   "about": "",
-   "source": "confs.tech",
-   "status": "listed",
-   "tracks": [],
-   "lat": 37.567,
-   "lng": 126.978,
-   "firstSeen": "2026-11-15T17:32-05:00",
-   "seq": 0
-  },
-  {
-   "id": "e6b8a13d433a",
-   "title": "LEADERSHIP LINKEDIN NETWORKING SUMMIT 2026",
-   "start": "2026-11-28T06:00+00:00",
-   "end": "2026-11-28T11:00+00:00",
-   "allDay": false,
-   "tz": null,
-   "venue": "Nina Next Space",
-   "online": false,
-   "city": "Hồ Chí Minh",
-   "country": "Vietnam",
-   "metro": "Hồ Chí Minh",
-   "state": "",
-   "format": "In person",
-   "cost": "Check listing",
-   "tags": [
-    "ai"
-   ],
-   "kind": "Meetup",
-   "url": "https://luma.com/pr9k3uap",
-   "about": "Address: Nina Next Space Thành phố Hồ Chí Minh, Vietnam",
-   "source": "The AI Collective",
-   "status": "cancelled",
-   "cancelReason": "No longer listed by the organizer",
-   "rsvp": {
-    "going": 68,
-    "max": 0,
-    "waitlist": 0,
-    "full": false,
-    "left": 232,
-    "near": false
-   },
-   "lat": 10.774,
-   "lng": 106.717,
-   "firstSeen": "2026-11-15T17:32-05:00",
-   "seq": 1,
-   "cancelledAt": "2026-11-28T13:15-05:00"
-  },
-  {
-   "id": "ca13e3b028fe",
-   "title": "Study Hall / Work on CTFs",
-   "start": "2026-11-28T11:00-05:00",
-   "end": "2026-11-28T13:00-05:00",
-   "allDay": false,
-   "tz": "America/New_York",
-   "venue": "Location on listing",
-   "online": false,
-   "city": "Philadelphia",
-   "country": "United States",
-   "metro": "Philadelphia area",
-   "state": "PA",
-   "format": "In person",
-   "cost": "Check listing",
-   "tags": [
-    "cyber"
-   ],
-   "kind": "Meetup",
-   "url": "https://www.meetup.com/dc_215/events/315839479/",
-   "about": "DC215 Time to get together and work on or just discuss the CTF.",
-   "source": "DC215 (DEF CON Philly)",
-   "status": "cancelled",
-   "cancelReason": "No longer listed by the organizer",
-   "rsvp": {
-    "going": 2,
-    "max": 0,
-    "waitlist": 0,
-    "full": false
-   },
-   "lat": 39.953,
-   "lng": -75.164,
-   "firstSeen": "2026-11-15T17:32-05:00",
-   "seq": 1,
-   "cancelledAt": "2026-11-28T13:15-05:00"
-  },
-  {
-   "id": "563a62f994b5",
-   "title": "NYC Red Team Study Group!",
-   "start": "2026-11-28T18:00-05:00",
-   "end": "2026-11-28T19:00-05:00",
-   "allDay": false,
-   "tz": "America/New_York",
-   "venue": "Location on listing",
-   "online": false,
-   "city": "New York",
-   "country": "United States",
-   "metro": "New York area",
-   "state": "NY",
-   "format": "In person",
-   "cost": "Check listing",
-   "tags": [
-    "cyber"
-   ],
-   "kind": "Meetup",
-   "url": "https://www.meetup.com/hackmanhattan/events/316229051/",
-   "about": "Hack Manhattan Hey there! We're kicking off a bi-weekly Ethical Red Team Study Group every Saturday for anyone stoked about diving into the world of cybersecurity and red teaming. This is a chill, collaborative space…",
-   "source": "Hack Manhattan",
-   "status": "cancelled",
-   "cancelReason": "No longer listed by the organizer",
-   "rsvp": {
-    "going": 12,
-    "max": 15,
-    "waitlist": 0,
-    "full": false
-   },
-   "lat": 40.713,
-   "lng": -74.006,
-   "firstSeen": "2026-11-26T18:15-05:00",
-   "seq": 1,
-   "cancelledAt": "2026-11-28T21:38-05:00"
-  },
-  {
    "id": "ff7071594fad",
    "title": "First Discussion at Cafe Intermezzo (Dunwoody): The Apple FBI iPhone case",
    "start": "2026-11-29T09:30-05:00",
@@ -1651,7 +1488,7 @@
    "rsvp": {
     "going": 13,
     "max": 12,
-    "waitlist": 5,
+    "waitlist": 6,
     "full": true
    },
    "tracks": [],
@@ -2364,6 +2201,36 @@
    "changedAt": "2026-11-26T18:15-05:00"
   },
   {
+   "id": "isaca432e1f268",
+   "title": "ISACA 2026 Virtual Conference",
+   "start": "2026-12-01T09:00:00-05:00",
+   "end": "2026-12-03T17:00:00-05:00",
+   "allDay": false,
+   "tz": "America/New_York",
+   "venue": "Online",
+   "online": true,
+   "city": "Online",
+   "country": "Online",
+   "metro": "Online",
+   "state": "",
+   "format": "Online",
+   "cost": "Check listing",
+   "tags": [
+    "cyber"
+   ],
+   "kind": "Conference",
+   "url": "https://engage.isaca.org/pittsburghchapter/events/eventdescription?CalendarEventKey=ae07accc-864c-4304-b7c2-019fec351749&CommunityKey=c3d40fb7-d507-4788-908d-a62b1f529d32&Home=%2fpittsburghchapter%2fevents%2fcalendar",
+   "about": "ISACA Pittsburgh Chapter event. ISACA chapters are where GRC, audit and risk people meet; most offer CPEs.",
+   "source": "ISACA Pittsburgh Chapter",
+   "status": "listed",
+   "cancelReason": null,
+   "tracks": [
+    "grc"
+   ],
+   "firstSeen": "2026-11-29T00:38-05:00",
+   "seq": 0
+  },
+  {
    "id": "8d1d98dca1c3",
    "title": "[Virtual] Google Agents in Production for Enterprises with Oracle",
    "start": "2026-12-01T12:00-05:00",
@@ -2439,6 +2306,38 @@
     "New venue: Online"
    ],
    "changedAt": "2026-11-26T18:15-05:00"
+  },
+  {
+   "id": "isacaca103a3f3",
+   "title": "Leading with Confidence: Turning Cyber Risk into Business Influence",
+   "start": "2026-12-01T12:00:00-05:00",
+   "end": "2026-12-01T13:00:00-05:00",
+   "allDay": false,
+   "tz": "America/New_York",
+   "venue": "Location on listing",
+   "online": false,
+   "city": "New York",
+   "country": "United States",
+   "metro": "New York area",
+   "state": "NY",
+   "format": "In person",
+   "cost": "Check listing",
+   "tags": [
+    "cyber"
+   ],
+   "kind": "Meetup",
+   "url": "https://engage.isaca.org/newyorkmetropolitanchapter/events/eventdescription?CalendarEventKey=7d35de09-6840-46d3-ab72-01a21ec871c7&CommunityKey=bf8a8e3e-101f-4880-a2db-69da2ff823cf&Home=%2fnewyorkmetropolitanchapter%2fevents%2fcalendar",
+   "about": "ISACA New York Metropolitan Chapter event. ISACA chapters are where GRC, audit and risk people meet; most offer CPEs.",
+   "source": "ISACA New York Metropolitan Chapter",
+   "status": "listed",
+   "cancelReason": null,
+   "tracks": [
+    "grc"
+   ],
+   "lat": 40.713,
+   "lng": -74.006,
+   "firstSeen": "2026-11-29T00:38-05:00",
+   "seq": 0
   },
   {
    "id": "17c51b076c6c",
@@ -3138,7 +3037,7 @@
     "max": 0,
     "waitlist": 0,
     "full": false,
-    "left": 72,
+    "left": 71,
     "near": false
    },
    "tracks": [],
@@ -3242,6 +3141,38 @@
    "seq": 0
   },
   {
+   "id": "isacab3be4ec62",
+   "title": "12/2 Jacksonville Cybersecurity Summit Partnership",
+   "start": "2026-12-02T09:00:00-05:00",
+   "end": "2026-12-02T17:00:00-05:00",
+   "allDay": false,
+   "tz": "America/New_York",
+   "venue": "Location on listing",
+   "online": false,
+   "city": "Jacksonville",
+   "country": "United States",
+   "metro": "Jacksonville",
+   "state": "FL",
+   "format": "In person",
+   "cost": "Check listing",
+   "tags": [
+    "cyber"
+   ],
+   "kind": "Meetup",
+   "url": "https://engage.isaca.org/jacksonvillechapter/events/eventdescription?CalendarEventKey=0ecfcd9a-1f18-4828-8dba-01a1c0a10af5&CommunityKey=50858472-cf69-4ab6-ab01-c0a777516a11&Home=%2fjacksonvillechapter%2fevents%2fcalendar",
+   "about": "ISACA Jacksonville Chapter event. ISACA chapters are where GRC, audit and risk people meet; most offer CPEs.",
+   "source": "ISACA Jacksonville Chapter",
+   "status": "listed",
+   "cancelReason": null,
+   "tracks": [
+    "grc"
+   ],
+   "lat": 30.326,
+   "lng": -81.658,
+   "firstSeen": "2026-11-29T00:38-05:00",
+   "seq": 0
+  },
+  {
    "id": "ebcf544cca76",
    "title": "Replacing Azure Communication Services Without Rebuilding Your Application",
    "start": "2026-12-02T10:00-05:00",
@@ -3307,6 +3238,103 @@
    "lat": 26.122,
    "lng": -80.143,
    "firstSeen": "2026-11-26T18:39-05:00",
+   "seq": 0
+  },
+  {
+   "id": "isaca047d956df",
+   "title": "December Toys for Tots In-person CPE Event - AI 101 with a Hint of Cyber Impacts",
+   "start": "2026-12-02T11:30:00-07:00",
+   "end": "2026-12-02T13:00:00-07:00",
+   "allDay": false,
+   "tz": "America/Denver",
+   "venue": "The Cottonwood Grille",
+   "online": false,
+   "city": "Boise",
+   "country": "United States",
+   "metro": "Boise",
+   "state": "ID",
+   "format": "In person",
+   "cost": "Check listing",
+   "tags": [
+    "cyber"
+   ],
+   "kind": "Meetup",
+   "url": "https://engage.isaca.org/boisechapter/events/eventdescription?CalendarEventKey=4d6207e4-2fce-4ade-b268-01a1e673ed64&CommunityKey=23ca1115-2ab8-4dcf-be20-d87000702b73&Home=%2fboisechapter%2fevents%2fcalendar",
+   "about": "ISACA Boise Chapter event. ISACA chapters are where GRC, audit and risk people meet; most offer CPEs.",
+   "source": "ISACA Boise Chapter",
+   "status": "listed",
+   "cancelReason": null,
+   "tracks": [
+    "beginner",
+    "grc"
+   ],
+   "lat": 43.617,
+   "lng": -116.201,
+   "firstSeen": "2026-11-29T00:38-05:00",
+   "seq": 0
+  },
+  {
+   "id": "isacaf9ce6d9b6",
+   "title": "Negotiating Your Seat at the Table",
+   "start": "2026-12-02T12:00:00-05:00",
+   "end": "2026-12-02T13:00:00-05:00",
+   "allDay": false,
+   "tz": "America/New_York",
+   "venue": "Location on listing",
+   "online": false,
+   "city": "Pittsburgh",
+   "country": "United States",
+   "metro": "Pittsburgh",
+   "state": "PA",
+   "format": "In person",
+   "cost": "Check listing",
+   "tags": [
+    "cyber"
+   ],
+   "kind": "Meetup",
+   "url": "https://engage.isaca.org/pittsburghchapter/events/eventdescription?CalendarEventKey=37805668-1c79-461d-a895-01a18d23d4e6&CommunityKey=c3d40fb7-d507-4788-908d-a62b1f529d32&Home=%2fpittsburghchapter%2fevents%2fcalendar",
+   "about": "ISACA Pittsburgh Chapter event. ISACA chapters are where GRC, audit and risk people meet; most offer CPEs.",
+   "source": "ISACA Pittsburgh Chapter",
+   "status": "listed",
+   "cancelReason": null,
+   "tracks": [
+    "grc"
+   ],
+   "lat": 40.441,
+   "lng": -80.003,
+   "firstSeen": "2026-11-29T00:38-05:00",
+   "seq": 0
+  },
+  {
+   "id": "isaca295004129",
+   "title": "Connect and Learn: Saying Yes to AI, Safely: From Shadow-AI Audit to Sanctioned Enablement",
+   "start": "2026-12-02T12:00:00-08:00",
+   "end": "2026-12-02T13:00:00-08:00",
+   "allDay": false,
+   "tz": "America/Los_Angeles",
+   "venue": "Location on listing",
+   "online": false,
+   "city": "Sacramento",
+   "country": "United States",
+   "metro": "Sacramento",
+   "state": "CA",
+   "format": "In person",
+   "cost": "Check listing",
+   "tags": [
+    "cyber"
+   ],
+   "kind": "Meetup",
+   "url": "https://engage.isaca.org/sacramentochapter/events/eventdescription?CalendarEventKey=5286bdc0-e814-430b-876e-01a1eae07ede&CommunityKey=74265d4f-ab12-4b3e-a92b-bd7647620209&Home=%2fsacramentochapter%2fevents%2fcalendar",
+   "about": "ISACA Sacramento Chapter event. ISACA chapters are where GRC, audit and risk people meet; most offer CPEs.",
+   "source": "ISACA Sacramento Chapter",
+   "status": "listed",
+   "cancelReason": null,
+   "tracks": [
+    "grc"
+   ],
+   "lat": 38.581,
+   "lng": -121.494,
+   "firstSeen": "2026-11-29T00:38-05:00",
    "seq": 0
   },
   {
@@ -4199,7 +4227,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 13,
+    "going": 14,
     "max": 0,
     "waitlist": 0,
     "full": false
@@ -4979,7 +5007,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 3,
+    "going": 4,
     "max": 0,
     "waitlist": 0,
     "full": false
@@ -6645,6 +6673,70 @@
    "changedAt": "2026-11-26T18:15-05:00"
   },
   {
+   "id": "isaca47ec1225c",
+   "title": "ISACA Annual Cybersecurity Conference & Annual General Meeting (AGM)",
+   "start": "2026-12-08T08:00:00-05:00",
+   "end": "2026-12-08T18:00:00-05:00",
+   "allDay": false,
+   "tz": "America/New_York",
+   "venue": "Great Wolf Lodge",
+   "online": false,
+   "city": "CONCORD",
+   "country": "United States",
+   "metro": "CONCORD",
+   "state": "NC",
+   "format": "In person",
+   "cost": "Check listing",
+   "tags": [
+    "cyber"
+   ],
+   "kind": "Meetup",
+   "url": "https://engage.isaca.org/charlottechapter/events/eventdescription?CalendarEventKey=9af35843-5d22-4aac-9969-01a0f568c2da&CommunityKey=96ccfc6b-1eba-4f0f-b3ec-1b0c29d7705f&Home=%2fcharlottechapter%2fevents%2fcalendar",
+   "about": "ISACA Charlotte North Carolina  Chapter event. ISACA chapters are where GRC, audit and risk people meet; most offer CPEs.",
+   "source": "ISACA Charlotte North Carolina  Chapter",
+   "status": "listed",
+   "cancelReason": null,
+   "tracks": [
+    "grc"
+   ],
+   "lat": 35.409,
+   "lng": -80.58,
+   "firstSeen": "2026-11-29T00:38-05:00",
+   "seq": 0
+  },
+  {
+   "id": "isaca026ac26c3",
+   "title": "Pittsburgh ISACA Information Security Awareness Day at the Rivers Casino",
+   "start": "2026-12-08T08:00:00-05:00",
+   "end": "2026-12-08T18:00:00-05:00",
+   "allDay": false,
+   "tz": "America/New_York",
+   "venue": "River's Casnio",
+   "online": false,
+   "city": "Pittsburgh",
+   "country": "United States",
+   "metro": "Pittsburgh",
+   "state": "PA",
+   "format": "In person",
+   "cost": "Check listing",
+   "tags": [
+    "cyber"
+   ],
+   "kind": "Meetup",
+   "url": "https://engage.isaca.org/pittsburghchapter/events/eventdescription?CalendarEventKey=16a7a935-db21-4491-a7ac-01a10c2e601c&CommunityKey=c3d40fb7-d507-4788-908d-a62b1f529d32&Home=%2fpittsburghchapter%2fevents%2fcalendar",
+   "about": "ISACA Pittsburgh Chapter event. ISACA chapters are where GRC, audit and risk people meet; most offer CPEs.",
+   "source": "ISACA Pittsburgh Chapter",
+   "status": "listed",
+   "cancelReason": null,
+   "tracks": [
+    "grc"
+   ],
+   "lat": 40.441,
+   "lng": -80.003,
+   "firstSeen": "2026-11-29T00:38-05:00",
+   "seq": 0
+  },
+  {
    "id": "4a8355fade1c",
    "title": "Microsoft AI for Healthcare Masterclass",
    "start": "2026-12-08T09:00-08:00",
@@ -6941,6 +7033,38 @@
    "seq": 0
   },
   {
+   "id": "isacaea2a5dd4e",
+   "title": "Holiday Networking Mixer",
+   "start": "2026-12-08T18:00:00-05:00",
+   "end": "2026-12-08T21:00:00-05:00",
+   "allDay": false,
+   "tz": "America/New_York",
+   "venue": "Location on listing",
+   "online": false,
+   "city": "New York",
+   "country": "United States",
+   "metro": "New York area",
+   "state": "NY",
+   "format": "In person",
+   "cost": "Check listing",
+   "tags": [
+    "cyber"
+   ],
+   "kind": "Meetup",
+   "url": "https://engage.isaca.org/newyorkmetropolitanchapter/events/eventdescription?CalendarEventKey=61c4d3c0-ad38-466f-a943-01a1f0823095&CommunityKey=bf8a8e3e-101f-4880-a2db-69da2ff823cf&Home=%2fnewyorkmetropolitanchapter%2fevents%2fcalendar",
+   "about": "ISACA New York Metropolitan Chapter event. ISACA chapters are where GRC, audit and risk people meet; most offer CPEs.",
+   "source": "ISACA New York Metropolitan Chapter",
+   "status": "listed",
+   "cancelReason": null,
+   "tracks": [
+    "grc"
+   ],
+   "lat": 40.713,
+   "lng": -74.006,
+   "firstSeen": "2026-11-29T00:38-05:00",
+   "seq": 0
+  },
+  {
    "id": "116497664efc",
    "title": "Hack Manhattan Open House",
    "start": "2026-12-08T19:00-05:00",
@@ -6974,6 +7098,39 @@
    "lat": 40.713,
    "lng": -74.006,
    "firstSeen": "2026-11-26T18:15-05:00",
+   "seq": 0
+  },
+  {
+   "id": "isaca7c1f0f59e",
+   "title": "Implementing ISO 42001: A Law Firm's Path to AI Governance Certification",
+   "start": "2026-12-08T19:00:00-05:00",
+   "end": "2026-12-08T20:00:00-05:00",
+   "allDay": false,
+   "tz": "America/New_York",
+   "venue": "Location on listing",
+   "online": false,
+   "city": "Newark",
+   "country": "United States",
+   "metro": "New York area",
+   "state": "NJ",
+   "format": "In person",
+   "cost": "Check listing",
+   "tags": [
+    "cyber"
+   ],
+   "kind": "Meetup",
+   "url": "https://engage.isaca.org/newjerseychapter/events/eventdescription?CalendarEventKey=05e5e460-7471-4f9b-a393-01a10906e0d6&CommunityKey=3de06995-136a-4983-8ad6-433ba10225ff&Home=%2fnewjerseychapter%2fevents%2fcalendar",
+   "about": "ISACA New Jersey Chapter event. ISACA chapters are where GRC, audit and risk people meet; most offer CPEs.",
+   "source": "ISACA New Jersey Chapter",
+   "status": "listed",
+   "cancelReason": null,
+   "tracks": [
+    "grc",
+    "ai"
+   ],
+   "lat": 40.736,
+   "lng": -74.172,
+   "firstSeen": "2026-11-29T00:38-05:00",
    "seq": 0
   },
   {
@@ -7240,6 +7397,38 @@
    "changedAt": "2026-11-26T18:15-05:00"
   },
   {
+   "id": "isaca823062a8c",
+   "title": "Managing Resilience for Artificial Intelligence Systems",
+   "start": "2026-12-09T09:00:00-05:00",
+   "end": "2026-12-09T17:00:00-05:00",
+   "allDay": false,
+   "tz": "America/New_York",
+   "venue": "Location on listing",
+   "online": false,
+   "city": "New York",
+   "country": "United States",
+   "metro": "New York area",
+   "state": "NY",
+   "format": "In person",
+   "cost": "Check listing",
+   "tags": [
+    "cyber"
+   ],
+   "kind": "Meetup",
+   "url": "https://engage.isaca.org/newyorkmetropolitanchapter/events/eventdescription?CalendarEventKey=f4bef038-e93c-474b-a6f7-01a1e0f6dba3&CommunityKey=bf8a8e3e-101f-4880-a2db-69da2ff823cf&Home=%2fnewyorkmetropolitanchapter%2fevents%2fcalendar",
+   "about": "ISACA New York Metropolitan Chapter event. ISACA chapters are where GRC, audit and risk people meet; most offer CPEs.",
+   "source": "ISACA New York Metropolitan Chapter",
+   "status": "listed",
+   "cancelReason": null,
+   "tracks": [
+    "grc"
+   ],
+   "lat": 40.713,
+   "lng": -74.006,
+   "firstSeen": "2026-11-29T00:38-05:00",
+   "seq": 0
+  },
+  {
    "id": "98737f561a9d",
    "title": "OWASP AI & Agentic Security Summit - Register on Luma",
    "start": "2026-12-09T10:00+00:00",
@@ -7458,6 +7647,38 @@
    "changedAt": "2026-11-26T16:09-05:00"
   },
   {
+   "id": "isaca5f9aaa6ca",
+   "title": "December 2026 Hybrid Meeting",
+   "start": "2026-12-09T16:30:00-05:00",
+   "end": "2026-12-09T19:30:00-05:00",
+   "allDay": false,
+   "tz": "America/New_York",
+   "venue": "MSU Management Education Center",
+   "online": false,
+   "city": "Troy",
+   "country": "United States",
+   "metro": "Troy",
+   "state": "MI",
+   "format": "In person",
+   "cost": "Check listing",
+   "tags": [
+    "cyber"
+   ],
+   "kind": "Meetup",
+   "url": "https://engage.isaca.org/detroitchapter/events/eventdescription?CalendarEventKey=8d274715-23f2-41a1-ade2-01a11cf98bec&CommunityKey=797e18bb-6902-4274-b01e-eb3c345a2e53&Home=%2fdetroitchapter%2fevents%2fcalendar",
+   "about": "ISACA Detroit Chapter event. ISACA chapters are where GRC, audit and risk people meet; most offer CPEs.",
+   "source": "ISACA Detroit Chapter",
+   "status": "listed",
+   "cancelReason": null,
+   "tracks": [
+    "grc"
+   ],
+   "lat": 42.606,
+   "lng": -83.15,
+   "firstSeen": "2026-11-29T00:38-05:00",
+   "seq": 0
+  },
+  {
    "id": "68493921ee06",
    "title": "Enterprise AI - LLM Observability",
    "start": "2026-12-09T17:30-05:00",
@@ -7575,6 +7796,38 @@
    "seq": 0
   },
   {
+   "id": "isaca257f57bea",
+   "title": "ISACA Atlanta Annual General Meeting",
+   "start": "2026-12-09T18:00:00-05:00",
+   "end": "2026-12-09T21:00:00-05:00",
+   "allDay": false,
+   "tz": "America/New_York",
+   "venue": "Electric Sports Social",
+   "online": false,
+   "city": "Atlanta",
+   "country": "United States",
+   "metro": "Atlanta",
+   "state": "GA",
+   "format": "In person",
+   "cost": "Check listing",
+   "tags": [
+    "cyber"
+   ],
+   "kind": "Meetup",
+   "url": "https://engage.isaca.org/atlantachapter/events/eventdescription?CalendarEventKey=8099abbe-453a-4541-b60b-01a19cb47771&CommunityKey=b9bc8664-b4b4-4271-b4d2-cfa05384175b&Home=%2fatlantachapter%2fevents%2fcalendar",
+   "about": "ISACA Atlanta Chapter event. ISACA chapters are where GRC, audit and risk people meet; most offer CPEs.",
+   "source": "ISACA Atlanta Chapter",
+   "status": "listed",
+   "cancelReason": null,
+   "tracks": [
+    "grc"
+   ],
+   "lat": 33.754,
+   "lng": -84.39,
+   "firstSeen": "2026-11-29T00:38-05:00",
+   "seq": 0
+  },
+  {
    "id": "a5bd4ef44e5d",
    "title": "Cyberdeck Show & Tell",
    "start": "2026-12-09T18:30-05:00",
@@ -7679,6 +7932,68 @@
    "lat": 37.336,
    "lng": -121.891,
    "firstSeen": "2026-11-20T21:50-05:00",
+   "seq": 0
+  },
+  {
+   "id": "isaca380b8495f",
+   "title": "December 2026 Membership Lunch",
+   "start": "2026-12-10T11:30:00-06:00",
+   "end": "2026-12-10T13:00:00-06:00",
+   "allDay": false,
+   "tz": "America/Chicago",
+   "venue": "Scott Center",
+   "online": false,
+   "city": "Omaha",
+   "country": "United States",
+   "metro": "Omaha",
+   "state": "NE",
+   "format": "In person",
+   "cost": "Check listing",
+   "tags": [
+    "cyber"
+   ],
+   "kind": "Meetup",
+   "url": "https://engage.isaca.org/omahachapter/events/eventdescription?CalendarEventKey=1de36b86-85a4-4ce9-90f8-01a0c59a7f02&CommunityKey=0765f2ba-6414-4c10-8bb1-a7d8cf18218a&Home=%2fomahachapter%2fevents%2fcalendar",
+   "about": "ISACA Omaha Chapter event. ISACA chapters are where GRC, audit and risk people meet; most offer CPEs.",
+   "source": "ISACA Omaha Chapter",
+   "status": "listed",
+   "cancelReason": null,
+   "tracks": [
+    "grc"
+   ],
+   "lat": 41.259,
+   "lng": -95.938,
+   "firstSeen": "2026-11-29T00:38-05:00",
+   "seq": 0
+  },
+  {
+   "id": "isaca628de3625",
+   "title": "Virtual: When IT Meets OT: Practical Risk Discussions for Security Professionals",
+   "start": "2026-12-10T12:00:00-06:00",
+   "end": "2026-12-10T13:00:00-06:00",
+   "allDay": false,
+   "tz": "America/Chicago",
+   "venue": "Online",
+   "online": true,
+   "city": "Online",
+   "country": "Online",
+   "metro": "Online",
+   "state": "",
+   "format": "Online",
+   "cost": "Check listing",
+   "tags": [
+    "cyber"
+   ],
+   "kind": "Meetup",
+   "url": "https://engage.isaca.org/austinchapter/events/eventdescription?CalendarEventKey=a96dea77-7d0b-4177-bcce-01a054f180df&CommunityKey=1cb84d21-5119-48d6-8801-3dcb8ebb5c1c&Home=%2faustinchapter%2fevents%2fcalendar",
+   "about": "ISACA Austin Chapter event. ISACA chapters are where GRC, audit and risk people meet; most offer CPEs.",
+   "source": "ISACA Austin Chapter",
+   "status": "listed",
+   "cancelReason": null,
+   "tracks": [
+    "grc"
+   ],
+   "firstSeen": "2026-11-29T00:38-05:00",
    "seq": 0
   },
   {
@@ -8033,7 +8348,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 9,
+    "going": 10,
     "max": 0,
     "waitlist": 0,
     "full": false
@@ -8294,6 +8609,38 @@
    "lat": 38.895,
    "lng": -77.036,
    "firstSeen": "2026-11-26T18:15-05:00",
+   "seq": 0
+  },
+  {
+   "id": "isaca33ee7e61a",
+   "title": "Chapter Membership Meeting",
+   "start": "2026-12-10T19:00:00-05:00",
+   "end": "2026-12-10T20:30:00-05:00",
+   "allDay": false,
+   "tz": "America/New_York",
+   "venue": "Location on listing",
+   "online": false,
+   "city": "Newark",
+   "country": "United States",
+   "metro": "New York area",
+   "state": "NJ",
+   "format": "In person",
+   "cost": "Check listing",
+   "tags": [
+    "cyber"
+   ],
+   "kind": "Meetup",
+   "url": "https://engage.isaca.org/newjerseychapter/events/eventdescription?CalendarEventKey=c39be387-2fcc-4811-bfed-01a1f57070d7&CommunityKey=3de06995-136a-4983-8ad6-433ba10225ff&Home=%2fnewjerseychapter%2fevents%2fcalendar",
+   "about": "ISACA New Jersey Chapter event. ISACA chapters are where GRC, audit and risk people meet; most offer CPEs.",
+   "source": "ISACA New Jersey Chapter",
+   "status": "listed",
+   "cancelReason": null,
+   "tracks": [
+    "grc"
+   ],
+   "lat": 40.736,
+   "lng": -74.172,
+   "firstSeen": "2026-11-29T00:38-05:00",
    "seq": 0
   },
   {
@@ -8658,6 +9005,38 @@
    "lat": 36.85,
    "lng": -75.976,
    "firstSeen": "2026-11-15T17:32-05:00",
+   "seq": 0
+  },
+  {
+   "id": "isacad8726c3a6",
+   "title": "HOLIDAY GALA 2026",
+   "start": "2026-12-11T18:00:00-05:00",
+   "end": "2026-12-11T22:00:00-05:00",
+   "allDay": false,
+   "tz": "America/New_York",
+   "venue": "THE IMPERIA",
+   "online": false,
+   "city": "Somerset",
+   "country": "United States",
+   "metro": "Somerset",
+   "state": "NJ",
+   "format": "In person",
+   "cost": "Check listing",
+   "tags": [
+    "cyber"
+   ],
+   "kind": "Meetup",
+   "url": "https://engage.isaca.org/newjerseychapter/events/eventdescription?CalendarEventKey=df9fc4ac-5cbe-4ad6-80d2-01a18e5db7a8&CommunityKey=3de06995-136a-4983-8ad6-433ba10225ff&Home=%2fnewjerseychapter%2fevents%2fcalendar",
+   "about": "ISACA New Jersey Chapter event. ISACA chapters are where GRC, audit and risk people meet; most offer CPEs.",
+   "source": "ISACA New Jersey Chapter",
+   "status": "listed",
+   "cancelReason": null,
+   "tracks": [
+    "grc"
+   ],
+   "lat": 40.498,
+   "lng": -74.488,
+   "firstSeen": "2026-11-29T00:38-05:00",
    "seq": 0
   },
   {
@@ -9121,7 +9500,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 33,
+    "going": 34,
     "max": 0,
     "waitlist": 0,
     "full": false
@@ -9928,6 +10307,38 @@
    "seq": 0
   },
   {
+   "id": "isaca063a1d465",
+   "title": "Debate: Should Organizations Tightly Secure or Open Up AI use",
+   "start": "2026-12-16T13:00:00-05:00",
+   "end": "2026-12-16T14:35:00-05:00",
+   "allDay": false,
+   "tz": "America/New_York",
+   "venue": "Location on listing",
+   "online": false,
+   "city": "New York",
+   "country": "United States",
+   "metro": "New York area",
+   "state": "NY",
+   "format": "In person",
+   "cost": "Check listing",
+   "tags": [
+    "cyber"
+   ],
+   "kind": "Meetup",
+   "url": "https://engage.isaca.org/newyorkmetropolitanchapter/events/eventdescription?CalendarEventKey=922b77b7-d597-4df3-a056-01a1ebae186c&CommunityKey=bf8a8e3e-101f-4880-a2db-69da2ff823cf&Home=%2fnewyorkmetropolitanchapter%2fevents%2fcalendar",
+   "about": "ISACA New York Metropolitan Chapter event. ISACA chapters are where GRC, audit and risk people meet; most offer CPEs.",
+   "source": "ISACA New York Metropolitan Chapter",
+   "status": "listed",
+   "cancelReason": null,
+   "tracks": [
+    "grc"
+   ],
+   "lat": 40.713,
+   "lng": -74.006,
+   "firstSeen": "2026-11-29T00:38-05:00",
+   "seq": 0
+  },
+  {
    "id": "688a6aa2f4e6",
    "title": "AI Builders Amsterdam - Dec 16",
    "start": "2026-12-16T16:30+00:00",
@@ -10504,6 +10915,39 @@
    "seq": 0
   },
   {
+   "id": "isaca44853bca2",
+   "title": "ISSA, ISACA, CSA, & LIFT Holiday Party",
+   "start": "2026-12-17T18:00:00-07:00",
+   "end": "2026-12-17T22:00:00-07:00",
+   "allDay": false,
+   "tz": "America/Denver",
+   "venue": "Wynkoop Brewing Company",
+   "online": false,
+   "city": "Denver",
+   "country": "United States",
+   "metro": "Denver",
+   "state": "CO",
+   "format": "In person",
+   "cost": "Check listing",
+   "tags": [
+    "cyber"
+   ],
+   "kind": "Meetup",
+   "url": "https://engage.isaca.org/denverchapter/events/eventdescription?CalendarEventKey=70a62bdf-5ae7-4918-8a50-01a184ab39d6&CommunityKey=9809e7d6-9c42-4cbb-ae66-87d804f3eb48&Home=%2fdenverchapter%2fevents%2fcalendar",
+   "about": "ISACA Denver Chapter event. ISACA chapters are where GRC, audit and risk people meet; most offer CPEs.",
+   "source": "ISACA Denver Chapter",
+   "status": "listed",
+   "cancelReason": null,
+   "tracks": [
+    "grc",
+    "cloud"
+   ],
+   "lat": 39.739,
+   "lng": -104.985,
+   "firstSeen": "2026-11-29T00:38-05:00",
+   "seq": 0
+  },
+  {
    "id": "38c429875cc9",
    "title": "CiNPA - Security SIG",
    "start": "2026-12-17T18:30-05:00",
@@ -10753,6 +11197,38 @@
    "lat": 40.76,
    "lng": -111.887,
    "firstSeen": "2026-11-26T18:15-05:00",
+   "seq": 0
+  },
+  {
+   "id": "isacae4b98d864",
+   "title": "Cyber Community Holiday Party & Toy Drive 2026",
+   "start": "2026-12-17T19:00:00-05:00",
+   "end": "2026-12-17T23:00:00-05:00",
+   "allDay": false,
+   "tz": "America/New_York",
+   "venue": "Museum of Discovery & Science (MODS)",
+   "online": false,
+   "city": "Ft. Lauderdale",
+   "country": "United States",
+   "metro": "Ft. Lauderdale",
+   "state": "FL",
+   "format": "In person",
+   "cost": "Check listing",
+   "tags": [
+    "cyber"
+   ],
+   "kind": "Meetup",
+   "url": "https://engage.isaca.org/southfloridachapter/events/eventdescription?CalendarEventKey=e41ccd44-207f-428b-9bd5-01a166568f98&CommunityKey=c56280ed-ff83-4619-9f2d-d02f68767b7a&Home=%2fsouthfloridachapter%2fevents%2fcalendar",
+   "about": "ISACA South Florida Chapter event. ISACA chapters are where GRC, audit and risk people meet; most offer CPEs.",
+   "source": "ISACA South Florida Chapter",
+   "status": "listed",
+   "cancelReason": null,
+   "tracks": [
+    "grc"
+   ],
+   "lat": 26.122,
+   "lng": -80.143,
+   "firstSeen": "2026-11-29T00:38-05:00",
    "seq": 0
   },
   {
@@ -12908,6 +13384,70 @@
    "seq": 0
   },
   {
+   "id": "isacabab16c677",
+   "title": "FORGE 2027",
+   "start": "2027-01-13T08:30:00-05:00",
+   "end": "2027-01-13T17:00:00-05:00",
+   "allDay": false,
+   "tz": "America/New_York",
+   "venue": "Location on listing",
+   "online": false,
+   "city": "New York",
+   "country": "United States",
+   "metro": "New York area",
+   "state": "NY",
+   "format": "In person",
+   "cost": "Check listing",
+   "tags": [
+    "cyber"
+   ],
+   "kind": "Meetup",
+   "url": "https://engage.isaca.org/newyorkmetropolitanchapter/events/eventdescription?CalendarEventKey=01f67617-e854-4814-a41e-01a1e6534966&CommunityKey=bf8a8e3e-101f-4880-a2db-69da2ff823cf&Home=%2fnewyorkmetropolitanchapter%2fevents%2fcalendar",
+   "about": "ISACA New York Metropolitan Chapter event. ISACA chapters are where GRC, audit and risk people meet; most offer CPEs.",
+   "source": "ISACA New York Metropolitan Chapter",
+   "status": "listed",
+   "cancelReason": null,
+   "tracks": [
+    "grc"
+   ],
+   "lat": 40.713,
+   "lng": -74.006,
+   "firstSeen": "2026-11-29T00:38-05:00",
+   "seq": 0
+  },
+  {
+   "id": "isaca67cf72bba",
+   "title": "January Chapter Meeting (3 CPE) - Joint event with ISC2",
+   "start": "2027-01-13T11:00:00-07:00",
+   "end": "2027-01-13T15:30:00-07:00",
+   "allDay": false,
+   "tz": "America/Denver",
+   "venue": "Cyber Insurex",
+   "online": false,
+   "city": "Englewood",
+   "country": "United States",
+   "metro": "Englewood",
+   "state": "CO",
+   "format": "In person",
+   "cost": "Check listing",
+   "tags": [
+    "cyber"
+   ],
+   "kind": "Meetup",
+   "url": "https://engage.isaca.org/denverchapter/events/eventdescription?CalendarEventKey=0dfc5b60-ca1f-431c-9334-01a1ffc4069d&CommunityKey=9809e7d6-9c42-4cbb-ae66-87d804f3eb48&Home=%2fdenverchapter%2fevents%2fcalendar",
+   "about": "ISACA Denver Chapter event. ISACA chapters are where GRC, audit and risk people meet; most offer CPEs.",
+   "source": "ISACA Denver Chapter",
+   "status": "listed",
+   "cancelReason": null,
+   "tracks": [
+    "grc"
+   ],
+   "lat": 39.648,
+   "lng": -104.988,
+   "firstSeen": "2026-11-29T00:38-05:00",
+   "seq": 0
+  },
+  {
    "id": "4c177301f760",
    "title": "AI Builders Warsaw - Jan 13",
    "start": "2027-01-13T17:00+00:00",
@@ -12981,6 +13521,38 @@
    "lat": 25.774,
    "lng": -80.194,
    "firstSeen": "2026-11-15T17:32-05:00",
+   "seq": 0
+  },
+  {
+   "id": "isaca719bceca2",
+   "title": "January 2027 ISACA Winter Social",
+   "start": "2027-01-14T16:00:00-06:00",
+   "end": "2027-01-14T18:00:00-06:00",
+   "allDay": false,
+   "tz": "America/Chicago",
+   "venue": "Cunningham's",
+   "online": false,
+   "city": "Omaha",
+   "country": "United States",
+   "metro": "Omaha",
+   "state": "NE",
+   "format": "In person",
+   "cost": "Check listing",
+   "tags": [
+    "cyber"
+   ],
+   "kind": "Meetup",
+   "url": "https://engage.isaca.org/omahachapter/events/eventdescription?CalendarEventKey=c20330c5-3529-4732-9055-01a0c5a59942&CommunityKey=0765f2ba-6414-4c10-8bb1-a7d8cf18218a&Home=%2fomahachapter%2fevents%2fcalendar",
+   "about": "ISACA Omaha Chapter event. ISACA chapters are where GRC, audit and risk people meet; most offer CPEs.",
+   "source": "ISACA Omaha Chapter",
+   "status": "listed",
+   "cancelReason": null,
+   "tracks": [
+    "grc"
+   ],
+   "lat": 41.259,
+   "lng": -95.938,
+   "firstSeen": "2026-11-29T00:38-05:00",
    "seq": 0
   },
   {
@@ -13276,6 +13848,36 @@
    "lat": 52.517,
    "lng": 13.395,
    "firstSeen": "2026-11-18T13:52-05:00",
+   "seq": 0
+  },
+  {
+   "id": "isaca353cfe2ce",
+   "title": "January 2027 Virtual Meeting",
+   "start": "2027-01-19T16:30:00-05:00",
+   "end": "2027-01-19T19:30:00-05:00",
+   "allDay": false,
+   "tz": "America/New_York",
+   "venue": "Online",
+   "online": true,
+   "city": "Online",
+   "country": "Online",
+   "metro": "Online",
+   "state": "",
+   "format": "Online",
+   "cost": "Check listing",
+   "tags": [
+    "cyber"
+   ],
+   "kind": "Meetup",
+   "url": "https://engage.isaca.org/detroitchapter/events/eventdescription?CalendarEventKey=31b1126a-ffb5-4801-bf03-01a11cfb0ce0&CommunityKey=797e18bb-6902-4274-b01e-eb3c345a2e53&Home=%2fdetroitchapter%2fevents%2fcalendar",
+   "about": "ISACA Detroit Chapter event. ISACA chapters are where GRC, audit and risk people meet; most offer CPEs.",
+   "source": "ISACA Detroit Chapter",
+   "status": "listed",
+   "cancelReason": null,
+   "tracks": [
+    "grc"
+   ],
+   "firstSeen": "2026-11-29T00:38-05:00",
    "seq": 0
   },
   {
@@ -13840,6 +14442,38 @@
    "seq": 1
   },
   {
+   "id": "isaca5a2a7db0c",
+   "title": "SheLeadsTech Conference",
+   "start": "2027-01-22T09:00:00-07:00",
+   "end": "2027-01-22T18:00:00-07:00",
+   "allDay": false,
+   "tz": "America/Denver",
+   "venue": "The Inverness Denver Resort & Spa",
+   "online": false,
+   "city": "Englewood",
+   "country": "United States",
+   "metro": "Englewood",
+   "state": "CO",
+   "format": "In person",
+   "cost": "Check listing",
+   "tags": [
+    "cyber"
+   ],
+   "kind": "Meetup",
+   "url": "https://engage.isaca.org/denverchapter/events/eventdescription?CalendarEventKey=187e9382-2a5e-4350-b9eb-01a184ad33ee&CommunityKey=9809e7d6-9c42-4cbb-ae66-87d804f3eb48&Home=%2fdenverchapter%2fevents%2fcalendar",
+   "about": "ISACA Denver Chapter event. ISACA chapters are where GRC, audit and risk people meet; most offer CPEs.",
+   "source": "ISACA Denver Chapter",
+   "status": "listed",
+   "cancelReason": null,
+   "tracks": [
+    "grc"
+   ],
+   "lat": 39.648,
+   "lng": -104.988,
+   "firstSeen": "2026-11-29T00:38-05:00",
+   "seq": 0
+  },
+  {
    "id": "93e9a34b4cfc",
    "title": "Huntsville Hack The Box: Meetup #18",
    "start": "2027-01-22T18:00-06:00",
@@ -14332,6 +14966,38 @@
    "firstSeen": "2026-11-25T22:46-05:00",
    "seq": 1,
    "cancelledAt": "2026-11-26T13:18-05:00"
+  },
+  {
+   "id": "isaca6cfdfaf15",
+   "title": "Inaugural Cyber Gala & Awards",
+   "start": "2027-01-29T19:00:00-05:00",
+   "end": "2027-01-29T23:00:00-05:00",
+   "allDay": false,
+   "tz": "America/New_York",
+   "venue": "Zoo Miami",
+   "online": false,
+   "city": "Miami",
+   "country": "United States",
+   "metro": "Miami",
+   "state": "FL",
+   "format": "In person",
+   "cost": "Check listing",
+   "tags": [
+    "cyber"
+   ],
+   "kind": "Meetup",
+   "url": "https://engage.isaca.org/southfloridachapter/events/eventdescription?CalendarEventKey=01737e49-96e3-4acf-a67d-01a21d3c9b28&CommunityKey=c56280ed-ff83-4619-9f2d-d02f68767b7a&Home=%2fsouthfloridachapter%2fevents%2fcalendar",
+   "about": "ISACA South Florida Chapter event. ISACA chapters are where GRC, audit and risk people meet; most offer CPEs.",
+   "source": "ISACA South Florida Chapter",
+   "status": "listed",
+   "cancelReason": null,
+   "tracks": [
+    "grc"
+   ],
+   "lat": 25.774,
+   "lng": -80.194,
+   "firstSeen": "2026-11-29T00:38-05:00",
+   "seq": 0
   },
   {
    "id": "cf2e7fee7f74",
@@ -15457,6 +16123,38 @@
    "seq": 0
   },
   {
+   "id": "isaca4186f50c6",
+   "title": "February 2027 Membership Lunch",
+   "start": "2027-02-11T11:30:00-06:00",
+   "end": "2027-02-11T13:00:00-06:00",
+   "allDay": false,
+   "tz": "America/Chicago",
+   "venue": "Scott Center",
+   "online": false,
+   "city": "Omaha",
+   "country": "United States",
+   "metro": "Omaha",
+   "state": "NE",
+   "format": "In person",
+   "cost": "Check listing",
+   "tags": [
+    "cyber"
+   ],
+   "kind": "Meetup",
+   "url": "https://engage.isaca.org/omahachapter/events/eventdescription?CalendarEventKey=6a4cff42-69a2-4922-b4c0-01a0c5912f61&CommunityKey=0765f2ba-6414-4c10-8bb1-a7d8cf18218a&Home=%2fomahachapter%2fevents%2fcalendar",
+   "about": "ISACA Omaha Chapter event. ISACA chapters are where GRC, audit and risk people meet; most offer CPEs.",
+   "source": "ISACA Omaha Chapter",
+   "status": "listed",
+   "cancelReason": null,
+   "tracks": [
+    "grc"
+   ],
+   "lat": 41.259,
+   "lng": -95.938,
+   "firstSeen": "2026-11-29T00:38-05:00",
+   "seq": 0
+  },
+  {
    "id": "a696690853f8",
    "title": "Las Vegas Cybersecurity Meetup [Feb 2027] | BurbsecVegas",
    "start": "2027-02-11T17:30-08:00",
@@ -15669,6 +16367,36 @@
    "lat": 28.542,
    "lng": -81.379,
    "firstSeen": "2026-11-15T12:04-05:00",
+   "seq": 0
+  },
+  {
+   "id": "isacac23de644c",
+   "title": "February 2027 Virtual Meeting",
+   "start": "2027-02-17T16:30:00-05:00",
+   "end": "2027-02-17T19:30:00-05:00",
+   "allDay": false,
+   "tz": "America/New_York",
+   "venue": "Online",
+   "online": true,
+   "city": "Online",
+   "country": "Online",
+   "metro": "Online",
+   "state": "",
+   "format": "Online",
+   "cost": "Check listing",
+   "tags": [
+    "cyber"
+   ],
+   "kind": "Meetup",
+   "url": "https://engage.isaca.org/detroitchapter/events/eventdescription?CalendarEventKey=8517c7a8-7943-4263-bef4-01a11cfce1ac&CommunityKey=797e18bb-6902-4274-b01e-eb3c345a2e53&Home=%2fdetroitchapter%2fevents%2fcalendar",
+   "about": "ISACA Detroit Chapter event. ISACA chapters are where GRC, audit and risk people meet; most offer CPEs.",
+   "source": "ISACA Detroit Chapter",
+   "status": "listed",
+   "cancelReason": null,
+   "tracks": [
+    "grc"
+   ],
+   "firstSeen": "2026-11-29T00:38-05:00",
    "seq": 0
   },
   {
@@ -16159,6 +16887,39 @@
    "lat": 33.754,
    "lng": -84.39,
    "firstSeen": "2026-11-15T18:41-05:00",
+   "seq": 0
+  },
+  {
+   "id": "isaca7fad9b5a5",
+   "title": "Ascending to Leadership: A 5-Step Blueprint",
+   "start": "2027-03-03T12:00:00-05:00",
+   "end": "2027-03-03T13:00:00-05:00",
+   "allDay": false,
+   "tz": "America/New_York",
+   "venue": "Location on listing",
+   "online": false,
+   "city": "Pittsburgh",
+   "country": "United States",
+   "metro": "Pittsburgh",
+   "state": "PA",
+   "format": "In person",
+   "cost": "Check listing",
+   "tags": [
+    "cyber"
+   ],
+   "kind": "Meetup",
+   "url": "https://engage.isaca.org/pittsburghchapter/events/eventdescription?CalendarEventKey=90ebe7f5-80cf-471e-8a12-01a18d255c4c&CommunityKey=c3d40fb7-d507-4788-908d-a62b1f529d32&Home=%2fpittsburghchapter%2fevents%2fcalendar",
+   "about": "ISACA Pittsburgh Chapter event. ISACA chapters are where GRC, audit and risk people meet; most offer CPEs.",
+   "source": "ISACA Pittsburgh Chapter",
+   "status": "listed",
+   "cancelReason": null,
+   "tracks": [
+    "grc",
+    "leaders"
+   ],
+   "lat": 40.441,
+   "lng": -80.003,
+   "firstSeen": "2026-11-29T00:38-05:00",
    "seq": 0
   },
   {
@@ -16973,6 +17734,38 @@
    "seq": 0
   },
   {
+   "id": "isaca128847d7d",
+   "title": "March 2027 Membership Lunch",
+   "start": "2027-03-11T11:30:00-06:00",
+   "end": "2027-03-11T13:00:00-06:00",
+   "allDay": false,
+   "tz": "America/Chicago",
+   "venue": "Scott Center",
+   "online": false,
+   "city": "Omaha",
+   "country": "United States",
+   "metro": "Omaha",
+   "state": "NE",
+   "format": "In person",
+   "cost": "Check listing",
+   "tags": [
+    "cyber"
+   ],
+   "kind": "Meetup",
+   "url": "https://engage.isaca.org/omahachapter/events/eventdescription?CalendarEventKey=ced5b779-cbcd-4087-bd50-01a0c5854160&CommunityKey=0765f2ba-6414-4c10-8bb1-a7d8cf18218a&Home=%2fomahachapter%2fevents%2fcalendar",
+   "about": "ISACA Omaha Chapter event. ISACA chapters are where GRC, audit and risk people meet; most offer CPEs.",
+   "source": "ISACA Omaha Chapter",
+   "status": "listed",
+   "cancelReason": null,
+   "tracks": [
+    "grc"
+   ],
+   "lat": 41.259,
+   "lng": -95.938,
+   "firstSeen": "2026-11-29T00:38-05:00",
+   "seq": 0
+  },
+  {
    "id": "1628e9e6ae44",
    "title": "AWS GameDay - Terraform",
    "start": "2027-03-11T17:30-06:00",
@@ -17239,6 +18032,36 @@
    "lat": 25.265,
    "lng": 55.292,
    "firstSeen": "2026-11-16T23:11-05:00",
+   "seq": 0
+  },
+  {
+   "id": "isacafe7417ff4",
+   "title": "March 2027 Hybrid Meeting",
+   "start": "2027-03-17T16:30:00-04:00",
+   "end": "2027-03-17T19:30:00-04:00",
+   "allDay": false,
+   "tz": "America/New_York",
+   "venue": "Italian American Banquet & Conference Center",
+   "online": false,
+   "city": "Location on listing",
+   "country": "United States",
+   "metro": "",
+   "state": "MI",
+   "format": "In person",
+   "cost": "Check listing",
+   "tags": [
+    "cyber"
+   ],
+   "kind": "Meetup",
+   "url": "https://engage.isaca.org/detroitchapter/events/eventdescription?CalendarEventKey=16e47906-87bf-4698-b95f-01a11d02d350&CommunityKey=797e18bb-6902-4274-b01e-eb3c345a2e53&Home=%2fdetroitchapter%2fevents%2fcalendar",
+   "about": "ISACA Detroit Chapter event. ISACA chapters are where GRC, audit and risk people meet; most offer CPEs.",
+   "source": "ISACA Detroit Chapter",
+   "status": "listed",
+   "cancelReason": null,
+   "tracks": [
+    "grc"
+   ],
+   "firstSeen": "2026-11-29T00:38-05:00",
    "seq": 0
   },
   {
@@ -18502,6 +19325,38 @@
    "seq": 0
   },
   {
+   "id": "isacaa62c17894",
+   "title": "Rewriting the Rules: How Gen Z is Shaping the Future of Cybersecurity",
+   "start": "2027-04-07T12:00:00-04:00",
+   "end": "2027-04-07T13:00:00-04:00",
+   "allDay": false,
+   "tz": "America/New_York",
+   "venue": "Location on listing",
+   "online": false,
+   "city": "Pittsburgh",
+   "country": "United States",
+   "metro": "Pittsburgh",
+   "state": "PA",
+   "format": "In person",
+   "cost": "Check listing",
+   "tags": [
+    "cyber"
+   ],
+   "kind": "Meetup",
+   "url": "https://engage.isaca.org/pittsburghchapter/events/eventdescription?CalendarEventKey=0207fcbe-ad58-437a-b98e-01a18d22209e&CommunityKey=c3d40fb7-d507-4788-908d-a62b1f529d32&Home=%2fpittsburghchapter%2fevents%2fcalendar",
+   "about": "ISACA Pittsburgh Chapter event. ISACA chapters are where GRC, audit and risk people meet; most offer CPEs.",
+   "source": "ISACA Pittsburgh Chapter",
+   "status": "listed",
+   "cancelReason": null,
+   "tracks": [
+    "grc"
+   ],
+   "lat": 40.441,
+   "lng": -80.003,
+   "firstSeen": "2026-11-29T00:38-05:00",
+   "seq": 0
+  },
+  {
    "id": "e6bb3e9a747a",
    "title": "DEF CON 610 Monthly Meetup",
    "start": "2027-04-07T18:00-04:00",
@@ -18589,6 +19444,38 @@
    "lat": 1.29,
    "lng": 103.852,
    "firstSeen": "2026-11-15T12:04-05:00",
+   "seq": 0
+  },
+  {
+   "id": "isacab20cf29f3",
+   "title": "April 2027 Annual ISACA Omaha Spring Seminar",
+   "start": "2027-04-15T08:30:00-05:00",
+   "end": "2027-04-15T16:00:00-05:00",
+   "allDay": false,
+   "tz": "America/Chicago",
+   "venue": "Bellevue University",
+   "online": false,
+   "city": "Bellevue",
+   "country": "United States",
+   "metro": "Bellevue",
+   "state": "NE",
+   "format": "In person",
+   "cost": "Check listing",
+   "tags": [
+    "cyber"
+   ],
+   "kind": "Meetup",
+   "url": "https://engage.isaca.org/omahachapter/events/eventdescription?CalendarEventKey=3d585954-f143-412c-8557-01a0c5aec96f&CommunityKey=0765f2ba-6414-4c10-8bb1-a7d8cf18218a&Home=%2fomahachapter%2fevents%2fcalendar",
+   "about": "ISACA Omaha Chapter event. ISACA chapters are where GRC, audit and risk people meet; most offer CPEs.",
+   "source": "ISACA Omaha Chapter",
+   "status": "listed",
+   "cancelReason": null,
+   "tracks": [
+    "grc"
+   ],
+   "lat": 41.137,
+   "lng": -95.894,
+   "firstSeen": "2026-11-29T00:38-05:00",
    "seq": 0
   },
   {
@@ -18745,6 +19632,38 @@
    "lat": 41.893,
    "lng": 12.483,
    "firstSeen": "2026-11-15T12:04-05:00",
+   "seq": 0
+  },
+  {
+   "id": "isaca64487651b",
+   "title": "April  2027 Hybrid Meeting",
+   "start": "2027-04-21T16:30:00-04:00",
+   "end": "2027-04-21T19:30:00-04:00",
+   "allDay": false,
+   "tz": "America/New_York",
+   "venue": "MSU Management Education Center",
+   "online": false,
+   "city": "Troy",
+   "country": "United States",
+   "metro": "Troy",
+   "state": "MI",
+   "format": "In person",
+   "cost": "Check listing",
+   "tags": [
+    "cyber"
+   ],
+   "kind": "Meetup",
+   "url": "https://engage.isaca.org/detroitchapter/events/eventdescription?CalendarEventKey=7369863c-0280-4be1-9758-01a11d04ce7e&CommunityKey=797e18bb-6902-4274-b01e-eb3c345a2e53&Home=%2fdetroitchapter%2fevents%2fcalendar",
+   "about": "ISACA Detroit Chapter event. ISACA chapters are where GRC, audit and risk people meet; most offer CPEs.",
+   "source": "ISACA Detroit Chapter",
+   "status": "listed",
+   "cancelReason": null,
+   "tracks": [
+    "grc"
+   ],
+   "lat": 42.606,
+   "lng": -83.15,
+   "firstSeen": "2026-11-29T00:38-05:00",
    "seq": 0
   },
   {
@@ -19552,6 +20471,38 @@
    "lat": 33.871,
    "lng": -117.929,
    "firstSeen": "2026-11-26T18:15-05:00",
+   "seq": 0
+  },
+  {
+   "id": "isaca3194e63ae",
+   "title": "May 2027 Membership Lunch",
+   "start": "2027-05-12T11:30:00-05:00",
+   "end": "2027-05-12T13:00:00-05:00",
+   "allDay": false,
+   "tz": "America/Chicago",
+   "venue": "Scott Center",
+   "online": false,
+   "city": "Omaha",
+   "country": "United States",
+   "metro": "Omaha",
+   "state": "NE",
+   "format": "In person",
+   "cost": "Check listing",
+   "tags": [
+    "cyber"
+   ],
+   "kind": "Meetup",
+   "url": "https://engage.isaca.org/omahachapter/events/eventdescription?CalendarEventKey=08c1adf8-1ce0-4ce7-9ec8-01a0c576fa20&CommunityKey=0765f2ba-6414-4c10-8bb1-a7d8cf18218a&Home=%2fomahachapter%2fevents%2fcalendar",
+   "about": "ISACA Omaha Chapter event. ISACA chapters are where GRC, audit and risk people meet; most offer CPEs.",
+   "source": "ISACA Omaha Chapter",
+   "status": "listed",
+   "cancelReason": null,
+   "tracks": [
+    "grc"
+   ],
+   "lat": 41.259,
+   "lng": -95.938,
+   "firstSeen": "2026-11-29T00:38-05:00",
    "seq": 0
   },
   {

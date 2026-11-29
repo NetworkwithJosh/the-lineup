@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Lineup//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:isaca063a1d465@the-lineup
+DTSTAMP:20261129T054219Z
+SEQUENCE:0
+DTSTART:20261216T180000Z
+DTEND:20261216T193500Z
+SUMMARY:Debate: Should Organizations Tightly Secure or Open Up AI use
+LOCATION:Location on listing\, New York\, United States
+DESCRIPTION:ISACA New York Metropolitan Chapter event. ISACA chapters are where GRC\, audit and risk people meet\; most offer CPEs. https://engage.isaca.org/newyorkmetropolitanchapter/events/eventdescription?CalendarEventKey=922b77b7-d597-4df3-a056-01a1ebae186c&CommunityKey=bf8a8e3e-101f-4880-a2db-69da2ff823cf&Home=%2fnewyorkmetropolitanchapter%2fevents%2fcalendar
+STATUS:CONFIRMED
+URL:https://engage.isaca.org/newyorkmetropolitanchapter/events/eventdescription?CalendarEventKey=922b77b7-d597-4df3-a056-01a1ebae186c&CommunityKey=bf8a8e3e-101f-4880-a2db-69da2ff823cf&Home=%2fnewyorkmetropolitanchapter%2fevents%2fcalendar
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Tomorrow
+END:VALARM
+END:VEVENT
+END:VCALENDAR

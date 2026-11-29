@@ -8,7 +8,7 @@ REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
 UID:e91f836ab561@the-lineup
-DTSTAMP:20261129T025039Z
+DTSTAMP:20261129T054219Z
 SEQUENCE:0
 DTSTART:20261202T230000Z
 DTEND:20261203T030000Z
@@ -20,7 +20,7 @@ URL:https://isc2njchapter.curated.co
 END:VEVENT
 BEGIN:VEVENT
 UID:4655c24fa947@the-lineup
-DTSTAMP:20261129T025039Z
+DTSTAMP:20261129T054219Z
 SEQUENCE:0
 DTSTART:20261205T000000Z
 DTEND:20261205T040000Z
@@ -32,7 +32,7 @@ URL:https://www.meetup.com/defcon862/events/317266306/
 END:VEVENT
 BEGIN:VEVENT
 UID:d9a032e7384b@the-lineup
-DTSTAMP:20261129T025039Z
+DTSTAMP:20261129T054219Z
 SEQUENCE:0
 DTSTART:20261205T000000Z
 DTEND:20261205T040000Z
@@ -41,5 +41,41 @@ LOCATION:Location on listing\, Parlin\, United States
 DESCRIPTION:Rabbit-Labs Learning Lab Happy Holidays from Rabbit-Labs! Join us on December 4th for a jam-packed night full of festive fun. Wear your best Ugly Holiday Sweater! Winner gets a prize! Ugly sweater contest hosted by… https://www.meetup.com/rabbit-labs/events/317290158/
 STATUS:CONFIRMED
 URL:https://www.meetup.com/rabbit-labs/events/317290158/
+END:VEVENT
+BEGIN:VEVENT
+UID:isaca7c1f0f59e@the-lineup
+DTSTAMP:20261129T054219Z
+SEQUENCE:0
+DTSTART:20261209T000000Z
+DTEND:20261209T010000Z
+SUMMARY:Implementing ISO 42001: A Law Firm's Path to AI Governance Certification
+LOCATION:Location on listing\, Newark\, United States
+DESCRIPTION:ISACA New Jersey Chapter event. ISACA chapters are where GRC\, audit and risk people meet\; most offer CPEs. https://engage.isaca.org/newjerseychapter/events/eventdescription?CalendarEventKey=05e5e460-7471-4f9b-a393-01a10906e0d6&CommunityKey=3de06995-136a-4983-8ad6-433ba10225ff&Home=%2fnewjerseychapter%2fevents%2fcalendar
+STATUS:CONFIRMED
+URL:https://engage.isaca.org/newjerseychapter/events/eventdescription?CalendarEventKey=05e5e460-7471-4f9b-a393-01a10906e0d6&CommunityKey=3de06995-136a-4983-8ad6-433ba10225ff&Home=%2fnewjerseychapter%2fevents%2fcalendar
+END:VEVENT
+BEGIN:VEVENT
+UID:isaca33ee7e61a@the-lineup
+DTSTAMP:20261129T054219Z
+SEQUENCE:0
+DTSTART:20261211T000000Z
+DTEND:20261211T013000Z
+SUMMARY:Chapter Membership Meeting
+LOCATION:Location on listing\, Newark\, United States
+DESCRIPTION:ISACA New Jersey Chapter event. ISACA chapters are where GRC\, audit and risk people meet\; most offer CPEs. https://engage.isaca.org/newjerseychapter/events/eventdescription?CalendarEventKey=c39be387-2fcc-4811-bfed-01a1f57070d7&CommunityKey=3de06995-136a-4983-8ad6-433ba10225ff&Home=%2fnewjerseychapter%2fevents%2fcalendar
+STATUS:CONFIRMED
+URL:https://engage.isaca.org/newjerseychapter/events/eventdescription?CalendarEventKey=c39be387-2fcc-4811-bfed-01a1f57070d7&CommunityKey=3de06995-136a-4983-8ad6-433ba10225ff&Home=%2fnewjerseychapter%2fevents%2fcalendar
+END:VEVENT
+BEGIN:VEVENT
+UID:isacad8726c3a6@the-lineup
+DTSTAMP:20261129T054219Z
+SEQUENCE:0
+DTSTART:20261211T230000Z
+DTEND:20261212T030000Z
+SUMMARY:HOLIDAY GALA 2026
+LOCATION:THE IMPERIA\, Somerset\, United States
+DESCRIPTION:ISACA New Jersey Chapter event. ISACA chapters are where GRC\, audit and risk people meet\; most offer CPEs. https://engage.isaca.org/newjerseychapter/events/eventdescription?CalendarEventKey=df9fc4ac-5cbe-4ad6-80d2-01a18e5db7a8&CommunityKey=3de06995-136a-4983-8ad6-433ba10225ff&Home=%2fnewjerseychapter%2fevents%2fcalendar
+STATUS:CONFIRMED
+URL:https://engage.isaca.org/newjerseychapter/events/eventdescription?CalendarEventKey=df9fc4ac-5cbe-4ad6-80d2-01a18e5db7a8&CommunityKey=3de06995-136a-4983-8ad6-433ba10225ff&Home=%2fnewjerseychapter%2fevents%2fcalendar
 END:VEVENT
 END:VCALENDAR

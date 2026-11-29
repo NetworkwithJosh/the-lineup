@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Lineup//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:isaca33ee7e61a@the-lineup
+DTSTAMP:20261129T054219Z
+SEQUENCE:0
+DTSTART:20261211T000000Z
+DTEND:20261211T013000Z
+SUMMARY:Chapter Membership Meeting
+LOCATION:Location on listing\, Newark\, United States
+DESCRIPTION:ISACA New Jersey Chapter event. ISACA chapters are where GRC\, audit and risk people meet\; most offer CPEs. https://engage.isaca.org/newjerseychapter/events/eventdescription?CalendarEventKey=c39be387-2fcc-4811-bfed-01a1f57070d7&CommunityKey=3de06995-136a-4983-8ad6-433ba10225ff&Home=%2fnewjerseychapter%2fevents%2fcalendar
+STATUS:CONFIRMED
+URL:https://engage.isaca.org/newjerseychapter/events/eventdescription?CalendarEventKey=c39be387-2fcc-4811-bfed-01a1f57070d7&CommunityKey=3de06995-136a-4983-8ad6-433ba10225ff&Home=%2fnewjerseychapter%2fevents%2fcalendar
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Tomorrow
+END:VALARM
+END:VEVENT
+END:VCALENDAR

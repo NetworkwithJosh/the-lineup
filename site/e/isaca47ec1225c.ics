@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Lineup//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:isaca47ec1225c@the-lineup
+DTSTAMP:20261129T054219Z
+SEQUENCE:0
+DTSTART:20261208T130000Z
+DTEND:20261208T230000Z
+SUMMARY:ISACA Annual Cybersecurity Conference & Annual General Meeting (AGM)
+LOCATION:Great Wolf Lodge\, CONCORD\, United States
+DESCRIPTION:ISACA Charlotte North Carolina  Chapter event. ISACA chapters are where GRC\, audit and risk people meet\; most offer CPEs. https://engage.isaca.org/charlottechapter/events/eventdescription?CalendarEventKey=9af35843-5d22-4aac-9969-01a0f568c2da&CommunityKey=96ccfc6b-1eba-4f0f-b3ec-1b0c29d7705f&Home=%2fcharlottechapter%2fevents%2fcalendar
+STATUS:CONFIRMED
+URL:https://engage.isaca.org/charlottechapter/events/eventdescription?CalendarEventKey=9af35843-5d22-4aac-9969-01a0f568c2da&CommunityKey=96ccfc6b-1eba-4f0f-b3ec-1b0c29d7705f&Home=%2fcharlottechapter%2fevents%2fcalendar
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Tomorrow
+END:VALARM
+END:VEVENT
+END:VCALENDAR

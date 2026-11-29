@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Lineup//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:isaca64487651b@the-lineup
+DTSTAMP:20261129T054219Z
+SEQUENCE:0
+DTSTART:20270421T203000Z
+DTEND:20270421T233000Z
+SUMMARY:April  2027 Hybrid Meeting
+LOCATION:MSU Management Education Center\, Troy\, United States
+DESCRIPTION:ISACA Detroit Chapter event. ISACA chapters are where GRC\, audit and risk people meet\; most offer CPEs. https://engage.isaca.org/detroitchapter/events/eventdescription?CalendarEventKey=7369863c-0280-4be1-9758-01a11d04ce7e&CommunityKey=797e18bb-6902-4274-b01e-eb3c345a2e53&Home=%2fdetroitchapter%2fevents%2fcalendar
+STATUS:CONFIRMED
+URL:https://engage.isaca.org/detroitchapter/events/eventdescription?CalendarEventKey=7369863c-0280-4be1-9758-01a11d04ce7e&CommunityKey=797e18bb-6902-4274-b01e-eb3c345a2e53&Home=%2fdetroitchapter%2fevents%2fcalendar
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Tomorrow
+END:VALARM
+END:VEVENT
+END:VCALENDAR

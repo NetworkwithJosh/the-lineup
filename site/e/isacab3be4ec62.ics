@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Lineup//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:isacab3be4ec62@the-lineup
+DTSTAMP:20261129T054219Z
+SEQUENCE:0
+DTSTART:20261202T140000Z
+DTEND:20261202T220000Z
+SUMMARY:12/2 Jacksonville Cybersecurity Summit Partnership
+LOCATION:Location on listing\, Jacksonville\, United States
+DESCRIPTION:ISACA Jacksonville Chapter event. ISACA chapters are where GRC\, audit and risk people meet\; most offer CPEs. https://engage.isaca.org/jacksonvillechapter/events/eventdescription?CalendarEventKey=0ecfcd9a-1f18-4828-8dba-01a1c0a10af5&CommunityKey=50858472-cf69-4ab6-ab01-c0a777516a11&Home=%2fjacksonvillechapter%2fevents%2fcalendar
+STATUS:CONFIRMED
+URL:https://engage.isaca.org/jacksonvillechapter/events/eventdescription?CalendarEventKey=0ecfcd9a-1f18-4828-8dba-01a1c0a10af5&CommunityKey=50858472-cf69-4ab6-ab01-c0a777516a11&Home=%2fjacksonvillechapter%2fevents%2fcalendar
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Tomorrow
+END:VALARM
+END:VEVENT
+END:VCALENDAR
