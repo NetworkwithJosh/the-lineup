@@ -85,6 +85,16 @@
       "found": "2026-11-26"
     },
     {
+      "slug": "austin-startup-pitch-and-networking-group",
+      "name": "Austin Startup Pitch and Networking Group",
+      "tags": [
+        "cyber"
+      ],
+      "home": "Austin, TX",
+      "require_keywords": true,
+      "found": "2026-11-29"
+    },
+    {
       "slug": "burbsecvegas",
       "name": "Las Vegas Cybersecurity Meetup | BurbsecVegas",
       "tags": [
@@ -93,6 +103,26 @@
       "home": "Las Vegas, NV",
       "require_keywords": true,
       "found": "2026-11-26"
+    },
+    {
+      "slug": "Charleston-Women-In-Tech",
+      "name": "Charleston Women In Tech",
+      "tags": [
+        "cyber"
+      ],
+      "home": "Charleston, SC",
+      "require_keywords": true,
+      "found": "2026-11-29"
+    },
+    {
+      "slug": "charlotte-ai-grc",
+      "name": "Charlotte AI GRC",
+      "tags": [
+        "cyber"
+      ],
+      "home": "Charlotte, NC",
+      "require_keywords": true,
+      "found": "2026-11-29"
     },
     {
       "slug": "Cloud-Security-Alliance-San-Diego",
@@ -163,6 +193,16 @@
       "home": "Providence, RI",
       "require_keywords": true,
       "found": "2026-11-26"
+    },
+    {
+      "slug": "denver-startups-networking-and-pitching-group",
+      "name": "Denver Startups Networking and Pitching Group",
+      "tags": [
+        "cyber"
+      ],
+      "home": "Denver, CO",
+      "require_keywords": true,
+      "found": "2026-11-29"
     },
     {
       "slug": "elastic-chicago-user-group",
@@ -275,6 +315,16 @@
       "found": "2026-11-26"
     },
     {
+      "slug": "LaFrancophonie",
+      "name": "La Francophonie - It's a French-Speaking World! Discover it!",
+      "tags": [
+        "cyber"
+      ],
+      "home": "Washington, DC",
+      "require_keywords": true,
+      "found": "2026-11-29"
+    },
+    {
       "slug": "loudoun-cybertech",
       "name": "Loudoun CyberTech",
       "tags": [
@@ -283,6 +333,26 @@
       "home": "Sterling, VA",
       "require_keywords": true,
       "found": "2026-11-26"
+    },
+    {
+      "slug": "madison-women-in-tech",
+      "name": "Madison Women in Tech",
+      "tags": [
+        "cyber"
+      ],
+      "home": "Madison, WI",
+      "require_keywords": true,
+      "found": "2026-11-29"
+    },
+    {
+      "slug": "miami-startup-pitch-and-networking-group",
+      "name": "Miami Startup Pitch and Networking Group",
+      "tags": [
+        "cyber"
+      ],
+      "home": "Miami, FL",
+      "require_keywords": true,
+      "found": "2026-11-29"
     },
     {
       "slug": "noisebridge",
@@ -405,6 +475,16 @@
       "found": "2026-11-26"
     },
     {
+      "slug": "sanfrancisco-startup-pitch-and-networking",
+      "name": "San Francisco Startup Pitch and Networking",
+      "tags": [
+        "cyber"
+      ],
+      "home": "San Francisco, CA",
+      "require_keywords": true,
+      "found": "2026-11-29"
+    },
+    {
       "slug": "seattle-2600",
       "name": "Seattle 2600",
       "tags": [
@@ -413,6 +493,26 @@
       "home": "Seattle, WA",
       "require_keywords": true,
       "found": "2026-11-26"
+    },
+    {
+      "slug": "seattlejshackers",
+      "name": "SeattleJS Hackers",
+      "tags": [
+        "cyber"
+      ],
+      "home": "Seattle, Wa, WA",
+      "require_keywords": true,
+      "found": "2026-11-29"
+    },
+    {
+      "slug": "startup-pitch-networking-nyc",
+      "name": "Startup Pitch & Networking – NYC",
+      "tags": [
+        "cyber"
+      ],
+      "home": "New York, NY",
+      "require_keywords": true,
+      "found": "2026-11-29"
     },
     {
       "slug": "Symbol-Crash-Proper-Hacker-Training",
