@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Lineup//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:eb2411603f78@the-lineup
+DTSTAMP:20261129T055610Z
+SEQUENCE:0
+DTSTART:20270113T193000Z
+DTEND:20270113T210000Z
+SUMMARY:Navigating Cybersecurity Risks for Manufacturers - Kansas City
+LOCATION:Union Station | KC Chamber of Commerce Board Room\, Kansas City\, United States
+DESCRIPTION:Learn how manufacturers can strengthen cybersecurity\, strengthen operations and prepare for customer security requirements. https://www.eventbrite.com/e/navigating-cybersecurity-risks-for-manufacturers-kansas-city-tickets-2004730604203
+STATUS:CONFIRMED
+URL:https://www.eventbrite.com/e/navigating-cybersecurity-risks-for-manufacturers-kansas-city-tickets-2004730604203
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Tomorrow
+END:VALARM
+END:VEVENT
+END:VCALENDAR

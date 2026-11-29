@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Lineup//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ebb406587cbf@the-lineup
+DTSTAMP:20261129T055610Z
+SEQUENCE:0
+DTSTART:20261212T160000Z
+DTEND:20261212T180000Z
+SUMMARY:Cyber Creationz Tech Toy Giveaway
+LOCATION:Linwood YMCA/James B. Nutter\, Sr. Community Center\, Kansas City\, United States
+DESCRIPTION:We’re bringing tech and holiday cheer together! Bring the kids out to pick 2 FREE toys\, enjoy warm hot cocoa\, and have plenty fun! https://www.eventbrite.com/e/cyber-creationz-tech-toy-giveaway-tickets-2004940501010
+STATUS:CONFIRMED
+URL:https://www.eventbrite.com/e/cyber-creationz-tech-toy-giveaway-tickets-2004940501010
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Tomorrow
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,13 +1,13 @@
 {
- "generatedAt": "2026-11-29T00:38-05:00",
+ "generatedAt": "2026-11-29T00:51-05:00",
  "baselineAt": "2026-11-25T12:56-05:00",
  "scraperVersion": "2.6",
  "windowDays": 180,
- "count": 576,
+ "count": 581,
  "changes": {
   "updated": 27,
-  "new": 219,
-  "cancelled": 7
+  "new": 224,
+  "cancelled": 9
  },
  "sources": [
   {
@@ -1329,8 +1329,8 @@
   {
    "source": "Eventbrite",
    "ok": true,
-   "events": 18,
-   "note": "search failed for AK/Anchorage, AR/Little Rock, AR/Fayetteville, CA/San Francisco, CA/Los Angeles, CT/Hartford, CT/New Haven, DE/Wilmington, DE/Dover, GA/Atlanta, GA/Augusta, IA/Des Moines, IL/Chicago, KS/Wichita, KS/Kansas City, LA/New Orleans, LA/Baton Rouge, MD/Baltimore, MD/Columbia, MI/Detroit, MI/Grand Rapids, MO/St. Louis, MO/Kansas City, MT/Billings, MT/Missoula, ND/Fargo, NH/Manchester, NM/Albuquerque, NY/New York, NY/Albany, OK/Oklahoma City, OK/Tulsa, PA/Philadelphia, PA/Pittsburgh, SC/Columbia, SC/Charleston, TN/Nashville, TN/Knoxville, UT/Salt Lake City, VT/Burlington, WI/Milwaukee, WI/Madison, WY/Cheyenne"
+   "events": 23,
+   "note": "search failed for TN/Nashville, TN/Knoxville, UT/Salt Lake City, VT/Burlington, WI/Milwaukee, WI/Madison, WY/Cheyenne"
   }
  ],
  "events": [
@@ -3766,6 +3766,38 @@
    "seq": 0
   },
   {
+   "id": "ebe578e6ab1d",
+   "title": "Society of Hackers x Oakland",
+   "start": "2026-12-02T18:00:00-05:00",
+   "end": "2026-12-02T20:00:00-05:00",
+   "allDay": false,
+   "tz": "America/New_York",
+   "venue": "460 Melwood Ave",
+   "online": false,
+   "city": "Pittsburgh",
+   "country": "United States",
+   "metro": "Pittsburgh",
+   "state": "PA",
+   "format": "In person",
+   "cost": "Check listing",
+   "tags": [
+    "cyber"
+   ],
+   "kind": "Event",
+   "url": "https://www.eventbrite.com/e/society-of-hackers-x-oakland-tickets-1990836994041",
+   "about": "Society of Hackers is a free monthly series of technical cybersecurity talks open to active and aspiring industry practitioners.",
+   "source": "Eventbrite",
+   "status": "listed",
+   "cancelReason": null,
+   "tracks": [
+    "red"
+   ],
+   "lat": 40.441,
+   "lng": -80.003,
+   "firstSeen": "2026-11-29T00:51-05:00",
+   "seq": 0
+  },
+  {
    "id": "2569a9ffb9e4",
    "title": "CINPA Monthly Meeting",
    "start": "2026-12-02T18:30-05:00",
@@ -4401,6 +4433,39 @@
    "lat": 53.55,
    "lng": 10.001,
    "firstSeen": "2026-11-15T17:32-05:00",
+   "seq": 0
+  },
+  {
+   "id": "eb7c6bddaccf",
+   "title": "CYBERSECURITY MENTORING & NETWORKING EVENT: CONNECT, LEARN & GROW!",
+   "start": "2026-12-03T17:30:00-05:00",
+   "end": "2026-12-03T20:00:00-05:00",
+   "allDay": false,
+   "tz": "America/Detroit",
+   "venue": "Walsh College",
+   "online": false,
+   "city": "Troy",
+   "country": "United States",
+   "metro": "Troy",
+   "state": "MI",
+   "format": "In person",
+   "cost": "Check listing",
+   "tags": [
+    "cyber"
+   ],
+   "kind": "Event",
+   "url": "https://www.eventbrite.com/e/cybersecurity-mentoring-networking-event-connect-learn-grow-tickets-2003940192059",
+   "about": "Ready to expand your cybersecurity network, connect with mentors, strengthen your leadership skills, and discover new career opportunities?",
+   "source": "Eventbrite",
+   "status": "listed",
+   "cancelReason": null,
+   "tracks": [
+    "beginner",
+    "leaders"
+   ],
+   "lat": 42.606,
+   "lng": -83.15,
+   "firstSeen": "2026-11-29T00:51-05:00",
    "seq": 0
   },
   {
@@ -6031,6 +6096,39 @@
    "lat": 37.788,
    "lng": -122.408,
    "firstSeen": "2026-11-26T18:15-05:00",
+   "seq": 0
+  },
+  {
+   "id": "ebe67062debf",
+   "title": "️ NYC Cybersecurity & InfoSec Social Mixer – Every Friday @ 7PM",
+   "start": "2026-12-04T19:00:00-05:00",
+   "end": "2026-12-04T21:00:00-05:00",
+   "allDay": false,
+   "tz": "America/New_York",
+   "venue": "The Irish American Pub",
+   "online": false,
+   "city": "New York",
+   "country": "United States",
+   "metro": "New York area",
+   "state": "NY",
+   "format": "In person",
+   "cost": "Check listing",
+   "tags": [
+    "cyber"
+   ],
+   "kind": "Event",
+   "url": "https://www.eventbrite.com/e/nyc-cybersecurity-infosec-social-mixer-every-friday-7pm-tickets-1507681488919",
+   "about": "Calling all cybersecurity professionals, ethical hackers, SOC analysts",
+   "source": "Eventbrite",
+   "status": "listed",
+   "cancelReason": null,
+   "tracks": [
+    "blue",
+    "red"
+   ],
+   "lat": 40.713,
+   "lng": -74.006,
+   "firstSeen": "2026-11-29T00:51-05:00",
    "seq": 0
   },
   {
@@ -8315,13 +8413,14 @@
    "url": "https://www.eventbrite.com/e/techxel-stamford-venture-expert-zoom-eric-anahory-cybersecurity-tickets-1998550859420",
    "about": "With the advent of AI, building cybersecurity into your venture and training staff to avoid external threats is now increasingly important.",
    "source": "Eventbrite",
-   "status": "listed",
-   "cancelReason": null,
+   "status": "cancelled",
+   "cancelReason": "No longer listed by the organizer",
    "tracks": [],
    "lat": 41.053,
    "lng": -73.539,
    "firstSeen": "2026-11-26T18:39-05:00",
-   "seq": 0
+   "seq": 1,
+   "cancelledAt": "2026-11-29T00:51-05:00"
   },
   {
    "id": "a2299449d1ae",
@@ -8495,6 +8594,13 @@
    "source": "Eventbrite",
    "status": "listed",
    "cancelReason": null,
+   "rsvp": {
+    "going": 0,
+    "max": 0,
+    "waitlist": 0,
+    "full": false,
+    "near": true
+   },
    "tracks": [],
    "lat": 39.953,
    "lng": -75.164,
@@ -9069,6 +9175,36 @@
    "lat": 44.95,
    "lng": -93.093,
    "firstSeen": "2026-11-23T17:03-05:00",
+   "seq": 0
+  },
+  {
+   "id": "ebb406587cbf",
+   "title": "Cyber Creationz Tech Toy Giveaway",
+   "start": "2026-12-12T10:00:00-06:00",
+   "end": "2026-12-12T12:00:00-06:00",
+   "allDay": false,
+   "tz": "America/Chicago",
+   "venue": "Linwood YMCA/James B. Nutter, Sr. Community Center",
+   "online": false,
+   "city": "Kansas City",
+   "country": "United States",
+   "metro": "Kansas City",
+   "state": "MO",
+   "format": "In person",
+   "cost": "Check listing",
+   "tags": [
+    "cyber"
+   ],
+   "kind": "Event",
+   "url": "https://www.eventbrite.com/e/cyber-creationz-tech-toy-giveaway-tickets-2004940501010",
+   "about": "We’re bringing tech and holiday cheer together! Bring the kids out to pick 2 FREE toys, enjoy warm hot cocoa, and have plenty fun!",
+   "source": "Eventbrite",
+   "status": "listed",
+   "cancelReason": null,
+   "tracks": [],
+   "lat": 39.1,
+   "lng": -94.578,
+   "firstSeen": "2026-11-29T00:51-05:00",
    "seq": 0
   },
   {
@@ -11349,6 +11485,36 @@
    "changedAt": "2026-11-27T14:29-05:00"
   },
   {
+   "id": "eb8d24678392",
+   "title": "MCDP-M 2026 Q4 Regional Cyber Event",
+   "start": "2026-12-18T11:00:00-05:00",
+   "end": "2026-12-18T15:00:00-05:00",
+   "allDay": false,
+   "tz": "America/New_York",
+   "venue": "Luther Bonney Hall",
+   "online": false,
+   "city": "Portland",
+   "country": "United States",
+   "metro": "Portland",
+   "state": "ME",
+   "format": "In person",
+   "cost": "Check listing",
+   "tags": [
+    "cyber"
+   ],
+   "kind": "Event",
+   "url": "https://www.eventbrite.com/e/mcdp-m-2026-q4-regional-cyber-event-tickets-2005292244083",
+   "about": "AI has changed the game!  Learn about current AI-enabled cyber threats, risk, and attacks and how to mitigate your increased risk.",
+   "source": "Eventbrite",
+   "status": "listed",
+   "cancelReason": null,
+   "tracks": [],
+   "lat": 43.657,
+   "lng": -70.259,
+   "firstSeen": "2026-11-29T00:51-05:00",
+   "seq": 0
+  },
+  {
    "id": "d3c9195a79a3",
    "title": "Third Friday Lockpicking Workshop",
    "start": "2026-12-18T18:00-05:00",
@@ -13448,6 +13614,36 @@
    "seq": 0
   },
   {
+   "id": "eb2411603f78",
+   "title": "Navigating Cybersecurity Risks for Manufacturers - Kansas City",
+   "start": "2027-01-13T13:30:00-06:00",
+   "end": "2027-01-13T15:00:00-06:00",
+   "allDay": false,
+   "tz": "America/Chicago",
+   "venue": "Union Station | KC Chamber of Commerce Board Room",
+   "online": false,
+   "city": "Kansas City",
+   "country": "United States",
+   "metro": "Kansas City",
+   "state": "MO",
+   "format": "In person",
+   "cost": "Check listing",
+   "tags": [
+    "cyber"
+   ],
+   "kind": "Event",
+   "url": "https://www.eventbrite.com/e/navigating-cybersecurity-risks-for-manufacturers-kansas-city-tickets-2004730604203",
+   "about": "Learn how manufacturers can strengthen cybersecurity, strengthen operations and prepare for customer security requirements.",
+   "source": "Eventbrite",
+   "status": "listed",
+   "cancelReason": null,
+   "tracks": [],
+   "lat": 39.1,
+   "lng": -94.578,
+   "firstSeen": "2026-11-29T00:51-05:00",
+   "seq": 0
+  },
+  {
    "id": "4c177301f760",
    "title": "AI Builders Warsaw - Jan 13",
    "start": "2027-01-13T17:00+00:00",
@@ -13683,6 +13879,36 @@
    "lat": 39.953,
    "lng": -75.164,
    "firstSeen": "2026-11-28T13:15-05:00",
+   "seq": 0
+  },
+  {
+   "id": "ebd30d3bc837",
+   "title": "Noctis Presents: Cyber Goth Night at PowerSurge Bar Arcade",
+   "start": "2027-01-15T21:00:00-05:00",
+   "end": "2027-01-16T02:00:00-05:00",
+   "allDay": false,
+   "tz": "America/New_York",
+   "venue": "PowerSurge Bar Arcade",
+   "online": false,
+   "city": "Fitchburg",
+   "country": "United States",
+   "metro": "Fitchburg",
+   "state": "MA",
+   "format": "In person",
+   "cost": "Check listing",
+   "tags": [
+    "cyber"
+   ],
+   "kind": "Conference",
+   "url": "https://www.eventbrite.com/e/noctis-presents-cyber-goth-night-at-powersurge-bar-arcade-tickets-2005429676146",
+   "about": "Our first ever goth night hosted at PowerSurge Bar Arcade in Fitchburg MA for our central Mass creatures of the night.",
+   "source": "Eventbrite",
+   "status": "listed",
+   "cancelReason": null,
+   "tracks": [],
+   "lat": 42.584,
+   "lng": -71.804,
+   "firstSeen": "2026-11-29T00:51-05:00",
    "seq": 0
   },
   {
@@ -16241,13 +16467,14 @@
    "url": "https://www.eventbrite.com/e/cyberforge-national-entreprenuership-week-cybersecurity-tickets-2004116585657",
    "about": "Join us in person for National Entrepreneurship Week to explore cybersecurity, spark ideas, and forge what’s next.",
    "source": "Eventbrite",
-   "status": "listed",
-   "cancelReason": null,
+   "status": "cancelled",
+   "cancelReason": "No longer listed by the organizer",
    "tracks": [],
    "lat": 39.953,
    "lng": -75.164,
    "firstSeen": "2026-11-26T18:39-05:00",
-   "seq": 0
+   "seq": 1,
+   "cancelledAt": "2026-11-29T00:51-05:00"
   },
   {
    "id": "cec3d13343b7",

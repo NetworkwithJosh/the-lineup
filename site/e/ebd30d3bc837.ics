@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Lineup//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ebd30d3bc837@the-lineup
+DTSTAMP:20261129T055610Z
+SEQUENCE:0
+DTSTART:20270116T020000Z
+DTEND:20270116T070000Z
+SUMMARY:Noctis Presents: Cyber Goth Night at PowerSurge Bar Arcade
+LOCATION:PowerSurge Bar Arcade\, Fitchburg\, United States
+DESCRIPTION:Our first ever goth night hosted at PowerSurge Bar Arcade in Fitchburg MA for our central Mass creatures of the night. https://www.eventbrite.com/e/noctis-presents-cyber-goth-night-at-powersurge-bar-arcade-tickets-2005429676146
+STATUS:CONFIRMED
+URL:https://www.eventbrite.com/e/noctis-presents-cyber-goth-night-at-powersurge-bar-arcade-tickets-2005429676146
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Tomorrow
+END:VALARM
+END:VEVENT
+END:VCALENDAR

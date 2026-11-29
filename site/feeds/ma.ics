@@ -8,7 +8,7 @@ REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
 UID:c3f211ecd544@the-lineup
-DTSTAMP:20261129T054219Z
+DTSTAMP:20261129T055610Z
 SEQUENCE:0
 DTSTART:20261204T000000Z
 DTEND:20261204T020000Z
@@ -17,5 +17,17 @@ LOCATION:**\, Boston\, United States
 DESCRIPTION:Boston Hackers Where: K logix headquarters @ 1319 Beacon St 1\, Brookline\, MA 02446 Learn more about us! Travel & Parking: Venue is Accessible from the T (green line) via the Coolidge Corner station. Street and garage… https://www.meetup.com/boston-hackers/events/316815206/
 STATUS:CONFIRMED
 URL:https://www.meetup.com/boston-hackers/events/316815206/
+END:VEVENT
+BEGIN:VEVENT
+UID:ebd30d3bc837@the-lineup
+DTSTAMP:20261129T055610Z
+SEQUENCE:0
+DTSTART:20270116T020000Z
+DTEND:20270116T070000Z
+SUMMARY:Noctis Presents: Cyber Goth Night at PowerSurge Bar Arcade
+LOCATION:PowerSurge Bar Arcade\, Fitchburg\, United States
+DESCRIPTION:Our first ever goth night hosted at PowerSurge Bar Arcade in Fitchburg MA for our central Mass creatures of the night. https://www.eventbrite.com/e/noctis-presents-cyber-goth-night-at-powersurge-bar-arcade-tickets-2005429676146
+STATUS:CONFIRMED
+URL:https://www.eventbrite.com/e/noctis-presents-cyber-goth-night-at-powersurge-bar-arcade-tickets-2005429676146
 END:VEVENT
 END:VCALENDAR

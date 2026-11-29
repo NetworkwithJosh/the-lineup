@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Lineup//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:eb8d24678392@the-lineup
+DTSTAMP:20261129T055610Z
+SEQUENCE:0
+DTSTART:20261218T160000Z
+DTEND:20261218T200000Z
+SUMMARY:MCDP-M 2026 Q4 Regional Cyber Event
+LOCATION:Luther Bonney Hall\, Portland\, United States
+DESCRIPTION:AI has changed the game!  Learn about current AI-enabled cyber threats\, risk\, and attacks and how to mitigate your increased risk. https://www.eventbrite.com/e/mcdp-m-2026-q4-regional-cyber-event-tickets-2005292244083
+STATUS:CONFIRMED
+URL:https://www.eventbrite.com/e/mcdp-m-2026-q4-regional-cyber-event-tickets-2005292244083
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Tomorrow
+END:VALARM
+END:VEVENT
+END:VCALENDAR

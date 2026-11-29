@@ -8,7 +8,7 @@ REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
 UID:821507dbe0ce@the-lineup
-DTSTAMP:20261129T054219Z
+DTSTAMP:20261129T055610Z
 SEQUENCE:0
 DTSTART:20261204T220000Z
 DTEND:20261205T000000Z
@@ -19,8 +19,20 @@ STATUS:CONFIRMED
 URL:https://2600.com/meetings/mtg.html
 END:VEVENT
 BEGIN:VEVENT
+UID:ebb406587cbf@the-lineup
+DTSTAMP:20261129T055610Z
+SEQUENCE:0
+DTSTART:20261212T160000Z
+DTEND:20261212T180000Z
+SUMMARY:Cyber Creationz Tech Toy Giveaway
+LOCATION:Linwood YMCA/James B. Nutter\, Sr. Community Center\, Kansas City\, United States
+DESCRIPTION:We’re bringing tech and holiday cheer together! Bring the kids out to pick 2 FREE toys\, enjoy warm hot cocoa\, and have plenty fun! https://www.eventbrite.com/e/cyber-creationz-tech-toy-giveaway-tickets-2004940501010
+STATUS:CONFIRMED
+URL:https://www.eventbrite.com/e/cyber-creationz-tech-toy-giveaway-tickets-2004940501010
+END:VEVENT
+BEGIN:VEVENT
 UID:6dc8d782eac5@the-lineup
-DTSTAMP:20261129T054219Z
+DTSTAMP:20261129T055610Z
 SEQUENCE:0
 DTSTART:20270101T220000Z
 DTEND:20270102T000000Z
@@ -31,8 +43,20 @@ STATUS:CONFIRMED
 URL:https://2600.com/meetings/mtg.html
 END:VEVENT
 BEGIN:VEVENT
+UID:eb2411603f78@the-lineup
+DTSTAMP:20261129T055610Z
+SEQUENCE:0
+DTSTART:20270113T193000Z
+DTEND:20270113T210000Z
+SUMMARY:Navigating Cybersecurity Risks for Manufacturers - Kansas City
+LOCATION:Union Station | KC Chamber of Commerce Board Room\, Kansas City\, United States
+DESCRIPTION:Learn how manufacturers can strengthen cybersecurity\, strengthen operations and prepare for customer security requirements. https://www.eventbrite.com/e/navigating-cybersecurity-risks-for-manufacturers-kansas-city-tickets-2004730604203
+STATUS:CONFIRMED
+URL:https://www.eventbrite.com/e/navigating-cybersecurity-risks-for-manufacturers-kansas-city-tickets-2004730604203
+END:VEVENT
+BEGIN:VEVENT
 UID:a75c34bd0498@the-lineup
-DTSTAMP:20261129T054219Z
+DTSTAMP:20261129T055610Z
 SEQUENCE:0
 DTSTART:20270205T220000Z
 DTEND:20270206T000000Z
@@ -44,7 +68,7 @@ URL:https://2600.com/meetings/mtg.html
 END:VEVENT
 BEGIN:VEVENT
 UID:594d0342562f@the-lineup
-DTSTAMP:20261129T054219Z
+DTSTAMP:20261129T055610Z
 SEQUENCE:0
 DTSTART:20270305T220000Z
 DTEND:20270306T000000Z
@@ -56,7 +80,7 @@ URL:https://2600.com/meetings/mtg.html
 END:VEVENT
 BEGIN:VEVENT
 UID:d78c8d0695ac@the-lineup
-DTSTAMP:20261129T054219Z
+DTSTAMP:20261129T055610Z
 SEQUENCE:0
 DTSTART:20270402T210000Z
 DTEND:20270402T230000Z
@@ -68,7 +92,7 @@ URL:https://2600.com/meetings/mtg.html
 END:VEVENT
 BEGIN:VEVENT
 UID:cdb404a3c540@the-lineup
-DTSTAMP:20261129T054219Z
+DTSTAMP:20261129T055610Z
 SEQUENCE:0
 DTSTART:20270507T210000Z
 DTEND:20270507T230000Z
