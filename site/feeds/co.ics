@@ -8,7 +8,7 @@ REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
 UID:ebdf8e61015f@the-lineup
-DTSTAMP:20261129T055610Z
+DTSTAMP:20261129T184615Z
 SEQUENCE:0
 DTSTART:20261202T150000Z
 DTEND:20261202T173000Z
@@ -20,7 +20,7 @@ URL:https://www.eventbrite.com/e/danger-at-the-door-a-cybersecurity-power-breakf
 END:VEVENT
 BEGIN:VEVENT
 UID:8210109d37b3@the-lineup
-DTSTAMP:20261129T055610Z
+DTSTAMP:20261129T184615Z
 SEQUENCE:0
 DTSTART:20261203T190000Z
 DTEND:20261204T000000Z
@@ -31,8 +31,32 @@ STATUS:CONFIRMED
 URL:https://www.meetup.com/rocky-mountain-artificial-intelligence-network/events/316799746/
 END:VEVENT
 BEGIN:VEVENT
+UID:a864a713bb70@the-lineup
+DTSTAMP:20261129T184615Z
+SEQUENCE:0
+DTSTART:20261209T020000Z
+DTEND:20261209T040000Z
+SUMMARY:AI & Tech Startups\, Investors\, Innovators Networking Mixer
+LOCATION:Location on listing\, Denver\, United States
+DESCRIPTION:Denver Startups Networking and Pitching Group ✨ To join this event\, please make sure to book your ticket here 👉 Spaces are limited\, and only registered guests with a ticket will be able to attend. Don’t miss out!… https://www.meetup.com/denver-startups-networking-and-pitching-group/events/317579314/
+STATUS:CONFIRMED
+URL:https://www.meetup.com/denver-startups-networking-and-pitching-group/events/317579314/
+END:VEVENT
+BEGIN:VEVENT
+UID:98093d847341@the-lineup
+DTSTAMP:20261129T184615Z
+SEQUENCE:0
+DTSTART:20261215T020000Z
+DTEND:20261215T040000Z
+SUMMARY:Women in Tech: Founders & Professionals Networking Night
+LOCATION:Location on listing\, Denver\, United States
+DESCRIPTION:Denver Startups Networking and Pitching Group ✨ To join this event\, please make sure to book your ticket here 👉 Spaces are limited\, and only registered guests with a ticket will be able to attend. Don’t miss out!… https://www.meetup.com/denver-startups-networking-and-pitching-group/events/316908481/
+STATUS:CONFIRMED
+URL:https://www.meetup.com/denver-startups-networking-and-pitching-group/events/316908481/
+END:VEVENT
+BEGIN:VEVENT
 UID:isaca44853bca2@the-lineup
-DTSTAMP:20261129T055610Z
+DTSTAMP:20261129T184615Z
 SEQUENCE:0
 DTSTART:20261218T010000Z
 DTEND:20261218T050000Z
@@ -43,8 +67,20 @@ STATUS:CONFIRMED
 URL:https://engage.isaca.org/denverchapter/events/eventdescription?CalendarEventKey=70a62bdf-5ae7-4918-8a50-01a184ab39d6&CommunityKey=9809e7d6-9c42-4cbb-ae66-87d804f3eb48&Home=%2fdenverchapter%2fevents%2fcalendar
 END:VEVENT
 BEGIN:VEVENT
+UID:88d9b9a87942@the-lineup
+DTSTAMP:20261129T184615Z
+SEQUENCE:0
+DTSTART:20270112T020000Z
+DTEND:20270112T040000Z
+SUMMARY:BioTech\, Pharma\, MedTech Networking & Pitch Mixer
+LOCATION:Location on listing\, Denver\, United States
+DESCRIPTION:Denver Startups Networking and Pitching Group ✨ To join this event\, please make sure to book your ticket here 👉 Spaces are limited\, and only registered guests with a ticket will be able to attend. Don’t miss out! Join… https://www.meetup.com/denver-startups-networking-and-pitching-group/events/317071157/
+STATUS:CONFIRMED
+URL:https://www.meetup.com/denver-startups-networking-and-pitching-group/events/317071157/
+END:VEVENT
+BEGIN:VEVENT
 UID:isaca67cf72bba@the-lineup
-DTSTAMP:20261129T055610Z
+DTSTAMP:20261129T184615Z
 SEQUENCE:0
 DTSTART:20270113T180000Z
 DTEND:20270113T223000Z
@@ -56,7 +92,7 @@ URL:https://engage.isaca.org/denverchapter/events/eventdescription?CalendarEvent
 END:VEVENT
 BEGIN:VEVENT
 UID:isaca5a2a7db0c@the-lineup
-DTSTAMP:20261129T055610Z
+DTSTAMP:20261129T184615Z
 SEQUENCE:0
 DTSTART:20270122T160000Z
 DTEND:20270123T010000Z
@@ -68,7 +104,7 @@ URL:https://engage.isaca.org/denverchapter/events/eventdescription?CalendarEvent
 END:VEVENT
 BEGIN:VEVENT
 UID:91a659f5ea11@the-lineup
-DTSTAMP:20261129T055610Z
+DTSTAMP:20261129T184615Z
 SEQUENCE:0
 DTSTART;VALUE=DATE:20270217
 DTEND;VALUE=DATE:20270220

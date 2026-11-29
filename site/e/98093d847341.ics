@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Lineup//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:98093d847341@the-lineup
+DTSTAMP:20261129T184614Z
+SEQUENCE:0
+DTSTART:20261215T020000Z
+DTEND:20261215T040000Z
+SUMMARY:Women in Tech: Founders & Professionals Networking Night
+LOCATION:Location on listing\, Denver\, United States
+DESCRIPTION:Denver Startups Networking and Pitching Group ✨ To join this event\, please make sure to book your ticket here 👉 Spaces are limited\, and only registered guests with a ticket will be able to attend. Don’t miss out!… https://www.meetup.com/denver-startups-networking-and-pitching-group/events/316908481/
+STATUS:CONFIRMED
+URL:https://www.meetup.com/denver-startups-networking-and-pitching-group/events/316908481/
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Tomorrow
+END:VALARM
+END:VEVENT
+END:VCALENDAR

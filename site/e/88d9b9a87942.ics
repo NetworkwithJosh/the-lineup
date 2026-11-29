@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Lineup//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:88d9b9a87942@the-lineup
+DTSTAMP:20261129T184614Z
+SEQUENCE:0
+DTSTART:20270112T020000Z
+DTEND:20270112T040000Z
+SUMMARY:BioTech\, Pharma\, MedTech Networking & Pitch Mixer
+LOCATION:Location on listing\, Denver\, United States
+DESCRIPTION:Denver Startups Networking and Pitching Group ✨ To join this event\, please make sure to book your ticket here 👉 Spaces are limited\, and only registered guests with a ticket will be able to attend. Don’t miss out! Join… https://www.meetup.com/denver-startups-networking-and-pitching-group/events/317071157/
+STATUS:CONFIRMED
+URL:https://www.meetup.com/denver-startups-networking-and-pitching-group/events/317071157/
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Tomorrow
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,13 +1,13 @@
 {
- "generatedAt": "2026-11-29T00:51-05:00",
+ "generatedAt": "2026-11-29T13:43-05:00",
  "baselineAt": "2026-11-25T12:56-05:00",
  "scraperVersion": "2.6",
  "windowDays": 180,
- "count": 581,
+ "count": 600,
  "changes": {
   "updated": 27,
-  "new": 224,
-  "cancelled": 9
+  "new": 243,
+  "cancelled": 10
  },
  "sources": [
   {
@@ -1052,9 +1052,24 @@
    "events": 6
   },
   {
+   "source": "Austin Startup Pitch and Networking Group",
+   "ok": true,
+   "events": 2
+  },
+  {
    "source": "Las Vegas Cybersecurity Meetup | BurbsecVegas",
    "ok": true,
    "events": 3
+  },
+  {
+   "source": "Charleston Women In Tech",
+   "ok": true,
+   "events": 0
+  },
+  {
+   "source": "Charlotte AI GRC",
+   "ok": true,
+   "events": 1
   },
   {
    "source": "Cloud Security Alliance- San Diego",
@@ -1090,6 +1105,11 @@
    "source": "DC401",
    "ok": true,
    "events": 1
+  },
+  {
+   "source": "Denver Startups Networking and Pitching Group",
+   "ok": true,
+   "events": 3
   },
   {
    "source": "Elastic Chicago User Group",
@@ -1147,9 +1167,24 @@
    "events": 0
   },
   {
+   "source": "La Francophonie - It's a French-Speaking World! Discover it!",
+   "ok": true,
+   "events": 0
+  },
+  {
    "source": "Loudoun CyberTech",
    "ok": true,
    "events": 1
+  },
+  {
+   "source": "Madison Women in Tech",
+   "ok": true,
+   "events": 0
+  },
+  {
+   "source": "Miami Startup Pitch and Networking Group",
+   "ok": true,
+   "events": 3
   },
   {
    "source": "Noisebridge Hackerspace",
@@ -1212,9 +1247,24 @@
    "events": 1
   },
   {
+   "source": "San Francisco Startup Pitch and Networking",
+   "ok": true,
+   "events": 4
+  },
+  {
    "source": "Seattle 2600",
    "ok": true,
    "events": 1
+  },
+  {
+   "source": "SeattleJS Hackers",
+   "ok": true,
+   "events": 6
+  },
+  {
+   "source": "Startup Pitch & Networking – NYC",
+   "ok": true,
+   "events": 2
   },
   {
    "source": "Symbol Crash: Proper Hacker Training",
@@ -1330,7 +1380,7 @@
    "source": "Eventbrite",
    "ok": true,
    "events": 23,
-   "note": "search failed for TN/Nashville, TN/Knoxville, UT/Salt Lake City, VT/Burlington, WI/Milwaukee, WI/Madison, WY/Cheyenne"
+   "note": "search failed for AL/Huntsville, AL/Birmingham, AZ/Phoenix, AZ/Tucson, CO/Denver, CO/Colorado Springs, DC/Washington, FL/Miami, FL/Tampa, HI/Honolulu, ID/Boise, IN/Indianapolis, KY/Louisville, KY/Lexington, MA/Boston, ME/Portland, MN/Minneapolis, MS/Jackson, NC/Charlotte, NC/Raleigh, NE/Omaha, NE/Lincoln, NJ/Newark, NJ/Princeton, NV/Las Vegas, NV/Reno, OH/Columbus, OH/Cleveland, OR/Portland, RI/Providence, SD/Sioux Falls, TX/Austin, TX/Dallas, VA/Arlington, VA/Richmond, WA/Seattle, WV/Charleston"
   }
  ],
  "events": [
@@ -1446,8 +1496,8 @@
    "url": "https://www.meetup.com/atlanta-white-hat-hacking-the-acropolis-guard-meetup/events/317355644/",
    "about": "Atlanta White Hat Hacking, The Acropolis Guard Meetup Cafe Intermezzo off Ashford Dunwoody, across the street from Perimeter Mall, is accessible by MARTA (take the red-line to Dunwoody Station, walk through the mall…",
    "source": "Atlanta White Hat Hacking, The Acropolis Guard Meetup",
-   "status": "listed",
-   "cancelReason": null,
+   "status": "cancelled",
+   "cancelReason": "No longer listed by the organizer",
    "rsvp": {
     "going": 1,
     "max": 0,
@@ -1458,7 +1508,8 @@
    "lat": 33.946,
    "lng": -84.334,
    "firstSeen": "2026-11-26T18:15-05:00",
-   "seq": 0
+   "seq": 1,
+   "cancelledAt": "2026-11-29T13:43-05:00"
   },
   {
    "id": "5a0a7818dff0",
@@ -1486,9 +1537,9 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 13,
+    "going": 12,
     "max": 12,
-    "waitlist": 6,
+    "waitlist": 5,
     "full": true
    },
    "tracks": [],
@@ -1974,7 +2025,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 11,
+    "going": 12,
     "max": 0,
     "waitlist": 0,
     "full": false
@@ -2440,7 +2491,7 @@
     "max": 0,
     "waitlist": 0,
     "full": false,
-    "left": 79,
+    "left": 71,
     "near": false
    },
    "tracks": [],
@@ -2781,7 +2832,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 7,
+    "going": 8,
     "max": 0,
     "waitlist": 0,
     "full": false
@@ -2931,7 +2982,7 @@
     "max": 0,
     "waitlist": 0,
     "full": false,
-    "left": 42,
+    "left": 41,
     "near": false
    },
    "tracks": [],
@@ -2995,7 +3046,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 232,
+    "going": 239,
     "max": 0,
     "waitlist": 0,
     "full": false,
@@ -3464,7 +3515,7 @@
     "max": 0,
     "waitlist": 0,
     "full": false,
-    "left": 18,
+    "left": 17,
     "near": false
    },
    "tracks": [],
@@ -3570,7 +3621,7 @@
    "rsvp": {
     "going": 10,
     "max": 10,
-    "waitlist": 2,
+    "waitlist": 4,
     "full": true
    },
    "tracks": [
@@ -4436,6 +4487,45 @@
    "seq": 0
   },
   {
+   "id": "aea9de3bb6d0",
+   "title": "Charlotte AI GRC Meetup",
+   "start": "2026-12-03T17:30-05:00",
+   "end": "2026-12-03T20:00-05:00",
+   "allDay": false,
+   "tz": "America/New_York",
+   "venue": "Location on listing",
+   "online": false,
+   "city": "Charlotte",
+   "country": "United States",
+   "metro": "Charlotte",
+   "state": "NC",
+   "format": "In person",
+   "cost": "Check listing",
+   "tags": [
+    "ai",
+    "cyber"
+   ],
+   "kind": "Meetup",
+   "url": "https://www.meetup.com/charlotte-ai-grc/events/317307048/",
+   "about": "Charlotte AI GRC Join us for the first Charlotte AI GRC meetup, a relaxed happy hour for the people who do the day-to-day work in governance, risk and compliance. No panels, no presentations, no sales pitches. Just good…",
+   "source": "Charlotte AI GRC",
+   "status": "listed",
+   "cancelReason": null,
+   "rsvp": {
+    "going": 10,
+    "max": 0,
+    "waitlist": 0,
+    "full": false
+   },
+   "tracks": [
+    "grc"
+   ],
+   "lat": 35.227,
+   "lng": -80.843,
+   "firstSeen": "2026-11-29T13:43-05:00",
+   "seq": 0
+  },
+  {
    "id": "eb7c6bddaccf",
    "title": "CYBERSECURITY MENTORING & NETWORKING EVENT: CONNECT, LEARN & GROW!",
    "start": "2026-12-03T17:30:00-05:00",
@@ -4493,7 +4583,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 5,
+    "going": 6,
     "max": 0,
     "waitlist": 0,
     "full": false
@@ -6291,7 +6381,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 35,
+    "going": 37,
     "max": 0,
     "waitlist": 0,
     "full": false
@@ -7078,7 +7168,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 104,
+    "going": 106,
     "max": 280,
     "waitlist": 0,
     "full": false
@@ -7163,6 +7253,80 @@
    "seq": 0
   },
   {
+   "id": "a20636521646",
+   "title": "AI & Machine Learning Start-Ups, Professionals, Investors Networking NYC",
+   "start": "2026-12-08T19:00-05:00",
+   "end": "2026-12-08T22:00-05:00",
+   "allDay": false,
+   "tz": "America/New_York",
+   "venue": "Location on listing",
+   "online": false,
+   "city": "New York",
+   "country": "United States",
+   "metro": "New York area",
+   "state": "NY",
+   "format": "In person",
+   "cost": "Check listing",
+   "tags": [
+    "ai",
+    "cyber"
+   ],
+   "kind": "Meetup",
+   "url": "https://www.meetup.com/startup-pitch-networking-nyc/events/317311521/",
+   "about": "Startup Pitch & Networking – NYC ✨ To join this event, please make sure to book your ticket here 👉 Spaces are limited, and only registered guests with a ticket will be able to attend. Don’t miss out! Join us for a…",
+   "source": "Startup Pitch & Networking – NYC",
+   "status": "listed",
+   "cancelReason": null,
+   "rsvp": {
+    "going": 30,
+    "max": 0,
+    "waitlist": 0,
+    "full": false
+   },
+   "tracks": [],
+   "lat": 40.713,
+   "lng": -74.006,
+   "firstSeen": "2026-11-29T13:43-05:00",
+   "seq": 0
+  },
+  {
+   "id": "d4fb8e3db01f",
+   "title": "Artificial intelligence, ML, DeepTech: Business & Startups Networking Mixer",
+   "start": "2026-12-08T19:00-05:00",
+   "end": "2026-12-08T22:00-05:00",
+   "allDay": false,
+   "tz": "America/New_York",
+   "venue": "Location on listing",
+   "online": false,
+   "city": "Miami",
+   "country": "United States",
+   "metro": "Miami",
+   "state": "FL",
+   "format": "In person",
+   "cost": "Check listing",
+   "tags": [
+    "ai",
+    "cyber"
+   ],
+   "kind": "Meetup",
+   "url": "https://www.meetup.com/miami-startup-pitch-and-networking-group/events/316812393/",
+   "about": "Miami Startup Pitch and Networking Group ✨ To join this event, please make sure to book your ticket here Spaces are limited, and only registered guests with a ticket will be able to attend. Don’t miss out! Artificial…",
+   "source": "Miami Startup Pitch and Networking Group",
+   "status": "listed",
+   "cancelReason": null,
+   "rsvp": {
+    "going": 3,
+    "max": 0,
+    "waitlist": 0,
+    "full": false
+   },
+   "tracks": [],
+   "lat": 25.774,
+   "lng": -80.194,
+   "firstSeen": "2026-11-29T13:43-05:00",
+   "seq": 0
+  },
+  {
    "id": "116497664efc",
    "title": "Hack Manhattan Open House",
    "start": "2026-12-08T19:00-05:00",
@@ -7196,6 +7360,154 @@
    "lat": 40.713,
    "lng": -74.006,
    "firstSeen": "2026-11-26T18:15-05:00",
+   "seq": 0
+  },
+  {
+   "id": "74c2e624a66f",
+   "title": "AI & Machine Learning Startups, Investors, Innovators Networking Event",
+   "start": "2026-12-08T19:00-06:00",
+   "end": "2026-12-08T21:00-06:00",
+   "allDay": false,
+   "tz": "America/Chicago",
+   "venue": "Location on listing",
+   "online": false,
+   "city": "Austin",
+   "country": "United States",
+   "metro": "Austin",
+   "state": "TX",
+   "format": "In person",
+   "cost": "Check listing",
+   "tags": [
+    "ai",
+    "cyber"
+   ],
+   "kind": "Meetup",
+   "url": "https://www.meetup.com/austin-startup-pitch-and-networking-group/events/317311382/",
+   "about": "Austin Startup Pitch and Networking Group 🔔 Please Note: RSVP on Meetup does not guarantee entry . To attend, you must register through the official ticket link here: Step into the world of AI innovation and connect…",
+   "source": "Austin Startup Pitch and Networking Group",
+   "status": "listed",
+   "cancelReason": null,
+   "rsvp": {
+    "going": 9,
+    "max": 0,
+    "waitlist": 0,
+    "full": false
+   },
+   "tracks": [],
+   "lat": 30.265,
+   "lng": -97.747,
+   "firstSeen": "2026-11-29T13:43-05:00",
+   "seq": 0
+  },
+  {
+   "id": "a864a713bb70",
+   "title": "AI & Tech Startups, Investors, Innovators Networking Mixer",
+   "start": "2026-12-08T19:00-07:00",
+   "end": "2026-12-08T21:00-07:00",
+   "allDay": false,
+   "tz": "America/Denver",
+   "venue": "Location on listing",
+   "online": false,
+   "city": "Denver",
+   "country": "United States",
+   "metro": "Denver",
+   "state": "CO",
+   "format": "In person",
+   "cost": "Check listing",
+   "tags": [
+    "ai",
+    "cyber"
+   ],
+   "kind": "Meetup",
+   "url": "https://www.meetup.com/denver-startups-networking-and-pitching-group/events/317579314/",
+   "about": "Denver Startups Networking and Pitching Group ✨ To join this event, please make sure to book your ticket here 👉 Spaces are limited, and only registered guests with a ticket will be able to attend. Don’t miss out!…",
+   "source": "Denver Startups Networking and Pitching Group",
+   "status": "listed",
+   "cancelReason": null,
+   "rsvp": {
+    "going": 2,
+    "max": 0,
+    "waitlist": 0,
+    "full": false
+   },
+   "tracks": [],
+   "lat": 39.739,
+   "lng": -104.985,
+   "firstSeen": "2026-11-29T13:43-05:00",
+   "seq": 0
+  },
+  {
+   "id": "8fda74b7d3d3",
+   "title": "Palo Alto AI & ML Professionals, Investors and Start-Ups Networking",
+   "start": "2026-12-08T19:00-08:00",
+   "end": "2026-12-08T22:00-08:00",
+   "allDay": false,
+   "tz": "America/Los_Angeles",
+   "venue": "Location on listing",
+   "online": false,
+   "city": "San Francisco",
+   "country": "United States",
+   "metro": "San Francisco Bay Area",
+   "state": "CA",
+   "format": "In person",
+   "cost": "Check listing",
+   "tags": [
+    "ai",
+    "cyber"
+   ],
+   "kind": "Meetup",
+   "url": "https://www.meetup.com/sanfrancisco-startup-pitch-and-networking/events/317300516/",
+   "about": "San Francisco Startup Pitch and Networking 🔔 Please Note: RSVP on Meetup does not guarantee entry . To attend, you must register through the official ticket link here: Step into the vibrant world of artificial…",
+   "source": "San Francisco Startup Pitch and Networking",
+   "status": "listed",
+   "cancelReason": null,
+   "rsvp": {
+    "going": 1,
+    "max": 0,
+    "waitlist": 0,
+    "full": false
+   },
+   "tracks": [],
+   "lat": 37.788,
+   "lng": -122.408,
+   "firstSeen": "2026-11-29T13:43-05:00",
+   "seq": 0
+  },
+  {
+   "id": "44238e971452",
+   "title": "San Francisco AI & ML Professionals, Investors and Start-Ups Networking",
+   "start": "2026-12-08T19:00-08:00",
+   "end": "2026-12-08T22:00-08:00",
+   "allDay": false,
+   "tz": "America/Los_Angeles",
+   "venue": "Location on listing",
+   "online": false,
+   "city": "San Francisco",
+   "country": "United States",
+   "metro": "San Francisco Bay Area",
+   "state": "CA",
+   "format": "In person",
+   "cost": "Check listing",
+   "tags": [
+    "ai",
+    "cyber"
+   ],
+   "kind": "Meetup",
+   "url": "https://www.meetup.com/sanfrancisco-startup-pitch-and-networking/events/317300525/",
+   "about": "San Francisco Startup Pitch and Networking 🔔 Please Note: RSVP on Meetup does not guarantee entry . To attend, you must register through the official ticket link here: Step into the vibrant world of artificial…",
+   "source": "San Francisco Startup Pitch and Networking",
+   "status": "listed",
+   "cancelReason": null,
+   "rsvp": {
+    "going": 5,
+    "max": 0,
+    "waitlist": 0,
+    "full": false
+   },
+   "tracks": [],
+   "lat": 37.788,
+   "lng": -122.408,
+   "firstSeen": "2026-11-29T13:43-05:00",
    "seq": 0
   },
   {
@@ -8300,7 +8612,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 54,
+    "going": 55,
     "max": 0,
     "waitlist": 0,
     "full": false
@@ -8851,12 +9163,12 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 99,
+    "going": 100,
     "max": 0,
-    "waitlist": 0,
-    "full": false,
-    "left": 1,
-    "near": true
+    "waitlist": 1,
+    "full": true,
+    "left": 0,
+    "near": false
    },
    "tracks": [],
    "lat": 33.754,
@@ -9758,6 +10070,201 @@
    "seq": 0
   },
   {
+   "id": "7e483dac3ec2",
+   "title": "Women in Tech, Fintech, AI, Startups, Networking & Elevator Pitch",
+   "start": "2026-12-14T19:00-05:00",
+   "end": "2026-12-14T22:00-05:00",
+   "allDay": false,
+   "tz": "America/New_York",
+   "venue": "Location on listing",
+   "online": false,
+   "city": "Miami",
+   "country": "United States",
+   "metro": "Miami",
+   "state": "FL",
+   "format": "In person",
+   "cost": "Check listing",
+   "tags": [
+    "ai",
+    "cyber"
+   ],
+   "kind": "Meetup",
+   "url": "https://www.meetup.com/miami-startup-pitch-and-networking-group/events/317311548/",
+   "about": "Miami Startup Pitch and Networking Group ✨ To join this event, please make sure to book your ticket here 👉 Spaces are limited, and only registered guests with a ticket will be able to attend. Don’t miss out! Join us for…",
+   "source": "Miami Startup Pitch and Networking Group",
+   "status": "listed",
+   "cancelReason": null,
+   "rsvp": {
+    "going": 1,
+    "max": 0,
+    "waitlist": 0,
+    "full": false
+   },
+   "tracks": [
+    "women"
+   ],
+   "lat": 25.774,
+   "lng": -80.194,
+   "firstSeen": "2026-11-29T13:43-05:00",
+   "seq": 0
+  },
+  {
+   "id": "1225117c3711",
+   "title": "Women in Tech, Fintech, AI, Startups, Networking Event & Elevator Pitch",
+   "start": "2026-12-14T19:00-05:00",
+   "end": "2026-12-14T22:00-05:00",
+   "allDay": false,
+   "tz": "America/New_York",
+   "venue": "Location on listing",
+   "online": false,
+   "city": "New York",
+   "country": "United States",
+   "metro": "New York area",
+   "state": "NY",
+   "format": "In person",
+   "cost": "Check listing",
+   "tags": [
+    "ai",
+    "cyber"
+   ],
+   "kind": "Meetup",
+   "url": "https://www.meetup.com/startup-pitch-networking-nyc/events/317311557/",
+   "about": "Startup Pitch & Networking – NYC ✨ To join this event, please make sure to book your ticket here 👉 Spaces are limited, and only registered guests with a ticket will be able to attend. Don’t miss out! Join us for an…",
+   "source": "Startup Pitch & Networking – NYC",
+   "status": "listed",
+   "cancelReason": null,
+   "rsvp": {
+    "going": 4,
+    "max": 0,
+    "waitlist": 0,
+    "full": false
+   },
+   "tracks": [
+    "women"
+   ],
+   "lat": 40.713,
+   "lng": -74.006,
+   "firstSeen": "2026-11-29T13:43-05:00",
+   "seq": 0
+  },
+  {
+   "id": "565aeeab52fc",
+   "title": "Women in Tech: Founders & Professionals Networking Night",
+   "start": "2026-12-14T19:00-06:00",
+   "end": "2026-12-14T22:00-06:00",
+   "allDay": false,
+   "tz": "America/Chicago",
+   "venue": "Location on listing",
+   "online": false,
+   "city": "Austin",
+   "country": "United States",
+   "metro": "Austin",
+   "state": "TX",
+   "format": "In person",
+   "cost": "Check listing",
+   "tags": [
+    "ai",
+    "cyber"
+   ],
+   "kind": "Meetup",
+   "url": "https://www.meetup.com/austin-startup-pitch-and-networking-group/events/317311430/",
+   "about": "Austin Startup Pitch and Networking Group 🔔 Please Note: RSVP on Meetup does not guarantee entry . To attend, you must register through the official ticket link here: Join us for an empowering and insightful networking…",
+   "source": "Austin Startup Pitch and Networking Group",
+   "status": "listed",
+   "cancelReason": null,
+   "rsvp": {
+    "going": 4,
+    "max": 0,
+    "waitlist": 0,
+    "full": false
+   },
+   "tracks": [
+    "women"
+   ],
+   "lat": 30.265,
+   "lng": -97.747,
+   "firstSeen": "2026-11-29T13:43-05:00",
+   "seq": 0
+  },
+  {
+   "id": "98093d847341",
+   "title": "Women in Tech: Founders & Professionals Networking Night",
+   "start": "2026-12-14T19:00-07:00",
+   "end": "2026-12-14T21:00-07:00",
+   "allDay": false,
+   "tz": "America/Denver",
+   "venue": "Location on listing",
+   "online": false,
+   "city": "Denver",
+   "country": "United States",
+   "metro": "Denver",
+   "state": "CO",
+   "format": "In person",
+   "cost": "Check listing",
+   "tags": [
+    "ai",
+    "cyber"
+   ],
+   "kind": "Meetup",
+   "url": "https://www.meetup.com/denver-startups-networking-and-pitching-group/events/316908481/",
+   "about": "Denver Startups Networking and Pitching Group ✨ To join this event, please make sure to book your ticket here 👉 Spaces are limited, and only registered guests with a ticket will be able to attend. Don’t miss out!…",
+   "source": "Denver Startups Networking and Pitching Group",
+   "status": "listed",
+   "cancelReason": null,
+   "rsvp": {
+    "going": 15,
+    "max": 0,
+    "waitlist": 0,
+    "full": false
+   },
+   "tracks": [
+    "women"
+   ],
+   "lat": 39.739,
+   "lng": -104.985,
+   "firstSeen": "2026-11-29T13:43-05:00",
+   "seq": 0
+  },
+  {
+   "id": "ed39df66508a",
+   "title": "Women in Tech, Fintech, AI, Startups, Networking Event & Pitch Palo Alto",
+   "start": "2026-12-14T19:00-08:00",
+   "end": "2026-12-14T22:00-08:00",
+   "allDay": false,
+   "tz": "America/Los_Angeles",
+   "venue": "Location on listing",
+   "online": false,
+   "city": "San Francisco",
+   "country": "United States",
+   "metro": "San Francisco Bay Area",
+   "state": "CA",
+   "format": "In person",
+   "cost": "Check listing",
+   "tags": [
+    "ai",
+    "cyber"
+   ],
+   "kind": "Meetup",
+   "url": "https://www.meetup.com/sanfrancisco-startup-pitch-and-networking/events/317312345/",
+   "about": "San Francisco Startup Pitch and Networking 🔔 Please Note: RSVP on Meetup does not guarantee entry . To attend, you must register through the official ticket link here: Join us for an empowering and insightful networking…",
+   "source": "San Francisco Startup Pitch and Networking",
+   "status": "listed",
+   "cancelReason": null,
+   "rsvp": {
+    "going": 1,
+    "max": 0,
+    "waitlist": 0,
+    "full": false
+   },
+   "tracks": [
+    "women"
+   ],
+   "lat": 37.788,
+   "lng": -122.408,
+   "firstSeen": "2026-11-29T13:43-05:00",
+   "seq": 0
+  },
+  {
    "id": "90deb88ab8ad",
    "title": "DC608 Coding Night",
    "start": "2026-12-14T19:30-06:00",
@@ -10015,13 +10522,51 @@
     "max": 0,
     "waitlist": 0,
     "full": false,
-    "left": 8,
-    "near": false
+    "left": 2,
+    "near": true
    },
    "tracks": [],
    "lat": 52.517,
    "lng": 13.395,
    "firstSeen": "2026-11-15T17:32-05:00",
+   "seq": 0
+  },
+  {
+   "id": "d07b11e93f62",
+   "title": "Code Katas",
+   "start": "2026-12-15T17:30-08:00",
+   "end": "2026-12-15T20:00-08:00",
+   "allDay": false,
+   "tz": "America/Los_Angeles",
+   "venue": "Location on listing",
+   "online": false,
+   "city": "Seattle",
+   "country": "United States",
+   "metro": "Seattle",
+   "state": "WA",
+   "format": "In person",
+   "cost": "Check listing",
+   "tags": [
+    "cyber"
+   ],
+   "kind": "Meetup",
+   "url": "https://www.meetup.com/seattlejshackers/events/317516263/",
+   "about": "SeattleJS Hackers Welcome to Code Katas with Seattle JS Hackers This event will be held in-person, participants will also need to join our Discord to post solutions and get links to Katas. Doors open at 5:30pm and event…",
+   "source": "SeattleJS Hackers",
+   "status": "listed",
+   "cancelReason": null,
+   "rsvp": {
+    "going": 4,
+    "max": 0,
+    "waitlist": 0,
+    "full": false
+   },
+   "tracks": [
+    "red"
+   ],
+   "lat": 47.604,
+   "lng": -122.33,
+   "firstSeen": "2026-11-29T13:43-05:00",
    "seq": 0
   },
   {
@@ -10050,7 +10595,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 68,
+    "going": 69,
     "max": 90,
     "waitlist": 0,
     "full": false
@@ -10178,7 +10723,7 @@
    ],
    "kind": "Meetup",
    "url": "https://www.meetup.com/issa-la/events/317488452/",
-   "about": "ISSA Los Angeles You must purchase tickets on Eventbrite to attend: PURCHASE TICKETS HERE: \\ Please note: Listed ticket prices do not include standard Eventbrite processing fees, which will be added at checkout. Join us…",
+   "about": "ISSA Los Angeles \\ \\ You must purchase tickets on Eventbrite to attend: PURCHASE TICKETS HERE: \\ \\ \\ Please note: Listed ticket prices do not include standard Eventbrite processing fees, which will be added at checkout.…",
    "source": "ISSA Los Angeles",
    "status": "listed",
    "cancelReason": null,
@@ -10537,7 +11082,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 33,
+    "going": 34,
     "max": 50,
     "waitlist": 0,
     "full": false
@@ -13480,6 +14025,37 @@
    "seq": 0
   },
   {
+   "id": "88d9b9a87942",
+   "title": "BioTech, Pharma, MedTech Networking & Pitch Mixer",
+   "start": "2027-01-11T19:00-07:00",
+   "end": "2027-01-11T21:00-07:00",
+   "allDay": false,
+   "tz": "America/Denver",
+   "venue": "Location on listing",
+   "online": false,
+   "city": "Denver",
+   "country": "United States",
+   "metro": "Denver",
+   "state": "CO",
+   "format": "In person",
+   "cost": "Check listing",
+   "tags": [
+    "ai",
+    "cyber"
+   ],
+   "kind": "Meetup",
+   "url": "https://www.meetup.com/denver-startups-networking-and-pitching-group/events/317071157/",
+   "about": "Denver Startups Networking and Pitching Group ✨ To join this event, please make sure to book your ticket here 👉 Spaces are limited, and only registered guests with a ticket will be able to attend. Don’t miss out! Join…",
+   "source": "Denver Startups Networking and Pitching Group",
+   "status": "listed",
+   "cancelReason": null,
+   "tracks": [],
+   "lat": 39.739,
+   "lng": -104.985,
+   "firstSeen": "2026-11-29T13:43-05:00",
+   "seq": 0
+  },
+  {
    "id": "8dd1f53a9076",
    "title": "DC608 Coding Night",
    "start": "2027-01-11T19:30-06:00",
@@ -14104,6 +14680,38 @@
     "grc"
    ],
    "firstSeen": "2026-11-29T00:38-05:00",
+   "seq": 0
+  },
+  {
+   "id": "c7d5da4ba90f",
+   "title": "Code Katas",
+   "start": "2027-01-19T17:30-08:00",
+   "end": "2027-01-19T20:00-08:00",
+   "allDay": false,
+   "tz": "America/Los_Angeles",
+   "venue": "Location on listing",
+   "online": false,
+   "city": "Seattle",
+   "country": "United States",
+   "metro": "Seattle",
+   "state": "WA",
+   "format": "In person",
+   "cost": "Check listing",
+   "tags": [
+    "cyber"
+   ],
+   "kind": "Meetup",
+   "url": "https://www.meetup.com/seattlejshackers/events/lzwxvtykccbzb/",
+   "about": "SeattleJS Hackers Welcome to Code Katas with Seattle JS Hackers This event will be held in-person, participants will also need to join our Discord to post solutions and get links to Katas. Doors open at 5:30pm and event…",
+   "source": "SeattleJS Hackers",
+   "status": "listed",
+   "cancelReason": null,
+   "tracks": [
+    "red"
+   ],
+   "lat": 47.604,
+   "lng": -122.33,
+   "firstSeen": "2026-11-29T13:43-05:00",
    "seq": 0
   },
   {
@@ -16282,6 +16890,36 @@
    "seq": 0
   },
   {
+   "id": "a18837f52101",
+   "title": "First Discussion at Cafe Intermezzo (Dunwoody): The Apple FBI iPhone case",
+   "start": "2027-02-07T09:30-05:00",
+   "end": "2027-02-07T11:15-05:00",
+   "allDay": false,
+   "tz": "America/New_York",
+   "venue": "Location on listing",
+   "online": false,
+   "city": "Dunwoody",
+   "country": "United States",
+   "metro": "Dunwoody",
+   "state": "GA",
+   "format": "In person",
+   "cost": "Check listing",
+   "tags": [
+    "cyber"
+   ],
+   "kind": "Meetup",
+   "url": "https://www.meetup.com/atlanta-white-hat-hacking-the-acropolis-guard-meetup/events/mkrjslykcdbkb/",
+   "about": "Atlanta White Hat Hacking, The Acropolis Guard Meetup Cafe Intermezzo off Ashford Dunwoody, across the street from Perimeter Mall, is accessible by MARTA (take the red-line to Dunwoody Station, walk through the mall…",
+   "source": "Atlanta White Hat Hacking, The Acropolis Guard Meetup",
+   "status": "listed",
+   "cancelReason": null,
+   "tracks": [],
+   "lat": 33.946,
+   "lng": -84.334,
+   "firstSeen": "2026-11-29T13:43-05:00",
+   "seq": 0
+  },
+  {
    "title": "Munich Cyber Security Conference 2027",
    "venue": "Chamber of Commerce (IHK)",
    "format": "In person",
@@ -16475,6 +17113,38 @@
    "firstSeen": "2026-11-26T18:39-05:00",
    "seq": 1,
    "cancelledAt": "2026-11-29T00:51-05:00"
+  },
+  {
+   "id": "da4a7df500ff",
+   "title": "Code Katas",
+   "start": "2027-02-16T17:30-08:00",
+   "end": "2027-02-16T20:00-08:00",
+   "allDay": false,
+   "tz": "America/Los_Angeles",
+   "venue": "Location on listing",
+   "online": false,
+   "city": "Seattle",
+   "country": "United States",
+   "metro": "Seattle",
+   "state": "WA",
+   "format": "In person",
+   "cost": "Check listing",
+   "tags": [
+    "cyber"
+   ],
+   "kind": "Meetup",
+   "url": "https://www.meetup.com/seattlejshackers/events/lzwxvtykcdbvb/",
+   "about": "SeattleJS Hackers Welcome to Code Katas with Seattle JS Hackers This event will be held in-person, participants will also need to join our Discord to post solutions and get links to Katas. Doors open at 5:30pm and event…",
+   "source": "SeattleJS Hackers",
+   "status": "listed",
+   "cancelReason": null,
+   "tracks": [
+    "red"
+   ],
+   "lat": 47.604,
+   "lng": -122.33,
+   "firstSeen": "2026-11-29T13:43-05:00",
+   "seq": 0
   },
   {
    "id": "cec3d13343b7",
@@ -18170,6 +18840,38 @@
    "seq": 0
   },
   {
+   "id": "9b666b9e3080",
+   "title": "Code Katas",
+   "start": "2027-03-16T17:30-07:00",
+   "end": "2027-03-16T20:00-07:00",
+   "allDay": false,
+   "tz": "America/Los_Angeles",
+   "venue": "Location on listing",
+   "online": false,
+   "city": "Seattle",
+   "country": "United States",
+   "metro": "Seattle",
+   "state": "WA",
+   "format": "In person",
+   "cost": "Check listing",
+   "tags": [
+    "cyber"
+   ],
+   "kind": "Meetup",
+   "url": "https://www.meetup.com/seattlejshackers/events/lzwxvtykcfbvb/",
+   "about": "SeattleJS Hackers Welcome to Code Katas with Seattle JS Hackers This event will be held in-person, participants will also need to join our Discord to post solutions and get links to Katas. Doors open at 5:30pm and event…",
+   "source": "SeattleJS Hackers",
+   "status": "listed",
+   "cancelReason": null,
+   "tracks": [
+    "red"
+   ],
+   "lat": 47.604,
+   "lng": -122.33,
+   "firstSeen": "2026-11-29T13:43-05:00",
+   "seq": 0
+  },
+  {
    "id": "b10d274db372",
    "title": "NYSEC",
    "start": "2027-03-16T18:00-04:00",
@@ -19771,6 +20473,38 @@
    "seq": 0
   },
   {
+   "id": "457179ed71ef",
+   "title": "Code Katas",
+   "start": "2027-04-20T17:30-07:00",
+   "end": "2027-04-20T20:00-07:00",
+   "allDay": false,
+   "tz": "America/Los_Angeles",
+   "venue": "Location on listing",
+   "online": false,
+   "city": "Seattle",
+   "country": "United States",
+   "metro": "Seattle",
+   "state": "WA",
+   "format": "In person",
+   "cost": "Check listing",
+   "tags": [
+    "cyber"
+   ],
+   "kind": "Meetup",
+   "url": "https://www.meetup.com/seattlejshackers/events/lzwxvtykcgbbc/",
+   "about": "SeattleJS Hackers Welcome to Code Katas with Seattle JS Hackers This event will be held in-person, participants will also need to join our Discord to post solutions and get links to Katas. Doors open at 5:30pm and event…",
+   "source": "SeattleJS Hackers",
+   "status": "listed",
+   "cancelReason": null,
+   "tracks": [
+    "red"
+   ],
+   "lat": 47.604,
+   "lng": -122.33,
+   "firstSeen": "2026-11-29T13:43-05:00",
+   "seq": 0
+  },
+  {
    "id": "2386af22359d",
    "title": "NYSEC",
    "start": "2027-04-20T18:00-04:00",
@@ -20758,6 +21492,38 @@
    "cancelReason": null,
    "tracks": [],
    "firstSeen": "2026-11-18T13:52-05:00",
+   "seq": 0
+  },
+  {
+   "id": "da71cbbb3f2e",
+   "title": "Code Katas",
+   "start": "2027-05-18T17:30-07:00",
+   "end": "2027-05-18T20:00-07:00",
+   "allDay": false,
+   "tz": "America/Los_Angeles",
+   "venue": "Location on listing",
+   "online": false,
+   "city": "Seattle",
+   "country": "United States",
+   "metro": "Seattle",
+   "state": "WA",
+   "format": "In person",
+   "cost": "Check listing",
+   "tags": [
+    "cyber"
+   ],
+   "kind": "Meetup",
+   "url": "https://www.meetup.com/seattlejshackers/events/lzwxvtykchbxb/",
+   "about": "SeattleJS Hackers Welcome to Code Katas with Seattle JS Hackers This event will be held in-person, participants will also need to join our Discord to post solutions and get links to Katas. Doors open at 5:30pm and event…",
+   "source": "SeattleJS Hackers",
+   "status": "listed",
+   "cancelReason": null,
+   "tracks": [
+    "red"
+   ],
+   "lat": 47.604,
+   "lng": -122.33,
+   "firstSeen": "2026-11-29T13:43-05:00",
    "seq": 0
   },
   {

@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Lineup//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:74c2e624a66f@the-lineup
+DTSTAMP:20261129T184614Z
+SEQUENCE:0
+DTSTART:20261209T010000Z
+DTEND:20261209T030000Z
+SUMMARY:AI & Machine Learning Startups\, Investors\, Innovators Networking Event
+LOCATION:Location on listing\, Austin\, United States
+DESCRIPTION:Austin Startup Pitch and Networking Group 🔔 Please Note: RSVP on Meetup does not guarantee entry . To attend\, you must register through the official ticket link here: Step into the world of AI innovation and connect… https://www.meetup.com/austin-startup-pitch-and-networking-group/events/317311382/
+STATUS:CONFIRMED
+URL:https://www.meetup.com/austin-startup-pitch-and-networking-group/events/317311382/
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Tomorrow
+END:VALARM
+END:VEVENT
+END:VCALENDAR

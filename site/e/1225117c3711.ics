@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Lineup//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:1225117c3711@the-lineup
+DTSTAMP:20261129T184614Z
+SEQUENCE:0
+DTSTART:20261215T000000Z
+DTEND:20261215T030000Z
+SUMMARY:Women in Tech\, Fintech\, AI\, Startups\, Networking Event & Elevator Pitch
+LOCATION:Location on listing\, New York\, United States
+DESCRIPTION:Startup Pitch & Networking – NYC ✨ To join this event\, please make sure to book your ticket here 👉 Spaces are limited\, and only registered guests with a ticket will be able to attend. Don’t miss out! Join us for an… https://www.meetup.com/startup-pitch-networking-nyc/events/317311557/
+STATUS:CONFIRMED
+URL:https://www.meetup.com/startup-pitch-networking-nyc/events/317311557/
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Tomorrow
+END:VALARM
+END:VEVENT
+END:VCALENDAR

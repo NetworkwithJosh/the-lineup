@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Lineup//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:da4a7df500ff@the-lineup
+DTSTAMP:20261129T184614Z
+SEQUENCE:0
+DTSTART:20270217T013000Z
+DTEND:20270217T040000Z
+SUMMARY:Code Katas
+LOCATION:Location on listing\, Seattle\, United States
+DESCRIPTION:SeattleJS Hackers Welcome to Code Katas with Seattle JS Hackers This event will be held in-person\, participants will also need to join our Discord to post solutions and get links to Katas. Doors open at 5:30pm and event… https://www.meetup.com/seattlejshackers/events/lzwxvtykcdbvb/
+STATUS:CONFIRMED
+URL:https://www.meetup.com/seattlejshackers/events/lzwxvtykcdbvb/
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Tomorrow
+END:VALARM
+END:VEVENT
+END:VCALENDAR

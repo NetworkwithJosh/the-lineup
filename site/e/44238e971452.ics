@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Lineup//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:44238e971452@the-lineup
+DTSTAMP:20261129T184614Z
+SEQUENCE:0
+DTSTART:20261209T030000Z
+DTEND:20261209T060000Z
+SUMMARY:San Francisco AI & ML Professionals\, Investors and Start-Ups Networking
+LOCATION:Location on listing\, San Francisco\, United States
+DESCRIPTION:San Francisco Startup Pitch and Networking 🔔 Please Note: RSVP on Meetup does not guarantee entry . To attend\, you must register through the official ticket link here: Step into the vibrant world of artificial… https://www.meetup.com/sanfrancisco-startup-pitch-and-networking/events/317300525/
+STATUS:CONFIRMED
+URL:https://www.meetup.com/sanfrancisco-startup-pitch-and-networking/events/317300525/
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Tomorrow
+END:VALARM
+END:VEVENT
+END:VCALENDAR

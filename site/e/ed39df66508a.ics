@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Lineup//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ed39df66508a@the-lineup
+DTSTAMP:20261129T184614Z
+SEQUENCE:0
+DTSTART:20261215T030000Z
+DTEND:20261215T060000Z
+SUMMARY:Women in Tech\, Fintech\, AI\, Startups\, Networking Event & Pitch Palo Alto
+LOCATION:Location on listing\, San Francisco\, United States
+DESCRIPTION:San Francisco Startup Pitch and Networking 🔔 Please Note: RSVP on Meetup does not guarantee entry . To attend\, you must register through the official ticket link here: Join us for an empowering and insightful networking… https://www.meetup.com/sanfrancisco-startup-pitch-and-networking/events/317312345/
+STATUS:CONFIRMED
+URL:https://www.meetup.com/sanfrancisco-startup-pitch-and-networking/events/317312345/
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Tomorrow
+END:VALARM
+END:VEVENT
+END:VCALENDAR

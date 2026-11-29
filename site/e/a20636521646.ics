@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Lineup//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:a20636521646@the-lineup
+DTSTAMP:20261129T184614Z
+SEQUENCE:0
+DTSTART:20261209T000000Z
+DTEND:20261209T030000Z
+SUMMARY:AI & Machine Learning Start-Ups\, Professionals\, Investors Networking NYC
+LOCATION:Location on listing\, New York\, United States
+DESCRIPTION:Startup Pitch & Networking – NYC ✨ To join this event\, please make sure to book your ticket here 👉 Spaces are limited\, and only registered guests with a ticket will be able to attend. Don’t miss out! Join us for a… https://www.meetup.com/startup-pitch-networking-nyc/events/317311521/
+STATUS:CONFIRMED
+URL:https://www.meetup.com/startup-pitch-networking-nyc/events/317311521/
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Tomorrow
+END:VALARM
+END:VEVENT
+END:VCALENDAR
