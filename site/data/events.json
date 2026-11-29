@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-11-28T21:43-05:00",
+ "generatedAt": "2026-11-28T21:48-05:00",
  "baselineAt": "2026-11-25T12:56-05:00",
  "scraperVersion": "2.6",
  "windowDays": 180,
@@ -1353,6 +1353,9 @@
    "source": "WiCyS events",
    "status": "listed",
    "cancelReason": null,
+   "tracks": [
+    "women"
+   ],
    "firstSeen": "2026-11-20T13:37-05:00",
    "seq": 0
   },
@@ -1380,6 +1383,7 @@
    "source": "OpenSSF events",
    "status": "listed",
    "cancelReason": null,
+   "tracks": [],
    "firstSeen": "2026-11-17T14:12-05:00",
    "seq": 0
   },
@@ -1408,6 +1412,10 @@
    "source": "WiCyS events",
    "status": "listed",
    "cancelReason": null,
+   "tracks": [
+    "women",
+    "leaders"
+   ],
    "firstSeen": "2026-11-17T14:12-05:00",
    "seq": 0
   },
@@ -1434,6 +1442,7 @@
    "about": "",
    "source": "confs.tech",
    "status": "listed",
+   "tracks": [],
    "lat": 28.666,
    "lng": 77.217,
    "firstSeen": "2026-11-15T12:04-05:00",
@@ -1462,6 +1471,7 @@
    "about": "",
    "source": "confs.tech",
    "status": "listed",
+   "tracks": [],
    "lat": 37.567,
    "lng": 126.978,
    "firstSeen": "2026-11-15T17:32-05:00",
@@ -1607,6 +1617,7 @@
     "waitlist": 0,
     "full": false
    },
+   "tracks": [],
    "lat": 33.946,
    "lng": -84.334,
    "firstSeen": "2026-11-26T18:15-05:00",
@@ -1643,6 +1654,7 @@
     "waitlist": 5,
     "full": true
    },
+   "tracks": [],
    "lat": 40.713,
    "lng": -74.006,
    "firstSeen": "2026-11-26T18:15-05:00",
@@ -1678,6 +1690,7 @@
     "waitlist": 0,
     "full": false
    },
+   "tracks": [],
    "lat": 37.788,
    "lng": -122.408,
    "firstSeen": "2026-11-26T18:15-05:00",
@@ -1714,6 +1727,9 @@
     "waitlist": 0,
     "full": false
    },
+   "tracks": [
+    "red"
+   ],
    "firstSeen": "2026-11-27T22:32-05:00",
    "seq": 0
   },
@@ -1747,6 +1763,9 @@
     "waitlist": 0,
     "full": false
    },
+   "tracks": [
+    "red"
+   ],
    "lat": 40.713,
    "lng": -74.006,
    "firstSeen": "2026-11-26T18:15-05:00",
@@ -1776,6 +1795,9 @@
    "tz": "America/Los_Angeles",
    "source": "Checked by hand",
    "status": "confirmed",
+   "tracks": [
+    "cloud"
+   ],
    "lat": 36.167,
    "lng": -115.148,
    "firstSeen": "2026-11-15T12:04-05:00",
@@ -1804,6 +1826,7 @@
    "about": "",
    "source": "confs.tech",
    "status": "listed",
+   "tracks": [],
    "lat": 48.137,
    "lng": 11.575,
    "firstSeen": "2026-11-15T17:32-05:00",
@@ -1832,6 +1855,7 @@
    "about": "",
    "source": "confs.tech",
    "status": "listed",
+   "tracks": [],
    "lat": 52.373,
    "lng": 4.892,
    "firstSeen": "2026-11-15T12:04-05:00",
@@ -1861,6 +1885,7 @@
    "about": "",
    "source": "confs.tech",
    "status": "listed",
+   "tracks": [],
    "lat": 48.137,
    "lng": 11.575,
    "firstSeen": "2026-11-15T12:04-05:00",
@@ -1928,6 +1953,7 @@
     "waitlist": 0,
     "full": false
    },
+   "tracks": [],
    "firstSeen": "2026-11-15T17:32-05:00",
    "seq": 1,
    "changes": [
@@ -1965,6 +1991,7 @@
     "waitlist": 0,
     "full": false
    },
+   "tracks": [],
    "lat": 37.788,
    "lng": -122.408,
    "firstSeen": "2026-11-26T18:15-05:00",
@@ -2000,6 +2027,9 @@
     "waitlist": 0,
     "full": false
    },
+   "tracks": [
+    "red"
+   ],
    "lat": 41.824,
    "lng": -71.413,
    "firstSeen": "2026-11-26T18:15-05:00",
@@ -2036,6 +2066,7 @@
     "waitlist": 0,
     "full": false
    },
+   "tracks": [],
    "lat": 37.788,
    "lng": -122.408,
    "firstSeen": "2026-11-26T18:15-05:00",
@@ -2071,6 +2102,9 @@
     "waitlist": 0,
     "full": false
    },
+   "tracks": [
+    "red"
+   ],
    "firstSeen": "2026-11-15T17:32-05:00",
    "seq": 1,
    "changes": [
@@ -2108,6 +2142,7 @@
     "waitlist": 0,
     "full": false
    },
+   "tracks": [],
    "lat": 37.788,
    "lng": -122.408,
    "firstSeen": "2026-11-26T18:15-05:00",
@@ -2136,6 +2171,9 @@
    "tz": "Asia/Riyadh",
    "source": "Checked by hand",
    "status": "confirmed",
+   "tracks": [
+    "red"
+   ],
    "lat": 24.639,
    "lng": 46.716,
    "firstSeen": "2026-11-15T12:04-05:00",
@@ -2164,6 +2202,7 @@
    "about": "",
    "source": "confs.tech",
    "status": "listed",
+   "tracks": [],
    "lat": 48.859,
    "lng": 2.32,
    "firstSeen": "2026-11-15T17:32-05:00",
@@ -2201,6 +2240,9 @@
     "left": null,
     "near": false
    },
+   "tracks": [
+    "leaders"
+   ],
    "lat": -33.913,
    "lng": 150.982,
    "firstSeen": "2026-11-15T17:32-05:00",
@@ -2236,6 +2278,7 @@
     "waitlist": 0,
     "full": false
    },
+   "tracks": [],
    "firstSeen": "2026-11-15T17:32-05:00",
    "seq": 1,
    "changes": [
@@ -2275,6 +2318,7 @@
     "left": null,
     "near": false
    },
+   "tracks": [],
    "lat": 51.507,
    "lng": -0.128,
    "firstSeen": "2026-11-15T17:32-05:00",
@@ -2311,6 +2355,7 @@
     "waitlist": 0,
     "full": false
    },
+   "tracks": [],
    "firstSeen": "2026-11-23T17:03-05:00",
    "seq": 1,
    "changes": [
@@ -2349,6 +2394,7 @@
     "waitlist": 0,
     "full": false
    },
+   "tracks": [],
    "firstSeen": "2026-11-24T15:40-05:00",
    "seq": 1,
    "changes": [
@@ -2386,6 +2432,7 @@
     "waitlist": 0,
     "full": false
    },
+   "tracks": [],
    "firstSeen": "2026-11-15T18:41-05:00",
    "seq": 1,
    "changes": [
@@ -2418,6 +2465,10 @@
    "source": "WiCyS events",
    "status": "listed",
    "cancelReason": null,
+   "tracks": [
+    "beginner",
+    "women"
+   ],
    "firstSeen": "2026-11-15T12:04-05:00",
    "seq": 1
   },
@@ -2452,6 +2503,7 @@
     "waitlist": 0,
     "full": false
    },
+   "tracks": [],
    "firstSeen": "2026-11-17T14:12-05:00",
    "seq": 1,
    "changes": [
@@ -2492,6 +2544,7 @@
     "left": 79,
     "near": false
    },
+   "tracks": [],
    "firstSeen": "2026-11-15T17:32-05:00",
    "seq": 0
   },
@@ -2519,6 +2572,7 @@
    "source": "Cybersecurity conference calendar (Smart Calendars)",
    "status": "cancelled",
    "cancelReason": "Cancelled by the organizer",
+   "tracks": [],
    "firstSeen": "2026-11-15T12:04-05:00",
    "seq": 0,
    "cancelledAt": "2026-11-15T12:05-05:00"
@@ -2554,6 +2608,7 @@
     "waitlist": 0,
     "full": false
    },
+   "tracks": [],
    "lat": 39.002,
    "lng": -77.403,
    "firstSeen": "2026-11-26T18:15-05:00",
@@ -2591,6 +2646,7 @@
     "waitlist": 0,
     "full": false
    },
+   "tracks": [],
    "lat": 34.021,
    "lng": -118.396,
    "firstSeen": "2026-11-26T18:15-05:00",
@@ -2621,6 +2677,7 @@
    "source": "Eventbrite",
    "status": "listed",
    "cancelReason": null,
+   "tracks": [],
    "lat": 34.021,
    "lng": -118.396,
    "firstSeen": "2026-11-26T18:39-05:00",
@@ -2650,6 +2707,7 @@
    "about": "Two talks by Microsoft MVPs and an hour of networking. Register each month.",
    "source": "Standing meetup",
    "status": "recurring",
+   "tracks": [],
    "lat": 40.758,
    "lng": -73.986,
    "firstSeen": "2026-11-15T12:04-05:00",
@@ -2685,6 +2743,10 @@
     "waitlist": 0,
     "full": false
    },
+   "tracks": [
+    "beginner",
+    "women"
+   ],
    "lat": 33.014,
    "lng": -96.693,
    "firstSeen": "2026-11-26T18:15-05:00",
@@ -2720,6 +2782,7 @@
     "waitlist": 0,
     "full": false
    },
+   "tracks": [],
    "lat": 36.85,
    "lng": -75.976,
    "firstSeen": "2026-11-28T21:38-05:00",
@@ -2749,6 +2812,10 @@
    "source": "WiCyS events",
    "status": "listed",
    "cancelReason": null,
+   "tracks": [
+    "women",
+    "leaders"
+   ],
    "firstSeen": "2026-11-15T12:04-05:00",
    "seq": 0
   },
@@ -2782,6 +2849,9 @@
     "waitlist": 0,
     "full": false
    },
+   "tracks": [
+    "red"
+   ],
    "lat": 33.754,
    "lng": -84.39,
    "firstSeen": "2026-11-15T18:41-05:00",
@@ -2817,6 +2887,7 @@
     "waitlist": 0,
     "full": false
    },
+   "tracks": [],
    "lat": 40.713,
    "lng": -74.006,
    "firstSeen": "2026-11-26T18:15-05:00",
@@ -2853,6 +2924,9 @@
     "waitlist": 0,
     "full": false
    },
+   "tracks": [
+    "appsec"
+   ],
    "lat": 33.415,
    "lng": -111.831,
    "firstSeen": "2026-11-26T18:15-05:00",
@@ -2882,6 +2956,9 @@
    "source": "Eventbrite",
    "status": "listed",
    "cancelReason": null,
+   "tracks": [
+    "appsec"
+   ],
    "lat": 33.415,
    "lng": -111.831,
    "firstSeen": "2026-11-26T18:39-05:00",
@@ -2918,6 +2995,7 @@
     "waitlist": 0,
     "full": false
    },
+   "tracks": [],
    "firstSeen": "2026-11-17T22:08-05:00",
    "seq": 1,
    "changes": [
@@ -2957,6 +3035,7 @@
     "left": 42,
     "near": false
    },
+   "tracks": [],
    "lat": 33.924,
    "lng": -84.379,
    "firstSeen": "2026-11-24T15:40-05:00",
@@ -2985,6 +3064,7 @@
    "about": "",
    "source": "confs.tech",
    "status": "listed",
+   "tracks": [],
    "lat": 52.232,
    "lng": 21.007,
    "firstSeen": "2026-11-16T15:30-05:00",
@@ -3023,6 +3103,7 @@
     "left": null,
     "near": false
    },
+   "tracks": [],
    "lat": 37.788,
    "lng": -122.408,
    "firstSeen": "2026-11-17T14:12-05:00",
@@ -3060,6 +3141,7 @@
     "left": 72,
     "near": false
    },
+   "tracks": [],
    "firstSeen": "2026-11-15T12:04-05:00",
    "seq": 1
   },
@@ -3087,6 +3169,10 @@
    "source": "WiCyS events",
    "status": "listed",
    "cancelReason": null,
+   "tracks": [
+    "women",
+    "leaders"
+   ],
    "firstSeen": "2026-11-15T12:04-05:00",
    "seq": 0
   },
@@ -3116,6 +3202,10 @@
    "source": "WiCyS events",
    "status": "listed",
    "cancelReason": null,
+   "tracks": [
+    "cloud",
+    "women"
+   ],
    "lat": 36.167,
    "lng": -115.148,
    "firstSeen": "2026-11-15T12:04-05:00",
@@ -3145,6 +3235,7 @@
    "source": "Eventbrite",
    "status": "listed",
    "cancelReason": null,
+   "tracks": [],
    "lat": 40.398,
    "lng": -105.075,
    "firstSeen": "2026-11-26T18:39-05:00",
@@ -3180,6 +3271,7 @@
     "waitlist": 0,
     "full": false
    },
+   "tracks": [],
    "firstSeen": "2026-11-18T13:52-05:00",
    "seq": 1,
    "changes": [
@@ -3211,6 +3303,7 @@
    "source": "Eventbrite",
    "status": "listed",
    "cancelReason": null,
+   "tracks": [],
    "lat": 26.122,
    "lng": -80.143,
    "firstSeen": "2026-11-26T18:39-05:00",
@@ -3240,6 +3333,9 @@
    "source": "WiCyS events",
    "status": "listed",
    "cancelReason": null,
+   "tracks": [
+    "women"
+   ],
    "firstSeen": "2026-11-15T12:04-05:00",
    "seq": 1
   },
@@ -3273,6 +3369,7 @@
     "waitlist": 0,
     "full": false
    },
+   "tracks": [],
    "firstSeen": "2026-11-15T17:32-05:00",
    "seq": 3,
    "changes": [
@@ -3342,6 +3439,7 @@
     "left": 18,
     "near": false
    },
+   "tracks": [],
    "lat": 33.448,
    "lng": -112.074,
    "firstSeen": "2026-11-15T17:32-05:00",
@@ -3371,6 +3469,9 @@
    "source": "WiCyS events",
    "status": "listed",
    "cancelReason": null,
+   "tracks": [
+    "women"
+   ],
    "lat": 41.5,
    "lng": -81.694,
    "firstSeen": "2026-11-23T17:03-05:00",
@@ -3406,6 +3507,9 @@
     "waitlist": 0,
     "full": false
    },
+   "tracks": [
+    "appsec"
+   ],
    "lat": 51.507,
    "lng": -0.128,
    "firstSeen": "2026-11-24T00:32-05:00",
@@ -3441,6 +3545,9 @@
     "waitlist": 2,
     "full": true
    },
+   "tracks": [
+    "appsec"
+   ],
    "lat": -37.814,
    "lng": 144.963,
    "firstSeen": "2026-11-23T17:03-05:00",
@@ -3477,6 +3584,7 @@
     "waitlist": 0,
     "full": false
    },
+   "tracks": [],
    "firstSeen": "2026-11-18T21:49-05:00",
    "seq": 1,
    "changes": [
@@ -3514,6 +3622,10 @@
     "waitlist": 0,
     "full": false
    },
+   "tracks": [
+    "red",
+    "appsec"
+   ],
    "lat": 39.953,
    "lng": -75.164,
    "firstSeen": "2026-11-15T17:32-05:00",
@@ -3549,6 +3661,9 @@
     "waitlist": 0,
     "full": false
    },
+   "tracks": [
+    "red"
+   ],
    "lat": 40.692,
    "lng": -75.21,
    "firstSeen": "2026-11-15T17:32-05:00",
@@ -3577,6 +3692,7 @@
    "tz": "America/New_York",
    "source": "Checked by hand",
    "status": "confirmed",
+   "tracks": [],
    "lat": 40.513,
    "lng": -74.272,
    "firstSeen": "2026-11-15T12:04-05:00",
@@ -3613,6 +3729,9 @@
     "waitlist": 0,
     "full": false
    },
+   "tracks": [
+    "cloud"
+   ],
    "lat": 32.716,
    "lng": -117.164,
    "firstSeen": "2026-11-26T18:15-05:00",
@@ -3649,6 +3768,7 @@
     "waitlist": 0,
     "full": false
    },
+   "tracks": [],
    "firstSeen": "2026-11-26T18:15-05:00",
    "seq": 0
   },
@@ -3683,6 +3803,9 @@
     "waitlist": 0,
     "full": false
    },
+   "tracks": [
+    "ai"
+   ],
    "lat": 25.774,
    "lng": -80.194,
    "firstSeen": "2026-11-26T18:15-05:00",
@@ -3718,6 +3841,9 @@
     "waitlist": 0,
     "full": true
    },
+   "tracks": [
+    "beginner"
+   ],
    "lat": 40.713,
    "lng": -74.006,
    "firstSeen": "2026-11-26T18:15-05:00",
@@ -3753,6 +3879,9 @@
     "waitlist": 0,
     "full": false
    },
+   "tracks": [
+    "red"
+   ],
    "lat": 32.776,
    "lng": -96.797,
    "firstSeen": "2026-11-26T18:15-05:00",
@@ -3788,6 +3917,9 @@
     "waitlist": 0,
     "full": false
    },
+   "tracks": [
+    "beginner"
+   ],
    "lat": 37.788,
    "lng": -122.408,
    "firstSeen": "2026-11-26T18:15-05:00",
@@ -3825,6 +3957,7 @@
     "left": 89,
     "near": false
    },
+   "tracks": [],
    "lat": 41.083,
    "lng": -81.518,
    "firstSeen": "2026-11-15T17:32-05:00",
@@ -3862,6 +3995,7 @@
     "left": null,
     "near": false
    },
+   "tracks": [],
    "firstSeen": "2026-11-15T17:32-05:00",
    "seq": 0
   },
@@ -3889,6 +4023,11 @@
    "tz": "America/New_York",
    "source": "Checked by hand",
    "status": "confirmed",
+   "tracks": [
+    "grc",
+    "ai",
+    "leaders"
+   ],
    "firstSeen": "2026-11-15T12:04-05:00",
    "seq": 0
   },
@@ -3924,6 +4063,7 @@
     "left": null,
     "near": false
    },
+   "tracks": [],
    "firstSeen": "2026-11-15T17:32-05:00",
    "seq": 0
   },
@@ -3957,6 +4097,7 @@
     "waitlist": 0,
     "full": false
    },
+   "tracks": [],
    "lat": 40.713,
    "lng": -74.006,
    "firstSeen": "2026-11-18T13:52-05:00",
@@ -3985,6 +4126,9 @@
    "tz": "America/New_York",
    "source": "Checked by hand",
    "status": "verify",
+   "tracks": [
+    "grc"
+   ],
    "lat": 40.758,
    "lng": -73.986,
    "firstSeen": "2026-11-15T12:04-05:00",
@@ -4021,6 +4165,7 @@
     "waitlist": 0,
     "full": false
    },
+   "tracks": [],
    "firstSeen": "2026-11-20T21:50-05:00",
    "seq": 3,
    "changes": [
@@ -4059,6 +4204,7 @@
     "waitlist": 0,
     "full": false
    },
+   "tracks": [],
    "lat": 39.739,
    "lng": -104.985,
    "firstSeen": "2026-11-26T18:15-05:00",
@@ -4088,6 +4234,9 @@
    "source": "WiCyS events",
    "status": "listed",
    "cancelReason": null,
+   "tracks": [
+    "women"
+   ],
    "firstSeen": "2026-11-15T12:04-05:00",
    "seq": 1
   },
@@ -4122,6 +4271,7 @@
     "waitlist": 0,
     "full": false
    },
+   "tracks": [],
    "lat": 41.876,
    "lng": -87.624,
    "firstSeen": "2026-11-15T17:32-05:00",
@@ -4151,6 +4301,7 @@
    "source": "The AI Collective",
    "status": "listed",
    "cancelReason": null,
+   "tracks": [],
    "lat": 38.972,
    "lng": -95.236,
    "firstSeen": "2026-11-15T17:32-05:00",
@@ -4180,6 +4331,7 @@
    "source": "The AI Collective",
    "status": "listed",
    "cancelReason": null,
+   "tracks": [],
    "lat": 52.373,
    "lng": 4.892,
    "firstSeen": "2026-11-18T13:52-05:00",
@@ -4217,6 +4369,7 @@
     "left": null,
     "near": false
    },
+   "tracks": [],
    "lat": 53.55,
    "lng": 10.001,
    "firstSeen": "2026-11-15T17:32-05:00",
@@ -4252,6 +4405,9 @@
     "waitlist": 0,
     "full": false
    },
+   "tracks": [
+    "red"
+   ],
    "lat": 38.254,
    "lng": -85.759,
    "firstSeen": "2026-11-26T18:15-05:00",
@@ -4287,6 +4443,7 @@
     "waitlist": 0,
     "full": false
    },
+   "tracks": [],
    "lat": 41.876,
    "lng": -87.624,
    "firstSeen": "2026-11-15T17:32-05:00",
@@ -4322,6 +4479,9 @@
     "waitlist": 0,
     "full": false
    },
+   "tracks": [
+    "blue"
+   ],
    "lat": 41.564,
    "lng": -93.759,
    "firstSeen": "2026-11-16T08:15-05:00",
@@ -4351,6 +4511,7 @@
    "source": "Eventbrite",
    "status": "listed",
    "cancelReason": null,
+   "tracks": [],
    "lat": 25.774,
    "lng": -80.194,
    "firstSeen": "2026-11-26T18:39-05:00",
@@ -4386,6 +4547,9 @@
     "waitlist": 0,
     "full": false
    },
+   "tracks": [
+    "red"
+   ],
    "lat": 33.754,
    "lng": -84.39,
    "firstSeen": "2026-11-15T18:41-05:00",
@@ -4421,6 +4585,9 @@
     "waitlist": 0,
     "full": false
    },
+   "tracks": [
+    "red"
+   ],
    "lat": 40.441,
    "lng": -80.003,
    "firstSeen": "2026-11-26T18:15-05:00",
@@ -4456,6 +4623,9 @@
     "waitlist": 0,
     "full": false
    },
+   "tracks": [
+    "red"
+   ],
    "lat": 43.075,
    "lng": -89.384,
    "firstSeen": "2026-11-26T13:18-05:00",
@@ -4491,6 +4661,9 @@
     "waitlist": 21,
     "full": true
    },
+   "tracks": [
+    "red"
+   ],
    "lat": 42.359,
    "lng": -71.058,
    "firstSeen": "2026-11-26T13:18-05:00",
@@ -4526,6 +4699,7 @@
     "waitlist": 0,
     "full": false
    },
+   "tracks": [],
    "lat": 40.713,
    "lng": -74.006,
    "firstSeen": "2026-11-26T18:15-05:00",
@@ -4561,6 +4735,7 @@
     "waitlist": 0,
     "full": false
    },
+   "tracks": [],
    "lat": 38.895,
    "lng": -77.036,
    "firstSeen": "2026-11-26T18:15-05:00",
@@ -4597,6 +4772,9 @@
     "waitlist": 0,
     "full": false
    },
+   "tracks": [
+    "red"
+   ],
    "lat": 29.759,
    "lng": -95.368,
    "firstSeen": "2026-11-26T18:15-05:00",
@@ -4633,6 +4811,7 @@
     "waitlist": 0,
     "full": false
    },
+   "tracks": [],
    "lat": 33.597,
    "lng": -111.891,
    "firstSeen": "2026-11-26T18:15-05:00",
@@ -4670,6 +4849,7 @@
     "left": null,
     "near": false
    },
+   "tracks": [],
    "firstSeen": "2026-11-19T13:59-05:00",
    "seq": 1
   },
@@ -4706,6 +4886,10 @@
     "left": 0,
     "near": false
    },
+   "tracks": [
+    "cloud",
+    "leaders"
+   ],
    "firstSeen": "2026-11-15T12:04-05:00",
    "seq": 1
   },
@@ -4733,6 +4917,7 @@
    "source": "The AI Collective",
    "status": "listed",
    "cancelReason": null,
+   "tracks": [],
    "lat": 59.325,
    "lng": 18.071,
    "firstSeen": "2026-11-15T17:32-05:00",
@@ -4763,6 +4948,7 @@
    "source": "Cybersecurity conference calendar (Smart Calendars)",
    "status": "listed",
    "cancelReason": null,
+   "tracks": [],
    "lat": 40.417,
    "lng": -3.704,
    "firstSeen": "2026-11-20T21:50-05:00",
@@ -4798,6 +4984,9 @@
     "waitlist": 0,
     "full": false
    },
+   "tracks": [
+    "grc"
+   ],
    "lat": 33.448,
    "lng": -112.074,
    "firstSeen": "2026-11-27T14:29-05:00",
@@ -4833,6 +5022,7 @@
     "waitlist": 0,
     "full": false
    },
+   "tracks": [],
    "firstSeen": "2026-11-15T17:32-05:00",
    "seq": 1,
    "changes": [
@@ -4871,6 +5061,7 @@
     "waitlist": 0,
     "full": false
    },
+   "tracks": [],
    "firstSeen": "2026-11-25T22:46-05:00",
    "seq": 1,
    "changes": [
@@ -4901,6 +5092,9 @@
    "about": "Monthly 2600 hacker meetup, first Friday, open to anyone. Listed on 2600.com; meetings can lapse, so check before going.",
    "source": "Standing meetup",
    "status": "recurring",
+   "tracks": [
+    "red"
+   ],
    "lat": 44.81,
    "lng": -68.912,
    "firstSeen": "2026-11-26T13:24-05:00",
@@ -4929,6 +5123,9 @@
    "about": "Monthly 2600 hacker meetup, first Friday, open to anyone. Listed on 2600.com; meetings can lapse, so check before going.",
    "source": "Standing meetup",
    "status": "recurring",
+   "tracks": [
+    "red"
+   ],
    "lat": 43.617,
    "lng": -116.201,
    "firstSeen": "2026-11-26T13:24-05:00",
@@ -4957,6 +5154,9 @@
    "about": "Monthly 2600 hacker meetup, first Friday, open to anyone. Listed on 2600.com; meetings can lapse, so check before going.",
    "source": "Standing meetup",
    "status": "recurring",
+   "tracks": [
+    "red"
+   ],
    "lat": 45.679,
    "lng": -111.044,
    "firstSeen": "2026-11-26T13:24-05:00",
@@ -4985,6 +5185,9 @@
    "about": "Monthly 2600 hacker meetup, first Friday, open to anyone. Listed on 2600.com; meetings can lapse, so check before going.",
    "source": "Standing meetup",
    "status": "recurring",
+   "tracks": [
+    "red"
+   ],
    "lat": 38.351,
    "lng": -81.633,
    "firstSeen": "2026-11-26T13:24-05:00",
@@ -5013,6 +5216,9 @@
    "about": "Long-running hacker meetup. Not posted every month, so check before going.",
    "source": "Standing meetup",
    "status": "recurring",
+   "tracks": [
+    "red"
+   ],
    "lat": 40.758,
    "lng": -73.986,
    "firstSeen": "2026-11-15T12:04-05:00",
@@ -5041,6 +5247,9 @@
    "about": "Monthly 2600 hacker meetup, first Friday, open to anyone. Listed on 2600.com; meetings can lapse, so check before going.",
    "source": "Standing meetup",
    "status": "recurring",
+   "tracks": [
+    "red"
+   ],
    "lat": 29.957,
    "lng": -90.063,
    "firstSeen": "2026-11-26T13:24-05:00",
@@ -5069,6 +5278,9 @@
    "about": "Monthly 2600 hacker meetup, first Friday, open to anyone. Listed on 2600.com; meetings can lapse, so check before going.",
    "source": "Standing meetup",
    "status": "recurring",
+   "tracks": [
+    "red"
+   ],
    "lat": 41.683,
    "lng": -86.25,
    "firstSeen": "2026-11-26T13:24-05:00",
@@ -5097,6 +5309,9 @@
    "about": "Monthly 2600 hacker meetup, first Friday, open to anyone. Listed on 2600.com; meetings can lapse, so check before going.",
    "source": "Standing meetup",
    "status": "recurring",
+   "tracks": [
+    "red"
+   ],
    "lat": 38.625,
    "lng": -90.19,
    "firstSeen": "2026-11-26T13:24-05:00",
@@ -5125,6 +5340,9 @@
    "about": "Monthly 2600 hacker meetup, first Friday, open to anyone. Listed on 2600.com; meetings can lapse, so check before going.",
    "source": "Standing meetup",
    "status": "recurring",
+   "tracks": [
+    "red"
+   ],
    "lat": 46.87,
    "lng": -113.995,
    "firstSeen": "2026-11-26T13:24-05:00",
@@ -5153,6 +5371,9 @@
    "about": "Monthly 2600 hacker meetup, first Friday, open to anyone. Listed on 2600.com; meetings can lapse, so check before going.",
    "source": "Standing meetup",
    "status": "recurring",
+   "tracks": [
+    "red"
+   ],
    "lat": 44.439,
    "lng": -73.073,
    "firstSeen": "2026-11-26T13:24-05:00",
@@ -5181,6 +5402,9 @@
    "about": "Monthly 2600 hacker meetup, first Friday, open to anyone. Listed on 2600.com; meetings can lapse, so check before going.",
    "source": "Standing meetup",
    "status": "recurring",
+   "tracks": [
+    "red"
+   ],
    "lat": 41.499,
    "lng": -72.901,
    "firstSeen": "2026-11-26T13:24-05:00",
@@ -5209,6 +5433,9 @@
    "about": "Monthly 2600 hacker meetup, first Friday, open to anyone. Listed on 2600.com; meetings can lapse, so check before going.",
    "source": "Standing meetup",
    "status": "recurring",
+   "tracks": [
+    "red"
+   ],
    "lat": 42.734,
    "lng": -84.555,
    "firstSeen": "2026-11-26T13:24-05:00",
@@ -5244,6 +5471,9 @@
     "waitlist": 0,
     "full": false
    },
+   "tracks": [
+    "red"
+   ],
    "lat": 33.754,
    "lng": -84.39,
    "firstSeen": "2026-11-15T18:41-05:00",
@@ -5272,6 +5502,9 @@
    "about": "Monthly 2600 hacker meetup, first Friday, open to anyone. Listed on 2600.com; meetings can lapse, so check before going.",
    "source": "Standing meetup",
    "status": "recurring",
+   "tracks": [
+    "red"
+   ],
    "lat": 35.473,
    "lng": -97.517,
    "firstSeen": "2026-11-26T13:24-05:00",
@@ -5307,6 +5540,9 @@
     "waitlist": 0,
     "full": false
    },
+   "tracks": [
+    "red"
+   ],
    "lat": 39.953,
    "lng": -75.164,
    "firstSeen": "2026-11-15T17:32-05:00",
@@ -5335,6 +5571,9 @@
    "about": "Monthly 2600 hacker meetup, first Friday, open to anyone. Listed on 2600.com; meetings can lapse, so check before going.",
    "source": "Standing meetup",
    "status": "recurring",
+   "tracks": [
+    "red"
+   ],
    "lat": 40.76,
    "lng": -111.887,
    "firstSeen": "2026-11-26T13:24-05:00",
@@ -5370,6 +5609,9 @@
     "waitlist": 0,
     "full": false
    },
+   "tracks": [
+    "red"
+   ],
    "lat": 40.76,
    "lng": -111.887,
    "firstSeen": "2026-11-26T18:15-05:00",
@@ -5405,6 +5647,10 @@
     "waitlist": 0,
     "full": false
    },
+   "tracks": [
+    "grc",
+    "red"
+   ],
    "lat": 47.604,
    "lng": -122.33,
    "firstSeen": "2026-11-26T18:15-05:00",
@@ -5434,6 +5680,7 @@
    "source": "The AI Collective",
    "status": "listed",
    "cancelReason": null,
+   "tracks": [],
    "lat": 38.89,
    "lng": -77.084,
    "firstSeen": "2026-11-15T17:32-05:00",
@@ -5469,6 +5716,9 @@
     "waitlist": 0,
     "full": false
    },
+   "tracks": [
+    "red"
+   ],
    "lat": 40.858,
    "lng": -74.164,
    "firstSeen": "2026-11-26T13:18-05:00",
@@ -5497,6 +5747,9 @@
    "about": "Monthly 2600 hacker meetup, first Friday, open to anyone. Listed on 2600.com; meetings can lapse, so check before going.",
    "source": "Standing meetup",
    "status": "recurring",
+   "tracks": [
+    "red"
+   ],
    "lat": 35.388,
    "lng": -94.427,
    "firstSeen": "2026-11-26T13:24-05:00",
@@ -5525,6 +5778,9 @@
    "about": "Monthly 2600 hacker meetup, first Friday, open to anyone. Listed on 2600.com; meetings can lapse, so check before going.",
    "source": "Standing meetup",
    "status": "recurring",
+   "tracks": [
+    "red"
+   ],
    "lat": 42.878,
    "lng": -71.949,
    "firstSeen": "2026-11-26T13:24-05:00",
@@ -5560,6 +5816,9 @@
     "waitlist": 0,
     "full": false
    },
+   "tracks": [
+    "red"
+   ],
    "lat": 40.463,
    "lng": -74.311,
    "firstSeen": "2026-11-26T18:15-05:00",
@@ -5588,6 +5847,9 @@
    "about": "Monthly 2600 hacker meetup, first Friday, open to anyone. Listed on 2600.com; meetings can lapse, so check before going.",
    "source": "Standing meetup",
    "status": "recurring",
+   "tracks": [
+    "red"
+   ],
    "lat": 35.78,
    "lng": -78.639,
    "firstSeen": "2026-11-26T13:24-05:00",
@@ -5623,6 +5885,9 @@
     "waitlist": 0,
     "full": false
    },
+   "tracks": [
+    "red"
+   ],
    "lat": 30.265,
    "lng": -97.747,
    "firstSeen": "2026-11-26T18:15-05:00",
@@ -5658,6 +5923,9 @@
     "waitlist": 0,
     "full": false
    },
+   "tracks": [
+    "red"
+   ],
    "lat": 43.017,
    "lng": -88.007,
    "firstSeen": "2026-11-26T18:15-05:00",
@@ -5693,6 +5961,9 @@
     "waitlist": 0,
     "full": false
    },
+   "tracks": [
+    "red"
+   ],
    "lat": 33.871,
    "lng": -117.929,
    "firstSeen": "2026-11-26T18:15-05:00",
@@ -5728,6 +5999,7 @@
     "waitlist": 0,
     "full": false
    },
+   "tracks": [],
    "lat": 37.788,
    "lng": -122.408,
    "firstSeen": "2026-11-26T18:15-05:00",
@@ -5756,6 +6028,7 @@
    "about": "",
    "source": "confs.tech",
    "status": "listed",
+   "tracks": [],
    "lat": 36.8,
    "lng": 10.186,
    "firstSeen": "2026-11-16T15:30-05:00",
@@ -5785,6 +6058,9 @@
    "source": "Cybersecurity conference calendar (Smart Calendars)",
    "status": "listed",
    "cancelReason": null,
+   "tracks": [
+    "beginner"
+   ],
    "lat": 10.353,
    "lng": 76.512,
    "firstSeen": "2026-11-15T12:04-05:00",
@@ -5820,6 +6096,9 @@
     "waitlist": 0,
     "full": false
    },
+   "tracks": [
+    "beginner"
+   ],
    "lat": 42.585,
    "lng": -87.821,
    "firstSeen": "2026-11-26T18:15-05:00",
@@ -5855,6 +6134,7 @@
     "waitlist": 0,
     "full": false
    },
+   "tracks": [],
    "lat": 37.539,
    "lng": -77.434,
    "firstSeen": "2026-11-26T18:15-05:00",
@@ -5890,6 +6170,9 @@
     "waitlist": 0,
     "full": false
    },
+   "tracks": [
+    "red"
+   ],
    "lat": 26.063,
    "lng": -80.233,
    "firstSeen": "2026-11-26T18:15-05:00",
@@ -5925,6 +6208,7 @@
     "waitlist": 0,
     "full": false
    },
+   "tracks": [],
    "lat": 37.788,
    "lng": -122.408,
    "firstSeen": "2026-11-26T18:15-05:00",
@@ -5960,6 +6244,7 @@
     "waitlist": 0,
     "full": false
    },
+   "tracks": [],
    "firstSeen": "2026-11-15T18:41-05:00",
    "seq": 1,
    "changes": [
@@ -5997,6 +6282,7 @@
     "waitlist": 0,
     "full": false
    },
+   "tracks": [],
    "lat": 33.946,
    "lng": -84.334,
    "firstSeen": "2026-11-26T18:15-05:00",
@@ -6033,6 +6319,7 @@
     "waitlist": 0,
     "full": false
    },
+   "tracks": [],
    "lat": 40.713,
    "lng": -74.006,
    "firstSeen": "2026-11-26T18:15-05:00",
@@ -6068,6 +6355,7 @@
     "waitlist": 0,
     "full": false
    },
+   "tracks": [],
    "lat": 37.788,
    "lng": -122.408,
    "firstSeen": "2026-11-26T18:15-05:00",
@@ -6097,6 +6385,9 @@
    "tz": "Europe/London",
    "source": "Checked by hand",
    "status": "confirmed",
+   "tracks": [
+    "ai"
+   ],
    "lat": 51.507,
    "lng": -0.128,
    "firstSeen": "2026-11-15T12:04-05:00",
@@ -6125,6 +6416,10 @@
    "tz": "America/Los_Angeles",
    "source": "Checked by hand",
    "status": "confirmed",
+   "tracks": [
+    "grc",
+    "ai"
+   ],
    "lat": 36.167,
    "lng": -115.148,
    "firstSeen": "2026-11-15T12:04-05:00",
@@ -6154,6 +6449,7 @@
    "about": "",
    "source": "confs.tech",
    "status": "listed",
+   "tracks": [],
    "lat": 50.111,
    "lng": 8.682,
    "firstSeen": "2026-11-15T12:04-05:00",
@@ -6189,6 +6485,7 @@
     "waitlist": 0,
     "full": false
    },
+   "tracks": [],
    "firstSeen": "2026-11-15T17:32-05:00",
    "seq": 1,
    "changes": [
@@ -6226,6 +6523,7 @@
     "waitlist": 0,
     "full": false
    },
+   "tracks": [],
    "lat": 37.788,
    "lng": -122.408,
    "firstSeen": "2026-11-26T18:15-05:00",
@@ -6261,6 +6559,9 @@
     "waitlist": 0,
     "full": false
    },
+   "tracks": [
+    "red"
+   ],
    "lat": 30.265,
    "lng": -97.747,
    "firstSeen": "2026-11-26T17:09-05:00",
@@ -6297,6 +6598,7 @@
     "waitlist": 0,
     "full": false
    },
+   "tracks": [],
    "lat": 37.788,
    "lng": -122.408,
    "firstSeen": "2026-11-27T14:29-05:00",
@@ -6332,6 +6634,9 @@
     "waitlist": 0,
     "full": false
    },
+   "tracks": [
+    "red"
+   ],
    "firstSeen": "2026-11-17T22:08-05:00",
    "seq": 1,
    "changes": [
@@ -6370,6 +6675,7 @@
     "waitlist": 0,
     "full": false
    },
+   "tracks": [],
    "firstSeen": "2026-11-26T13:18-05:00",
    "seq": 1,
    "changes": [
@@ -6407,6 +6713,7 @@
     "waitlist": 0,
     "full": false
    },
+   "tracks": [],
    "firstSeen": "2026-11-26T18:15-05:00",
    "seq": 0
   },
@@ -6441,6 +6748,7 @@
     "waitlist": 0,
     "full": false
    },
+   "tracks": [],
    "firstSeen": "2026-11-16T15:30-05:00",
    "seq": 1,
    "changes": [
@@ -6472,6 +6780,7 @@
    "source": "The AI Collective",
    "status": "listed",
    "cancelReason": null,
+   "tracks": [],
    "lat": 60.167,
    "lng": 24.944,
    "firstSeen": "2026-11-25T12:45-05:00",
@@ -6509,6 +6818,9 @@
     "left": 21,
     "near": false
    },
+   "tracks": [
+    "leaders"
+   ],
    "lat": 51.507,
    "lng": -0.128,
    "firstSeen": "2026-11-15T12:04-05:00",
@@ -6545,6 +6857,7 @@
     "full": false,
     "near": true
    },
+   "tracks": [],
    "lat": 41.824,
    "lng": -71.413,
    "firstSeen": "2026-11-26T18:39-05:00",
@@ -6580,6 +6893,9 @@
     "waitlist": 0,
     "full": false
    },
+   "tracks": [
+    "appsec"
+   ],
    "lat": 33.754,
    "lng": -84.39,
    "firstSeen": "2026-11-26T18:15-05:00",
@@ -6616,6 +6932,9 @@
     "waitlist": 0,
     "full": false
    },
+   "tracks": [
+    "ai"
+   ],
    "lat": 41.876,
    "lng": -87.624,
    "firstSeen": "2026-11-26T18:15-05:00",
@@ -6651,6 +6970,7 @@
     "waitlist": 0,
     "full": false
    },
+   "tracks": [],
    "lat": 40.713,
    "lng": -74.006,
    "firstSeen": "2026-11-26T18:15-05:00",
@@ -6680,6 +7000,7 @@
    "source": "The AI Collective",
    "status": "listed",
    "cancelReason": null,
+   "tracks": [],
    "lat": 41.653,
    "lng": -83.538,
    "firstSeen": "2026-11-25T12:45-05:00",
@@ -6713,6 +7034,7 @@
    "about": "",
    "source": "confs.tech",
    "status": "listed",
+   "tracks": [],
    "lat": 12.977,
    "lng": 77.59,
    "firstSeen": "2026-11-15T12:04-05:00",
@@ -6741,6 +7063,7 @@
    "tz": "America/New_York",
    "source": "Checked by hand",
    "status": "confirmed",
+   "tracks": [],
    "lat": 40.758,
    "lng": -73.986,
    "firstSeen": "2026-11-15T12:04-05:00",
@@ -6770,6 +7093,10 @@
    "source": "WiCyS events",
    "status": "listed",
    "cancelReason": null,
+   "tracks": [
+    "beginner",
+    "women"
+   ],
    "firstSeen": "2026-11-15T12:04-05:00",
    "seq": 0
   },
@@ -6798,6 +7125,10 @@
    "source": "WiCyS events",
    "status": "listed",
    "cancelReason": null,
+   "tracks": [
+    "ai",
+    "women"
+   ],
    "lat": 40.713,
    "lng": -74.006,
    "firstSeen": "2026-11-15T12:04-05:00",
@@ -6826,6 +7157,7 @@
    "about": "",
    "source": "confs.tech",
    "status": "listed",
+   "tracks": [],
    "lat": 51.507,
    "lng": -0.128,
    "firstSeen": "2026-11-15T17:32-05:00",
@@ -6864,6 +7196,7 @@
     "left": 98,
     "near": false
    },
+   "tracks": [],
    "firstSeen": "2026-11-15T12:04-05:00",
    "seq": 1
   },
@@ -6898,6 +7231,7 @@
     "waitlist": 0,
     "full": false
    },
+   "tracks": [],
    "firstSeen": "2026-11-26T13:18-05:00",
    "seq": 1,
    "changes": [
@@ -6936,6 +7270,11 @@
     "waitlist": 0,
     "full": false
    },
+   "tracks": [
+    "appsec",
+    "ai",
+    "leaders"
+   ],
    "lat": 51.507,
    "lng": -0.128,
    "firstSeen": "2026-11-24T00:32-05:00",
@@ -6974,6 +7313,7 @@
     "left": 91,
     "near": false
    },
+   "tracks": [],
    "firstSeen": "2026-11-15T12:04-05:00",
    "seq": 1
   },
@@ -7001,6 +7341,10 @@
    "source": "WiCyS events",
    "status": "listed",
    "cancelReason": null,
+   "tracks": [
+    "beginner",
+    "women"
+   ],
    "lat": 51.507,
    "lng": -0.128,
    "firstSeen": "2026-11-15T12:04-05:00",
@@ -7037,6 +7381,7 @@
     "waitlist": 0,
     "full": false
    },
+   "tracks": [],
    "firstSeen": "2026-11-23T17:03-05:00",
    "seq": 1,
    "changes": [
@@ -7069,6 +7414,7 @@
    "source": "Cybersecurity conference calendar (Smart Calendars)",
    "status": "listed",
    "cancelReason": null,
+   "tracks": [],
    "firstSeen": "2026-11-15T12:04-05:00",
    "seq": 0
   },
@@ -7103,6 +7449,7 @@
     "waitlist": 0,
     "full": false
    },
+   "tracks": [],
    "firstSeen": "2026-11-16T15:30-05:00",
    "seq": 1,
    "changes": [
@@ -7141,6 +7488,7 @@
     "waitlist": 0,
     "full": false
    },
+   "tracks": [],
    "lat": 40.713,
    "lng": -74.006,
    "firstSeen": "2026-11-26T15:58-05:00",
@@ -7176,6 +7524,10 @@
     "waitlist": 0,
     "full": false
    },
+   "tracks": [
+    "blue",
+    "leaders"
+   ],
    "firstSeen": "2026-11-18T21:49-05:00",
    "seq": 3,
    "changes": [
@@ -7214,6 +7566,9 @@
     "waitlist": 0,
     "full": false
    },
+   "tracks": [
+    "appsec"
+   ],
    "lat": 44.977,
    "lng": -93.265,
    "firstSeen": "2026-11-21T12:35-05:00",
@@ -7249,6 +7604,9 @@
     "waitlist": 0,
     "full": false
    },
+   "tracks": [
+    "red"
+   ],
    "lat": 28.079,
    "lng": -80.608,
    "firstSeen": "2026-11-15T17:32-05:00",
@@ -7279,6 +7637,7 @@
    "source": "The AI Collective",
    "status": "listed",
    "cancelReason": null,
+   "tracks": [],
    "lat": 37.788,
    "lng": -122.408,
    "firstSeen": "2026-11-18T21:49-05:00",
@@ -7316,6 +7675,7 @@
     "left": null,
     "near": false
    },
+   "tracks": [],
    "lat": 37.336,
    "lng": -121.891,
    "firstSeen": "2026-11-20T21:50-05:00",
@@ -7354,6 +7714,9 @@
     "left": 30,
     "near": false
    },
+   "tracks": [
+    "leaders"
+   ],
    "lat": 28.614,
    "lng": 77.209,
    "firstSeen": "2026-11-27T14:29-05:00",
@@ -7384,6 +7747,10 @@
    "source": "WiCyS events",
    "status": "listed",
    "cancelReason": null,
+   "tracks": [
+    "women",
+    "leaders"
+   ],
    "firstSeen": "2026-11-23T17:03-05:00",
    "seq": 0
   },
@@ -7411,6 +7778,11 @@
    "source": "WiCyS events",
    "status": "listed",
    "cancelReason": null,
+   "tracks": [
+    "beginner",
+    "women",
+    "leaders"
+   ],
    "lat": 51.507,
    "lng": -0.128,
    "firstSeen": "2026-11-15T12:04-05:00",
@@ -7449,6 +7821,7 @@
     "left": 100,
     "near": false
    },
+   "tracks": [],
    "firstSeen": "2026-11-15T12:04-05:00",
    "seq": 1
   },
@@ -7482,6 +7855,7 @@
     "waitlist": 0,
     "full": false
    },
+   "tracks": [],
    "lat": 41.876,
    "lng": -87.624,
    "firstSeen": "2026-11-15T17:32-05:00",
@@ -7518,6 +7892,9 @@
     "waitlist": 0,
     "full": false
    },
+   "tracks": [
+    "appsec"
+   ],
    "lat": 37.788,
    "lng": -122.408,
    "firstSeen": "2026-11-15T17:32-05:00",
@@ -7554,6 +7931,9 @@
     "waitlist": 0,
     "full": false
    },
+   "tracks": [
+    "appsec"
+   ],
    "lat": 43.657,
    "lng": -70.259,
    "firstSeen": "2026-11-26T18:15-05:00",
@@ -7590,6 +7970,9 @@
     "waitlist": 0,
     "full": false
    },
+   "tracks": [
+    "cloud"
+   ],
    "lat": 36.167,
    "lng": -115.148,
    "firstSeen": "2026-11-26T18:15-05:00",
@@ -7619,6 +8002,7 @@
    "source": "Eventbrite",
    "status": "listed",
    "cancelReason": null,
+   "tracks": [],
    "lat": 41.053,
    "lng": -73.539,
    "firstSeen": "2026-11-26T18:39-05:00",
@@ -7654,6 +8038,7 @@
     "waitlist": 0,
     "full": false
    },
+   "tracks": [],
    "lat": 26.122,
    "lng": -80.143,
    "firstSeen": "2026-11-15T17:32-05:00",
@@ -7691,6 +8076,9 @@
     "waitlist": 0,
     "full": false
    },
+   "tracks": [
+    "blue"
+   ],
    "lat": 37.539,
    "lng": -77.434,
    "firstSeen": "2026-11-26T18:15-05:00",
@@ -7726,6 +8114,7 @@
     "waitlist": 0,
     "full": false
    },
+   "tracks": [],
    "lat": 41.876,
    "lng": -87.624,
    "firstSeen": "2026-11-15T17:32-05:00",
@@ -7761,6 +8150,7 @@
     "waitlist": 0,
     "full": false
    },
+   "tracks": [],
    "lat": 41.876,
    "lng": -87.624,
    "firstSeen": "2026-11-15T17:32-05:00",
@@ -7790,6 +8180,7 @@
    "source": "Eventbrite",
    "status": "listed",
    "cancelReason": null,
+   "tracks": [],
    "lat": 39.953,
    "lng": -75.164,
    "firstSeen": "2026-11-26T18:39-05:00",
@@ -7825,6 +8216,9 @@
     "waitlist": 0,
     "full": false
    },
+   "tracks": [
+    "red"
+   ],
    "lat": 40.441,
    "lng": -80.003,
    "firstSeen": "2026-11-26T18:15-05:00",
@@ -7860,6 +8254,7 @@
     "waitlist": 0,
     "full": false
    },
+   "tracks": [],
    "lat": 40.713,
    "lng": -74.006,
    "firstSeen": "2026-11-26T18:15-05:00",
@@ -7895,6 +8290,7 @@
     "waitlist": 0,
     "full": false
    },
+   "tracks": [],
    "lat": 38.895,
    "lng": -77.036,
    "firstSeen": "2026-11-26T18:15-05:00",
@@ -7931,6 +8327,7 @@
     "waitlist": 0,
     "full": false
    },
+   "tracks": [],
    "firstSeen": "2026-11-26T17:15-05:00",
    "seq": 1,
    "changes": [
@@ -7970,6 +8367,7 @@
     "left": 88,
     "near": false
    },
+   "tracks": [],
    "lat": 38.934,
    "lng": -77.178,
    "firstSeen": "2026-11-15T17:32-05:00",
@@ -8007,6 +8405,7 @@
     "left": 1,
     "near": true
    },
+   "tracks": [],
    "lat": 33.754,
    "lng": -84.39,
    "firstSeen": "2026-11-24T15:40-05:00",
@@ -8044,6 +8443,7 @@
     "left": null,
     "near": false
    },
+   "tracks": [],
    "lat": 36.162,
    "lng": -86.774,
    "firstSeen": "2026-11-15T12:04-05:00",
@@ -8073,6 +8473,9 @@
    "source": "Cybersecurity conference calendar (Smart Calendars)",
    "status": "listed",
    "cancelReason": null,
+   "tracks": [
+    "beginner"
+   ],
    "lat": 17.361,
    "lng": 78.474,
    "firstSeen": "2026-11-15T12:04-05:00",
@@ -8109,6 +8512,7 @@
     "full": false,
     "near": true
    },
+   "tracks": [],
    "lat": 33.448,
    "lng": -112.074,
    "firstSeen": "2026-11-26T18:39-05:00",
@@ -8137,6 +8541,7 @@
    "tz": "America/New_York",
    "source": "Checked by hand",
    "status": "confirmed",
+   "tracks": [],
    "lat": 39.953,
    "lng": -75.164,
    "firstSeen": "2026-11-15T12:04-05:00",
@@ -8172,6 +8577,9 @@
     "waitlist": 0,
     "full": false
    },
+   "tracks": [
+    "red"
+   ],
    "lat": 39.953,
    "lng": -75.164,
    "firstSeen": "2026-11-15T17:32-05:00",
@@ -8209,6 +8617,7 @@
     "waitlist": 0,
     "full": false
    },
+   "tracks": [],
    "lat": 30.509,
    "lng": -97.679,
    "firstSeen": "2026-11-26T18:15-05:00",
@@ -8245,6 +8654,7 @@
     "waitlist": 0,
     "full": false
    },
+   "tracks": [],
    "lat": 36.85,
    "lng": -75.976,
    "firstSeen": "2026-11-15T17:32-05:00",
@@ -8274,6 +8684,9 @@
    "source": "WiCyS events",
    "status": "listed",
    "cancelReason": null,
+   "tracks": [
+    "women"
+   ],
    "lat": 44.95,
    "lng": -93.093,
    "firstSeen": "2026-11-23T17:03-05:00",
@@ -8309,6 +8722,10 @@
     "waitlist": 0,
     "full": false
    },
+   "tracks": [
+    "beginner",
+    "red"
+   ],
    "lat": 39.953,
    "lng": -75.164,
    "firstSeen": "2026-11-15T17:32-05:00",
@@ -8344,6 +8761,9 @@
     "waitlist": 0,
     "full": false
    },
+   "tracks": [
+    "red"
+   ],
    "lat": 39.953,
    "lng": -75.164,
    "firstSeen": "2026-11-22T12:50-05:00",
@@ -8373,6 +8793,7 @@
    "source": "The AI Collective",
    "status": "listed",
    "cancelReason": null,
+   "tracks": [],
    "lat": 6.455,
    "lng": 3.394,
    "firstSeen": "2026-11-28T13:15-05:00",
@@ -8409,6 +8830,7 @@
     "waitlist": 0,
     "full": false
    },
+   "tracks": [],
    "lat": 1.29,
    "lng": 103.852,
    "firstSeen": "2026-11-25T12:45-05:00",
@@ -8444,6 +8866,9 @@
     "waitlist": 0,
     "full": false
    },
+   "tracks": [
+    "red"
+   ],
    "lat": 40.713,
    "lng": -74.006,
    "firstSeen": "2026-11-26T22:47-05:00",
@@ -8479,6 +8904,9 @@
     "waitlist": 0,
     "full": false
    },
+   "tracks": [
+    "red"
+   ],
    "lat": 39.768,
    "lng": -86.158,
    "firstSeen": "2026-11-26T18:15-05:00",
@@ -8514,6 +8942,7 @@
     "waitlist": 0,
     "full": false
    },
+   "tracks": [],
    "lat": 33.946,
    "lng": -84.334,
    "firstSeen": "2026-11-26T18:15-05:00",
@@ -8549,6 +8978,9 @@
     "waitlist": 0,
     "full": false
    },
+   "tracks": [
+    "red"
+   ],
    "lat": 40.713,
    "lng": -74.006,
    "firstSeen": "2026-11-28T21:38-05:00",
@@ -8579,6 +9011,11 @@
    "source": "WiCyS events",
    "status": "listed",
    "cancelReason": null,
+   "tracks": [
+    "red",
+    "cloud",
+    "women"
+   ],
    "lat": 33.521,
    "lng": -86.802,
    "firstSeen": "2026-11-23T17:03-05:00",
@@ -8614,6 +9051,9 @@
     "waitlist": 0,
     "full": false
    },
+   "tracks": [
+    "appsec"
+   ],
    "lat": 32.085,
    "lng": 34.782,
    "firstSeen": "2026-11-26T17:15-05:00",
@@ -8649,6 +9089,7 @@
     "waitlist": 0,
     "full": false
    },
+   "tracks": [],
    "lat": 27.945,
    "lng": -82.458,
    "firstSeen": "2026-11-26T18:15-05:00",
@@ -8685,6 +9126,7 @@
     "waitlist": 0,
     "full": false
    },
+   "tracks": [],
    "lat": 33.754,
    "lng": -84.39,
    "firstSeen": "2026-11-18T13:52-05:00",
@@ -8720,6 +9162,7 @@
     "waitlist": 0,
     "full": false
    },
+   "tracks": [],
    "lat": 33.448,
    "lng": -112.074,
    "firstSeen": "2026-11-15T18:41-05:00",
@@ -8755,6 +9198,9 @@
     "waitlist": 0,
     "full": false
    },
+   "tracks": [
+    "red"
+   ],
    "lat": 38.959,
    "lng": -77.359,
    "firstSeen": "2026-11-26T18:15-05:00",
@@ -8790,6 +9236,7 @@
     "waitlist": 0,
     "full": false
    },
+   "tracks": [],
    "lat": 1.29,
    "lng": 103.852,
    "firstSeen": "2026-11-18T21:49-05:00",
@@ -8825,6 +9272,9 @@
     "waitlist": 0,
     "full": false
    },
+   "tracks": [
+    "red"
+   ],
    "firstSeen": "2026-11-24T23:36-05:00",
    "seq": 1,
    "changes": [
@@ -8864,6 +9314,10 @@
     "waitlist": 0,
     "full": false
    },
+   "tracks": [
+    "blue",
+    "ai"
+   ],
    "firstSeen": "2026-11-26T13:18-05:00",
    "seq": 1,
    "changes": [
@@ -8894,6 +9348,9 @@
    "tz": "America/New_York",
    "source": "Checked by hand",
    "status": "verify",
+   "tracks": [
+    "cloud"
+   ],
    "lat": 40.758,
    "lng": -73.986,
    "firstSeen": "2026-11-15T12:04-05:00",
@@ -8931,6 +9388,10 @@
     "waitlist": 0,
     "full": false
    },
+   "tracks": [
+    "blue",
+    "ai"
+   ],
    "firstSeen": "2026-11-18T13:52-05:00",
    "seq": 1,
    "changes": [
@@ -8964,6 +9425,11 @@
    "source": "WiCyS events",
    "status": "listed",
    "cancelReason": null,
+   "tracks": [
+    "cloud",
+    "ai",
+    "women"
+   ],
    "firstSeen": "2026-11-23T17:03-05:00",
    "seq": 0
   },
@@ -8999,6 +9465,7 @@
     "left": null,
     "near": false
    },
+   "tracks": [],
    "lat": 50.847,
    "lng": 4.352,
    "firstSeen": "2026-11-22T12:50-05:00",
@@ -9036,6 +9503,7 @@
     "left": 8,
     "near": false
    },
+   "tracks": [],
    "lat": 52.517,
    "lng": 13.395,
    "firstSeen": "2026-11-15T17:32-05:00",
@@ -9072,6 +9540,9 @@
     "waitlist": 0,
     "full": false
    },
+   "tracks": [
+    "cloud"
+   ],
    "lat": 36.167,
    "lng": -115.148,
    "firstSeen": "2026-11-15T17:32-05:00",
@@ -9100,6 +9571,7 @@
    "about": "Informal infosec drinks meetup. No dues, no talks.",
    "source": "Standing meetup",
    "status": "recurring",
+   "tracks": [],
    "lat": 40.758,
    "lng": -73.986,
    "firstSeen": "2026-11-15T12:04-05:00",
@@ -9135,6 +9607,7 @@
     "waitlist": 0,
     "full": false
    },
+   "tracks": [],
    "lat": 36.85,
    "lng": -75.976,
    "firstSeen": "2026-11-25T22:46-05:00",
@@ -9200,6 +9673,7 @@
     "waitlist": 0,
     "full": false
    },
+   "tracks": [],
    "lat": 34.054,
    "lng": -118.243,
    "firstSeen": "2026-11-18T21:49-05:00",
@@ -9229,6 +9703,7 @@
    "source": "Eventbrite",
    "status": "listed",
    "cancelReason": null,
+   "tracks": [],
    "lat": 33.769,
    "lng": -118.192,
    "firstSeen": "2026-11-26T18:39-05:00",
@@ -9265,6 +9740,9 @@
     "waitlist": 0,
     "full": false
    },
+   "tracks": [
+    "red"
+   ],
    "lat": 33.754,
    "lng": -84.39,
    "firstSeen": "2026-11-15T18:41-05:00",
@@ -9301,6 +9779,9 @@
     "waitlist": 0,
     "full": false
    },
+   "tracks": [
+    "red"
+   ],
    "firstSeen": "2026-11-26T17:15-05:00",
    "seq": 1,
    "changes": [
@@ -9331,6 +9812,9 @@
    "tz": "America/New_York",
    "source": "Checked by hand",
    "status": "confirmed",
+   "tracks": [
+    "grc"
+   ],
    "firstSeen": "2026-11-15T12:04-05:00",
    "seq": 0
   },
@@ -9365,6 +9849,7 @@
     "waitlist": 0,
     "full": false
    },
+   "tracks": [],
    "firstSeen": "2026-11-26T13:18-05:00",
    "seq": 1,
    "changes": [
@@ -9403,6 +9888,7 @@
     "waitlist": 0,
     "full": false
    },
+   "tracks": [],
    "firstSeen": "2026-11-15T17:32-05:00",
    "seq": 2,
    "changes": [
@@ -9435,6 +9921,9 @@
    "source": "WiCyS events",
    "status": "listed",
    "cancelReason": null,
+   "tracks": [
+    "women"
+   ],
    "firstSeen": "2026-11-23T17:03-05:00",
    "seq": 0
   },
@@ -9470,6 +9959,7 @@
     "left": null,
     "near": false
    },
+   "tracks": [],
    "lat": 52.373,
    "lng": 4.892,
    "firstSeen": "2026-11-15T17:32-05:00",
@@ -9505,6 +9995,7 @@
     "waitlist": 0,
     "full": false
    },
+   "tracks": [],
    "lat": 53.349,
    "lng": -6.261,
    "firstSeen": "2026-11-26T17:15-05:00",
@@ -9541,6 +10032,7 @@
     "waitlist": 0,
     "full": false
    },
+   "tracks": [],
    "firstSeen": "2026-11-18T21:49-05:00",
    "seq": 3,
    "changes": [
@@ -9578,6 +10070,7 @@
     "waitlist": 0,
     "full": false
    },
+   "tracks": [],
    "lat": 36.85,
    "lng": -75.976,
    "firstSeen": "2026-11-26T18:15-05:00",
@@ -9643,6 +10136,9 @@
     "waitlist": 0,
     "full": false
    },
+   "tracks": [
+    "red"
+   ],
    "lat": 40.441,
    "lng": -80.003,
    "firstSeen": "2026-11-26T18:15-05:00",
@@ -9678,6 +10174,9 @@
     "waitlist": 0,
     "full": false
    },
+   "tracks": [
+    "leaders"
+   ],
    "lat": 32.716,
    "lng": -117.164,
    "firstSeen": "2026-11-26T18:15-05:00",
@@ -9713,6 +10212,7 @@
     "waitlist": 0,
     "full": false
    },
+   "tracks": [],
    "lat": 36.162,
    "lng": -86.774,
    "firstSeen": "2026-11-18T21:49-05:00",
@@ -9741,6 +10241,7 @@
    "about": "",
    "source": "confs.tech",
    "status": "listed",
+   "tracks": [],
    "firstSeen": "2026-11-15T12:04-05:00",
    "seq": 0
   },
@@ -9768,6 +10269,10 @@
    "source": "WiCyS events",
    "status": "listed",
    "cancelReason": null,
+   "tracks": [
+    "women",
+    "leaders"
+   ],
    "firstSeen": "2026-11-15T12:04-05:00",
    "seq": 0
   },
@@ -9801,6 +10306,7 @@
     "waitlist": 0,
     "full": false
    },
+   "tracks": [],
    "firstSeen": "2026-11-26T13:18-05:00",
    "seq": 1,
    "changes": [
@@ -9838,6 +10344,7 @@
     "waitlist": 0,
     "full": false
    },
+   "tracks": [],
    "firstSeen": "2026-11-18T13:52-05:00",
    "seq": 1,
    "changes": [
@@ -9875,6 +10382,9 @@
     "waitlist": 0,
     "full": false
    },
+   "tracks": [
+    "beginner"
+   ],
    "lat": 37.539,
    "lng": -77.434,
    "firstSeen": "2026-11-26T18:15-05:00",
@@ -9910,6 +10420,7 @@
     "waitlist": 0,
     "full": false
    },
+   "tracks": [],
    "lat": 41.876,
    "lng": -87.624,
    "firstSeen": "2026-11-17T14:12-05:00",
@@ -9946,6 +10457,9 @@
     "waitlist": 0,
     "full": false
    },
+   "tracks": [
+    "red"
+   ],
    "lat": 47.604,
    "lng": -122.33,
    "firstSeen": "2026-11-26T18:15-05:00",
@@ -9981,6 +10495,9 @@
     "waitlist": 0,
     "full": false
    },
+   "tracks": [
+    "appsec"
+   ],
    "lat": 32.716,
    "lng": -117.164,
    "firstSeen": "2026-11-26T18:15-05:00",
@@ -10016,6 +10533,7 @@
     "waitlist": 0,
     "full": false
    },
+   "tracks": [],
    "lat": 39.101,
    "lng": -84.513,
    "firstSeen": "2026-11-26T18:15-05:00",
@@ -10051,6 +10569,9 @@
     "waitlist": 0,
     "full": false
    },
+   "tracks": [
+    "red"
+   ],
    "lat": 40.441,
    "lng": -80.003,
    "firstSeen": "2026-11-27T22:32-05:00",
@@ -10116,6 +10637,9 @@
    "source": "Eventbrite",
    "status": "listed",
    "cancelReason": null,
+   "tracks": [
+    "beginner"
+   ],
    "lat": 38.89,
    "lng": -77.084,
    "firstSeen": "2026-11-26T18:39-05:00",
@@ -10151,6 +10675,7 @@
     "waitlist": 0,
     "full": false
    },
+   "tracks": [],
    "lat": 38.895,
    "lng": -77.036,
    "firstSeen": "2026-11-27T22:32-05:00",
@@ -10222,6 +10747,9 @@
     "waitlist": 0,
     "full": false
    },
+   "tracks": [
+    "red"
+   ],
    "lat": 40.76,
    "lng": -111.887,
    "firstSeen": "2026-11-26T18:15-05:00",
@@ -10260,6 +10788,7 @@
     "left": null,
     "near": false
    },
+   "tracks": [],
    "lat": 30.601,
    "lng": -85.676,
    "firstSeen": "2026-11-24T15:40-05:00",
@@ -10296,6 +10825,7 @@
     "waitlist": 0,
     "full": false
    },
+   "tracks": [],
    "firstSeen": "2026-11-26T13:18-05:00",
    "seq": 1,
    "changes": [
@@ -10334,6 +10864,7 @@
     "waitlist": 0,
     "full": false
    },
+   "tracks": [],
    "firstSeen": "2026-11-23T17:03-05:00",
    "seq": 1,
    "changes": [
@@ -10371,6 +10902,9 @@
     "waitlist": 0,
     "full": false
    },
+   "tracks": [
+    "red"
+   ],
    "lat": 39.953,
    "lng": -75.164,
    "firstSeen": "2026-11-18T13:52-05:00",
@@ -10400,6 +10934,9 @@
    "source": "WiCyS events",
    "status": "listed",
    "cancelReason": null,
+   "tracks": [
+    "women"
+   ],
    "lat": 30.265,
    "lng": -97.747,
    "firstSeen": "2026-11-15T12:04-05:00",
@@ -10430,6 +10967,7 @@
    "source": "Eventbrite",
    "status": "listed",
    "cancelReason": null,
+   "tracks": [],
    "lat": 38.805,
    "lng": -77.047,
    "firstSeen": "2026-11-26T18:39-05:00",
@@ -10459,6 +10997,7 @@
    "source": "Atlanta White Hat Hacking, The Acropolis Guard Meetup",
    "status": "listed",
    "cancelReason": null,
+   "tracks": [],
    "lat": 33.946,
    "lng": -84.334,
    "firstSeen": "2026-11-26T18:15-05:00",
@@ -10488,6 +11027,10 @@
    "source": "Hackers Guild",
    "status": "listed",
    "cancelReason": null,
+   "tracks": [
+    "beginner",
+    "red"
+   ],
    "lat": 40.441,
    "lng": -80.003,
    "firstSeen": "2026-11-26T18:15-05:00",
@@ -10517,6 +11060,9 @@
    "source": "DCG Madison",
    "status": "listed",
    "cancelReason": null,
+   "tracks": [
+    "red"
+   ],
    "lat": 43.075,
    "lng": -89.384,
    "firstSeen": "2026-11-15T17:32-05:00",
@@ -10546,6 +11092,7 @@
    "source": "BurbSec (Chicago)",
    "status": "listed",
    "cancelReason": null,
+   "tracks": [],
    "lat": 41.876,
    "lng": -87.624,
    "firstSeen": "2026-11-20T13:37-05:00",
@@ -10576,6 +11123,9 @@
    "source": "Div0 Singapore",
    "status": "listed",
    "cancelReason": null,
+   "tracks": [
+    "ai"
+   ],
    "lat": 1.29,
    "lng": 103.852,
    "firstSeen": "2026-11-26T13:18-05:00",
@@ -10605,6 +11155,7 @@
    "source": "Central FL CitySec (CitrusSec / CigarCitySec)",
    "status": "listed",
    "cancelReason": null,
+   "tracks": [],
    "lat": 28.542,
    "lng": -81.379,
    "firstSeen": "2026-11-15T18:41-05:00",
@@ -10634,6 +11185,7 @@
    "source": "BurbSec (Chicago)",
    "status": "listed",
    "cancelReason": null,
+   "tracks": [],
    "lat": 41.876,
    "lng": -87.624,
    "firstSeen": "2026-11-26T13:18-05:00",
@@ -10663,6 +11215,9 @@
    "source": "Hackers Guild",
    "status": "listed",
    "cancelReason": null,
+   "tracks": [
+    "red"
+   ],
    "lat": 40.441,
    "lng": -80.003,
    "firstSeen": "2026-11-26T18:15-05:00",
@@ -10692,6 +11247,7 @@
    "source": "HacDC",
    "status": "listed",
    "cancelReason": null,
+   "tracks": [],
    "lat": 38.895,
    "lng": -77.036,
    "firstSeen": "2026-11-26T18:15-05:00",
@@ -10721,6 +11277,9 @@
    "source": "DC215 (DEF CON Philly)",
    "status": "listed",
    "cancelReason": null,
+   "tracks": [
+    "red"
+   ],
    "lat": 39.953,
    "lng": -75.164,
    "firstSeen": "2026-11-15T17:32-05:00",
@@ -10749,6 +11308,9 @@
    "tz": "Europe/Berlin",
    "source": "Checked by hand",
    "status": "confirmed",
+   "tracks": [
+    "red"
+   ],
    "lat": 53.55,
    "lng": 10.001,
    "firstSeen": "2026-11-15T12:04-05:00",
@@ -10778,6 +11340,7 @@
    "source": "Atlanta White Hat Hacking, The Acropolis Guard Meetup",
    "status": "listed",
    "cancelReason": null,
+   "tracks": [],
    "lat": 33.946,
    "lng": -84.334,
    "firstSeen": "2026-11-26T18:15-05:00",
@@ -10807,6 +11370,9 @@
    "source": "DCG Madison",
    "status": "listed",
    "cancelReason": null,
+   "tracks": [
+    "red"
+   ],
    "lat": 43.075,
    "lng": -89.384,
    "firstSeen": "2026-11-15T17:32-05:00",
@@ -10835,6 +11401,7 @@
    "about": "The Brooklyn edition of NYSEC, only on fifth Tuesdays.",
    "source": "Standing meetup",
    "status": "recurring",
+   "tracks": [],
    "lat": 40.653,
    "lng": -73.95,
    "firstSeen": "2026-11-15T12:04-05:00",
@@ -10864,6 +11431,7 @@
    "source": "RainSec - PDX Information Security Meetup",
    "status": "listed",
    "cancelReason": null,
+   "tracks": [],
    "lat": 45.52,
    "lng": -122.674,
    "firstSeen": "2026-11-26T18:15-05:00",
@@ -10893,6 +11461,9 @@
    "source": "Hackers Guild",
    "status": "listed",
    "cancelReason": null,
+   "tracks": [
+    "red"
+   ],
    "lat": 40.441,
    "lng": -80.003,
    "firstSeen": "2026-11-26T18:15-05:00",
@@ -10922,6 +11493,7 @@
    "source": "HacDC",
    "status": "listed",
    "cancelReason": null,
+   "tracks": [],
    "lat": 38.895,
    "lng": -77.036,
    "firstSeen": "2026-11-26T22:47-05:00",
@@ -10950,6 +11522,9 @@
    "about": "Monthly 2600 hacker meetup, first Friday, open to anyone. Listed on 2600.com; meetings can lapse, so check before going.",
    "source": "Standing meetup",
    "status": "recurring",
+   "tracks": [
+    "red"
+   ],
    "lat": 44.81,
    "lng": -68.912,
    "firstSeen": "2026-11-26T13:24-05:00",
@@ -10978,6 +11553,9 @@
    "about": "Monthly 2600 hacker meetup, first Friday, open to anyone. Listed on 2600.com; meetings can lapse, so check before going.",
    "source": "Standing meetup",
    "status": "recurring",
+   "tracks": [
+    "red"
+   ],
    "lat": 43.617,
    "lng": -116.201,
    "firstSeen": "2026-11-26T13:24-05:00",
@@ -11006,6 +11584,9 @@
    "about": "Monthly 2600 hacker meetup, first Friday, open to anyone. Listed on 2600.com; meetings can lapse, so check before going.",
    "source": "Standing meetup",
    "status": "recurring",
+   "tracks": [
+    "red"
+   ],
    "lat": 45.679,
    "lng": -111.044,
    "firstSeen": "2026-11-26T13:24-05:00",
@@ -11034,6 +11615,9 @@
    "about": "Monthly 2600 hacker meetup, first Friday, open to anyone. Listed on 2600.com; meetings can lapse, so check before going.",
    "source": "Standing meetup",
    "status": "recurring",
+   "tracks": [
+    "red"
+   ],
    "lat": 38.351,
    "lng": -81.633,
    "firstSeen": "2026-11-26T13:24-05:00",
@@ -11062,6 +11646,9 @@
    "about": "Long-running hacker meetup. Not posted every month, so check before going.",
    "source": "Standing meetup",
    "status": "recurring",
+   "tracks": [
+    "red"
+   ],
    "lat": 40.758,
    "lng": -73.986,
    "firstSeen": "2026-11-15T12:04-05:00",
@@ -11090,6 +11677,9 @@
    "about": "Monthly 2600 hacker meetup, first Friday, open to anyone. Listed on 2600.com; meetings can lapse, so check before going.",
    "source": "Standing meetup",
    "status": "recurring",
+   "tracks": [
+    "red"
+   ],
    "lat": 29.957,
    "lng": -90.063,
    "firstSeen": "2026-11-26T13:24-05:00",
@@ -11118,6 +11708,9 @@
    "about": "Monthly 2600 hacker meetup, first Friday, open to anyone. Listed on 2600.com; meetings can lapse, so check before going.",
    "source": "Standing meetup",
    "status": "recurring",
+   "tracks": [
+    "red"
+   ],
    "lat": 41.683,
    "lng": -86.25,
    "firstSeen": "2026-11-26T13:24-05:00",
@@ -11146,6 +11739,9 @@
    "about": "Monthly 2600 hacker meetup, first Friday, open to anyone. Listed on 2600.com; meetings can lapse, so check before going.",
    "source": "Standing meetup",
    "status": "recurring",
+   "tracks": [
+    "red"
+   ],
    "lat": 38.625,
    "lng": -90.19,
    "firstSeen": "2026-11-26T13:24-05:00",
@@ -11174,6 +11770,9 @@
    "about": "Monthly 2600 hacker meetup, first Friday, open to anyone. Listed on 2600.com; meetings can lapse, so check before going.",
    "source": "Standing meetup",
    "status": "recurring",
+   "tracks": [
+    "red"
+   ],
    "lat": 46.87,
    "lng": -113.995,
    "firstSeen": "2026-11-26T13:24-05:00",
@@ -11202,6 +11801,9 @@
    "about": "Monthly 2600 hacker meetup, first Friday, open to anyone. Listed on 2600.com; meetings can lapse, so check before going.",
    "source": "Standing meetup",
    "status": "recurring",
+   "tracks": [
+    "red"
+   ],
    "lat": 44.439,
    "lng": -73.073,
    "firstSeen": "2026-11-26T13:24-05:00",
@@ -11230,6 +11832,9 @@
    "about": "Monthly 2600 hacker meetup, first Friday, open to anyone. Listed on 2600.com; meetings can lapse, so check before going.",
    "source": "Standing meetup",
    "status": "recurring",
+   "tracks": [
+    "red"
+   ],
    "lat": 41.499,
    "lng": -72.901,
    "firstSeen": "2026-11-26T13:24-05:00",
@@ -11258,6 +11863,9 @@
    "about": "Monthly 2600 hacker meetup, first Friday, open to anyone. Listed on 2600.com; meetings can lapse, so check before going.",
    "source": "Standing meetup",
    "status": "recurring",
+   "tracks": [
+    "red"
+   ],
    "lat": 42.734,
    "lng": -84.555,
    "firstSeen": "2026-11-26T13:24-05:00",
@@ -11287,6 +11895,9 @@
    "source": "DC404 (DEF CON Atlanta)",
    "status": "listed",
    "cancelReason": null,
+   "tracks": [
+    "red"
+   ],
    "lat": 33.754,
    "lng": -84.39,
    "firstSeen": "2026-11-15T18:41-05:00",
@@ -11315,6 +11926,9 @@
    "about": "Monthly 2600 hacker meetup, first Friday, open to anyone. Listed on 2600.com; meetings can lapse, so check before going.",
    "source": "Standing meetup",
    "status": "recurring",
+   "tracks": [
+    "red"
+   ],
    "lat": 35.473,
    "lng": -97.517,
    "firstSeen": "2026-11-26T13:24-05:00",
@@ -11344,6 +11958,9 @@
    "source": "DC215 (DEF CON Philly)",
    "status": "listed",
    "cancelReason": null,
+   "tracks": [
+    "red"
+   ],
    "lat": 39.953,
    "lng": -75.164,
    "firstSeen": "2026-11-20T21:50-05:00",
@@ -11372,6 +11989,9 @@
    "about": "Monthly 2600 hacker meetup, first Friday, open to anyone. Listed on 2600.com; meetings can lapse, so check before going.",
    "source": "Standing meetup",
    "status": "recurring",
+   "tracks": [
+    "red"
+   ],
    "lat": 40.76,
    "lng": -111.887,
    "firstSeen": "2026-11-26T13:24-05:00",
@@ -11401,6 +12021,9 @@
    "source": "801 LABS",
    "status": "listed",
    "cancelReason": null,
+   "tracks": [
+    "red"
+   ],
    "lat": 40.76,
    "lng": -111.887,
    "firstSeen": "2026-11-26T18:15-05:00",
@@ -11429,6 +12052,9 @@
    "about": "Monthly 2600 hacker meetup, first Friday, open to anyone. Listed on 2600.com; meetings can lapse, so check before going.",
    "source": "Standing meetup",
    "status": "recurring",
+   "tracks": [
+    "red"
+   ],
    "lat": 35.388,
    "lng": -94.427,
    "firstSeen": "2026-11-26T13:24-05:00",
@@ -11457,6 +12083,9 @@
    "about": "Monthly 2600 hacker meetup, first Friday, open to anyone. Listed on 2600.com; meetings can lapse, so check before going.",
    "source": "Standing meetup",
    "status": "recurring",
+   "tracks": [
+    "red"
+   ],
    "lat": 42.878,
    "lng": -71.949,
    "firstSeen": "2026-11-26T13:24-05:00",
@@ -11485,6 +12114,9 @@
    "about": "Monthly 2600 hacker meetup, first Friday, open to anyone. Listed on 2600.com; meetings can lapse, so check before going.",
    "source": "Standing meetup",
    "status": "recurring",
+   "tracks": [
+    "red"
+   ],
    "lat": 35.78,
    "lng": -78.639,
    "firstSeen": "2026-11-26T13:24-05:00",
@@ -11514,6 +12146,9 @@
    "source": "ATX 2600",
    "status": "listed",
    "cancelReason": null,
+   "tracks": [
+    "red"
+   ],
    "lat": 30.265,
    "lng": -97.747,
    "firstSeen": "2026-11-26T18:15-05:00",
@@ -11543,6 +12178,9 @@
    "source": "dc414",
    "status": "listed",
    "cancelReason": null,
+   "tracks": [
+    "red"
+   ],
    "lat": 43.017,
    "lng": -88.007,
    "firstSeen": "2026-11-26T18:15-05:00",
@@ -11572,6 +12210,9 @@
    "source": "OC2600",
    "status": "listed",
    "cancelReason": null,
+   "tracks": [
+    "red"
+   ],
    "lat": 33.871,
    "lng": -117.929,
    "firstSeen": "2026-11-26T18:15-05:00",
@@ -11601,6 +12242,7 @@
    "source": "Atlanta White Hat Hacking, The Acropolis Guard Meetup",
    "status": "listed",
    "cancelReason": null,
+   "tracks": [],
    "lat": 33.946,
    "lng": -84.334,
    "firstSeen": "2026-11-26T18:15-05:00",
@@ -11630,6 +12272,9 @@
    "source": "DCG Madison",
    "status": "listed",
    "cancelReason": null,
+   "tracks": [
+    "red"
+   ],
    "lat": 43.075,
    "lng": -89.384,
    "firstSeen": "2026-11-15T17:32-05:00",
@@ -11659,6 +12304,7 @@
    "about": "Two talks by Microsoft MVPs and an hour of networking. Register each month.",
    "source": "Standing meetup",
    "status": "recurring",
+   "tracks": [],
    "lat": 40.758,
    "lng": -73.986,
    "firstSeen": "2026-11-15T12:04-05:00",
@@ -11688,6 +12334,9 @@
    "source": "DC404 (DEF CON Atlanta)",
    "status": "listed",
    "cancelReason": null,
+   "tracks": [
+    "red"
+   ],
    "lat": 33.754,
    "lng": -84.39,
    "firstSeen": "2026-11-15T18:41-05:00",
@@ -11717,6 +12366,9 @@
    "source": "DC610 (Easton PA)",
    "status": "listed",
    "cancelReason": null,
+   "tracks": [
+    "red"
+   ],
    "lat": 40.692,
    "lng": -75.21,
    "firstSeen": "2026-11-15T17:32-05:00",
@@ -11747,6 +12399,9 @@
    "source": "DC215 (DEF CON Philly)",
    "status": "listed",
    "cancelReason": null,
+   "tracks": [
+    "red"
+   ],
    "lat": 39.953,
    "lng": -75.164,
    "firstSeen": "2026-11-21T12:35-05:00",
@@ -11777,6 +12432,7 @@
    "source": "TechLife Cincinnati",
    "status": "listed",
    "cancelReason": null,
+   "tracks": [],
    "lat": 39.101,
    "lng": -84.513,
    "firstSeen": "2026-11-26T18:15-05:00",
@@ -11806,6 +12462,7 @@
    "source": "Eventbrite",
    "status": "listed",
    "cancelReason": null,
+   "tracks": [],
    "lat": 33.597,
    "lng": -111.891,
    "firstSeen": "2026-11-26T18:39-05:00",
@@ -11836,6 +12493,7 @@
    "source": "BurbSec (Chicago)",
    "status": "listed",
    "cancelReason": null,
+   "tracks": [],
    "lat": 41.876,
    "lng": -87.624,
    "firstSeen": "2026-11-26T22:47-05:00",
@@ -11865,6 +12523,7 @@
    "source": "Iowa InfoSec / SecDSM",
    "status": "listed",
    "cancelReason": null,
+   "tracks": [],
    "lat": 41.564,
    "lng": -93.759,
    "firstSeen": "2026-11-16T08:15-05:00",
@@ -11894,6 +12553,9 @@
    "source": "Hackers Guild",
    "status": "listed",
    "cancelReason": null,
+   "tracks": [
+    "red"
+   ],
    "lat": 40.441,
    "lng": -80.003,
    "firstSeen": "2026-11-26T18:15-05:00",
@@ -11924,6 +12586,9 @@
    "source": "Houston Area Hackers Anonymous",
    "status": "listed",
    "cancelReason": null,
+   "tracks": [
+    "red"
+   ],
    "lat": 29.759,
    "lng": -95.368,
    "firstSeen": "2026-11-26T18:15-05:00",
@@ -11953,6 +12618,7 @@
    "source": "Eventbrite",
    "status": "listed",
    "cancelReason": null,
+   "tracks": [],
    "lat": 33.448,
    "lng": -112.074,
    "firstSeen": "2026-11-26T18:39-05:00",
@@ -11983,6 +12649,7 @@
    "source": "Bangalore Cyber Security",
    "status": "listed",
    "cancelReason": null,
+   "tracks": [],
    "lat": 12.977,
    "lng": 77.59,
    "firstSeen": "2026-11-26T17:15-05:00",
@@ -12012,6 +12679,9 @@
    "source": "Eventbrite",
    "status": "listed",
    "cancelReason": null,
+   "tracks": [
+    "leaders"
+   ],
    "lat": 38.919,
    "lng": -77.231,
    "firstSeen": "2026-11-26T18:39-05:00",
@@ -12043,6 +12713,7 @@
    "source": "CYBERLUNCH",
    "status": "listed",
    "cancelReason": null,
+   "tracks": [],
    "lat": 30.509,
    "lng": -97.679,
    "firstSeen": "2026-11-26T18:15-05:00",
@@ -12071,6 +12742,7 @@
    "about": "",
    "source": "confs.tech",
    "status": "listed",
+   "tracks": [],
    "lat": 27.708,
    "lng": 85.321,
    "firstSeen": "2026-11-15T12:04-05:00",
@@ -12100,6 +12772,9 @@
    "source": "WiCyS events",
    "status": "listed",
    "cancelReason": null,
+   "tracks": [
+    "women"
+   ],
    "lat": 44.977,
    "lng": -93.265,
    "firstSeen": "2026-11-23T17:03-05:00",
@@ -12129,6 +12804,7 @@
    "source": "Atlanta White Hat Hacking, The Acropolis Guard Meetup",
    "status": "listed",
    "cancelReason": null,
+   "tracks": [],
    "lat": 33.946,
    "lng": -84.334,
    "firstSeen": "2026-11-26T18:15-05:00",
@@ -12157,6 +12833,7 @@
    "about": "",
    "source": "confs.tech",
    "status": "listed",
+   "tracks": [],
    "firstSeen": "2026-11-16T23:11-05:00",
    "seq": 0
   },
@@ -12184,6 +12861,9 @@
    "source": "DCG Madison",
    "status": "listed",
    "cancelReason": null,
+   "tracks": [
+    "red"
+   ],
    "lat": 43.075,
    "lng": -89.384,
    "firstSeen": "2026-11-15T17:32-05:00",
@@ -12221,6 +12901,7 @@
     "left": null,
     "near": false
    },
+   "tracks": [],
    "lat": 37.336,
    "lng": -121.891,
    "firstSeen": "2026-11-24T15:40-05:00",
@@ -12258,6 +12939,7 @@
     "left": null,
     "near": false
    },
+   "tracks": [],
    "lat": 52.232,
    "lng": 21.007,
    "firstSeen": "2026-11-15T17:32-05:00",
@@ -12295,6 +12977,7 @@
     "left": null,
     "near": false
    },
+   "tracks": [],
    "lat": 25.774,
    "lng": -80.194,
    "firstSeen": "2026-11-15T17:32-05:00",
@@ -12324,6 +13007,10 @@
    "source": "WiCyS events",
    "status": "listed",
    "cancelReason": null,
+   "tracks": [
+    "women",
+    "leaders"
+   ],
    "lat": 33.754,
    "lng": -84.39,
    "firstSeen": "2026-11-23T17:03-05:00",
@@ -12354,6 +13041,9 @@
    "source": "Las Vegas Cybersecurity Meetup | BurbsecVegas",
    "status": "listed",
    "cancelReason": null,
+   "tracks": [
+    "cloud"
+   ],
    "lat": 36.167,
    "lng": -115.148,
    "firstSeen": "2026-11-26T18:15-05:00",
@@ -12383,6 +13073,9 @@
    "source": "Hackers Guild",
    "status": "listed",
    "cancelReason": null,
+   "tracks": [
+    "red"
+   ],
    "lat": 40.441,
    "lng": -80.003,
    "firstSeen": "2026-11-26T18:15-05:00",
@@ -12412,6 +13105,9 @@
    "source": "DC215 (DEF CON Philly)",
    "status": "listed",
    "cancelReason": null,
+   "tracks": [
+    "red"
+   ],
    "lat": 39.953,
    "lng": -75.164,
    "firstSeen": "2026-11-28T13:15-05:00",
@@ -12441,6 +13137,9 @@
    "source": "WiCyS events",
    "status": "listed",
    "cancelReason": null,
+   "tracks": [
+    "women"
+   ],
    "lat": 30.265,
    "lng": -97.747,
    "firstSeen": "2026-11-15T12:04-05:00",
@@ -12470,6 +13169,7 @@
    "source": "Atlanta White Hat Hacking, The Acropolis Guard Meetup",
    "status": "listed",
    "cancelReason": null,
+   "tracks": [],
    "lat": 33.946,
    "lng": -84.334,
    "firstSeen": "2026-11-26T18:15-05:00",
@@ -12499,6 +13199,10 @@
    "source": "Hackers Guild",
    "status": "listed",
    "cancelReason": null,
+   "tracks": [
+    "beginner",
+    "red"
+   ],
    "lat": 40.441,
    "lng": -80.003,
    "firstSeen": "2026-11-26T18:15-05:00",
@@ -12528,6 +13232,9 @@
    "source": "DCG Madison",
    "status": "listed",
    "cancelReason": null,
+   "tracks": [
+    "red"
+   ],
    "lat": 43.075,
    "lng": -89.384,
    "firstSeen": "2026-11-16T23:11-05:00",
@@ -12565,6 +13272,7 @@
     "left": null,
     "near": false
    },
+   "tracks": [],
    "lat": 52.517,
    "lng": 13.395,
    "firstSeen": "2026-11-18T13:52-05:00",
@@ -12595,6 +13303,7 @@
    "source": "ISSA Los Angeles",
    "status": "listed",
    "cancelReason": null,
+   "tracks": [],
    "lat": 34.054,
    "lng": -118.243,
    "firstSeen": "2026-11-28T13:15-05:00",
@@ -12623,6 +13332,7 @@
    "about": "Informal infosec drinks meetup. No dues, no talks.",
    "source": "Standing meetup",
    "status": "recurring",
+   "tracks": [],
    "lat": 40.758,
    "lng": -73.986,
    "firstSeen": "2026-11-15T12:04-05:00",
@@ -12653,6 +13363,9 @@
    "source": "BlackHack Society Atlanta",
    "status": "listed",
    "cancelReason": null,
+   "tracks": [
+    "red"
+   ],
    "lat": 33.754,
    "lng": -84.39,
    "firstSeen": "2026-11-15T18:41-05:00",
@@ -12690,6 +13403,7 @@
     "left": null,
     "near": false
    },
+   "tracks": [],
    "lat": 52.373,
    "lng": 4.892,
    "firstSeen": "2026-11-15T17:32-05:00",
@@ -12719,6 +13433,10 @@
    "source": "WiCyS events",
    "status": "listed",
    "cancelReason": null,
+   "tracks": [
+    "women",
+    "leaders"
+   ],
    "lat": 30.265,
    "lng": -97.747,
    "firstSeen": "2026-11-23T17:03-05:00",
@@ -12756,6 +13474,7 @@
     "left": null,
     "near": false
    },
+   "tracks": [],
    "lat": 51.507,
    "lng": -0.128,
    "firstSeen": "2026-11-15T17:32-05:00",
@@ -12785,6 +13504,7 @@
    "source": "NashSec (Nashville)",
    "status": "listed",
    "cancelReason": null,
+   "tracks": [],
    "lat": 36.162,
    "lng": -86.774,
    "firstSeen": "2026-11-15T18:41-05:00",
@@ -12814,6 +13534,10 @@
    "source": "WiCyS events",
    "status": "listed",
    "cancelReason": null,
+   "tracks": [
+    "women",
+    "leaders"
+   ],
    "firstSeen": "2026-11-15T12:04-05:00",
    "seq": 2
   },
@@ -12841,6 +13565,10 @@
    "source": "WiCyS events",
    "status": "listed",
    "cancelReason": null,
+   "tracks": [
+    "women",
+    "leaders"
+   ],
    "lat": 40.441,
    "lng": -80.003,
    "firstSeen": "2026-11-26T13:18-05:00",
@@ -12878,6 +13606,7 @@
     "left": null,
     "near": false
    },
+   "tracks": [],
    "lat": 41.383,
    "lng": 2.177,
    "firstSeen": "2026-11-24T15:40-05:00",
@@ -12908,6 +13637,9 @@
    "source": "Symbol Crash: Proper Hacker Training",
    "status": "listed",
    "cancelReason": null,
+   "tracks": [
+    "red"
+   ],
    "lat": 47.604,
    "lng": -122.33,
    "firstSeen": "2026-11-26T18:15-05:00",
@@ -12937,6 +13669,9 @@
    "source": "Open Web Application Security Project San Diego (OWASP-SD)",
    "status": "listed",
    "cancelReason": null,
+   "tracks": [
+    "appsec"
+   ],
    "lat": 32.716,
    "lng": -117.164,
    "firstSeen": "2026-11-26T18:15-05:00",
@@ -12966,6 +13701,7 @@
    "source": "TechLife Cincinnati",
    "status": "listed",
    "cancelReason": null,
+   "tracks": [],
    "lat": 39.101,
    "lng": -84.513,
    "firstSeen": "2026-11-26T18:15-05:00",
@@ -12995,6 +13731,9 @@
    "source": "Hackers Guild",
    "status": "listed",
    "cancelReason": null,
+   "tracks": [
+    "red"
+   ],
    "lat": 40.441,
    "lng": -80.003,
    "firstSeen": "2026-11-26T22:47-05:00",
@@ -13024,6 +13763,9 @@
    "source": "801 LABS",
    "status": "listed",
    "cancelReason": null,
+   "tracks": [
+    "red"
+   ],
    "lat": 40.76,
    "lng": -111.887,
    "firstSeen": "2026-11-26T18:15-05:00",
@@ -13053,6 +13795,7 @@
    "source": "The AI Collective",
    "status": "listed",
    "cancelReason": null,
+   "tracks": [],
    "lat": 38.895,
    "lng": -77.036,
    "firstSeen": "2026-11-23T17:03-05:00",
@@ -13090,6 +13833,7 @@
     "left": null,
     "near": false
    },
+   "tracks": [],
    "lat": 34.054,
    "lng": -118.243,
    "firstSeen": "2026-11-15T17:32-05:00",
@@ -13119,6 +13863,9 @@
    "source": "Hack The Box Huntsville",
    "status": "listed",
    "cancelReason": null,
+   "tracks": [
+    "red"
+   ],
    "lat": 34.73,
    "lng": -86.586,
    "firstSeen": "2026-11-16T08:15-05:00",
@@ -13156,6 +13903,7 @@
     "left": null,
     "near": false
    },
+   "tracks": [],
    "lat": 25.774,
    "lng": -80.194,
    "firstSeen": "2026-11-15T17:32-05:00",
@@ -13185,6 +13933,7 @@
    "source": "Atlanta White Hat Hacking, The Acropolis Guard Meetup",
    "status": "listed",
    "cancelReason": null,
+   "tracks": [],
    "lat": 33.946,
    "lng": -84.334,
    "firstSeen": "2026-11-26T18:15-05:00",
@@ -13214,6 +13963,7 @@
    "tz": "Asia/Jerusalem",
    "source": "Checked by hand",
    "status": "confirmed",
+   "tracks": [],
    "lat": 32.085,
    "lng": 34.782,
    "firstSeen": "2026-11-15T12:04-05:00",
@@ -13243,6 +13993,7 @@
    "source": "Eventbrite",
    "status": "listed",
    "cancelReason": null,
+   "tracks": [],
    "lat": 35.748,
    "lng": -95.37,
    "firstSeen": "2026-11-26T18:39-05:00",
@@ -13272,6 +14023,9 @@
    "source": "DCG Madison",
    "status": "listed",
    "cancelReason": null,
+   "tracks": [
+    "red"
+   ],
    "lat": 43.075,
    "lng": -89.384,
    "firstSeen": "2026-11-24T00:32-05:00",
@@ -13301,6 +14055,7 @@
    "source": "Eventbrite",
    "status": "listed",
    "cancelReason": null,
+   "tracks": [],
    "lat": 39.216,
    "lng": -76.858,
    "firstSeen": "2026-11-26T18:39-05:00",
@@ -13330,6 +14085,7 @@
    "source": "RainSec - PDX Information Security Meetup",
    "status": "listed",
    "cancelReason": null,
+   "tracks": [],
    "lat": 45.52,
    "lng": -122.674,
    "firstSeen": "2026-11-26T18:15-05:00",
@@ -13367,6 +14123,7 @@
     "left": null,
     "near": false
    },
+   "tracks": [],
    "lat": 37.452,
    "lng": -122.178,
    "firstSeen": "2026-11-15T17:32-05:00",
@@ -13404,6 +14161,7 @@
     "left": null,
     "near": false
    },
+   "tracks": [],
    "lat": 37.336,
    "lng": -121.891,
    "firstSeen": "2026-11-24T23:36-05:00",
@@ -13434,6 +14192,10 @@
    "source": "WiCyS events",
    "status": "listed",
    "cancelReason": null,
+   "tracks": [
+    "women",
+    "leaders"
+   ],
    "lat": 33.448,
    "lng": -112.074,
    "firstSeen": "2026-11-26T15:42-05:00",
@@ -13465,6 +14227,9 @@
    "source": "AI Sec Eng Austin",
    "status": "listed",
    "cancelReason": null,
+   "tracks": [
+    "ai"
+   ],
    "lat": 30.265,
    "lng": -97.747,
    "firstSeen": "2026-11-17T22:08-05:00",
@@ -13502,6 +14267,7 @@
     "left": null,
     "near": false
    },
+   "tracks": [],
    "lat": 38.733,
    "lng": -9.153,
    "firstSeen": "2026-11-17T14:12-05:00",
@@ -13531,6 +14297,7 @@
    "source": "Central FL CitySec (CitrusSec / CigarCitySec)",
    "status": "listed",
    "cancelReason": null,
+   "tracks": [],
    "lat": 28.542,
    "lng": -81.379,
    "firstSeen": "2026-11-15T18:41-05:00",
@@ -13590,6 +14357,7 @@
    "source": "Atlanta White Hat Hacking, The Acropolis Guard Meetup",
    "status": "listed",
    "cancelReason": null,
+   "tracks": [],
    "lat": 33.946,
    "lng": -84.334,
    "firstSeen": "2026-11-26T18:15-05:00",
@@ -13618,6 +14386,7 @@
    "about": "",
    "source": "confs.tech",
    "status": "listed",
+   "tracks": [],
    "lat": 25.265,
    "lng": 55.292,
    "firstSeen": "2026-11-15T12:04-05:00",
@@ -13647,6 +14416,7 @@
    "about": "Two talks by Microsoft MVPs and an hour of networking. Register each month.",
    "source": "Standing meetup",
    "status": "recurring",
+   "tracks": [],
    "lat": 40.758,
    "lng": -73.986,
    "firstSeen": "2026-11-15T12:04-05:00",
@@ -13676,6 +14446,9 @@
    "source": "DC404 (DEF CON Atlanta)",
    "status": "listed",
    "cancelReason": null,
+   "tracks": [
+    "red"
+   ],
    "lat": 33.754,
    "lng": -84.39,
    "firstSeen": "2026-11-15T18:41-05:00",
@@ -13706,6 +14479,9 @@
    "source": "OWASP Phoenix Chapter",
    "status": "listed",
    "cancelReason": null,
+   "tracks": [
+    "appsec"
+   ],
    "lat": 33.415,
    "lng": -111.831,
    "firstSeen": "2026-11-27T14:29-05:00",
@@ -13734,6 +14510,7 @@
    "about": "",
    "source": "confs.tech",
    "status": "listed",
+   "tracks": [],
    "lat": 37.788,
    "lng": -122.408,
    "firstSeen": "2026-11-15T12:04-05:00",
@@ -13762,6 +14539,7 @@
    "about": "",
    "source": "confs.tech",
    "status": "listed",
+   "tracks": [],
    "lat": 51.507,
    "lng": -0.128,
    "firstSeen": "2026-11-15T12:04-05:00",
@@ -13791,6 +14569,9 @@
    "source": "DC610 (Easton PA)",
    "status": "listed",
    "cancelReason": null,
+   "tracks": [
+    "red"
+   ],
    "lat": 40.692,
    "lng": -75.21,
    "firstSeen": "2026-11-15T17:32-05:00",
@@ -13821,6 +14602,7 @@
    "source": "TechLife Cincinnati",
    "status": "listed",
    "cancelReason": null,
+   "tracks": [],
    "lat": 39.101,
    "lng": -84.513,
    "firstSeen": "2026-11-26T18:15-05:00",
@@ -13850,6 +14632,7 @@
    "source": "Iowa InfoSec / SecDSM",
    "status": "listed",
    "cancelReason": null,
+   "tracks": [],
    "lat": 41.564,
    "lng": -93.759,
    "firstSeen": "2026-11-16T08:15-05:00",
@@ -13880,6 +14663,9 @@
    "source": "Houston Area Hackers Anonymous",
    "status": "listed",
    "cancelReason": null,
+   "tracks": [
+    "red"
+   ],
    "lat": 29.759,
    "lng": -95.368,
    "firstSeen": "2026-11-26T18:15-05:00",
@@ -13908,6 +14694,9 @@
    "about": "Monthly 2600 hacker meetup, first Friday, open to anyone. Listed on 2600.com; meetings can lapse, so check before going.",
    "source": "Standing meetup",
    "status": "recurring",
+   "tracks": [
+    "red"
+   ],
    "lat": 44.81,
    "lng": -68.912,
    "firstSeen": "2026-11-26T13:24-05:00",
@@ -13936,6 +14725,9 @@
    "about": "Monthly 2600 hacker meetup, first Friday, open to anyone. Listed on 2600.com; meetings can lapse, so check before going.",
    "source": "Standing meetup",
    "status": "recurring",
+   "tracks": [
+    "red"
+   ],
    "lat": 43.617,
    "lng": -116.201,
    "firstSeen": "2026-11-26T13:24-05:00",
@@ -13964,6 +14756,9 @@
    "about": "Monthly 2600 hacker meetup, first Friday, open to anyone. Listed on 2600.com; meetings can lapse, so check before going.",
    "source": "Standing meetup",
    "status": "recurring",
+   "tracks": [
+    "red"
+   ],
    "lat": 45.679,
    "lng": -111.044,
    "firstSeen": "2026-11-26T13:24-05:00",
@@ -13992,6 +14787,9 @@
    "about": "Monthly 2600 hacker meetup, first Friday, open to anyone. Listed on 2600.com; meetings can lapse, so check before going.",
    "source": "Standing meetup",
    "status": "recurring",
+   "tracks": [
+    "red"
+   ],
    "lat": 38.351,
    "lng": -81.633,
    "firstSeen": "2026-11-26T13:24-05:00",
@@ -14020,6 +14818,9 @@
    "about": "Long-running hacker meetup. Not posted every month, so check before going.",
    "source": "Standing meetup",
    "status": "recurring",
+   "tracks": [
+    "red"
+   ],
    "lat": 40.758,
    "lng": -73.986,
    "firstSeen": "2026-11-15T12:04-05:00",
@@ -14048,6 +14849,9 @@
    "about": "Monthly 2600 hacker meetup, first Friday, open to anyone. Listed on 2600.com; meetings can lapse, so check before going.",
    "source": "Standing meetup",
    "status": "recurring",
+   "tracks": [
+    "red"
+   ],
    "lat": 29.957,
    "lng": -90.063,
    "firstSeen": "2026-11-26T13:24-05:00",
@@ -14076,6 +14880,9 @@
    "about": "Monthly 2600 hacker meetup, first Friday, open to anyone. Listed on 2600.com; meetings can lapse, so check before going.",
    "source": "Standing meetup",
    "status": "recurring",
+   "tracks": [
+    "red"
+   ],
    "lat": 41.683,
    "lng": -86.25,
    "firstSeen": "2026-11-26T13:24-05:00",
@@ -14104,6 +14911,9 @@
    "about": "Monthly 2600 hacker meetup, first Friday, open to anyone. Listed on 2600.com; meetings can lapse, so check before going.",
    "source": "Standing meetup",
    "status": "recurring",
+   "tracks": [
+    "red"
+   ],
    "lat": 38.625,
    "lng": -90.19,
    "firstSeen": "2026-11-26T13:24-05:00",
@@ -14132,6 +14942,9 @@
    "about": "Monthly 2600 hacker meetup, first Friday, open to anyone. Listed on 2600.com; meetings can lapse, so check before going.",
    "source": "Standing meetup",
    "status": "recurring",
+   "tracks": [
+    "red"
+   ],
    "lat": 46.87,
    "lng": -113.995,
    "firstSeen": "2026-11-26T13:24-05:00",
@@ -14160,6 +14973,9 @@
    "about": "Monthly 2600 hacker meetup, first Friday, open to anyone. Listed on 2600.com; meetings can lapse, so check before going.",
    "source": "Standing meetup",
    "status": "recurring",
+   "tracks": [
+    "red"
+   ],
    "lat": 44.439,
    "lng": -73.073,
    "firstSeen": "2026-11-26T13:24-05:00",
@@ -14188,6 +15004,9 @@
    "about": "Monthly 2600 hacker meetup, first Friday, open to anyone. Listed on 2600.com; meetings can lapse, so check before going.",
    "source": "Standing meetup",
    "status": "recurring",
+   "tracks": [
+    "red"
+   ],
    "lat": 41.499,
    "lng": -72.901,
    "firstSeen": "2026-11-26T13:24-05:00",
@@ -14216,6 +15035,9 @@
    "about": "Monthly 2600 hacker meetup, first Friday, open to anyone. Listed on 2600.com; meetings can lapse, so check before going.",
    "source": "Standing meetup",
    "status": "recurring",
+   "tracks": [
+    "red"
+   ],
    "lat": 42.734,
    "lng": -84.555,
    "firstSeen": "2026-11-26T13:24-05:00",
@@ -14245,6 +15067,9 @@
    "source": "DC404 (DEF CON Atlanta)",
    "status": "listed",
    "cancelReason": null,
+   "tracks": [
+    "red"
+   ],
    "lat": 33.754,
    "lng": -84.39,
    "firstSeen": "2026-11-15T18:41-05:00",
@@ -14273,6 +15098,9 @@
    "about": "Monthly 2600 hacker meetup, first Friday, open to anyone. Listed on 2600.com; meetings can lapse, so check before going.",
    "source": "Standing meetup",
    "status": "recurring",
+   "tracks": [
+    "red"
+   ],
    "lat": 35.473,
    "lng": -97.517,
    "firstSeen": "2026-11-26T13:24-05:00",
@@ -14301,6 +15129,9 @@
    "about": "Monthly 2600 hacker meetup, first Friday, open to anyone. Listed on 2600.com; meetings can lapse, so check before going.",
    "source": "Standing meetup",
    "status": "recurring",
+   "tracks": [
+    "red"
+   ],
    "lat": 40.76,
    "lng": -111.887,
    "firstSeen": "2026-11-26T13:24-05:00",
@@ -14330,6 +15161,9 @@
    "source": "801 LABS",
    "status": "listed",
    "cancelReason": null,
+   "tracks": [
+    "red"
+   ],
    "lat": 40.76,
    "lng": -111.887,
    "firstSeen": "2026-11-26T18:15-05:00",
@@ -14358,6 +15192,9 @@
    "about": "Monthly 2600 hacker meetup, first Friday, open to anyone. Listed on 2600.com; meetings can lapse, so check before going.",
    "source": "Standing meetup",
    "status": "recurring",
+   "tracks": [
+    "red"
+   ],
    "lat": 35.388,
    "lng": -94.427,
    "firstSeen": "2026-11-26T13:24-05:00",
@@ -14386,6 +15223,9 @@
    "about": "Monthly 2600 hacker meetup, first Friday, open to anyone. Listed on 2600.com; meetings can lapse, so check before going.",
    "source": "Standing meetup",
    "status": "recurring",
+   "tracks": [
+    "red"
+   ],
    "lat": 42.878,
    "lng": -71.949,
    "firstSeen": "2026-11-26T13:24-05:00",
@@ -14414,6 +15254,9 @@
    "about": "Monthly 2600 hacker meetup, first Friday, open to anyone. Listed on 2600.com; meetings can lapse, so check before going.",
    "source": "Standing meetup",
    "status": "recurring",
+   "tracks": [
+    "red"
+   ],
    "lat": 35.78,
    "lng": -78.639,
    "firstSeen": "2026-11-26T13:24-05:00",
@@ -14443,6 +15286,9 @@
    "source": "ATX 2600",
    "status": "listed",
    "cancelReason": null,
+   "tracks": [
+    "red"
+   ],
    "lat": 30.265,
    "lng": -97.747,
    "firstSeen": "2026-11-26T18:15-05:00",
@@ -14472,6 +15318,9 @@
    "source": "dc414",
    "status": "listed",
    "cancelReason": null,
+   "tracks": [
+    "red"
+   ],
    "lat": 43.017,
    "lng": -88.007,
    "firstSeen": "2026-11-26T18:15-05:00",
@@ -14501,6 +15350,9 @@
    "source": "OC2600",
    "status": "listed",
    "cancelReason": null,
+   "tracks": [
+    "red"
+   ],
    "lat": 33.871,
    "lng": -117.929,
    "firstSeen": "2026-11-26T18:15-05:00",
@@ -14529,6 +15381,9 @@
    "tz": "America/New_York",
    "source": "Checked by hand",
    "status": "confirmed",
+   "tracks": [
+    "red"
+   ],
    "lat": 38.895,
    "lng": -77.036,
    "firstSeen": "2026-11-15T12:04-05:00",
@@ -14557,6 +15412,7 @@
    "tz": "Europe/Berlin",
    "source": "Checked by hand",
    "status": "confirmed",
+   "tracks": [],
    "lat": 48.137,
    "lng": 11.575,
    "firstSeen": "2026-11-15T12:04-05:00",
@@ -14594,6 +15450,7 @@
     "left": null,
     "near": false
    },
+   "tracks": [],
    "lat": 52.373,
    "lng": 4.892,
    "firstSeen": "2026-11-15T17:32-05:00",
@@ -14624,6 +15481,9 @@
    "source": "Las Vegas Cybersecurity Meetup | BurbsecVegas",
    "status": "listed",
    "cancelReason": null,
+   "tracks": [
+    "cloud"
+   ],
    "lat": 36.167,
    "lng": -115.148,
    "firstSeen": "2026-11-26T18:15-05:00",
@@ -14655,6 +15515,7 @@
    "source": "CYBERLUNCH",
    "status": "listed",
    "cancelReason": null,
+   "tracks": [],
    "lat": 30.509,
    "lng": -97.679,
    "firstSeen": "2026-11-26T18:15-05:00",
@@ -14684,6 +15545,7 @@
    "source": "Eventbrite",
    "status": "listed",
    "cancelReason": null,
+   "tracks": [],
    "lat": 39.953,
    "lng": -75.164,
    "firstSeen": "2026-11-26T18:39-05:00",
@@ -14712,6 +15574,7 @@
    "about": "Informal infosec drinks meetup. No dues, no talks.",
    "source": "Standing meetup",
    "status": "recurring",
+   "tracks": [],
    "lat": 40.758,
    "lng": -73.986,
    "firstSeen": "2026-11-15T12:04-05:00",
@@ -14742,6 +15605,9 @@
    "source": "BlackHack Society Atlanta",
    "status": "listed",
    "cancelReason": null,
+   "tracks": [
+    "red"
+   ],
    "lat": 33.754,
    "lng": -84.39,
    "firstSeen": "2026-11-15T18:41-05:00",
@@ -14770,6 +15636,7 @@
    "tz": "America/Denver",
    "source": "Checked by hand",
    "status": "confirmed",
+   "tracks": [],
    "lat": 39.739,
    "lng": -104.985,
    "firstSeen": "2026-11-15T12:04-05:00",
@@ -14798,6 +15665,7 @@
    "tz": "America/New_York",
    "source": "Checked by hand",
    "status": "confirmed",
+   "tracks": [],
    "lat": 28.542,
    "lng": -81.379,
    "firstSeen": "2026-11-15T12:04-05:00",
@@ -14827,6 +15695,7 @@
    "source": "NashSec (Nashville)",
    "status": "listed",
    "cancelReason": null,
+   "tracks": [],
    "lat": 36.162,
    "lng": -86.774,
    "firstSeen": "2026-11-15T18:41-05:00",
@@ -14864,6 +15733,7 @@
     "left": null,
     "near": false
    },
+   "tracks": [],
    "lat": 51.507,
    "lng": -0.128,
    "firstSeen": "2026-11-15T17:32-05:00",
@@ -14894,6 +15764,9 @@
    "source": "Symbol Crash: Proper Hacker Training",
    "status": "listed",
    "cancelReason": null,
+   "tracks": [
+    "red"
+   ],
    "lat": 47.604,
    "lng": -122.33,
    "firstSeen": "2026-11-26T18:15-05:00",
@@ -14923,6 +15796,9 @@
    "source": "Open Web Application Security Project San Diego (OWASP-SD)",
    "status": "listed",
    "cancelReason": null,
+   "tracks": [
+    "appsec"
+   ],
    "lat": 32.716,
    "lng": -117.164,
    "firstSeen": "2026-11-26T18:15-05:00",
@@ -14960,6 +15836,7 @@
     "left": null,
     "near": false
    },
+   "tracks": [],
    "lat": 25.774,
    "lng": -80.194,
    "firstSeen": "2026-11-15T17:32-05:00",
@@ -14997,6 +15874,7 @@
     "left": null,
     "near": false
    },
+   "tracks": [],
    "lat": 37.452,
    "lng": -122.178,
    "firstSeen": "2026-11-15T17:32-05:00",
@@ -15025,6 +15903,9 @@
    "tz": "America/New_York",
    "source": "Checked by hand",
    "status": "confirmed",
+   "tracks": [
+    "leaders"
+   ],
    "lat": 40.758,
    "lng": -73.986,
    "firstSeen": "2026-11-15T12:04-05:00",
@@ -15054,6 +15935,7 @@
    "source": "RainSec - PDX Information Security Meetup",
    "status": "listed",
    "cancelReason": null,
+   "tracks": [],
    "lat": 45.52,
    "lng": -122.674,
    "firstSeen": "2026-11-26T18:15-05:00",
@@ -15091,6 +15973,7 @@
     "left": null,
     "near": false
    },
+   "tracks": [],
    "lat": 52.373,
    "lng": 4.892,
    "firstSeen": "2026-11-15T17:32-05:00",
@@ -15120,6 +16003,7 @@
    "source": "AI Builders",
    "status": "listed",
    "cancelReason": null,
+   "tracks": [],
    "lat": 41.383,
    "lng": 2.177,
    "firstSeen": "2026-11-23T17:03-05:00",
@@ -15149,6 +16033,7 @@
    "source": "Central FL CitySec (CitrusSec / CigarCitySec)",
    "status": "listed",
    "cancelReason": null,
+   "tracks": [],
    "lat": 28.542,
    "lng": -81.379,
    "firstSeen": "2026-11-15T18:41-05:00",
@@ -15178,6 +16063,10 @@
    "tz": "America/New_York",
    "source": "Checked by hand",
    "status": "confirmed",
+   "tracks": [
+    "grc",
+    "ai"
+   ],
    "firstSeen": "2026-11-15T12:04-05:00",
    "seq": 0
   },
@@ -15204,6 +16093,7 @@
    "about": "",
    "source": "confs.tech",
    "status": "listed",
+   "tracks": [],
    "lat": 50.111,
    "lng": 8.682,
    "firstSeen": "2026-11-15T17:32-05:00",
@@ -15233,6 +16123,7 @@
    "about": "Two talks by Microsoft MVPs and an hour of networking. Register each month.",
    "source": "Standing meetup",
    "status": "recurring",
+   "tracks": [],
    "lat": 40.758,
    "lng": -73.986,
    "firstSeen": "2026-11-15T12:04-05:00",
@@ -15262,6 +16153,9 @@
    "source": "DC404 (DEF CON Atlanta)",
    "status": "listed",
    "cancelReason": null,
+   "tracks": [
+    "red"
+   ],
    "lat": 33.754,
    "lng": -84.39,
    "firstSeen": "2026-11-15T18:41-05:00",
@@ -15291,6 +16185,9 @@
    "source": "DC610 (Easton PA)",
    "status": "listed",
    "cancelReason": null,
+   "tracks": [
+    "red"
+   ],
    "lat": 40.692,
    "lng": -75.21,
    "firstSeen": "2026-11-15T17:32-05:00",
@@ -15320,6 +16217,7 @@
    "source": "Iowa InfoSec / SecDSM",
    "status": "listed",
    "cancelReason": null,
+   "tracks": [],
    "lat": 41.564,
    "lng": -93.759,
    "firstSeen": "2026-11-16T08:15-05:00",
@@ -15350,6 +16248,9 @@
    "source": "Houston Area Hackers Anonymous",
    "status": "listed",
    "cancelReason": null,
+   "tracks": [
+    "red"
+   ],
    "lat": 29.759,
    "lng": -95.368,
    "firstSeen": "2026-11-26T18:15-05:00",
@@ -15378,6 +16279,9 @@
    "about": "Monthly 2600 hacker meetup, first Friday, open to anyone. Listed on 2600.com; meetings can lapse, so check before going.",
    "source": "Standing meetup",
    "status": "recurring",
+   "tracks": [
+    "red"
+   ],
    "lat": 44.81,
    "lng": -68.912,
    "firstSeen": "2026-11-26T13:24-05:00",
@@ -15406,6 +16310,9 @@
    "about": "Monthly 2600 hacker meetup, first Friday, open to anyone. Listed on 2600.com; meetings can lapse, so check before going.",
    "source": "Standing meetup",
    "status": "recurring",
+   "tracks": [
+    "red"
+   ],
    "lat": 43.617,
    "lng": -116.201,
    "firstSeen": "2026-11-26T13:24-05:00",
@@ -15434,6 +16341,9 @@
    "about": "Monthly 2600 hacker meetup, first Friday, open to anyone. Listed on 2600.com; meetings can lapse, so check before going.",
    "source": "Standing meetup",
    "status": "recurring",
+   "tracks": [
+    "red"
+   ],
    "lat": 45.679,
    "lng": -111.044,
    "firstSeen": "2026-11-26T13:24-05:00",
@@ -15462,6 +16372,9 @@
    "about": "Monthly 2600 hacker meetup, first Friday, open to anyone. Listed on 2600.com; meetings can lapse, so check before going.",
    "source": "Standing meetup",
    "status": "recurring",
+   "tracks": [
+    "red"
+   ],
    "lat": 38.351,
    "lng": -81.633,
    "firstSeen": "2026-11-26T13:24-05:00",
@@ -15490,6 +16403,9 @@
    "about": "Long-running hacker meetup. Not posted every month, so check before going.",
    "source": "Standing meetup",
    "status": "recurring",
+   "tracks": [
+    "red"
+   ],
    "lat": 40.758,
    "lng": -73.986,
    "firstSeen": "2026-11-15T12:04-05:00",
@@ -15518,6 +16434,9 @@
    "about": "Monthly 2600 hacker meetup, first Friday, open to anyone. Listed on 2600.com; meetings can lapse, so check before going.",
    "source": "Standing meetup",
    "status": "recurring",
+   "tracks": [
+    "red"
+   ],
    "lat": 29.957,
    "lng": -90.063,
    "firstSeen": "2026-11-26T13:24-05:00",
@@ -15546,6 +16465,9 @@
    "about": "Monthly 2600 hacker meetup, first Friday, open to anyone. Listed on 2600.com; meetings can lapse, so check before going.",
    "source": "Standing meetup",
    "status": "recurring",
+   "tracks": [
+    "red"
+   ],
    "lat": 41.683,
    "lng": -86.25,
    "firstSeen": "2026-11-26T13:24-05:00",
@@ -15574,6 +16496,9 @@
    "about": "Monthly 2600 hacker meetup, first Friday, open to anyone. Listed on 2600.com; meetings can lapse, so check before going.",
    "source": "Standing meetup",
    "status": "recurring",
+   "tracks": [
+    "red"
+   ],
    "lat": 38.625,
    "lng": -90.19,
    "firstSeen": "2026-11-26T13:24-05:00",
@@ -15602,6 +16527,9 @@
    "about": "Monthly 2600 hacker meetup, first Friday, open to anyone. Listed on 2600.com; meetings can lapse, so check before going.",
    "source": "Standing meetup",
    "status": "recurring",
+   "tracks": [
+    "red"
+   ],
    "lat": 46.87,
    "lng": -113.995,
    "firstSeen": "2026-11-26T13:24-05:00",
@@ -15630,6 +16558,9 @@
    "about": "Monthly 2600 hacker meetup, first Friday, open to anyone. Listed on 2600.com; meetings can lapse, so check before going.",
    "source": "Standing meetup",
    "status": "recurring",
+   "tracks": [
+    "red"
+   ],
    "lat": 44.439,
    "lng": -73.073,
    "firstSeen": "2026-11-26T13:24-05:00",
@@ -15658,6 +16589,9 @@
    "about": "Monthly 2600 hacker meetup, first Friday, open to anyone. Listed on 2600.com; meetings can lapse, so check before going.",
    "source": "Standing meetup",
    "status": "recurring",
+   "tracks": [
+    "red"
+   ],
    "lat": 41.499,
    "lng": -72.901,
    "firstSeen": "2026-11-26T13:24-05:00",
@@ -15686,6 +16620,9 @@
    "about": "Monthly 2600 hacker meetup, first Friday, open to anyone. Listed on 2600.com; meetings can lapse, so check before going.",
    "source": "Standing meetup",
    "status": "recurring",
+   "tracks": [
+    "red"
+   ],
    "lat": 42.734,
    "lng": -84.555,
    "firstSeen": "2026-11-26T13:24-05:00",
@@ -15715,6 +16652,9 @@
    "source": "DC404 (DEF CON Atlanta)",
    "status": "listed",
    "cancelReason": null,
+   "tracks": [
+    "red"
+   ],
    "lat": 33.754,
    "lng": -84.39,
    "firstSeen": "2026-11-15T18:41-05:00",
@@ -15743,6 +16683,9 @@
    "about": "Monthly 2600 hacker meetup, first Friday, open to anyone. Listed on 2600.com; meetings can lapse, so check before going.",
    "source": "Standing meetup",
    "status": "recurring",
+   "tracks": [
+    "red"
+   ],
    "lat": 35.473,
    "lng": -97.517,
    "firstSeen": "2026-11-26T13:24-05:00",
@@ -15771,6 +16714,9 @@
    "about": "Monthly 2600 hacker meetup, first Friday, open to anyone. Listed on 2600.com; meetings can lapse, so check before going.",
    "source": "Standing meetup",
    "status": "recurring",
+   "tracks": [
+    "red"
+   ],
    "lat": 40.76,
    "lng": -111.887,
    "firstSeen": "2026-11-26T13:24-05:00",
@@ -15800,6 +16746,9 @@
    "source": "801 LABS",
    "status": "listed",
    "cancelReason": null,
+   "tracks": [
+    "red"
+   ],
    "lat": 40.76,
    "lng": -111.887,
    "firstSeen": "2026-11-26T18:15-05:00",
@@ -15828,6 +16777,9 @@
    "about": "Monthly 2600 hacker meetup, first Friday, open to anyone. Listed on 2600.com; meetings can lapse, so check before going.",
    "source": "Standing meetup",
    "status": "recurring",
+   "tracks": [
+    "red"
+   ],
    "lat": 35.388,
    "lng": -94.427,
    "firstSeen": "2026-11-26T13:24-05:00",
@@ -15856,6 +16808,9 @@
    "about": "Monthly 2600 hacker meetup, first Friday, open to anyone. Listed on 2600.com; meetings can lapse, so check before going.",
    "source": "Standing meetup",
    "status": "recurring",
+   "tracks": [
+    "red"
+   ],
    "lat": 42.878,
    "lng": -71.949,
    "firstSeen": "2026-11-26T13:24-05:00",
@@ -15884,6 +16839,9 @@
    "about": "Monthly 2600 hacker meetup, first Friday, open to anyone. Listed on 2600.com; meetings can lapse, so check before going.",
    "source": "Standing meetup",
    "status": "recurring",
+   "tracks": [
+    "red"
+   ],
    "lat": 35.78,
    "lng": -78.639,
    "firstSeen": "2026-11-26T13:24-05:00",
@@ -15913,6 +16871,9 @@
    "source": "ATX 2600",
    "status": "listed",
    "cancelReason": null,
+   "tracks": [
+    "red"
+   ],
    "lat": 30.265,
    "lng": -97.747,
    "firstSeen": "2026-11-26T18:15-05:00",
@@ -15942,6 +16903,9 @@
    "source": "dc414",
    "status": "listed",
    "cancelReason": null,
+   "tracks": [
+    "red"
+   ],
    "lat": 43.017,
    "lng": -88.007,
    "firstSeen": "2026-11-26T18:15-05:00",
@@ -15971,6 +16935,9 @@
    "source": "OC2600",
    "status": "listed",
    "cancelReason": null,
+   "tracks": [
+    "red"
+   ],
    "lat": 33.871,
    "lng": -117.929,
    "firstSeen": "2026-11-26T18:15-05:00",
@@ -15999,6 +16966,7 @@
    "about": "",
    "source": "confs.tech",
    "status": "listed",
+   "tracks": [],
    "lat": 41.383,
    "lng": 2.177,
    "firstSeen": "2026-11-15T12:04-05:00",
@@ -16028,6 +16996,7 @@
    "source": "AWS Chicago",
    "status": "listed",
    "cancelReason": null,
+   "tracks": [],
    "lat": 41.876,
    "lng": -87.624,
    "firstSeen": "2026-11-15T18:41-05:00",
@@ -16059,6 +17028,7 @@
    "source": "CYBERLUNCH",
    "status": "listed",
    "cancelReason": null,
+   "tracks": [],
    "lat": 30.509,
    "lng": -97.679,
    "firstSeen": "2026-11-26T18:15-05:00",
@@ -16087,6 +17057,7 @@
    "tz": "America/Los_Angeles",
    "source": "Checked by hand",
    "status": "confirmed",
+   "tracks": [],
    "lat": 37.336,
    "lng": -121.891,
    "firstSeen": "2026-11-15T12:04-05:00",
@@ -16116,6 +17087,7 @@
    "source": "OpenSSF events",
    "status": "listed",
    "cancelReason": null,
+   "tracks": [],
    "firstSeen": "2026-11-15T12:04-05:00",
    "seq": 0
   },
@@ -16142,6 +17114,7 @@
    "about": "",
    "source": "confs.tech",
    "status": "listed",
+   "tracks": [],
    "lat": 52.373,
    "lng": 4.892,
    "firstSeen": "2026-11-15T12:04-05:00",
@@ -16170,6 +17143,7 @@
    "about": "",
    "source": "confs.tech",
    "status": "listed",
+   "tracks": [],
    "lat": -23.551,
    "lng": -46.633,
    "firstSeen": "2026-11-15T12:04-05:00",
@@ -16198,6 +17172,7 @@
    "about": "Informal infosec drinks meetup. No dues, no talks.",
    "source": "Standing meetup",
    "status": "recurring",
+   "tracks": [],
    "lat": 40.758,
    "lng": -73.986,
    "firstSeen": "2026-11-15T12:04-05:00",
@@ -16228,6 +17203,9 @@
    "source": "BlackHack Society Atlanta",
    "status": "listed",
    "cancelReason": null,
+   "tracks": [
+    "red"
+   ],
    "lat": 33.754,
    "lng": -84.39,
    "firstSeen": "2026-11-15T18:41-05:00",
@@ -16257,6 +17235,7 @@
    "about": "",
    "source": "confs.tech",
    "status": "listed",
+   "tracks": [],
    "lat": 25.265,
    "lng": 55.292,
    "firstSeen": "2026-11-16T23:11-05:00",
@@ -16287,6 +17266,9 @@
    "source": "Symbol Crash: Proper Hacker Training",
    "status": "listed",
    "cancelReason": null,
+   "tracks": [
+    "red"
+   ],
    "lat": 47.604,
    "lng": -122.33,
    "firstSeen": "2026-11-26T18:15-05:00",
@@ -16316,6 +17298,9 @@
    "source": "Open Web Application Security Project San Diego (OWASP-SD)",
    "status": "listed",
    "cancelReason": null,
+   "tracks": [
+    "appsec"
+   ],
    "lat": 32.716,
    "lng": -117.164,
    "firstSeen": "2026-11-26T18:15-05:00",
@@ -16344,6 +17329,7 @@
    "about": "",
    "source": "confs.tech",
    "status": "listed",
+   "tracks": [],
    "lat": 41.383,
    "lng": 2.177,
    "firstSeen": "2026-11-15T12:04-05:00",
@@ -16372,6 +17358,9 @@
    "tz": "America/New_York",
    "source": "Checked by hand",
    "status": "confirmed",
+   "tracks": [
+    "cloud"
+   ],
    "lat": 40.758,
    "lng": -73.986,
    "firstSeen": "2026-11-15T12:04-05:00",
@@ -16401,6 +17390,7 @@
    "source": "AI Builders",
    "status": "listed",
    "cancelReason": null,
+   "tracks": [],
    "lat": 52.373,
    "lng": 4.892,
    "firstSeen": "2026-11-15T17:32-05:00",
@@ -16430,6 +17420,7 @@
    "source": "AI Builders",
    "status": "listed",
    "cancelReason": null,
+   "tracks": [],
    "lat": 41.383,
    "lng": 2.177,
    "firstSeen": "2026-11-23T17:03-05:00",
@@ -16459,6 +17450,7 @@
    "source": "AI Builders",
    "status": "listed",
    "cancelReason": null,
+   "tracks": [],
    "lat": 38.733,
    "lng": -9.153,
    "firstSeen": "2026-11-17T14:12-05:00",
@@ -16488,6 +17480,7 @@
    "source": "AI Builders",
    "status": "listed",
    "cancelReason": null,
+   "tracks": [],
    "lat": 51.507,
    "lng": -0.128,
    "firstSeen": "2026-11-15T17:32-05:00",
@@ -16517,6 +17510,7 @@
    "source": "Cover6 Community Atlanta",
    "status": "listed",
    "cancelReason": null,
+   "tracks": [],
    "lat": 33.754,
    "lng": -84.39,
    "firstSeen": "2026-11-18T21:49-05:00",
@@ -16546,6 +17540,7 @@
    "source": "Central FL CitySec (CitrusSec / CigarCitySec)",
    "status": "listed",
    "cancelReason": null,
+   "tracks": [],
    "lat": 28.542,
    "lng": -81.379,
    "firstSeen": "2026-11-15T18:41-05:00",
@@ -16574,6 +17569,7 @@
    "about": "The Brooklyn edition of NYSEC, only on fifth Tuesdays.",
    "source": "Standing meetup",
    "status": "recurring",
+   "tracks": [],
    "lat": 40.653,
    "lng": -73.95,
    "firstSeen": "2026-11-15T12:04-05:00",
@@ -16603,6 +17599,7 @@
    "source": "RainSec - PDX Information Security Meetup",
    "status": "listed",
    "cancelReason": null,
+   "tracks": [],
    "lat": 45.52,
    "lng": -122.674,
    "firstSeen": "2026-11-26T18:15-05:00",
@@ -16631,6 +17628,7 @@
    "about": "",
    "source": "confs.tech",
    "status": "listed",
+   "tracks": [],
    "lat": 34.148,
    "lng": -118.144,
    "firstSeen": "2026-11-15T17:32-05:00",
@@ -16659,6 +17657,7 @@
    "about": "",
    "source": "confs.tech",
    "status": "listed",
+   "tracks": [],
    "lat": 34.148,
    "lng": -118.144,
    "firstSeen": "2026-11-15T12:04-05:00",
@@ -16689,6 +17688,9 @@
    "source": "Houston Area Hackers Anonymous",
    "status": "listed",
    "cancelReason": null,
+   "tracks": [
+    "red"
+   ],
    "lat": 29.759,
    "lng": -95.368,
    "firstSeen": "2026-11-26T18:15-05:00",
@@ -16717,6 +17719,7 @@
    "about": "",
    "source": "confs.tech",
    "status": "listed",
+   "tracks": [],
    "lat": 34.148,
    "lng": -118.144,
    "firstSeen": "2026-11-16T23:11-05:00",
@@ -16745,6 +17748,9 @@
    "about": "Monthly 2600 hacker meetup, first Friday, open to anyone. Listed on 2600.com; meetings can lapse, so check before going.",
    "source": "Standing meetup",
    "status": "recurring",
+   "tracks": [
+    "red"
+   ],
    "lat": 44.81,
    "lng": -68.912,
    "firstSeen": "2026-11-26T13:24-05:00",
@@ -16773,6 +17779,9 @@
    "about": "Monthly 2600 hacker meetup, first Friday, open to anyone. Listed on 2600.com; meetings can lapse, so check before going.",
    "source": "Standing meetup",
    "status": "recurring",
+   "tracks": [
+    "red"
+   ],
    "lat": 43.617,
    "lng": -116.201,
    "firstSeen": "2026-11-26T13:24-05:00",
@@ -16801,6 +17810,9 @@
    "about": "Monthly 2600 hacker meetup, first Friday, open to anyone. Listed on 2600.com; meetings can lapse, so check before going.",
    "source": "Standing meetup",
    "status": "recurring",
+   "tracks": [
+    "red"
+   ],
    "lat": 45.679,
    "lng": -111.044,
    "firstSeen": "2026-11-26T13:24-05:00",
@@ -16829,6 +17841,9 @@
    "about": "Monthly 2600 hacker meetup, first Friday, open to anyone. Listed on 2600.com; meetings can lapse, so check before going.",
    "source": "Standing meetup",
    "status": "recurring",
+   "tracks": [
+    "red"
+   ],
    "lat": 38.351,
    "lng": -81.633,
    "firstSeen": "2026-11-26T13:24-05:00",
@@ -16857,6 +17872,9 @@
    "about": "Long-running hacker meetup. Not posted every month, so check before going.",
    "source": "Standing meetup",
    "status": "recurring",
+   "tracks": [
+    "red"
+   ],
    "lat": 40.758,
    "lng": -73.986,
    "firstSeen": "2026-11-15T12:04-05:00",
@@ -16885,6 +17903,9 @@
    "about": "Monthly 2600 hacker meetup, first Friday, open to anyone. Listed on 2600.com; meetings can lapse, so check before going.",
    "source": "Standing meetup",
    "status": "recurring",
+   "tracks": [
+    "red"
+   ],
    "lat": 29.957,
    "lng": -90.063,
    "firstSeen": "2026-11-26T13:24-05:00",
@@ -16913,6 +17934,9 @@
    "about": "Monthly 2600 hacker meetup, first Friday, open to anyone. Listed on 2600.com; meetings can lapse, so check before going.",
    "source": "Standing meetup",
    "status": "recurring",
+   "tracks": [
+    "red"
+   ],
    "lat": 41.683,
    "lng": -86.25,
    "firstSeen": "2026-11-26T13:24-05:00",
@@ -16941,6 +17965,9 @@
    "about": "Monthly 2600 hacker meetup, first Friday, open to anyone. Listed on 2600.com; meetings can lapse, so check before going.",
    "source": "Standing meetup",
    "status": "recurring",
+   "tracks": [
+    "red"
+   ],
    "lat": 38.625,
    "lng": -90.19,
    "firstSeen": "2026-11-26T13:24-05:00",
@@ -16969,6 +17996,9 @@
    "about": "Monthly 2600 hacker meetup, first Friday, open to anyone. Listed on 2600.com; meetings can lapse, so check before going.",
    "source": "Standing meetup",
    "status": "recurring",
+   "tracks": [
+    "red"
+   ],
    "lat": 46.87,
    "lng": -113.995,
    "firstSeen": "2026-11-26T13:24-05:00",
@@ -16997,6 +18027,9 @@
    "about": "Monthly 2600 hacker meetup, first Friday, open to anyone. Listed on 2600.com; meetings can lapse, so check before going.",
    "source": "Standing meetup",
    "status": "recurring",
+   "tracks": [
+    "red"
+   ],
    "lat": 44.439,
    "lng": -73.073,
    "firstSeen": "2026-11-26T13:24-05:00",
@@ -17025,6 +18058,9 @@
    "about": "Monthly 2600 hacker meetup, first Friday, open to anyone. Listed on 2600.com; meetings can lapse, so check before going.",
    "source": "Standing meetup",
    "status": "recurring",
+   "tracks": [
+    "red"
+   ],
    "lat": 41.499,
    "lng": -72.901,
    "firstSeen": "2026-11-26T13:24-05:00",
@@ -17053,6 +18089,9 @@
    "about": "Monthly 2600 hacker meetup, first Friday, open to anyone. Listed on 2600.com; meetings can lapse, so check before going.",
    "source": "Standing meetup",
    "status": "recurring",
+   "tracks": [
+    "red"
+   ],
    "lat": 42.734,
    "lng": -84.555,
    "firstSeen": "2026-11-26T13:24-05:00",
@@ -17082,6 +18121,9 @@
    "source": "DC404 (DEF CON Atlanta)",
    "status": "listed",
    "cancelReason": null,
+   "tracks": [
+    "red"
+   ],
    "lat": 33.754,
    "lng": -84.39,
    "firstSeen": "2026-11-15T18:41-05:00",
@@ -17110,6 +18152,9 @@
    "about": "Monthly 2600 hacker meetup, first Friday, open to anyone. Listed on 2600.com; meetings can lapse, so check before going.",
    "source": "Standing meetup",
    "status": "recurring",
+   "tracks": [
+    "red"
+   ],
    "lat": 35.473,
    "lng": -97.517,
    "firstSeen": "2026-11-26T13:24-05:00",
@@ -17138,6 +18183,9 @@
    "about": "Monthly 2600 hacker meetup, first Friday, open to anyone. Listed on 2600.com; meetings can lapse, so check before going.",
    "source": "Standing meetup",
    "status": "recurring",
+   "tracks": [
+    "red"
+   ],
    "lat": 40.76,
    "lng": -111.887,
    "firstSeen": "2026-11-26T13:24-05:00",
@@ -17166,6 +18214,9 @@
    "about": "Monthly 2600 hacker meetup, first Friday, open to anyone. Listed on 2600.com; meetings can lapse, so check before going.",
    "source": "Standing meetup",
    "status": "recurring",
+   "tracks": [
+    "red"
+   ],
    "lat": 35.388,
    "lng": -94.427,
    "firstSeen": "2026-11-26T13:24-05:00",
@@ -17194,6 +18245,9 @@
    "about": "Monthly 2600 hacker meetup, first Friday, open to anyone. Listed on 2600.com; meetings can lapse, so check before going.",
    "source": "Standing meetup",
    "status": "recurring",
+   "tracks": [
+    "red"
+   ],
    "lat": 42.878,
    "lng": -71.949,
    "firstSeen": "2026-11-26T13:24-05:00",
@@ -17222,6 +18276,9 @@
    "about": "Monthly 2600 hacker meetup, first Friday, open to anyone. Listed on 2600.com; meetings can lapse, so check before going.",
    "source": "Standing meetup",
    "status": "recurring",
+   "tracks": [
+    "red"
+   ],
    "lat": 35.78,
    "lng": -78.639,
    "firstSeen": "2026-11-26T13:24-05:00",
@@ -17251,6 +18308,9 @@
    "source": "ATX 2600",
    "status": "listed",
    "cancelReason": null,
+   "tracks": [
+    "red"
+   ],
    "lat": 30.265,
    "lng": -97.747,
    "firstSeen": "2026-11-26T18:15-05:00",
@@ -17280,6 +18340,9 @@
    "source": "dc414",
    "status": "listed",
    "cancelReason": null,
+   "tracks": [
+    "red"
+   ],
    "lat": 43.017,
    "lng": -88.007,
    "firstSeen": "2026-11-26T18:15-05:00",
@@ -17309,6 +18372,9 @@
    "source": "OC2600",
    "status": "listed",
    "cancelReason": null,
+   "tracks": [
+    "red"
+   ],
    "lat": 33.871,
    "lng": -117.929,
    "firstSeen": "2026-11-26T18:15-05:00",
@@ -17338,6 +18404,9 @@
    "source": "Cybersecurity conference calendar (Smart Calendars)",
    "status": "listed",
    "cancelReason": null,
+   "tracks": [
+    "appsec"
+   ],
    "firstSeen": "2026-11-15T12:04-05:00",
    "seq": 0
   },
@@ -17365,6 +18434,7 @@
    "about": "Two talks by Microsoft MVPs and an hour of networking. Register each month.",
    "source": "Standing meetup",
    "status": "recurring",
+   "tracks": [],
    "lat": 40.758,
    "lng": -73.986,
    "firstSeen": "2026-11-15T12:04-05:00",
@@ -17394,6 +18464,9 @@
    "source": "DC404 (DEF CON Atlanta)",
    "status": "listed",
    "cancelReason": null,
+   "tracks": [
+    "red"
+   ],
    "lat": 33.754,
    "lng": -84.39,
    "firstSeen": "2026-11-15T18:41-05:00",
@@ -17422,6 +18495,7 @@
    "about": "",
    "source": "confs.tech",
    "status": "listed",
+   "tracks": [],
    "lat": 50.087,
    "lng": 14.421,
    "firstSeen": "2026-11-15T12:04-05:00",
@@ -17451,6 +18525,9 @@
    "source": "DC610 (Easton PA)",
    "status": "listed",
    "cancelReason": null,
+   "tracks": [
+    "red"
+   ],
    "lat": 40.692,
    "lng": -75.21,
    "firstSeen": "2026-11-15T17:32-05:00",
@@ -17479,6 +18556,7 @@
    "about": "",
    "source": "confs.tech",
    "status": "listed",
+   "tracks": [],
    "lat": 1.29,
    "lng": 103.852,
    "firstSeen": "2026-11-15T12:04-05:00",
@@ -17507,6 +18585,7 @@
    "about": "",
    "source": "confs.tech",
    "status": "listed",
+   "tracks": [],
    "lat": 1.29,
    "lng": 103.852,
    "firstSeen": "2026-11-15T12:04-05:00",
@@ -17537,6 +18616,9 @@
    "source": "Symbol Crash: Proper Hacker Training",
    "status": "listed",
    "cancelReason": null,
+   "tracks": [
+    "red"
+   ],
    "lat": 47.604,
    "lng": -122.33,
    "firstSeen": "2026-11-26T18:15-05:00",
@@ -17566,6 +18648,9 @@
    "source": "Open Web Application Security Project San Diego (OWASP-SD)",
    "status": "listed",
    "cancelReason": null,
+   "tracks": [
+    "appsec"
+   ],
    "lat": 32.716,
    "lng": -117.164,
    "firstSeen": "2026-11-26T18:15-05:00",
@@ -17594,6 +18679,7 @@
    "about": "Informal infosec drinks meetup. No dues, no talks.",
    "source": "Standing meetup",
    "status": "recurring",
+   "tracks": [],
    "lat": 40.758,
    "lng": -73.986,
    "firstSeen": "2026-11-15T12:04-05:00",
@@ -17624,6 +18710,9 @@
    "source": "BlackHack Society Atlanta",
    "status": "listed",
    "cancelReason": null,
+   "tracks": [
+    "red"
+   ],
    "lat": 33.754,
    "lng": -84.39,
    "firstSeen": "2026-11-15T18:41-05:00",
@@ -17652,6 +18741,7 @@
    "about": "",
    "source": "confs.tech",
    "status": "listed",
+   "tracks": [],
    "lat": 41.893,
    "lng": 12.483,
    "firstSeen": "2026-11-15T12:04-05:00",
@@ -17681,6 +18771,7 @@
    "source": "RainSec - PDX Information Security Meetup",
    "status": "listed",
    "cancelReason": null,
+   "tracks": [],
    "lat": 45.52,
    "lng": -122.674,
    "firstSeen": "2026-11-26T18:15-05:00",
@@ -17710,6 +18801,7 @@
    "source": "Central FL CitySec (CitrusSec / CigarCitySec)",
    "status": "listed",
    "cancelReason": null,
+   "tracks": [],
    "lat": 28.542,
    "lng": -81.379,
    "firstSeen": "2026-11-15T18:41-05:00",
@@ -17739,6 +18831,7 @@
    "about": "Two talks by Microsoft MVPs and an hour of networking. Register each month.",
    "source": "Standing meetup",
    "status": "recurring",
+   "tracks": [],
    "lat": 40.758,
    "lng": -73.986,
    "firstSeen": "2026-11-15T12:04-05:00",
@@ -17767,6 +18860,7 @@
    "about": "",
    "source": "confs.tech",
    "status": "listed",
+   "tracks": [],
    "lat": 45.52,
    "lng": -122.674,
    "firstSeen": "2026-11-16T15:30-05:00",
@@ -17796,6 +18890,9 @@
    "source": "DC610 (Easton PA)",
    "status": "listed",
    "cancelReason": null,
+   "tracks": [
+    "red"
+   ],
    "lat": 40.692,
    "lng": -75.21,
    "firstSeen": "2026-11-15T17:32-05:00",
@@ -17826,6 +18923,9 @@
    "source": "Houston Area Hackers Anonymous",
    "status": "listed",
    "cancelReason": null,
+   "tracks": [
+    "red"
+   ],
    "lat": 29.759,
    "lng": -95.368,
    "firstSeen": "2026-11-26T18:15-05:00",
@@ -17854,6 +18954,9 @@
    "about": "Monthly 2600 hacker meetup, first Friday, open to anyone. Listed on 2600.com; meetings can lapse, so check before going.",
    "source": "Standing meetup",
    "status": "recurring",
+   "tracks": [
+    "red"
+   ],
    "lat": 44.81,
    "lng": -68.912,
    "firstSeen": "2026-11-26T13:24-05:00",
@@ -17882,6 +18985,9 @@
    "about": "Monthly 2600 hacker meetup, first Friday, open to anyone. Listed on 2600.com; meetings can lapse, so check before going.",
    "source": "Standing meetup",
    "status": "recurring",
+   "tracks": [
+    "red"
+   ],
    "lat": 43.617,
    "lng": -116.201,
    "firstSeen": "2026-11-26T13:24-05:00",
@@ -17910,6 +19016,9 @@
    "about": "Monthly 2600 hacker meetup, first Friday, open to anyone. Listed on 2600.com; meetings can lapse, so check before going.",
    "source": "Standing meetup",
    "status": "recurring",
+   "tracks": [
+    "red"
+   ],
    "lat": 45.679,
    "lng": -111.044,
    "firstSeen": "2026-11-26T13:24-05:00",
@@ -17938,6 +19047,9 @@
    "about": "Monthly 2600 hacker meetup, first Friday, open to anyone. Listed on 2600.com; meetings can lapse, so check before going.",
    "source": "Standing meetup",
    "status": "recurring",
+   "tracks": [
+    "red"
+   ],
    "lat": 38.351,
    "lng": -81.633,
    "firstSeen": "2026-11-26T13:24-05:00",
@@ -17966,6 +19078,9 @@
    "about": "Long-running hacker meetup. Not posted every month, so check before going.",
    "source": "Standing meetup",
    "status": "recurring",
+   "tracks": [
+    "red"
+   ],
    "lat": 40.758,
    "lng": -73.986,
    "firstSeen": "2026-11-15T12:04-05:00",
@@ -17994,6 +19109,9 @@
    "about": "Monthly 2600 hacker meetup, first Friday, open to anyone. Listed on 2600.com; meetings can lapse, so check before going.",
    "source": "Standing meetup",
    "status": "recurring",
+   "tracks": [
+    "red"
+   ],
    "lat": 29.957,
    "lng": -90.063,
    "firstSeen": "2026-11-26T13:24-05:00",
@@ -18022,6 +19140,9 @@
    "about": "Monthly 2600 hacker meetup, first Friday, open to anyone. Listed on 2600.com; meetings can lapse, so check before going.",
    "source": "Standing meetup",
    "status": "recurring",
+   "tracks": [
+    "red"
+   ],
    "lat": 41.683,
    "lng": -86.25,
    "firstSeen": "2026-11-26T13:24-05:00",
@@ -18050,6 +19171,9 @@
    "about": "Monthly 2600 hacker meetup, first Friday, open to anyone. Listed on 2600.com; meetings can lapse, so check before going.",
    "source": "Standing meetup",
    "status": "recurring",
+   "tracks": [
+    "red"
+   ],
    "lat": 38.625,
    "lng": -90.19,
    "firstSeen": "2026-11-26T13:24-05:00",
@@ -18078,6 +19202,9 @@
    "about": "Monthly 2600 hacker meetup, first Friday, open to anyone. Listed on 2600.com; meetings can lapse, so check before going.",
    "source": "Standing meetup",
    "status": "recurring",
+   "tracks": [
+    "red"
+   ],
    "lat": 46.87,
    "lng": -113.995,
    "firstSeen": "2026-11-26T13:24-05:00",
@@ -18106,6 +19233,9 @@
    "about": "Monthly 2600 hacker meetup, first Friday, open to anyone. Listed on 2600.com; meetings can lapse, so check before going.",
    "source": "Standing meetup",
    "status": "recurring",
+   "tracks": [
+    "red"
+   ],
    "lat": 44.439,
    "lng": -73.073,
    "firstSeen": "2026-11-26T13:24-05:00",
@@ -18134,6 +19264,9 @@
    "about": "Monthly 2600 hacker meetup, first Friday, open to anyone. Listed on 2600.com; meetings can lapse, so check before going.",
    "source": "Standing meetup",
    "status": "recurring",
+   "tracks": [
+    "red"
+   ],
    "lat": 41.499,
    "lng": -72.901,
    "firstSeen": "2026-11-26T13:24-05:00",
@@ -18162,6 +19295,9 @@
    "about": "Monthly 2600 hacker meetup, first Friday, open to anyone. Listed on 2600.com; meetings can lapse, so check before going.",
    "source": "Standing meetup",
    "status": "recurring",
+   "tracks": [
+    "red"
+   ],
    "lat": 42.734,
    "lng": -84.555,
    "firstSeen": "2026-11-26T13:24-05:00",
@@ -18190,6 +19326,9 @@
    "about": "Monthly 2600 hacker meetup, first Friday, open to anyone. Listed on 2600.com; meetings can lapse, so check before going.",
    "source": "Standing meetup",
    "status": "recurring",
+   "tracks": [
+    "red"
+   ],
    "lat": 35.473,
    "lng": -97.517,
    "firstSeen": "2026-11-26T13:24-05:00",
@@ -18218,6 +19357,9 @@
    "about": "Monthly 2600 hacker meetup, first Friday, open to anyone. Listed on 2600.com; meetings can lapse, so check before going.",
    "source": "Standing meetup",
    "status": "recurring",
+   "tracks": [
+    "red"
+   ],
    "lat": 40.76,
    "lng": -111.887,
    "firstSeen": "2026-11-26T13:24-05:00",
@@ -18246,6 +19388,9 @@
    "about": "Monthly 2600 hacker meetup, first Friday, open to anyone. Listed on 2600.com; meetings can lapse, so check before going.",
    "source": "Standing meetup",
    "status": "recurring",
+   "tracks": [
+    "red"
+   ],
    "lat": 35.388,
    "lng": -94.427,
    "firstSeen": "2026-11-26T13:24-05:00",
@@ -18274,6 +19419,9 @@
    "about": "Monthly 2600 hacker meetup, first Friday, open to anyone. Listed on 2600.com; meetings can lapse, so check before going.",
    "source": "Standing meetup",
    "status": "recurring",
+   "tracks": [
+    "red"
+   ],
    "lat": 42.878,
    "lng": -71.949,
    "firstSeen": "2026-11-26T13:24-05:00",
@@ -18302,6 +19450,9 @@
    "about": "Monthly 2600 hacker meetup, first Friday, open to anyone. Listed on 2600.com; meetings can lapse, so check before going.",
    "source": "Standing meetup",
    "status": "recurring",
+   "tracks": [
+    "red"
+   ],
    "lat": 35.78,
    "lng": -78.639,
    "firstSeen": "2026-11-26T13:24-05:00",
@@ -18331,6 +19482,9 @@
    "source": "ATX 2600",
    "status": "listed",
    "cancelReason": null,
+   "tracks": [
+    "red"
+   ],
    "lat": 30.265,
    "lng": -97.747,
    "firstSeen": "2026-11-26T18:15-05:00",
@@ -18360,6 +19514,9 @@
    "source": "dc414",
    "status": "listed",
    "cancelReason": null,
+   "tracks": [
+    "red"
+   ],
    "lat": 43.017,
    "lng": -88.007,
    "firstSeen": "2026-11-26T18:15-05:00",
@@ -18389,6 +19546,9 @@
    "source": "OC2600",
    "status": "listed",
    "cancelReason": null,
+   "tracks": [
+    "red"
+   ],
    "lat": 33.871,
    "lng": -117.929,
    "firstSeen": "2026-11-26T18:15-05:00",
@@ -18418,6 +19578,7 @@
    "source": "OpenSSF events",
    "status": "listed",
    "cancelReason": null,
+   "tracks": [],
    "firstSeen": "2026-11-18T13:52-05:00",
    "seq": 0
   },
@@ -18444,6 +19605,7 @@
    "about": "Informal infosec drinks meetup. No dues, no talks.",
    "source": "Standing meetup",
    "status": "recurring",
+   "tracks": [],
    "lat": 40.758,
    "lng": -73.986,
    "firstSeen": "2026-11-19T13:59-05:00",
@@ -18474,6 +19636,9 @@
    "source": "BlackHack Society Atlanta",
    "status": "listed",
    "cancelReason": null,
+   "tracks": [
+    "red"
+   ],
    "lat": 33.754,
    "lng": -84.39,
    "firstSeen": "2026-11-19T13:59-05:00",
@@ -18504,6 +19669,9 @@
    "source": "Symbol Crash: Proper Hacker Training",
    "status": "listed",
    "cancelReason": null,
+   "tracks": [
+    "red"
+   ],
    "lat": 47.604,
    "lng": -122.33,
    "firstSeen": "2026-11-26T18:15-05:00",
@@ -18533,6 +19701,9 @@
    "source": "Open Web Application Security Project San Diego (OWASP-SD)",
    "status": "listed",
    "cancelReason": null,
+   "tracks": [
+    "appsec"
+   ],
    "lat": 32.716,
    "lng": -117.164,
    "firstSeen": "2026-11-26T18:15-05:00",
@@ -18561,6 +19732,7 @@
    "about": "",
    "source": "confs.tech",
    "status": "listed",
+   "tracks": [],
    "lat": 32.716,
    "lng": -117.164,
    "firstSeen": "2026-11-25T12:45-05:00",
@@ -18590,6 +19762,7 @@
    "source": "RainSec - PDX Information Security Meetup",
    "status": "listed",
    "cancelReason": null,
+   "tracks": [],
    "lat": 45.52,
    "lng": -122.674,
    "firstSeen": "2026-11-26T18:15-05:00",
@@ -18618,6 +19791,7 @@
    "about": "",
    "source": "confs.tech",
    "status": "listed",
+   "tracks": [],
    "lat": 44.818,
    "lng": 20.457,
    "firstSeen": "2026-11-27T14:29-05:00",
@@ -18647,6 +19821,7 @@
    "source": "Central FL CitySec (CitrusSec / CigarCitySec)",
    "status": "listed",
    "cancelReason": null,
+   "tracks": [],
    "lat": 28.542,
    "lng": -81.379,
    "firstSeen": "2026-11-27T14:29-05:00",
