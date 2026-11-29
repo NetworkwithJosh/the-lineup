@@ -59,7 +59,15 @@
       sb.auth.getSession().then(function (r) {
         user = r.data.session ? r.data.session.user : null;
         if (!user) return cb();
-        sb.from("profiles").select("*").eq("id", user.id).maybeSingle().then(function (p) { profile = p.data; cb(); });
+        sb.from("profiles").select("*").eq("id", user.id).maybeSingle().then(function (p) {
+          profile = p.data;
+          try {  // lets the homepage offer a "Good for: my role" filter without loading anything
+            if (profile && profile.role && localStorage.getItem("lineup_role") !== profile.role) {
+              localStorage.setItem("lineup_role", profile.role); dispatchEvent(new Event("lineup:role"));
+            }
+          } catch (e) {}
+          cb();
+        });
       });
     });
   }
@@ -184,7 +192,7 @@
     if (!profile.home_state) card.appendChild(el("p", { style: "color:var(--acc)", text: "Add your home state (Edit profile) to get the Monday lineup for your area." }));
     card.appendChild(el("a", { class: "btn btn--solid", href: "/", style: "margin-right:8px", text: "← Back to events" }));
     card.appendChild(el("button", { class: "btn", text: "Edit profile", onclick: function () { root.innerHTML = ""; profileForm(root, null, false); } }));
-    card.appendChild(el("button", { class: "btn", style: "margin-left:8px", text: "Sign out", onclick: function () { sb.auth.signOut().then(function () { location.reload(); }); } }));
+    card.appendChild(el("button", { class: "btn", style: "margin-left:8px", text: "Sign out", onclick: function () { try { localStorage.removeItem("lineup_role"); } catch (e) {} sb.auth.signOut().then(function () { location.reload(); }); } }));
     root.appendChild(card);
     inbox(root);
     connections(root);

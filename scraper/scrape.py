@@ -851,6 +851,9 @@ def main() -> int:
             enrich.attach(events, (prev or {}).get("events"), now, sources.get("luma_calendars"))
         except Exception as exc:
             print("enrich skipped:", exc)
+    import tracks  # who each event is good for (beginner, GRC, red team...)
+    for e in events:
+        e["tracks"] = tracks.classify(e)
     import geo  # coordinates for "Near me", one cached lookup per city
     geo.attach(events, offline=args.offline)
     events, baseline, stats = track_changes(events, prev, failed, now)

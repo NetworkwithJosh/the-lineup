@@ -9,3 +9,35 @@
   s.setAttribute("data-cf-beacon", JSON.stringify({ token: TOKEN }));
   document.head.appendChild(s);
 })();
+
+// App install: service worker for offline + "Install app" nudge (Android/desktop prompt, iPhone how-to). Once every 2 weeks at most.
+(function () {
+  if (!("serviceWorker" in navigator) || location.hostname !== "thelineup.dev") return;
+  navigator.serviceWorker.register("/sw.js").catch(function () {});
+  var standalone = matchMedia("(display-mode: standalone)").matches || navigator.standalone;
+  if (standalone) return;
+  var seen = 0; try { seen = +localStorage.getItem("lineup_install_nudge") || 0; } catch (e) {}
+  if (Date.now() - seen < 14 * 864e5) return;
+  var pill;
+  function show(text, onTap) {
+    if (pill) return;
+    pill = document.createElement("div");
+    pill.setAttribute("role", "dialog");
+    pill.style.cssText = "position:fixed;left:50%;bottom:16px;transform:translateX(-50%);z-index:50;display:flex;gap:10px;align-items:center;" +
+      "background:#12161b;color:#e9edf1;border:1px solid #2a323b;border-radius:999px;padding:8px 8px 8px 16px;font:500 14px system-ui,sans-serif;" +
+      "box-shadow:0 10px 30px rgba(0,0,0,.5);max-width:calc(100vw - 24px)";
+    var t = document.createElement("span"); t.textContent = text; pill.appendChild(t);
+    if (onTap) { var b = document.createElement("button"); b.textContent = "Install"; b.style.cssText = "all:unset;cursor:pointer;background:#ffb547;color:#17120a;font-weight:600;border-radius:999px;padding:6px 12px"; b.onclick = onTap; pill.appendChild(b); }
+    var x = document.createElement("button"); x.textContent = "\u00d7"; x.setAttribute("aria-label", "Dismiss");
+    x.style.cssText = "all:unset;cursor:pointer;color:#9aa7b4;font-size:20px;padding:0 6px"; x.onclick = hide; pill.appendChild(x);
+    document.body.appendChild(pill);
+  }
+  function hide() { try { localStorage.setItem("lineup_install_nudge", String(Date.now())); } catch (e) {} if (pill) pill.remove(); pill = null; }
+  var deferred;
+  addEventListener("beforeinstallprompt", function (e) {
+    e.preventDefault(); deferred = e;
+    setTimeout(function () { show("Get The Lineup on your home screen", function () { deferred.prompt(); deferred.userChoice.finally(hide); }); }, 20000);
+  });
+  var ios = /iphone|ipad|ipod/i.test(navigator.userAgent) && /safari/i.test(navigator.userAgent) && !/crios|fxios/i.test(navigator.userAgent);
+  if (ios) setTimeout(function () { show("Add to Home Screen: tap Share, then \u201cAdd to Home Screen\u201d"); }, 25000);
+})();

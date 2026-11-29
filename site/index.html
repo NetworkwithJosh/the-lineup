@@ -6,6 +6,7 @@
 <title>Cybersecurity, AI and IT Meetups Near You | The Lineup</title>
 <meta name="description" content="Cybersecurity, AI and IT meetups and conferences worldwide, updated every day. Tell it when you get off work and it shows what you can still make.">
 <meta name="theme-color" content="#0b0d10">
+<link rel="manifest" href="/manifest.webmanifest"><link rel="apple-touch-icon" href="/icons/apple-touch-icon.png"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-status-bar-style" content="black-translucent"><meta name="apple-mobile-web-app-title" content="The Lineup">
 <link rel="canonical" href="https://thelineup.dev/">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://thelineup.dev/">
@@ -181,6 +182,9 @@
   .ev__title a { text-decoration: none; }
   .ev__title a:hover { text-decoration: underline; }
   .ev__meta { font-size: var(--sc-t-sm); color: var(--sc-ink-soft); margin: 3px 0 0; line-height: 1.5; }
+  .track-sel { width: 100%; padding: .55rem .6rem; border-radius: 8px; border: 1px solid var(--sc-hairline); background: var(--sc-canvas); color: var(--sc-ink); font: inherit; font-size: .9rem; }
+  .trk { color: var(--sc-ink-soft); border: 1px solid var(--sc-hairline); border-radius: 999px; padding: 0 7px; font-size: .74rem; }
+  .ev__meta span.trk::before { content: none !important; }
   .cap { color: var(--sc-accent); font-weight: 600; } .cap--full { color: #ff7a6b; }
   .ev__meta span + span::before { content: "·"; margin: 0 0.45em; color: var(--ink-dim); }
   .ev__about { font-size: var(--sc-t-sm); color: var(--sc-ink-soft); margin: var(--sc-2) 0 0; max-width: 64ch; line-height: 1.55; }
@@ -267,7 +271,7 @@
   .sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
 </style>
 <script src="/a.js" defer></script>
-<script src="/acct.js?v=7" defer></script>
+<script src="/acct.js?v=8" defer></script>
 <script type="module" src="/globe.js?v=12"></script>
 </head>
 <body>
@@ -315,6 +319,22 @@
         <button type="button" data-v="ai" aria-pressed="false">AI</button>
         <button type="button" data-v="it" aria-pressed="false">IT</button>
       </div>
+    </div>
+    <div class="group">
+      <label class="sc-label" for="track">Good for</label>
+      <select id="track" class="track-sel">
+        <option value="all">Everyone</option>
+        <option value="me" id="track-me" hidden>My role</option>
+        <option value="beginner">Beginner-friendly</option>
+        <option value="grc">GRC, risk and audit</option>
+        <option value="blue">SOC and blue team</option>
+        <option value="red">Hacking and red team</option>
+        <option value="appsec">AppSec and OWASP</option>
+        <option value="cloud">Cloud security</option>
+        <option value="ai">AI security</option>
+        <option value="women">Women in cyber</option>
+        <option value="leaders">Leaders and CISOs</option>
+      </select>
     </div>
     <div class="group">
       <span class="sc-label">Where</span>
@@ -433,7 +453,7 @@
   const USER_TZ = Intl.DateTimeFormat().resolvedOptions().timeZone || "America/New_York";
   const $ = (s) => document.querySelector(s);
   let NEAR = null;  // {lat, lng} for this visit only; never saved or sent anywhere
-  const state = { radius: 50, off: 1080, trip: 45, topic: "all", when: "all", country: "", region: "", metro: "", online: true, make: false, free: false, change: "", q: "" };
+  const state = { radius: 50, off: 1080, trip: 45, topic: "all", track: "all", when: "all", country: "", region: "", metro: "", online: true, make: false, free: false, change: "", q: "" };
   const STATES = {AL:"Alabama",AK:"Alaska",AZ:"Arizona",AR:"Arkansas",CA:"California",CO:"Colorado",CT:"Connecticut",DE:"Delaware",FL:"Florida",GA:"Georgia",HI:"Hawaii",ID:"Idaho",IL:"Illinois",IN:"Indiana",IA:"Iowa",KS:"Kansas",KY:"Kentucky",LA:"Louisiana",ME:"Maine",MD:"Maryland",MA:"Massachusetts",MI:"Michigan",MN:"Minnesota",MS:"Mississippi",MO:"Missouri",MT:"Montana",NE:"Nebraska",NV:"Nevada",NH:"New Hampshire",NJ:"New Jersey",NM:"New Mexico",NY:"New York",NC:"North Carolina",ND:"North Dakota",OH:"Ohio",OK:"Oklahoma",OR:"Oregon",PA:"Pennsylvania",RI:"Rhode Island",SC:"South Carolina",SD:"South Dakota",TN:"Tennessee",TX:"Texas",UT:"Utah",VT:"Vermont",VA:"Virginia",WA:"Washington",WV:"West Virginia",WI:"Wisconsin",WY:"Wyoming",DC:"Washington DC"};
   const COFFEE = "https://ko-fi.com/joshua61685";  // full tip-page URL (Ko-fi or Buy Me a Coffee); the link stays hidden until this is set
   if (COFFEE) { const c = document.getElementById("coffee"); c.href = COFFEE; c.hidden = false; }
@@ -514,10 +534,21 @@
     const monday = sat.getTime() + 2 * 864e5;
     return s < monday && en >= sat.getTime();
   }
+  const TRACK_NAMES = { beginner: "Beginner-friendly", grc: "GRC", blue: "Blue team", red: "Hacking", appsec: "AppSec", cloud: "Cloud", ai: "AI security", women: "Women in cyber", leaders: "Leaders" };
+  const ROLE_TRACKS = { "Student": ["beginner"], "IT Support / Help Desk": ["beginner", "blue"], "SOC / Analyst": ["blue"], "GRC / Audit": ["grc"],
+    "Security Engineer": ["blue", "cloud", "appsec"], "Pentest / Red Team": ["red"], "Cloud / DevOps": ["cloud"], "Network Engineer": ["blue", "cloud"],
+    "Software / AI Engineer": ["appsec", "ai"], "Data / ML": ["ai"], "Manager / Leader": ["leaders", "grc"], "Founder": ["leaders", "ai"] };
+  let MY_ROLE = ""; try { MY_ROLE = localStorage.getItem("lineup_role") || ""; } catch (_) {}
+  function inTrack(e) {
+    if (state.track === "all") return true;
+    const want = state.track === "me" ? (ROLE_TRACKS[MY_ROLE] || []) : [state.track];
+    return !want.length || (e.tracks || []).some(t => want.includes(t));
+  }
   function visible() {
     const q = state.q.trim().toLowerCase();
     return EVENTS.filter(e => {
       if (state.topic !== "all" && !e.tags.includes(state.topic)) return false;
+      if (!inTrack(e)) return false;
       if (!inPlace(e)) return false;
       if (!inWhen(e)) return false;
       if (state.free && !/^free/i.test(e.cost)) return false;
@@ -594,6 +625,7 @@
         const where = e.online ? ["Online"] : [e.venue !== e.city ? e.venue : "", e.city + (e.state && !(isUS() && state.region) ? ", " + e.state : ""), e.country !== "United States" || !state.country ? e.country : ""];
         const mi = NEAR && !e.online ? milesTo(e) : Infinity;
         const meta = [...where, mi < Infinity ? (mi < 1 ? "under 1 mi" : `${Math.round(mi)} mi away`) : "", e.cost, e.kind].filter(x => x && x !== "Unknown" && x !== "Location on listing").filter((x, i, a) => a.indexOf(x) === i).map(x => `<span>${esc(x)}</span>`).join("")
+          + (e.tracks || []).slice(0, 2).map(t => `<span class="trk">${esc(TRACK_NAMES[t] || t)}</span>`).join("")
           + (e.rsvp && !isCx(e) ? (e.rsvp.full ? `<span class="cap cap--full">Full · waitlist</span>`
             : e.rsvp.left != null && e.rsvp.left <= 15 ? `<span class="cap">Only ${e.rsvp.left} spot${e.rsvp.left === 1 ? "" : "s"} left</span>`
             : e.rsvp.near ? `<span class="cap">Almost full</span>`
@@ -710,7 +742,7 @@
   function update(animate) { render(animate); verdict(); changesStrip(); syncUrl(); feedScope(); tellGlobe(); }
 
   // ---------- shareable links: the address bar always describes what you're looking at
-  const URL_KEYS = { country: "country", region: "state", metro: "city", topic: "topic", when: "when", q: "q" };
+  const URL_KEYS = { country: "country", region: "state", metro: "city", topic: "topic", track: "for", when: "when", q: "q" };
   function readUrl() {
     const p = new URLSearchParams(location.search); let any = false;
     for (const [k, u] of Object.entries(URL_KEYS)) if (p.has(u)) { state[k] = p.get(u); any = true; }
@@ -734,6 +766,15 @@
     $("#near-msg").hidden = !on;
     if (on) $("#near-msg").textContent = "Using your location for this visit only. It isn't saved or sent anywhere.";
     for (const id of ["#country-g", "#state-g", "#metro-g"]) { const g = $(id); if (g) g.classList.toggle("is-muted", on); }
+  }
+  addEventListener("lineup:role", () => { try { MY_ROLE = localStorage.getItem("lineup_role") || ""; } catch (_) {} trackUi(); });
+  function trackUi() {
+    const sel = $("#track"); if (!sel) return;
+    if (ROLE_TRACKS[MY_ROLE]) { $("#track-me").hidden = false; $("#track-me").textContent = "My role (" + MY_ROLE + ")"; }
+    if (state.track === "me" && !ROLE_TRACKS[MY_ROLE]) state.track = "all";
+    if (![...sel.options].some(o => o.value === state.track)) state.track = "all";
+    sel.value = state.track;
+    sel.onchange = () => { state.track = sel.value; update(true); };
   }
   function joinBox() {
     const f = $("#g-join"); if (!f) return;
@@ -771,7 +812,7 @@
     $("#feed-scope").textContent = st ? `This feed has only ${STATES[st]} events. Clear the state to get everything.` : "This feed has every event on the board. Pick a US state above to get a feed with just that state.";
   }
   function resetFilters() {
-    Object.assign(state, { topic: "all", when: "all", make: false, free: false, change: "", q: "", online: true });
+    Object.assign(state, { topic: "all", track: "all", when: "all", make: false, free: false, change: "", q: "", online: true });
     document.querySelectorAll(".seg button").forEach(b => b.setAttribute("aria-pressed", String(b.dataset.v === "all")));
     ["#t-make", "#t-free"].forEach(id => $(id).setAttribute("aria-pressed", "false")); $("#t-online").setAttribute("aria-pressed", "true");
     $("#q").value = ""; save(); update(true);
@@ -887,7 +928,7 @@
       $("#bar-updated").textContent = "updated " + new Intl.DateTimeFormat("en-US", { month: "short", day: "numeric", hour: "numeric", minute: "2-digit" }).format(new Date(DATA.generatedAt));
       const ok = (DATA.sources || []).filter(s => s.ok).length, all = (DATA.sources || []).length;
       $("#sources").textContent = `Pulled from ${ok} of ${all} live sources this run, plus standing meetups and hand-checked listings. Dead sources are skipped and their events are kept, not marked cancelled.`;
-      fillPickers(); update(true); mailBox(); joinBox();
+      fillPickers(); trackUi(); update(true); mailBox(); joinBox();
     } catch (err) {
       console.error(err);
       $("#list").innerHTML = `<p class="empty">The event list did not load. Refresh the page, or grab the calendar feed below.</p>`;

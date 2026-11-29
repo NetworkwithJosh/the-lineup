@@ -53,7 +53,7 @@ def page(title: str, desc: str, canonical: str, body: str, ld: str = "", image: 
 <meta property="og:title" content="{e(title)}"><meta property="og:description" content="{e(desc)}"><meta property="og:url" content="{canonical}">
 <meta property="og:type" content="website"><meta property="og:site_name" content="The Lineup"><meta property="og:image" content="{image or BASE + "/og.png"}">
 <meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:image" content="{image or BASE + "/og.png"}">
-<meta name="theme-color" content="#0b0d10">
+<meta name="theme-color" content="#0b0d10"><link rel="manifest" href="/manifest.webmanifest"><link rel="apple-touch-icon" href="/icons/apple-touch-icon.png"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-status-bar-style" content="black-translucent"><meta name="apple-mobile-web-app-title" content="The Lineup">
 <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='6' fill='%230b0d10'/><rect x='7' y='9' width='18' height='3' rx='1.5' fill='%23ffb547'/><rect x='7' y='15' width='12' height='3' rx='1.5' fill='%23e9edf1'/><rect x='7' y='21' width='15' height='3' rx='1.5' fill='%238b98a6'/></svg>">
 <link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600&family=Geist+Mono:wght@400;500&display=swap" rel="stylesheet">
 <style>{STYLE}</style>{ld}<script src="/a.js" defer></script></head>
@@ -155,8 +155,9 @@ def build_events(events: list[dict], state_names: dict, now: datetime, site: Pat
                 + (f'<div id="going" data-event="{esc(x["id"])}" data-start="{esc(x["start"])}" data-state="{esc(st or "")}"></div>'
                    if not x.get("online") and st else "")
                 + f'<div class="tags">{" · ".join(TAG.get(t, t) for t in x["tags"])} · listed via {esc(x.get("source") or "")}</div>'
+                + (f'<p class="meta">Good for: {" · ".join(TRACKS.get(t, t) for t in x["tracks"])}</p>' if x.get("tracks") else "")
                 + FLAG.replace("__ID__", esc(x["id"]))
-                + '<script src="/acct.js?v=7" defer></script>')
+                + '<script src="/acct.js?v=8" defer></script>')
         (out / sl).mkdir(parents=True, exist_ok=True)
         img = ""
         if cards.make(og / f"{x['id'][:12]}.jpg", x["title"], f"{day} · {t}",
@@ -168,6 +169,7 @@ def build_events(events: list[dict], state_names: dict, now: datetime, site: Pat
     return urls
 
 
+TRACKS = {"beginner": "Beginner-friendly", "grc": "GRC, risk and audit", "blue": "SOC and blue team", "red": "Hacking and red team", "appsec": "AppSec", "cloud": "Cloud security", "ai": "AI security", "women": "Women in cyber", "leaders": "Leaders and CISOs"}
 SB_URL, SB_KEY = "https://pwthxugduzlcceedxqwk.supabase.co", "sb_publishable_Xx5NcuHzeKpRc_D9l8eSOQ_t_sGck7r"
 FLAG = ("""<details class="flag" style="margin:26px 0 0;color:var(--soft);font-size:.9rem"><summary style="cursor:pointer">Something wrong with this listing?</summary>
 <form id="flag" style="margin-top:10px;display:grid;gap:8px;max-width:420px">
@@ -220,10 +222,10 @@ ORGANIZERS = """<h1>Run a cyber, AI or IT meetup? Get it in front of more people
 def build_static(site: Path) -> None:
     for path, title, desc, body in [
         ("account", "Your account | The Lineup", "Sign in to mark events you're going to and connect with others going.",
-         '<div id="account"><p class="lede">Loading…</p></div><script src="/acct.js?v=7" defer></script>'
+         '<div id="account"><p class="lede">Loading…</p></div><script src="/acct.js?v=8" defer></script>'
          '<p class="meta"><a href="/privacy/">Privacy</a> · <a href="/terms/">Terms</a></p>'),
         ("unsubscribe", "Unsubscribe | The Lineup", "Stop emails from The Lineup.",
-         '<h1>Email settings</h1><p class="lede" id="unsub">Working on it…</p><script src="/acct.js?v=7" defer></script>'
+         '<h1>Email settings</h1><p class="lede" id="unsub">Working on it…</p><script src="/acct.js?v=8" defer></script>'
          '<p class="meta"><a href="/account/">Account</a> · <a href="/">All events</a></p>'),
         ("organizers", "List your meetup free | The Lineup", "Run a cybersecurity, AI or IT meetup? Get it on The Lineup's map, state pages and Monday email, free.", ORGANIZERS),
         ("privacy", "Privacy | The Lineup", "What The Lineup collects and who can see it.", PRIVACY),
