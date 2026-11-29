@@ -836,6 +836,11 @@ def main() -> int:
         events += pull_ics_sources(sources, start, end, report)
         events += pull_confs_tech(sources.get("confs_tech", {}), start, end, report)
         try:
+            import isaca  # GRC / audit / risk: ISACA chapter calendars
+            events += isaca.pull(start, end, place, report)
+        except Exception as exc:
+            report.append({"source": "ISACA chapters", "ok": False, "error": str(exc)[:140]})
+        try:
             import eventbrite, discover  # cyber events on Eventbrite, one search per state
             events += eventbrite.pull(discover.CITIES, start, end, place, report, prev_events=(prev or {}).get("events"), half=now.hour // 12 % 2)
         except Exception as exc:
