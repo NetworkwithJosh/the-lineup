@@ -24,7 +24,10 @@
         '<div class="seg">' + [7, 30, 90].map(function (n) { return '<button data-d="' + n + '"' + (n === days ? ' aria-pressed="true"' : '') + '>' + n + ' days</button>'; }).join("") + '</div>' +
         '<div class="kpis">' + card("page views", d.views_total) + card("members", d.members, "+" + d.members_new + " new") +
         card("marked going", d.going_total) + card("connect requests", d.requests, acc) + card("Monday email list", d.digest_on) + card("listing reports", d.flags_open) + '</div>' +
-        '<h2>Traffic</h2>' + chart(d.views_by_day) +
+        (d.traffic ? '<h2>Visitors</h2><div class="kpis">' + card("today", d.traffic.visitors_today, "yesterday " + d.traffic.visitors_yesterday) +
+          card("this week", d.traffic.visitors_this_week, "last week " + d.traffic.visitors_last_week) +
+          card("this month", d.traffic.visitors_this_month, "last month " + d.traffic.visitors_last_month) + '</div>' : '') +
+        '<h2>Page views</h2>' + chart(d.views_by_day) +
         '<div class="two"><div><h2>Top pages</h2>' + table(d.top_pages, ["path", "views"]) + '</div>' +
         '<div><h2>Where visitors came from</h2>' + table(d.top_sources, ["ref", "views"]) + '</div></div>' +
         '<div class="two"><div><h2>Most "going"</h2>' + table(d.top_going, ["title", "going"]) + '</div>' +

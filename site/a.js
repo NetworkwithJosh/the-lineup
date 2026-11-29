@@ -45,12 +45,26 @@
 // Private page counter for the owner's /admin/ dashboard. Anonymous: page path + referring site only. No cookies, no IP, no ids.
 (function () {
   if (location.hostname !== "thelineup.dev" || /^\/admin\//.test(location.pathname)) return;
+  // "Have I been counted today / this week / this month?" lives only in this browser. Nothing identifying is sent.
+  function firstVisit() {
+    var d = new Date(), day = d.toISOString().slice(0, 10), mon = day.slice(0, 7);
+    var wk = new Date(d); wk.setDate(d.getDate() - ((d.getDay() + 6) % 7)); wk = wk.toISOString().slice(0, 10);
+    var out = { nd: false, nw: false, nm: false };
+    try {
+      var s = JSON.parse(localStorage.getItem("lineup_seen") || "{}");
+      if (s.d !== day) { out.nd = true; s.d = day; }
+      if (s.w !== wk) { out.nw = true; s.w = wk; }
+      if (s.m !== mon) { out.nm = true; s.m = mon; }
+      localStorage.setItem("lineup_seen", JSON.stringify(s));
+    } catch (e) {}
+    return out;
+  }
   var ref = "";
   try { var r = document.referrer && new URL(document.referrer); if (r && r.hostname !== location.hostname) ref = r.hostname; } catch (e) {}
   if (!ref) { var u = new URLSearchParams(location.search).get("source") || new URLSearchParams(location.search).get("utm_source"); if (u) ref = u; }
   try {
     fetch("https://pwthxugduzlcceedxqwk.supabase.co/rest/v1/rpc/hit", { method: "POST", keepalive: true,
       headers: { "apikey": "sb_publishable_Xx5NcuHzeKpRc_D9l8eSOQ_t_sGck7r", "Content-Type": "application/json" },
-      body: JSON.stringify({ p: location.pathname, r: ref }) }).catch(function () {});
+      body: JSON.stringify(Object.assign({ p: location.pathname, r: ref }, firstVisit())) }).catch(function () {});
   } catch (e) {}
 })();
