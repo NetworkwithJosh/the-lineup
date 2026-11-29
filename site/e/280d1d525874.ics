@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Lineup//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:280d1d525874@the-lineup
+DTSTAMP:20261129T024112Z
+SEQUENCE:0
+DTSTART:20261201T233000Z
+DTEND:20261202T023000Z
+SUMMARY:LAST CALL! ISSA-HR Christmas Party – Join Us December 1st!
+LOCATION:Location on listing\, Virginia Beach\, United States
+DESCRIPTION:Information Systems Security Association ISSA Hampton Roads 🎄 LAST CALL! ISSA-HR Christmas Party – Join Us December 1st! 🎄 🎟️ Get your tickets on the ISSA-HR Eventbrite! Great food\, door prizes\, holiday games\, and… https://www.meetup.com/issa-hampton-roads/events/317619921/
+STATUS:CONFIRMED
+URL:https://www.meetup.com/issa-hampton-roads/events/317619921/
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Tomorrow
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,13 +1,13 @@
 {
- "generatedAt": "2026-11-28T13:15-05:00",
+ "generatedAt": "2026-11-28T21:38-05:00",
  "baselineAt": "2026-11-25T12:56-05:00",
  "scraperVersion": "2.6",
  "windowDays": 180,
- "count": 542,
+ "count": 543,
  "changes": {
   "updated": 27,
-  "new": 183,
-  "cancelled": 9
+  "new": 184,
+  "cancelled": 10
  },
  "sources": [
   {
@@ -209,7 +209,7 @@
   {
    "source": "ISSA Hampton Roads",
    "ok": true,
-   "events": 3
+   "events": 4
   },
   {
    "source": "Bay Area OWASP",
@@ -1563,8 +1563,8 @@
    "url": "https://www.meetup.com/hackmanhattan/events/316229051/",
    "about": "Hack Manhattan Hey there! We're kicking off a bi-weekly Ethical Red Team Study Group every Saturday for anyone stoked about diving into the world of cybersecurity and red teaming. This is a chill, collaborative space…",
    "source": "Hack Manhattan",
-   "status": "listed",
-   "cancelReason": null,
+   "status": "cancelled",
+   "cancelReason": "No longer listed by the organizer",
    "rsvp": {
     "going": 12,
     "max": 15,
@@ -1574,7 +1574,8 @@
    "lat": 40.713,
    "lng": -74.006,
    "firstSeen": "2026-11-26T18:15-05:00",
-   "seq": 0
+   "seq": 1,
+   "cancelledAt": "2026-11-28T21:38-05:00"
   },
   {
    "id": "ff7071594fad",
@@ -1639,7 +1640,7 @@
    "rsvp": {
     "going": 13,
     "max": 12,
-    "waitlist": 1,
+    "waitlist": 5,
     "full": true
    },
    "lat": 40.713,
@@ -1708,7 +1709,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 4,
+    "going": 5,
     "max": 0,
     "waitlist": 0,
     "full": false
@@ -1741,7 +1742,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 5,
+    "going": 6,
     "max": 9,
     "waitlist": 0,
     "full": false
@@ -2488,7 +2489,7 @@
     "max": 0,
     "waitlist": 0,
     "full": false,
-    "left": 81,
+    "left": 79,
     "near": false
    },
    "firstSeen": "2026-11-15T17:32-05:00",
@@ -2548,7 +2549,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 50,
+    "going": 52,
     "max": 0,
     "waitlist": 0,
     "full": false
@@ -2687,6 +2688,41 @@
    "lat": 33.014,
    "lng": -96.693,
    "firstSeen": "2026-11-26T18:15-05:00",
+   "seq": 0
+  },
+  {
+   "id": "280d1d525874",
+   "title": "LAST CALL! ISSA-HR Christmas Party – Join Us December 1st!",
+   "start": "2026-12-01T18:30-05:00",
+   "end": "2026-12-01T21:30-05:00",
+   "allDay": false,
+   "tz": "America/New_York",
+   "venue": "Location on listing",
+   "online": false,
+   "city": "Virginia Beach",
+   "country": "United States",
+   "metro": "Virginia Beach",
+   "state": "VA",
+   "format": "In person",
+   "cost": "$30",
+   "tags": [
+    "cyber"
+   ],
+   "kind": "Meetup",
+   "url": "https://www.meetup.com/issa-hampton-roads/events/317619921/",
+   "about": "Information Systems Security Association ISSA Hampton Roads 🎄 LAST CALL! ISSA-HR Christmas Party – Join Us December 1st! 🎄 🎟️ Get your tickets on the ISSA-HR Eventbrite! Great food, door prizes, holiday games, and…",
+   "source": "ISSA Hampton Roads",
+   "status": "listed",
+   "cancelReason": null,
+   "rsvp": {
+    "going": 2,
+    "max": 0,
+    "waitlist": 0,
+    "full": false
+   },
+   "lat": 36.85,
+   "lng": -75.976,
+   "firstSeen": "2026-11-28T21:38-05:00",
    "seq": 0
   },
   {
@@ -2918,7 +2954,7 @@
     "max": 0,
     "waitlist": 0,
     "full": false,
-    "left": 43,
+    "left": 42,
     "near": false
    },
    "lat": 33.924,
@@ -2980,7 +3016,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 226,
+    "going": 232,
     "max": 0,
     "waitlist": 0,
     "full": false,
@@ -3473,7 +3509,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 5,
+    "going": 6,
     "max": 0,
     "waitlist": 0,
     "full": false
@@ -3712,7 +3748,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 21,
+    "going": 22,
     "max": 0,
     "waitlist": 0,
     "full": false
@@ -4792,7 +4828,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 14,
+    "going": 15,
     "max": 0,
     "waitlist": 0,
     "full": false
@@ -5266,7 +5302,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 2,
+    "going": 3,
     "max": 0,
     "waitlist": 0,
     "full": false
@@ -6220,7 +6256,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 5,
+    "going": 6,
     "max": 0,
     "waitlist": 0,
     "full": false
@@ -7062,7 +7098,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 12,
+    "going": 13,
     "max": 0,
     "waitlist": 0,
     "full": false
@@ -7477,7 +7513,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 52,
+    "going": 54,
     "max": 0,
     "waitlist": 0,
     "full": false
@@ -7931,7 +7967,7 @@
     "max": 0,
     "waitlist": 0,
     "full": false,
-    "left": 90,
+    "left": 88,
     "near": false
    },
    "lat": 38.934,
@@ -7964,11 +8000,11 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 97,
+    "going": 99,
     "max": 0,
     "waitlist": 0,
     "full": false,
-    "left": 3,
+    "left": 1,
     "near": true
    },
    "lat": 33.754,
@@ -8204,7 +8240,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 4,
+    "going": 0,
     "max": 0,
     "waitlist": 0,
     "full": false
@@ -8484,6 +8520,41 @@
    "seq": 0
   },
   {
+   "id": "e963dceb9e4b",
+   "title": "Locksport Workshop",
+   "start": "2026-12-13T19:00-05:00",
+   "end": "2026-12-13T21:00-05:00",
+   "allDay": false,
+   "tz": "America/New_York",
+   "venue": "Location on listing",
+   "online": false,
+   "city": "New York",
+   "country": "United States",
+   "metro": "New York area",
+   "state": "NY",
+   "format": "In person",
+   "cost": "Check listing",
+   "tags": [
+    "cyber"
+   ],
+   "kind": "Meetup",
+   "url": "https://www.meetup.com/hackmanhattan/events/317546312/",
+   "about": "Hack Manhattan A lockpicking workshop with tools provided from The Open Organisation Of Lockpickers, or TOOOL. Taught by a member at Hack Manhattan.",
+   "source": "Hack Manhattan",
+   "status": "listed",
+   "cancelReason": null,
+   "rsvp": {
+    "going": 2,
+    "max": 9,
+    "waitlist": 0,
+    "full": false
+   },
+   "lat": 40.713,
+   "lng": -74.006,
+   "firstSeen": "2026-11-28T21:38-05:00",
+   "seq": 0
+  },
+  {
    "id": "3c4eda69e216",
    "title": "WiCyS Central Alabama Affiliate | IT & Security Holiday & End-of-Year Party",
    "start": "2026-12-14T16:00+00:00",
@@ -8609,7 +8680,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 32,
+    "going": 33,
     "max": 0,
     "waitlist": 0,
     "full": false
@@ -8644,7 +8715,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 1,
+    "going": 3,
     "max": 0,
     "waitlist": 0,
     "full": false
@@ -8679,7 +8750,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 11,
+    "going": 13,
     "max": 85,
     "waitlist": 0,
     "full": false
@@ -8996,7 +9067,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 67,
+    "going": 68,
     "max": 90,
     "waitlist": 0,
     "full": false
@@ -9059,7 +9130,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 3,
+    "going": 0,
     "max": 0,
     "waitlist": 0,
     "full": false
@@ -9429,7 +9500,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 31,
+    "going": 33,
     "max": 50,
     "waitlist": 0,
     "full": false
@@ -9502,7 +9573,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 2,
+    "going": 0,
     "max": 0,
     "waitlist": 0,
     "full": false
@@ -9940,7 +10011,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 5,
+    "going": 8,
     "max": 60,
     "waitlist": 0,
     "full": false
@@ -10182,7 +10253,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 51,
+    "going": 52,
     "max": 0,
     "waitlist": 0,
     "full": false,
@@ -10295,7 +10366,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 2,
+    "going": 3,
     "max": 0,
     "waitlist": 0,
     "full": false
