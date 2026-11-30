@@ -8,14 +8,14 @@ REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
 UID:2b44fe7f838d@the-lineup
-DTSTAMP:20261130T030105Z
+DTSTAMP:20261130T232905Z
 SEQUENCE:0
 DTSTART:20261203T150000Z
 DTEND:20261203T180000Z
 SUMMARY:OpenAI Technical Practitioner Training (Lawrence\, KS)
 LOCATION:2033 Becker Dr\, Lawrence\, United States
-DESCRIPTION:Address: 2033 Becker Dr Lawrence\, KS United States https://luma.com/genai-collective
+DESCRIPTION:Address: 2033 Becker Dr Lawrence\, KS United States https://luma.com/OpenAITraining
 STATUS:CONFIRMED
-URL:https://luma.com/genai-collective
+URL:https://luma.com/OpenAITraining
 END:VEVENT
 END:VCALENDAR
