@@ -1,13 +1,13 @@
 {
- "generatedAt": "2026-11-29T13:43-05:00",
+ "generatedAt": "2026-11-29T21:57-05:00",
  "baselineAt": "2026-11-25T12:56-05:00",
  "scraperVersion": "2.6",
  "windowDays": 180,
- "count": 600,
+ "count": 604,
  "changes": {
   "updated": 27,
-  "new": 243,
-  "cancelled": 10
+  "new": 247,
+  "cancelled": 14
  },
  "sources": [
   {
@@ -29,7 +29,7 @@
   {
    "source": "Cybersecurity conference calendar (Smart Calendars)",
    "ok": true,
-   "events": 6
+   "events": 7
   },
   {
    "source": "Major security conferences (Smart Calendars)",
@@ -569,7 +569,7 @@
   {
    "source": "STL Cyber (St. Louis)",
    "ok": true,
-   "events": 1
+   "events": 0
   },
   {
    "source": "OWASP Cleveland",
@@ -1294,7 +1294,7 @@
   {
    "source": "Cycore Secure",
    "ok": true,
-   "events": 1
+   "events": 3
   },
   {
    "source": "CloudSEK Events",
@@ -1339,7 +1339,7 @@
   {
    "source": "AI Collective Atlanta",
    "ok": true,
-   "events": 2
+   "events": 4
   },
   {
    "source": "confs.tech: security",
@@ -1534,8 +1534,8 @@
    "url": "https://www.meetup.com/hackmanhattan/events/316952666/",
    "about": "Hack Manhattan This group will learn about system administration topics with hands-on collaborative learning on a homelab setup of four Dell servers. A description of this session's plan in down below. We’ll deploy…",
    "source": "Hack Manhattan",
-   "status": "listed",
-   "cancelReason": null,
+   "status": "cancelled",
+   "cancelReason": "No longer listed by the organizer",
    "rsvp": {
     "going": 12,
     "max": 12,
@@ -1546,7 +1546,8 @@
    "lat": 40.713,
    "lng": -74.006,
    "firstSeen": "2026-11-26T18:15-05:00",
-   "seq": 0
+   "seq": 1,
+   "cancelledAt": "2026-11-29T21:57-05:00"
   },
   {
    "id": "ab1fa1c2eb86",
@@ -1570,8 +1571,8 @@
    "url": "https://www.meetup.com/noisebridge/events/317361756/",
    "about": "Noisebridge Hackerspace Learn how to be safe while using the laser cutter! We have a 150W, CO2 laser cutter with a 3 x 4 ft bed. This training is required to use the laser cutter because we don't want people setting our…",
    "source": "Noisebridge Hackerspace",
-   "status": "listed",
-   "cancelReason": null,
+   "status": "cancelled",
+   "cancelReason": "No longer listed by the organizer",
    "rsvp": {
     "going": 3,
     "max": 4,
@@ -1582,7 +1583,8 @@
    "lat": 37.788,
    "lng": -122.408,
    "firstSeen": "2026-11-26T18:15-05:00",
-   "seq": 0
+   "seq": 1,
+   "cancelledAt": "2026-11-29T21:57-05:00"
   },
   {
    "id": "0be050a55d78",
@@ -1607,8 +1609,8 @@
    "url": "https://www.meetup.com/stl-cyber-meetup/events/317613604/",
    "about": "STL CYBER Meetup \\ \\ \\ Can an LLM run a penetration test from start to finish? Join us online and watch one try, live. In this session I'll demo ARTEX, an open-source, LLM-driven penetration testing framework. We'll…",
    "source": "STL Cyber (St. Louis)",
-   "status": "listed",
-   "cancelReason": null,
+   "status": "cancelled",
+   "cancelReason": "No longer listed by the organizer",
    "rsvp": {
     "going": 5,
     "max": 0,
@@ -1619,7 +1621,8 @@
     "red"
    ],
    "firstSeen": "2026-11-27T22:32-05:00",
-   "seq": 0
+   "seq": 1,
+   "cancelledAt": "2026-11-29T21:57-05:00"
   },
   {
    "id": "ca10ff6a57b4",
@@ -1643,8 +1646,8 @@
    "url": "https://www.meetup.com/hackmanhattan/events/317079133/",
    "about": "Hack Manhattan A lockpicking workshop with tools provided from The Open Organisation Of Lockpickers, or TOOOL. Taught by a member at Hack Manhattan.",
    "source": "Hack Manhattan",
-   "status": "listed",
-   "cancelReason": null,
+   "status": "cancelled",
+   "cancelReason": "No longer listed by the organizer",
    "rsvp": {
     "going": 6,
     "max": 9,
@@ -1657,7 +1660,8 @@
    "lat": 40.713,
    "lng": -74.006,
    "firstSeen": "2026-11-26T18:15-05:00",
-   "seq": 0
+   "seq": 1,
+   "cancelledAt": "2026-11-29T21:57-05:00"
   },
   {
    "title": "AWS re:Invent 2026",
@@ -1924,6 +1928,71 @@
    "seq": 0
   },
   {
+   "id": "89e0ce64f845",
+   "title": "Workshop 4 — Cybersecurity in the Age of AI",
+   "start": "2026-11-30T19:00+00:00",
+   "end": "2026-11-30T20:00+00:00",
+   "allDay": false,
+   "tz": null,
+   "venue": "Online",
+   "online": true,
+   "city": "Online",
+   "country": "Online",
+   "metro": "Online",
+   "state": "",
+   "format": "Online",
+   "cost": "Check listing",
+   "tags": [
+    "ai",
+    "cyber"
+   ],
+   "kind": "Meetup",
+   "url": "https://events.vtools.ieee.org/m/598575",
+   "about": "",
+   "source": "Cybersecurity conference calendar (Smart Calendars)",
+   "status": "listed",
+   "cancelReason": null,
+   "tracks": [],
+   "firstSeen": "2026-11-29T21:57-05:00",
+   "seq": 0
+  },
+  {
+   "id": "a84e91dbc12b",
+   "title": "Shakespeare Night Presents: Plato's MENO (cont'd)",
+   "start": "2026-11-30T19:00-05:00",
+   "end": "2026-11-30T21:00-05:00",
+   "allDay": false,
+   "tz": "America/New_York",
+   "venue": "Online",
+   "online": true,
+   "city": "Online",
+   "country": "Online",
+   "metro": "Online",
+   "state": "",
+   "format": "Online",
+   "cost": "Check listing",
+   "tags": [
+    "cyber"
+   ],
+   "kind": "Meetup",
+   "url": "https://www.meetup.com/hackmanhattan/events/317636175/",
+   "about": "Hack Manhattan For this session, I (Tom) plan to continue with our reading of Plato's dialogue MENO. Last time, we got up to section 86-B, so we will resume from there. See below for a link to the text. Since I love…",
+   "source": "Hack Manhattan",
+   "status": "listed",
+   "cancelReason": null,
+   "rsvp": {
+    "going": 4,
+    "max": 14,
+    "waitlist": 0,
+    "full": false
+   },
+   "tracks": [
+    "beginner"
+   ],
+   "firstSeen": "2026-11-29T21:57-05:00",
+   "seq": 0
+  },
+  {
    "id": "b499ccf45027",
    "title": "All things software infrastructure",
    "start": "2026-11-30T19:00-08:00",
@@ -1985,7 +2054,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 4,
+    "going": 5,
     "max": 0,
     "waitlist": 0,
     "full": false
@@ -2491,7 +2560,7 @@
     "max": 0,
     "waitlist": 0,
     "full": false,
-    "left": 71,
+    "left": 68,
     "near": false
    },
    "tracks": [],
@@ -2553,7 +2622,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 52,
+    "going": 55,
     "max": 0,
     "waitlist": 0,
     "full": false
@@ -2832,7 +2901,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 8,
+    "going": 10,
     "max": 0,
     "waitlist": 0,
     "full": false
@@ -2982,13 +3051,53 @@
     "max": 0,
     "waitlist": 0,
     "full": false,
-    "left": 41,
+    "left": 40,
     "near": false
    },
    "tracks": [],
    "lat": 33.924,
    "lng": -84.379,
    "firstSeen": "2026-11-24T15:40-05:00",
+   "seq": 0
+  },
+  {
+   "id": "edba52c1ccca",
+   "title": "🍷 Women, Wine & AI: Sip, Connect & Explore",
+   "start": "2026-12-01T23:30+00:00",
+   "end": "2026-12-02T01:30+00:00",
+   "allDay": false,
+   "tz": null,
+   "venue": "Taste Wine Bar and Market",
+   "online": false,
+   "city": "Sandy Springs",
+   "country": "United States",
+   "metro": "Sandy Springs",
+   "state": "GA",
+   "format": "In person",
+   "cost": "Check listing",
+   "tags": [
+    "ai"
+   ],
+   "kind": "Meetup",
+   "url": "https://luma.com/efpyuovc",
+   "about": "Address: Taste Wine Bar and Market Sandy Springs, GA United States",
+   "source": "AI Collective Atlanta",
+   "status": "listed",
+   "cancelReason": null,
+   "rsvp": {
+    "going": 37,
+    "max": 0,
+    "waitlist": 1,
+    "full": true,
+    "left": 0,
+    "near": false
+   },
+   "tracks": [
+    "women"
+   ],
+   "lat": 33.924,
+   "lng": -84.379,
+   "firstSeen": "2026-11-29T21:57-05:00",
    "seq": 0
   },
   {
@@ -3046,7 +3155,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 239,
+    "going": 251,
     "max": 0,
     "waitlist": 0,
     "full": false,
@@ -3088,7 +3197,7 @@
     "max": 0,
     "waitlist": 0,
     "full": false,
-    "left": 71,
+    "left": 70,
     "near": false
    },
    "tracks": [],
@@ -3696,7 +3805,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 6,
+    "going": 7,
     "max": 0,
     "waitlist": 0,
     "full": false
@@ -3985,7 +4094,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 22,
+    "going": 26,
     "max": 0,
     "waitlist": 0,
     "full": false
@@ -4065,7 +4174,7 @@
     "max": 0,
     "waitlist": 0,
     "full": false,
-    "left": 89,
+    "left": 88,
     "near": false
    },
    "tracks": [],
@@ -4167,7 +4276,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 44,
+    "going": 55,
     "max": 0,
     "waitlist": 0,
     "full": false,
@@ -4310,7 +4419,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 14,
+    "going": 15,
     "max": 0,
     "waitlist": 0,
     "full": false
@@ -4913,7 +5022,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 2,
+    "going": 3,
     "max": 0,
     "waitlist": 0,
     "full": false
@@ -5062,7 +5171,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 56,
+    "going": 57,
     "max": 0,
     "waitlist": 1,
     "full": true,
@@ -6381,7 +6490,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 37,
+    "going": 38,
     "max": 0,
     "waitlist": 0,
     "full": false
@@ -6419,7 +6528,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 5,
+    "going": 7,
     "max": 20,
     "waitlist": 0,
     "full": false
@@ -6859,6 +6968,42 @@
     "New venue: Online"
    ],
    "changedAt": "2026-11-26T18:15-05:00"
+  },
+  {
+   "id": "62537c24091a",
+   "title": "Mozzi On Arduino (Circuit Hacking Mondays)",
+   "start": "2026-12-07T19:30-08:00",
+   "end": "2026-12-07T21:30-08:00",
+   "allDay": false,
+   "tz": "America/Los_Angeles",
+   "venue": "Location on listing",
+   "online": false,
+   "city": "San Francisco",
+   "country": "United States",
+   "metro": "San Francisco Bay Area",
+   "state": "CA",
+   "format": "In person",
+   "cost": "Check listing",
+   "tags": [
+    "cyber"
+   ],
+   "kind": "Meetup",
+   "url": "https://www.meetup.com/noisebridge/events/317172031/",
+   "about": "Noisebridge Hackerspace Mozzi is a library of audio functions that run on Arduino and ESP 32 microprocessors. Mozzi is a well documented collection of audio programs with example sketches, detailed notes and a support…",
+   "source": "Noisebridge Hackerspace",
+   "status": "listed",
+   "cancelReason": null,
+   "rsvp": {
+    "going": 2,
+    "max": 0,
+    "waitlist": 0,
+    "full": false
+   },
+   "tracks": [],
+   "lat": 37.788,
+   "lng": -122.408,
+   "firstSeen": "2026-11-29T21:57-05:00",
+   "seq": 0
   },
   {
    "id": "isaca47ec1225c",
@@ -7388,7 +7533,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 9,
+    "going": 10,
     "max": 0,
     "waitlist": 0,
     "full": false
@@ -7731,6 +7876,45 @@
    "seq": 0
   },
   {
+   "id": "43943aa128c9",
+   "title": "AI x Biotech Happy Hour: Building Trust in Life Sciences",
+   "start": "2026-12-09T02:00+00:00",
+   "end": "2026-12-09T04:30+00:00",
+   "allDay": false,
+   "tz": null,
+   "venue": "Madarae",
+   "online": false,
+   "city": "San Francisco",
+   "country": "United States",
+   "metro": "San Francisco Bay Area",
+   "state": "CA",
+   "format": "In person",
+   "cost": "Check listing",
+   "tags": [
+    "ai",
+    "cyber"
+   ],
+   "kind": "Meetup",
+   "url": "https://luma.com/tyu1fo3q",
+   "about": "Address: Madarae San Francisco, CA United States",
+   "source": "Cycore Secure",
+   "status": "listed",
+   "cancelReason": null,
+   "rsvp": {
+    "going": 0,
+    "max": 0,
+    "waitlist": 0,
+    "full": false,
+    "left": null,
+    "near": false
+   },
+   "tracks": [],
+   "lat": 37.788,
+   "lng": -122.408,
+   "firstSeen": "2026-11-29T21:57-05:00",
+   "seq": 0
+  },
+  {
    "id": "6d400fb4fa62",
    "title": "Middle East Threat Landscape 2027",
    "start": "2026-12-09T07:00+00:00",
@@ -8043,7 +8227,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 13,
+    "going": 14,
     "max": 0,
     "waitlist": 0,
     "full": false
@@ -8690,7 +8874,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 16,
+    "going": 17,
     "max": 0,
     "waitlist": 0,
     "full": false
@@ -8835,7 +9019,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 7,
+    "going": 8,
     "max": 0,
     "waitlist": 0,
     "full": false
@@ -9129,7 +9313,7 @@
     "max": 0,
     "waitlist": 0,
     "full": false,
-    "left": 88,
+    "left": 87,
     "near": false
    },
    "tracks": [],
@@ -9664,6 +9848,44 @@
    "seq": 0
   },
   {
+   "id": "df7a7b338e86",
+   "title": "HUMAN AGENCY IN THE AGE OF AI (In Person - Atlanta)",
+   "start": "2026-12-12T18:00+00:00",
+   "end": "2026-12-12T20:30+00:00",
+   "allDay": false,
+   "tz": null,
+   "venue": "Location on listing",
+   "online": false,
+   "city": "Atlanta",
+   "country": "United States",
+   "metro": "Atlanta",
+   "state": "GA",
+   "format": "In person",
+   "cost": "Check listing",
+   "tags": [
+    "ai"
+   ],
+   "kind": "Meetup",
+   "url": "https://luma.com/event/evt-uNRwEzT40bbCbea",
+   "about": "Address: Check event page for more details.",
+   "source": "AI Collective Atlanta",
+   "status": "listed",
+   "cancelReason": null,
+   "rsvp": {
+    "going": 0,
+    "max": 0,
+    "waitlist": 0,
+    "full": false,
+    "left": 30,
+    "near": false
+   },
+   "tracks": [],
+   "lat": 33.754,
+   "lng": -84.39,
+   "firstSeen": "2026-11-29T21:57-05:00",
+   "seq": 0
+  },
+  {
    "id": "5ec063fe4ea0",
    "title": "NYC Red Team Study Group!",
    "start": "2026-12-12T18:00-05:00",
@@ -9948,7 +10170,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 34,
+    "going": 37,
     "max": 0,
     "waitlist": 0,
     "full": false
@@ -10850,6 +11072,42 @@
    "changedAt": "2026-11-26T18:15-05:00"
   },
   {
+   "id": "e8e9ab1eeb8f",
+   "title": "Hack Manhattan Open House",
+   "start": "2026-12-15T19:00-05:00",
+   "end": "2026-12-15T22:00-05:00",
+   "allDay": false,
+   "tz": "America/New_York",
+   "venue": "Location on listing",
+   "online": false,
+   "city": "New York",
+   "country": "United States",
+   "metro": "New York area",
+   "state": "NY",
+   "format": "In person",
+   "cost": "Check listing",
+   "tags": [
+    "cyber"
+   ],
+   "kind": "Meetup",
+   "url": "https://www.meetup.com/hackmanhattan/events/317586459/",
+   "about": "Hack Manhattan Bring your latest project and connect with local makers, creators, artists and more and learn about starting your own maker journey! Whether it's woodworking or electronics, programming or craftwork, Hack…",
+   "source": "Hack Manhattan",
+   "status": "listed",
+   "cancelReason": null,
+   "rsvp": {
+    "going": 1,
+    "max": 0,
+    "waitlist": 0,
+    "full": false
+   },
+   "tracks": [],
+   "lat": 40.713,
+   "lng": -74.006,
+   "firstSeen": "2026-11-29T21:57-05:00",
+   "seq": 0
+  },
+  {
    "title": "Cybersecurity Summit: GRC (virtual)",
    "venue": "Online",
    "format": "Online",
@@ -11082,7 +11340,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 34,
+    "going": 37,
     "max": 50,
     "waitlist": 0,
     "full": false
@@ -11223,7 +11481,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 10,
+    "going": 11,
     "max": 0,
     "waitlist": 0,
     "full": false
@@ -11938,7 +12196,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 52,
+    "going": 53,
     "max": 0,
     "waitlist": 0,
     "full": false,
@@ -14126,6 +14384,45 @@
    "seq": 0
   },
   {
+   "id": "4b9a65e98e1f",
+   "title": "Biotech & AI Coffee with Cycore",
+   "start": "2027-01-12T21:30+00:00",
+   "end": "2027-01-12T22:30+00:00",
+   "allDay": false,
+   "tz": null,
+   "venue": "The Grove Restaurant & Bar",
+   "online": false,
+   "city": "San Francisco",
+   "country": "United States",
+   "metro": "San Francisco Bay Area",
+   "state": "CA",
+   "format": "In person",
+   "cost": "Check listing",
+   "tags": [
+    "ai",
+    "cyber"
+   ],
+   "kind": "Meetup",
+   "url": "https://luma.com/329nl7jx",
+   "about": "Address: The Grove Restaurant & Bar San Francisco, CA United States",
+   "source": "Cycore Secure",
+   "status": "listed",
+   "cancelReason": null,
+   "rsvp": {
+    "going": 0,
+    "max": 0,
+    "waitlist": 0,
+    "full": false,
+    "left": null,
+    "near": false
+   },
+   "tracks": [],
+   "lat": 37.788,
+   "lng": -122.408,
+   "firstSeen": "2026-11-29T21:57-05:00",
+   "seq": 0
+  },
+  {
    "id": "isacabab16c677",
    "title": "FORGE 2027",
    "start": "2027-01-13T08:30:00-05:00",
@@ -15584,7 +15881,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 43,
+    "going": 44,
     "max": 0,
     "waitlist": 0,
     "full": false,

@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Lineup//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:a84e91dbc12b@the-lineup
+DTSTAMP:20261130T030105Z
+SEQUENCE:0
+DTSTART:20261201T000000Z
+DTEND:20261201T020000Z
+SUMMARY:Shakespeare Night Presents: Plato's MENO (cont'd)
+LOCATION:Online
+DESCRIPTION:Hack Manhattan For this session\, I (Tom) plan to continue with our reading of Plato's dialogue MENO. Last time\, we got up to section 86-B\, so we will resume from there. See below for a link to the text. Since I love… https://www.meetup.com/hackmanhattan/events/317636175/
+STATUS:CONFIRMED
+URL:https://www.meetup.com/hackmanhattan/events/317636175/
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Tomorrow
+END:VALARM
+END:VEVENT
+END:VCALENDAR

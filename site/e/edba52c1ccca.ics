@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Lineup//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:edba52c1ccca@the-lineup
+DTSTAMP:20261130T030105Z
+SEQUENCE:0
+DTSTART:20261201T233000Z
+DTEND:20261202T013000Z
+SUMMARY:🍷 Women\, Wine & AI: Sip\, Connect & Explore
+LOCATION:Taste Wine Bar and Market\, Sandy Springs\, United States
+DESCRIPTION:Address: Taste Wine Bar and Market Sandy Springs\, GA United States https://luma.com/efpyuovc
+STATUS:CONFIRMED
+URL:https://luma.com/efpyuovc
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Tomorrow
+END:VALARM
+END:VEVENT
+END:VCALENDAR
