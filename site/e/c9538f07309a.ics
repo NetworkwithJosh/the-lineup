@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Lineup//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:c9538f07309a@the-lineup
+DTSTAMP:20261201T101431Z
+SEQUENCE:0
+DTSTART:20261217T000000Z
+DTEND:20261217T030000Z
+SUMMARY:Fixer's Collective Manhattan Fixing Session
+LOCATION:Location on listing\, New York\, United States
+DESCRIPTION:Hack Manhattan Come bring your broken items in need of some TLC to Hack Manhattan for this month's session of the Fixers' Collective. All are welcome\, whether you have something to fix or just want to observe and watch.… https://www.meetup.com/hackmanhattan/events/317056484/
+STATUS:CONFIRMED
+URL:https://www.meetup.com/hackmanhattan/events/317056484/
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Tomorrow
+END:VALARM
+END:VEVENT
+END:VCALENDAR

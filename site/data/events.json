@@ -1,13 +1,13 @@
 {
- "generatedAt": "2026-11-30T18:26-05:00",
+ "generatedAt": "2026-12-01T05:11-05:00",
  "baselineAt": "2026-11-25T12:56-05:00",
  "scraperVersion": "2.6",
  "windowDays": 180,
- "count": 607,
+ "count": 605,
  "changes": {
-  "updated": 26,
-  "new": 251,
-  "cancelled": 12
+  "updated": 25,
+  "new": 252,
+  "cancelled": 9
  },
  "sources": [
   {
@@ -19,17 +19,17 @@
   {
    "source": "WiCyS events",
    "ok": true,
-   "events": 29
+   "events": 30
   },
   {
    "source": "OpenSSF events",
    "ok": true,
-   "events": 3
+   "events": 2
   },
   {
    "source": "Cybersecurity conference calendar (Smart Calendars)",
    "ok": true,
-   "events": 7
+   "events": 6
   },
   {
    "source": "Major security conferences (Smart Calendars)",
@@ -1104,7 +1104,7 @@
   {
    "source": "DC401",
    "ok": true,
-   "events": 1
+   "events": 0
   },
   {
    "source": "Denver Startups Networking and Pitching Group",
@@ -1314,7 +1314,7 @@
   {
    "source": "The AI Collective",
    "ok": true,
-   "events": 15
+   "events": 14
   },
   {
    "source": "NY AI Engineers",
@@ -1380,7 +1380,7 @@
    "source": "Eventbrite",
    "ok": true,
    "events": 23,
-   "note": "search failed for AL/Huntsville, AL/Birmingham, AZ/Phoenix, AZ/Tucson, CO/Denver, CO/Colorado Springs, DC/Washington, FL/Miami, FL/Tampa, HI/Honolulu, ID/Boise, IN/Indianapolis, KY/Louisville, KY/Lexington, MA/Boston, ME/Portland, MN/Minneapolis, MS/Jackson, NC/Charlotte, NC/Raleigh, NE/Omaha, NE/Lincoln, NJ/Newark, NJ/Princeton, NV/Las Vegas, NV/Reno, OH/Columbus, OH/Cleveland, OR/Portland, RI/Providence, SD/Sioux Falls, TX/Austin, TX/Dallas, VA/Arlington, VA/Richmond, WA/Seattle, WV/Charleston"
+   "note": "search failed for AK/Anchorage, AR/Little Rock, AR/Fayetteville, CA/San Francisco, CA/Los Angeles, CT/Hartford, CT/New Haven, DE/Wilmington, DE/Dover, GA/Atlanta, GA/Augusta, IA/Des Moines, IL/Chicago, KS/Wichita, KS/Kansas City, LA/New Orleans, LA/Baton Rouge, MD/Baltimore, MD/Columbia, MI/Detroit, MI/Grand Rapids, MO/St. Louis, MO/Kansas City, MT/Billings, MT/Missoula, ND/Fargo, NH/Manchester, NM/Albuquerque, NY/New York, NY/Albany, OK/Oklahoma City, OK/Tulsa, PA/Philadelphia, PA/Pittsburgh, SC/Columbia, SC/Charleston, TN/Nashville, TN/Knoxville, UT/Salt Lake City, VT/Burlington, WI/Milwaukee, WI/Madison, WY/Cheyenne"
   }
  ],
  "events": [
@@ -1412,34 +1412,6 @@
     "women"
    ],
    "firstSeen": "2026-11-20T13:37-05:00",
-   "seq": 0
-  },
-  {
-   "id": "26bfe889d655",
-   "title": "FOSSapalooza",
-   "start": "2026-11-17",
-   "end": "2026-11-30",
-   "allDay": true,
-   "tz": null,
-   "venue": "Location on listing",
-   "online": false,
-   "city": "Location on listing",
-   "country": "Unknown",
-   "metro": "",
-   "state": "",
-   "format": "In person",
-   "cost": "Check listing",
-   "tags": [
-    "cyber"
-   ],
-   "kind": "Conference",
-   "url": "https://openssf.org/event/fossapalooza/",
-   "about": "",
-   "source": "OpenSSF events",
-   "status": "listed",
-   "cancelReason": null,
-   "tracks": [],
-   "firstSeen": "2026-11-17T14:12-05:00",
    "seq": 0
   },
   {
@@ -1595,330 +1567,6 @@
    "seq": 0
   },
   {
-   "id": "183c9dda9741",
-   "title": "The Future of IT: AI, Automation & Intelligent Networking | Free Webinar",
-   "start": "2026-11-30T09:00-08:00",
-   "end": "2026-11-30T10:00-08:00",
-   "allDay": false,
-   "tz": "America/Los_Angeles",
-   "venue": "Location on listing",
-   "online": false,
-   "city": "Seattle",
-   "country": "United States",
-   "metro": "Seattle",
-   "state": "WA",
-   "format": "In person",
-   "cost": "Free",
-   "tags": [
-    "ai",
-    "it"
-   ],
-   "kind": "Meetup",
-   "url": "https://www.meetup.com/seattle-business-and-technology-meetup-group/events/317360033/",
-   "about": "Seattle Business and Technology Meetup Group From CLI to AgenticOps: The Future of Network Engineering with Cisco AI 🔗 Register for Free – Reserve Your Seat AI is changing how IT teams manage networks, troubleshoot…",
-   "source": "Seattle Business and Technology",
-   "status": "cancelled",
-   "cancelReason": "No longer listed by the organizer",
-   "lat": 47.604,
-   "lng": -122.33,
-   "firstSeen": "2026-11-26T13:18-05:00",
-   "seq": 1,
-   "cancelledAt": "2026-11-26T16:09-05:00"
-  },
-  {
-   "id": "8d48d9421f1e",
-   "title": "The Future of IT: AI, Automation & Intelligent Networking | Free Webinar",
-   "start": "2026-11-30T12:00-05:00",
-   "end": "2026-11-30T13:00-05:00",
-   "allDay": false,
-   "tz": "America/New_York",
-   "venue": "Online",
-   "online": true,
-   "city": "Online",
-   "country": "Online",
-   "metro": "Online",
-   "state": "",
-   "format": "Online",
-   "cost": "Free",
-   "tags": [
-    "ai",
-    "it"
-   ],
-   "kind": "Meetup",
-   "url": "https://www.meetup.com/new-jersey-business-and-tech-meetup/events/317360022/",
-   "about": "New Jersey Business and Tech Meetup From CLI to AgenticOps: The Future of Network Engineering with Cisco AI 🔗 Register for Free – Reserve Your Seat AI is changing how IT teams manage networks, troubleshoot issues, and…",
-   "source": "NJ Business and Tech",
-   "status": "cancelled",
-   "cancelReason": "No longer listed by the organizer",
-   "rsvp": {
-    "going": 1,
-    "max": 0,
-    "waitlist": 0,
-    "full": false
-   },
-   "tracks": [],
-   "firstSeen": "2026-11-15T17:32-05:00",
-   "seq": 2,
-   "changes": [
-    "New venue: Online"
-   ],
-   "changedAt": "2026-11-26T16:09-05:00",
-   "cancelledAt": "2026-11-30T18:26-05:00"
-  },
-  {
-   "id": "f96308270079",
-   "title": "Woodworking Workshop",
-   "start": "2026-11-30T18:00-08:00",
-   "end": "2026-11-30T21:00-08:00",
-   "allDay": false,
-   "tz": "America/Los_Angeles",
-   "venue": "Location on listing",
-   "online": false,
-   "city": "San Francisco",
-   "country": "United States",
-   "metro": "San Francisco Bay Area",
-   "state": "CA",
-   "format": "In person",
-   "cost": "Check listing",
-   "tags": [
-    "cyber"
-   ],
-   "kind": "Meetup",
-   "url": "https://www.meetup.com/noisebridge/events/317376551/",
-   "about": "Noisebridge Hackerspace -please read the whole updated description!- Come to work on your own projects and get some feedback from your fellow woodchucks. We have a planer, drill presses, hand tools, a table saw, and…",
-   "source": "Noisebridge Hackerspace",
-   "status": "listed",
-   "cancelReason": null,
-   "rsvp": {
-    "going": 2,
-    "max": 10,
-    "waitlist": 0,
-    "full": false
-   },
-   "tracks": [],
-   "lat": 37.788,
-   "lng": -122.408,
-   "firstSeen": "2026-11-26T18:15-05:00",
-   "seq": 0
-  },
-  {
-   "id": "6c9c8a11219b",
-   "title": "November Presentation",
-   "start": "2026-11-30T18:30-05:00",
-   "end": "2026-11-30T20:30-05:00",
-   "allDay": false,
-   "tz": "America/New_York",
-   "venue": "Location on listing",
-   "online": false,
-   "city": "Providence",
-   "country": "United States",
-   "metro": "Providence",
-   "state": "RI",
-   "format": "In person",
-   "cost": "Check listing",
-   "tags": [
-    "cyber"
-   ],
-   "kind": "Meetup",
-   "url": "https://www.meetup.com/defcon401/events/317474320/",
-   "about": "DC401 Blorfus will be presenting \"CYDs: Trust Your Gadget Lust,\" a talk about Cheap Yellow Displays and what they can do for pentesting, fun and counter-intelligence. The event space is behind the bar with entrances to…",
-   "source": "DC401",
-   "status": "listed",
-   "cancelReason": null,
-   "rsvp": {
-    "going": 4,
-    "max": 0,
-    "waitlist": 0,
-    "full": false
-   },
-   "tracks": [
-    "red"
-   ],
-   "lat": 41.824,
-   "lng": -71.413,
-   "firstSeen": "2026-11-26T18:15-05:00",
-   "seq": 0
-  },
-  {
-   "id": "89e0ce64f845",
-   "title": "Workshop 4 — Cybersecurity in the Age of AI",
-   "start": "2026-11-30T19:00+00:00",
-   "end": "2026-11-30T20:00+00:00",
-   "allDay": false,
-   "tz": null,
-   "venue": "Online",
-   "online": true,
-   "city": "Online",
-   "country": "Online",
-   "metro": "Online",
-   "state": "",
-   "format": "Online",
-   "cost": "Check listing",
-   "tags": [
-    "ai",
-    "cyber"
-   ],
-   "kind": "Meetup",
-   "url": "https://events.vtools.ieee.org/m/598575",
-   "about": "",
-   "source": "Cybersecurity conference calendar (Smart Calendars)",
-   "status": "cancelled",
-   "cancelReason": "Cancelled by the organizer",
-   "tracks": [],
-   "firstSeen": "2026-11-29T21:57-05:00",
-   "seq": 1,
-   "cancelledAt": "2026-11-30T18:26-05:00"
-  },
-  {
-   "id": "a84e91dbc12b",
-   "title": "Shakespeare Night Presents: Plato's MENO (cont'd)",
-   "start": "2026-11-30T19:00-05:00",
-   "end": "2026-11-30T21:00-05:00",
-   "allDay": false,
-   "tz": "America/New_York",
-   "venue": "Online",
-   "online": true,
-   "city": "Online",
-   "country": "Online",
-   "metro": "Online",
-   "state": "",
-   "format": "Online",
-   "cost": "Check listing",
-   "tags": [
-    "cyber"
-   ],
-   "kind": "Meetup",
-   "url": "https://www.meetup.com/hackmanhattan/events/317636175/",
-   "about": "Hack Manhattan For this session, I (Tom) plan to continue with our reading of Plato's dialogue MENO. Last time, we got up to section 86-B, so we will resume from there. See below for a link to the text. Since I love…",
-   "source": "Hack Manhattan",
-   "status": "listed",
-   "cancelReason": null,
-   "rsvp": {
-    "going": 3,
-    "max": 14,
-    "waitlist": 0,
-    "full": false
-   },
-   "tracks": [
-    "beginner"
-   ],
-   "firstSeen": "2026-11-29T21:57-05:00",
-   "seq": 0
-  },
-  {
-   "id": "b499ccf45027",
-   "title": "All things software infrastructure",
-   "start": "2026-11-30T19:00-08:00",
-   "end": "2026-11-30T20:30-08:00",
-   "allDay": false,
-   "tz": "America/Los_Angeles",
-   "venue": "Location on listing",
-   "online": false,
-   "city": "San Francisco",
-   "country": "United States",
-   "metro": "San Francisco Bay Area",
-   "state": "CA",
-   "format": "In person",
-   "cost": "Check listing",
-   "tags": [
-    "cyber",
-    "it"
-   ],
-   "kind": "Meetup",
-   "url": "https://www.meetup.com/noisebridge/events/317324440/",
-   "about": "Noisebridge Hackerspace Bring a laptop if you can. Meeting format: Introductions. Background & goals/interests for the meeting. Lesson or Demo Questions & Discussion Readings & Exercises, for future meetings Find past…",
-   "source": "Noisebridge Hackerspace",
-   "status": "listed",
-   "cancelReason": null,
-   "rsvp": {
-    "going": 5,
-    "max": 0,
-    "waitlist": 0,
-    "full": false
-   },
-   "tracks": [],
-   "lat": 37.788,
-   "lng": -122.408,
-   "firstSeen": "2026-11-26T18:15-05:00",
-   "seq": 0
-  },
-  {
-   "id": "028981fe8782",
-   "title": "DC608 Coding Night",
-   "start": "2026-11-30T19:30-06:00",
-   "end": "2026-11-30T20:30-06:00",
-   "allDay": false,
-   "tz": "America/Chicago",
-   "venue": "Online",
-   "online": true,
-   "city": "Online",
-   "country": "Online",
-   "metro": "Online",
-   "state": "",
-   "format": "Online",
-   "cost": "Check listing",
-   "tags": [
-    "cyber"
-   ],
-   "kind": "Meetup",
-   "url": "https://www.meetup.com/dc608madison/events/317376591/",
-   "about": "DC608 Join the event on our Discord! Attention coding enthusiasts and tech aficionados of all skill levels! Join us for a night of coding camaraderie at one of DC608's Coding Nights! Whether you're a seasoned programmer…",
-   "source": "DCG Madison",
-   "status": "listed",
-   "cancelReason": null,
-   "rsvp": {
-    "going": 8,
-    "max": 0,
-    "waitlist": 0,
-    "full": false
-   },
-   "tracks": [
-    "red"
-   ],
-   "firstSeen": "2026-11-15T17:32-05:00",
-   "seq": 1,
-   "changes": [
-    "New venue: Online"
-   ],
-   "changedAt": "2026-11-26T18:15-05:00"
-  },
-  {
-   "id": "a8f1e8910b5e",
-   "title": "Mozzi On Arduino (Circuit Hacking Mondays)",
-   "start": "2026-11-30T19:30-08:00",
-   "end": "2026-11-30T21:30-08:00",
-   "allDay": false,
-   "tz": "America/Los_Angeles",
-   "venue": "Location on listing",
-   "online": false,
-   "city": "San Francisco",
-   "country": "United States",
-   "metro": "San Francisco Bay Area",
-   "state": "CA",
-   "format": "In person",
-   "cost": "Check listing",
-   "tags": [
-    "cyber"
-   ],
-   "kind": "Meetup",
-   "url": "https://www.meetup.com/noisebridge/events/317172030/",
-   "about": "Noisebridge Hackerspace Mozzi is a library of audio functions that run on Arduino and ESP 32 microprocessors. Mozzi is a well documented collection of audio programs with example sketches, detailed notes and a support…",
-   "source": "Noisebridge Hackerspace",
-   "status": "listed",
-   "cancelReason": null,
-   "rsvp": {
-    "going": 15,
-    "max": 0,
-    "waitlist": 0,
-    "full": false
-   },
-   "tracks": [],
-   "lat": 37.788,
-   "lng": -122.408,
-   "firstSeen": "2026-11-26T18:15-05:00",
-   "seq": 0
-  },
-  {
    "title": "Black Hat MEA 2026",
    "venue": "Riyadh Exhibition & Convention Center, Malham",
    "format": "In person",
@@ -2000,8 +1648,8 @@
    "url": "https://luma.com/aic-ad-12-1",
    "about": "Address: GEORGES Adelaide, SA Australia",
    "source": "The AI Collective",
-   "status": "listed",
-   "cancelReason": null,
+   "status": "cancelled",
+   "cancelReason": "No longer listed by the organizer",
    "rsvp": {
     "going": 0,
     "max": 0,
@@ -2016,7 +1664,8 @@
    "lat": -33.913,
    "lng": 150.982,
    "firstSeen": "2026-11-15T17:32-05:00",
-   "seq": 0
+   "seq": 1,
+   "cancelledAt": "2026-12-01T05:11-05:00"
   },
   {
    "id": "960c7292acd6",
@@ -2373,7 +2022,7 @@
     "max": 0,
     "waitlist": 0,
     "full": false,
-    "left": 56,
+    "left": 55,
     "near": false
    },
    "tracks": [],
@@ -2435,7 +2084,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 61,
+    "going": 63,
     "max": 0,
     "waitlist": 0,
     "full": false
@@ -2570,7 +2219,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 24,
+    "going": 22,
     "max": 0,
     "waitlist": 0,
     "full": false
@@ -2864,7 +2513,7 @@
     "max": 0,
     "waitlist": 0,
     "full": false,
-    "left": 37,
+    "left": 32,
     "near": false
    },
    "tracks": [],
@@ -2968,7 +2617,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 295,
+    "going": 320,
     "max": 0,
     "waitlist": 0,
     "full": false,
@@ -3008,9 +2657,9 @@
    "rsvp": {
     "going": 0,
     "max": 0,
-    "waitlist": 0,
-    "full": false,
-    "left": 17,
+    "waitlist": 1,
+    "full": true,
+    "left": 0,
     "near": false
    },
    "tracks": [],
@@ -3437,7 +3086,7 @@
     "max": 0,
     "waitlist": 0,
     "full": false,
-    "left": 16,
+    "left": 15,
     "near": false
    },
    "tracks": [],
@@ -3725,7 +3374,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 8,
+    "going": 9,
     "max": 0,
     "waitlist": 0,
     "full": false
@@ -3907,7 +3556,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 30,
+    "going": 32,
     "max": 0,
     "waitlist": 0,
     "full": false
@@ -4089,7 +3738,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 75,
+    "going": 76,
     "max": 0,
     "waitlist": 0,
     "full": false,
@@ -4450,7 +4099,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 10,
+    "going": 12,
     "max": 0,
     "waitlist": 0,
     "full": false
@@ -4521,7 +4170,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 7,
+    "going": 8,
     "max": 0,
     "waitlist": 0,
     "full": false
@@ -4559,7 +4208,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 7,
+    "going": 8,
     "max": 0,
     "waitlist": 0,
     "full": false
@@ -4779,7 +4428,7 @@
    "rsvp": {
     "going": 80,
     "max": 80,
-    "waitlist": 27,
+    "waitlist": 26,
     "full": true
    },
    "tracks": [
@@ -4927,7 +4576,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 26,
+    "going": 27,
     "max": 35,
     "waitlist": 0,
     "full": false
@@ -5000,7 +4649,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 56,
+    "going": 60,
     "max": 0,
     "waitlist": 1,
     "full": true,
@@ -5765,7 +5414,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 2,
+    "going": 3,
     "max": 10,
     "waitlist": 0,
     "full": false
@@ -6359,7 +6008,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 7,
+    "going": 9,
     "max": 20,
     "waitlist": 0,
     "full": false
@@ -6470,7 +6119,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 9,
+    "going": 11,
     "max": 12,
     "waitlist": 0,
     "full": false
@@ -6802,7 +6451,7 @@
   },
   {
    "id": "62537c24091a",
-   "title": "Mozzi On Arduino (Circuit Hacking Mondays)",
+   "title": "Soldering Basics (Circuit Hacking Monday)",
    "start": "2026-12-07T19:30-08:00",
    "end": "2026-12-07T21:30-08:00",
    "allDay": false,
@@ -6814,23 +6463,25 @@
    "metro": "San Francisco Bay Area",
    "state": "CA",
    "format": "In person",
-   "cost": "Check listing",
+   "cost": "Free",
    "tags": [
     "cyber"
    ],
    "kind": "Meetup",
    "url": "https://www.meetup.com/noisebridge/events/317172031/",
-   "about": "Noisebridge Hackerspace Mozzi is a library of audio functions that run on Arduino and ESP 32 microprocessors. Mozzi is a well documented collection of audio programs with example sketches, detailed notes and a support…",
+   "about": "Noisebridge Hackerspace In this class we'll be soldering a basic beginner friendly kit that makes two lights blink. Everything will be provided and everyone is encouraged to come. Circuit Hacking Monday is a…",
    "source": "Noisebridge Hackerspace",
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 2,
+    "going": 4,
     "max": 0,
     "waitlist": 0,
     "full": false
    },
-   "tracks": [],
+   "tracks": [
+    "beginner"
+   ],
    "lat": 37.788,
    "lng": -122.408,
    "firstSeen": "2026-11-29T21:57-05:00",
@@ -7183,7 +6834,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 4,
+    "going": 6,
     "max": 0,
     "waitlist": 0,
     "full": false
@@ -7364,7 +7015,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 12,
+    "going": 13,
     "max": 0,
     "waitlist": 0,
     "full": false
@@ -7924,7 +7575,7 @@
     "max": 0,
     "waitlist": 0,
     "full": false,
-    "left": 90,
+    "left": 55,
     "near": false
    },
    "tracks": [],
@@ -8295,6 +7946,44 @@
    "seq": 0
   },
   {
+   "id": "911bc1724318",
+   "title": "Gamebridge Game Development Meetup",
+   "start": "2026-12-09T19:00-08:00",
+   "end": "2026-12-09T21:00-08:00",
+   "allDay": false,
+   "tz": "America/Los_Angeles",
+   "venue": "272 Capp St",
+   "online": false,
+   "city": "San Francisco",
+   "country": "United States",
+   "metro": "San Francisco Bay Area",
+   "state": "CA",
+   "format": "In person",
+   "cost": "Free",
+   "tags": [
+    "cyber"
+   ],
+   "kind": "Meetup",
+   "url": "https://www.meetup.com/noisebridge/events/317509583/",
+   "about": "Noisebridge Hackerspace THE MEETUP IS HAPPENING IN PERSON AND ONLINE VIA STREAMING ON OUR DISCORD SERVER. ( IN THE \"Church Classroom\" CHANNEL. Learn to make games, music and art in free beginner-friendly class meetups…",
+   "source": "Noisebridge Hackerspace",
+   "status": "listed",
+   "cancelReason": null,
+   "rsvp": {
+    "going": 1,
+    "max": 0,
+    "waitlist": 0,
+    "full": false
+   },
+   "tracks": [
+    "beginner"
+   ],
+   "lat": 37.788,
+   "lng": -122.408,
+   "firstSeen": "2026-12-01T05:11-05:00",
+   "seq": 0
+  },
+  {
    "id": "aa075655ac68",
    "title": "AI x Bio Pitch Contest",
    "start": "2026-12-10T01:30+00:00",
@@ -8524,7 +8213,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 5,
+    "going": 9,
     "max": 0,
     "waitlist": 0,
     "full": false
@@ -8698,7 +8387,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 59,
+    "going": 61,
     "max": 0,
     "waitlist": 0,
     "full": false
@@ -9812,7 +9501,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 5,
+    "going": 6,
     "max": 15,
     "waitlist": 0,
     "full": false
@@ -9897,6 +9586,42 @@
    "lat": 33.946,
    "lng": -84.334,
    "firstSeen": "2026-11-26T18:15-05:00",
+   "seq": 0
+  },
+  {
+   "id": "def30afb14cf",
+   "title": "Laser Cutter Safety Training",
+   "start": "2026-12-13T14:00-08:00",
+   "end": "2026-12-13T16:00-08:00",
+   "allDay": false,
+   "tz": "America/Los_Angeles",
+   "venue": "Location on listing",
+   "online": false,
+   "city": "San Francisco",
+   "country": "United States",
+   "metro": "San Francisco Bay Area",
+   "state": "CA",
+   "format": "In person",
+   "cost": "Check listing",
+   "tags": [
+    "cyber"
+   ],
+   "kind": "Meetup",
+   "url": "https://www.meetup.com/noisebridge/events/317558029/",
+   "about": "Noisebridge Hackerspace Learn how to be safe while using the laser cutter! We have a 150W, CO2 laser cutter with a 3 x 4 ft bed. This training is required to use the laser cutter because we don't want people setting our…",
+   "source": "Noisebridge Hackerspace",
+   "status": "listed",
+   "cancelReason": null,
+   "rsvp": {
+    "going": 2,
+    "max": 4,
+    "waitlist": 0,
+    "full": false
+   },
+   "tracks": [],
+   "lat": 37.788,
+   "lng": -122.408,
+   "firstSeen": "2026-12-01T05:11-05:00",
    "seq": 0
   },
   {
@@ -10072,7 +9797,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 41,
+    "going": 42,
     "max": 0,
     "waitlist": 0,
     "full": false
@@ -10120,6 +9845,42 @@
    "seq": 0
   },
   {
+   "id": "565f52f21ca6",
+   "title": "Woodworking Workshop",
+   "start": "2026-12-14T18:00-08:00",
+   "end": "2026-12-14T21:00-08:00",
+   "allDay": false,
+   "tz": "America/Los_Angeles",
+   "venue": "Location on listing",
+   "online": false,
+   "city": "San Francisco",
+   "country": "United States",
+   "metro": "San Francisco Bay Area",
+   "state": "CA",
+   "format": "In person",
+   "cost": "Check listing",
+   "tags": [
+    "cyber"
+   ],
+   "kind": "Meetup",
+   "url": "https://www.meetup.com/noisebridge/events/317574799/",
+   "about": "Noisebridge Hackerspace -please read the whole updated description!- Come to work on your own projects and get some feedback from your fellow woodchucks. We have a planer, drill presses, hand tools, a table saw, and…",
+   "source": "Noisebridge Hackerspace",
+   "status": "listed",
+   "cancelReason": null,
+   "rsvp": {
+    "going": 1,
+    "max": 10,
+    "waitlist": 0,
+    "full": false
+   },
+   "tracks": [],
+   "lat": 37.788,
+   "lng": -122.408,
+   "firstSeen": "2026-12-01T05:11-05:00",
+   "seq": 0
+  },
+  {
    "id": "b69f430652ea",
    "title": "NoVA Hackers December Meeting",
    "start": "2026-12-14T18:30-05:00",
@@ -10144,7 +9905,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 15,
+    "going": 16,
     "max": 85,
     "waitlist": 0,
     "full": false
@@ -10646,7 +10407,7 @@
     "max": 0,
     "waitlist": 0,
     "full": false,
-    "left": 37,
+    "left": 36,
     "near": false
    },
    "tracks": [],
@@ -10719,7 +10480,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 72,
+    "going": 73,
     "max": 90,
     "waitlist": 0,
     "full": false
@@ -11242,7 +11003,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 39,
+    "going": 40,
     "max": 50,
     "waitlist": 0,
     "full": false
@@ -11468,6 +11229,42 @@
    "lat": 36.162,
    "lng": -86.774,
    "firstSeen": "2026-11-18T21:49-05:00",
+   "seq": 0
+  },
+  {
+   "id": "c9538f07309a",
+   "title": "Fixer's Collective Manhattan Fixing Session",
+   "start": "2026-12-16T19:00-05:00",
+   "end": "2026-12-16T22:00-05:00",
+   "allDay": false,
+   "tz": "America/New_York",
+   "venue": "Location on listing",
+   "online": false,
+   "city": "New York",
+   "country": "United States",
+   "metro": "New York area",
+   "state": "NY",
+   "format": "In person",
+   "cost": "Check listing",
+   "tags": [
+    "cyber"
+   ],
+   "kind": "Meetup",
+   "url": "https://www.meetup.com/hackmanhattan/events/317056484/",
+   "about": "Hack Manhattan Come bring your broken items in need of some TLC to Hack Manhattan for this month's session of the Fixers' Collective. All are welcome, whether you have something to fix or just want to observe and watch.…",
+   "source": "Hack Manhattan",
+   "status": "listed",
+   "cancelReason": null,
+   "rsvp": {
+    "going": 2,
+    "max": 0,
+    "waitlist": 0,
+    "full": false
+   },
+   "tracks": [],
+   "lat": 40.713,
+   "lng": -74.006,
+   "firstSeen": "2026-12-01T05:11-05:00",
    "seq": 0
   },
   {
@@ -12188,13 +11985,13 @@
    "end": "2026-12-18T15:00-08:00",
    "allDay": false,
    "tz": "America/Los_Angeles",
-   "venue": "Location on listing",
-   "online": false,
-   "city": "Seattle",
-   "country": "United States",
-   "metro": "Seattle",
-   "state": "WA",
-   "format": "In person",
+   "venue": "Online",
+   "online": true,
+   "city": "Online",
+   "country": "Online",
+   "metro": "Online",
+   "state": "",
+   "format": "Online",
    "cost": "Check listing",
    "tags": [
     "ai",
@@ -12213,14 +12010,12 @@
     "full": false
    },
    "tracks": [],
-   "lat": 47.604,
-   "lng": -122.33,
    "firstSeen": "2026-11-26T13:18-05:00",
-   "seq": 2,
+   "seq": 3,
    "changes": [
-    "New venue: Location on listing"
+    "New venue: Online"
    ],
-   "changedAt": "2026-11-30T18:26-05:00"
+   "changedAt": "2026-12-01T05:11-05:00"
   },
   {
    "id": "8404855a0608",
@@ -16125,13 +15920,52 @@
    "url": "https://www.meetup.com/dc608madison/events/316673029/",
    "about": "DC608 Join us on our Discord as we team attack a Hack The Box or another capture the flag challenge. This is a free event where anyone can join in. Want to learn Penetration Testing skills or solve a tough Hack The Box?…",
    "source": "DCG Madison",
-   "status": "cancelled",
-   "cancelReason": "No longer listed by the organizer",
+   "status": "listed",
+   "cancelReason": null,
+   "tracks": [
+    "red"
+   ],
    "lat": 43.075,
    "lng": -89.384,
    "firstSeen": "2026-11-25T22:46-05:00",
-   "seq": 1,
-   "cancelledAt": "2026-11-26T13:18-05:00"
+   "seq": 2,
+   "changes": [
+    "Back on after being cancelled"
+   ],
+   "changedAt": "2026-12-01T05:11-05:00"
+  },
+  {
+   "id": "378bdd13089c",
+   "title": "Kodi Connect Cybersecurity (CISO) Leadership: Phoenix | Executive Networking Exchange",
+   "start": "2027-01-28T17:00+00:00",
+   "end": "2027-01-28T21:00+00:00",
+   "allDay": false,
+   "tz": "UTC",
+   "venue": "Phoenix",
+   "online": false,
+   "city": "Phoenix",
+   "country": "United States",
+   "metro": "Phoenix",
+   "state": "AZ",
+   "format": "In person",
+   "cost": "Check listing",
+   "tags": [
+    "cyber"
+   ],
+   "kind": "Meetup",
+   "url": "https://www.wicys.org/event/kodi-connect-cybersecurity-ciso-leadership-phoenix-executive-networking-exchange/",
+   "about": "WiCyS is partnering with Kodi Connect, which hosts exclusive, invite-only gatherings that unite senior cybersecurity leaders in a highly curated, collaborative setting. Through focused discussions and meaningful peer…",
+   "source": "WiCyS events",
+   "status": "listed",
+   "cancelReason": null,
+   "tracks": [
+    "women",
+    "leaders"
+   ],
+   "lat": 33.448,
+   "lng": -112.074,
+   "firstSeen": "2026-12-01T05:11-05:00",
+   "seq": 0
   },
   {
    "id": "isaca6cfdfaf15",
@@ -17917,7 +17751,7 @@
     "ai"
    ],
    "kind": "Meetup",
-   "url": "https://luma.com/ams-feb24",
+   "url": "https://luma.com/ai-builders",
    "about": "Address: StartDock Coworking Prins Hendrikkade StartDock Coworking Prins Hendrikkade Amsterdam, Netherlands",
    "source": "AI Builders",
    "status": "listed",
