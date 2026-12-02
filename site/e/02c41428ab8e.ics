@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Lineup//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:02c41428ab8e@the-lineup
+DTSTAMP:20261202T080319Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20261202
+DTEND;VALUE=DATE:20261205
+SUMMARY:WiCyS India Affiliate | AVAR 2026
+LOCATION:Trident Hotel\, Hyderabad\, India
+DESCRIPTION:Join the WiCyS India Affiliate at AVAR 2026\, one of the most impactful security conferences. This is where global threat researchers and CISOs collaborate on real-world cyber threats\, under the conference theme of… https://www.wicys.org/event/wicys-india-affiliate-avar-2026/
+STATUS:CONFIRMED
+URL:https://www.wicys.org/event/wicys-india-affiliate-avar-2026/
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Tomorrow
+END:VALARM
+END:VEVENT
+END:VCALENDAR

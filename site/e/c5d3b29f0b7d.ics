@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Lineup//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:c5d3b29f0b7d@the-lineup
+DTSTAMP:20261202T080319Z
+SEQUENCE:0
+DTSTART:20261209T013000Z
+DTEND:20261209T023000Z
+SUMMARY:Ignite 2026: What's New\, What's Next?
+LOCATION:Online
+DESCRIPTION:Microsoft Reactor New York Get ready for a deep dive into Microsoft Ignite 2026: What's New\, What's Next? Explore the latest announcements\, innovations\, and roadmap across Microsoft AI\, Copilot\, Microsoft 365\, AI… https://www.meetup.com/microsoft-reactor-new-york/events/317394538/
+STATUS:CONFIRMED
+URL:https://www.meetup.com/microsoft-reactor-new-york/events/317394538/
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Tomorrow
+END:VALARM
+END:VEVENT
+END:VCALENDAR

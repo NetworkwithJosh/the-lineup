@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Lineup//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:isaca4b669a162@the-lineup
+DTSTAMP:20261202T080319Z
+SEQUENCE:0
+DTSTART:20270421T210000Z
+DTEND:20270421T230000Z
+SUMMARY:April 2027 Pittsburgh ISACA Chapter Networking Social
+LOCATION:The Rivers Club\, Pittsburgh\, United States
+DESCRIPTION:ISACA Pittsburgh Chapter event. ISACA chapters are where GRC\, audit and risk people meet\; most offer CPEs. https://engage.isaca.org/pittsburghchapter/events/eventdescription?CalendarEventKey=2287ef41-c236-4920-b1f9-01a2333740f5&CommunityKey=c3d40fb7-d507-4788-908d-a62b1f529d32&Home=%2fpittsburghchapter%2fevents%2fcalendar
+STATUS:CONFIRMED
+URL:https://engage.isaca.org/pittsburghchapter/events/eventdescription?CalendarEventKey=2287ef41-c236-4920-b1f9-01a2333740f5&CommunityKey=c3d40fb7-d507-4788-908d-a62b1f529d32&Home=%2fpittsburghchapter%2fevents%2fcalendar
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Tomorrow
+END:VALARM
+END:VEVENT
+END:VCALENDAR

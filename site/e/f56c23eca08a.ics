@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Lineup//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:f56c23eca08a@the-lineup
+DTSTAMP:20261202T080319Z
+SEQUENCE:0
+DTSTART:20261208T180000Z
+DTEND:20261208T190000Z
+SUMMARY:New Year\, New Bot - Give Your Bot an Agentic Brain
+LOCATION:Online
+DESCRIPTION:Microsoft Reactor New York Build an agentic AI experience with the GitHub Copilot SDK\, integrating the agent with the .NET and Aspire backend and the M5Stack StackChan. Explore agent behaviors and tool use\, then connect… https://www.meetup.com/microsoft-reactor-new-york/events/317164505/
+STATUS:CONFIRMED
+URL:https://www.meetup.com/microsoft-reactor-new-york/events/317164505/
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Tomorrow
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Lineup//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:isacaacc637195@the-lineup
+DTSTAMP:20261202T080319Z
+SEQUENCE:0
+DTSTART:20270113T133000Z
+DTEND:20270113T220000Z
+SUMMARY:FORGE 2027
+LOCATION:Location on listing\, New York\, United States
+DESCRIPTION:ISACA New York Metropolitan Chapter event. ISACA chapters are where GRC\, audit and risk people meet\; most offer CPEs. https://engage.isaca.org/newyorkmetropolitanchapter/events/eventdescription?CalendarEventKey=4f8c25b0-3950-4f74-a0f6-01a2331cb1ce&CommunityKey=bf8a8e3e-101f-4880-a2db-69da2ff823cf&Home=%2fnewyorkmetropolitanchapter%2fevents%2fcalendar
+STATUS:CONFIRMED
+URL:https://engage.isaca.org/newyorkmetropolitanchapter/events/eventdescription?CalendarEventKey=4f8c25b0-3950-4f74-a0f6-01a2331cb1ce&CommunityKey=bf8a8e3e-101f-4880-a2db-69da2ff823cf&Home=%2fnewyorkmetropolitanchapter%2fevents%2fcalendar
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Tomorrow
+END:VALARM
+END:VEVENT
+END:VCALENDAR

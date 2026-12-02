@@ -5,15 +5,15 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:edba52c1ccca@the-lineup
-DTSTAMP:20261201T101431Z
-SEQUENCE:0
+DTSTAMP:20261202T080319Z
+SEQUENCE:1
 DTSTART:20261201T233000Z
-DTEND:20261202T013000Z
+DTEND:20261202T020000Z
 SUMMARY:🍷 Women\, Wine & AI: Sip\, Connect & Explore
 LOCATION:Taste Wine Bar and Market\, Sandy Springs\, United States
-DESCRIPTION:Address: Taste Wine Bar and Market Sandy Springs\, GA United States https://luma.com/efpyuovc
+DESCRIPTION:Address: Taste Wine Bar and Market Sandy Springs\, GA United States https://luma.com/aicatl
 STATUS:CONFIRMED
-URL:https://luma.com/efpyuovc
+URL:https://luma.com/aicatl
 BEGIN:VALARM
 TRIGGER:-P1D
 ACTION:DISPLAY

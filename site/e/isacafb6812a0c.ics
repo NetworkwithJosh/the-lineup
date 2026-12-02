@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Lineup//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:isacafb6812a0c@the-lineup
+DTSTAMP:20261202T080319Z
+SEQUENCE:0
+DTSTART:20270407T123000Z
+DTEND:20270408T203000Z
+SUMMARY:2027 ISACA PGH Spring Seminar
+LOCATION:Location on listing\, Pittsburgh\, United States
+DESCRIPTION:ISACA Pittsburgh Chapter event. ISACA chapters are where GRC\, audit and risk people meet\; most offer CPEs. https://engage.isaca.org/pittsburghchapter/events/eventdescription?CalendarEventKey=e2836ceb-9fbe-456b-bc39-01a2334ab1ad&CommunityKey=c3d40fb7-d507-4788-908d-a62b1f529d32&Home=%2fpittsburghchapter%2fevents%2fcalendar
+STATUS:CONFIRMED
+URL:https://engage.isaca.org/pittsburghchapter/events/eventdescription?CalendarEventKey=e2836ceb-9fbe-456b-bc39-01a2334ab1ad&CommunityKey=c3d40fb7-d507-4788-908d-a62b1f529d32&Home=%2fpittsburghchapter%2fevents%2fcalendar
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Tomorrow
+END:VALARM
+END:VEVENT
+END:VCALENDAR

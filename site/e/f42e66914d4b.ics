@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Lineup//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:f42e66914d4b@the-lineup
+DTSTAMP:20261202T080319Z
+SEQUENCE:0
+DTSTART:20270112T030000Z
+DTEND:20270112T060000Z
+SUMMARY:Palo Alto BioTech & Pharma Startups\, Investors & Professionals Networking Event
+LOCATION:Location on listing\, San Francisco\, United States
+DESCRIPTION:San Francisco Startup Pitch and Networking ✨ To join this event\, please make sure to book your ticket here 👉 Spaces are limited\, and only registered guests with a ticket will be able to attend. Don’t miss out! Join us… https://www.meetup.com/sanfrancisco-startup-pitch-and-networking/events/317046285/
+STATUS:CONFIRMED
+URL:https://www.meetup.com/sanfrancisco-startup-pitch-and-networking/events/317046285/
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Tomorrow
+END:VALARM
+END:VEVENT
+END:VCALENDAR
