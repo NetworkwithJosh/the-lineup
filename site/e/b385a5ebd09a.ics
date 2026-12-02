@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Lineup//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:b385a5ebd09a@the-lineup
+DTSTAMP:20261202T170553Z
+SEQUENCE:0
+DTSTART:20270121T143000Z
+DTEND:20270121T153000Z
+SUMMARY:Where Should Your Next Dollar Go? AI Budget Allocation Across Ad Channels
+LOCATION:Location on listing\, Bangalore\, India
+DESCRIPTION:Cyber Security Group Meetup Every platform says it's performing well. So where should your next dollar go? Google says one thing\, Meta says another and LinkedIn says a third. Each platform grades its own homework\, so… https://www.meetup.com/bangalore-cyber-security-meetup/events/317670540/
+STATUS:CONFIRMED
+URL:https://www.meetup.com/bangalore-cyber-security-meetup/events/317670540/
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Tomorrow
+END:VALARM
+END:VEVENT
+END:VCALENDAR

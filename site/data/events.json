@@ -1,13 +1,13 @@
 {
- "generatedAt": "2026-12-02T03:00-05:00",
+ "generatedAt": "2026-12-02T12:02-05:00",
  "baselineAt": "2026-11-25T12:56-05:00",
  "scraperVersion": "2.6",
  "windowDays": 180,
- "count": 596,
+ "count": 602,
  "changes": {
-  "updated": 19,
-  "new": 260,
-  "cancelled": 17
+  "updated": 20,
+  "new": 271,
+  "cancelled": 18
  },
  "sources": [
   {
@@ -24,17 +24,17 @@
   {
    "source": "OpenSSF events",
    "ok": true,
-   "events": 2
+   "events": 3
   },
   {
    "source": "Cybersecurity conference calendar (Smart Calendars)",
    "ok": true,
-   "events": 6
+   "events": 7
   },
   {
    "source": "Major security conferences (Smart Calendars)",
    "ok": true,
-   "events": 0
+   "events": 1
   },
   {
    "source": "InfoSec Conferences (all)",
@@ -119,7 +119,7 @@
   {
    "source": "Microsoft Reactor New York",
    "ok": true,
-   "events": 6
+   "events": 5
   },
   {
    "source": "AWS New York",
@@ -144,7 +144,7 @@
   {
    "source": "NJ Business and Tech",
    "ok": true,
-   "events": 7
+   "events": 8
   },
   {
    "source": "New Jersey Red Hat Users",
@@ -753,7 +753,7 @@
   {
    "source": "Seattle Business and Technology",
    "ok": true,
-   "events": 7
+   "events": 8
   },
   {
    "source": "Veterans in Technology (Portland)",
@@ -858,7 +858,7 @@
   {
    "source": "Bangalore Cyber Security",
    "ok": true,
-   "events": 2
+   "events": 4
   },
   {
    "source": "Hack The Box Mumbai",
@@ -1334,7 +1334,7 @@
   {
    "source": "TechEquity AI (Silicon Valley)",
    "ok": true,
-   "events": 7
+   "events": 8
   },
   {
    "source": "AI Collective Atlanta",
@@ -1380,7 +1380,7 @@
    "source": "Eventbrite",
    "ok": true,
    "events": 21,
-   "note": "search failed for AK/Anchorage, AR/Little Rock, AR/Fayetteville, CA/San Francisco, CA/Los Angeles, CT/Hartford, CT/New Haven, DE/Wilmington, DE/Dover, GA/Atlanta, GA/Augusta, IA/Des Moines, IL/Chicago, KS/Wichita, KS/Kansas City, LA/New Orleans, LA/Baton Rouge, MD/Baltimore, MD/Columbia, MI/Detroit, MI/Grand Rapids, MO/St. Louis, MO/Kansas City, MT/Billings, MT/Missoula, ND/Fargo, NH/Manchester, NM/Albuquerque, NY/New York, NY/Albany, OK/Oklahoma City, OK/Tulsa, PA/Philadelphia, PA/Pittsburgh, SC/Columbia, SC/Charleston, TN/Nashville, TN/Knoxville, UT/Salt Lake City, VT/Burlington, WI/Milwaukee, WI/Madison, WY/Cheyenne"
+   "note": "search failed for AL/Huntsville, AL/Birmingham, AZ/Phoenix, AZ/Tucson, CO/Denver, CO/Colorado Springs, DC/Washington, FL/Miami, FL/Tampa, HI/Honolulu, ID/Boise, IN/Indianapolis, KY/Louisville, KY/Lexington, MA/Boston, ME/Portland, MN/Minneapolis, MS/Jackson, NC/Charlotte, NC/Raleigh, NE/Omaha, NE/Lincoln, NJ/Newark, NJ/Princeton, NV/Las Vegas, NV/Reno, OH/Columbus, OH/Cleveland, OR/Portland, RI/Providence, SD/Sioux Falls, TX/Austin, TX/Dallas, VA/Arlington, VA/Richmond, WA/Seattle, WV/Charleston"
   }
  ],
  "events": [
@@ -1656,37 +1656,6 @@
    "cancelledAt": "2026-11-15T12:05-05:00"
   },
   {
-   "id": "c495dfd328db",
-   "title": "WiCyS Professional Affiliate Leaders Only Meeting",
-   "start": "2026-12-01T19:00+00:00",
-   "end": "2026-12-02T13:00+00:00",
-   "allDay": false,
-   "tz": "UTC",
-   "venue": "Online",
-   "online": true,
-   "city": "Online",
-   "country": "Online",
-   "metro": "Online",
-   "state": "",
-   "format": "Online",
-   "cost": "Check listing",
-   "tags": [
-    "cyber"
-   ],
-   "kind": "Meetup",
-   "url": "https://www.wicys.org/event/wicys-professional-affiliate-leaders-only-meeting-9/2026-12-01/",
-   "about": "WiCyS Professional Affiliate Leaders-Only Meeting: We are all Stronger Together. As WiCyS professional affiliates trailblaze through their regional, specialty, or corporate affiliate programs, we collectively meet…",
-   "source": "WiCyS events",
-   "status": "listed",
-   "cancelReason": null,
-   "tracks": [
-    "women",
-    "leaders"
-   ],
-   "firstSeen": "2026-11-15T12:04-05:00",
-   "seq": 0
-  },
-  {
    "id": "2bc985197ad6",
    "title": "Vibe Night in Sandy Springs (w/ The AI Collective)",
    "start": "2026-12-01T22:30+00:00",
@@ -1956,14 +1925,15 @@
    "url": "https://www.wicys.org/event/wicys-professional-affiliate-international-leaders-only-meeting-10/2026-12-02/",
    "about": "WiCyS Professional Affiliate Leaders-Only Meeting: We are all Stronger Together. As WiCyS professional affiliates trail blaze through their regional, specialty, or corporate affiliate programs, we collectively meet…",
    "source": "WiCyS events",
-   "status": "listed",
-   "cancelReason": null,
+   "status": "cancelled",
+   "cancelReason": "No longer listed by the organizer",
    "tracks": [
     "women",
     "leaders"
    ],
    "firstSeen": "2026-11-15T12:04-05:00",
-   "seq": 0
+   "seq": 1,
+   "cancelledAt": "2026-12-02T12:02-05:00"
   },
   {
    "id": "eaf52da390ac",
@@ -1989,8 +1959,8 @@
    "url": "https://www.wicys.org/event/wicys-women-in-security-breakfast-at-aws-reinvent/",
    "about": "AWS re:Invent runs more than 2,000 sessions and few are built for the women who run security. This one is. Join Fortinet, AWS and WiCyS for a private breakfast on Wednesday, December 2 at Braseria by EDO, 1 mile from…",
    "source": "WiCyS events",
-   "status": "listed",
-   "cancelReason": null,
+   "status": "cancelled",
+   "cancelReason": "No longer listed by the organizer",
    "tracks": [
     "cloud",
     "women"
@@ -1998,7 +1968,8 @@
    "lat": 36.167,
    "lng": -115.148,
    "firstSeen": "2026-11-15T12:04-05:00",
-   "seq": 0
+   "seq": 1,
+   "cancelledAt": "2026-12-02T12:02-05:00"
   },
   {
    "id": "ebdf8e61015f",
@@ -2084,8 +2055,8 @@
    "url": "https://www.meetup.com/microsoft-reactor-new-york/events/317129740/",
    "about": "Microsoft Reactor New York In this webinar, you'll learn what Infobip and Microsoft have prepared to make your ACS migration smooth - from signup and onboarding with Infobip, to configuring your connection points back…",
    "source": "Microsoft Reactor New York",
-   "status": "listed",
-   "cancelReason": null,
+   "status": "cancelled",
+   "cancelReason": "No longer listed by the organizer",
    "rsvp": {
     "going": 8,
     "max": 0,
@@ -2094,11 +2065,12 @@
    },
    "tracks": [],
    "firstSeen": "2026-11-18T13:52-05:00",
-   "seq": 1,
+   "seq": 2,
    "changes": [
     "New venue: Online"
    ],
-   "changedAt": "2026-11-26T18:15-05:00"
+   "changedAt": "2026-11-26T18:15-05:00",
+   "cancelledAt": "2026-12-02T12:02-05:00"
   },
   {
    "id": "ebaff799cd95",
@@ -2249,13 +2221,14 @@
    "url": "https://www.wicys.org/event/webinar-post-quantum-migration-in-practice-assessing-readiness-and-planning-strategically/",
    "about": "As the transition to post-quantum cryptography (PQC) gains momentum, organizations face a critical challenge: moving beyond initial preparation to make informed decisions about migration strategy, technology readiness…",
    "source": "WiCyS events",
-   "status": "listed",
-   "cancelReason": null,
+   "status": "cancelled",
+   "cancelReason": "No longer listed by the organizer",
    "tracks": [
     "women"
    ],
    "firstSeen": "2026-11-15T12:04-05:00",
-   "seq": 1
+   "seq": 2,
+   "cancelledAt": "2026-12-02T12:02-05:00"
   },
   {
    "id": "7173c4098718",
@@ -2347,8 +2320,8 @@
    "url": "https://luma.com/event/evt-qUGv2h03rWXmX1F",
    "about": "Address: Check event page for more details.",
    "source": "The AI Collective",
-   "status": "listed",
-   "cancelReason": null,
+   "status": "cancelled",
+   "cancelReason": "No longer listed by the organizer",
    "rsvp": {
     "going": 0,
     "max": 0,
@@ -2361,7 +2334,8 @@
    "lat": 33.448,
    "lng": -112.074,
    "firstSeen": "2026-11-15T17:32-05:00",
-   "seq": 0
+   "seq": 1,
+   "cancelledAt": "2026-12-02T12:02-05:00"
   },
   {
    "id": "0040f996dc25",
@@ -2643,7 +2617,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 9,
+    "going": 8,
     "max": 0,
     "waitlist": 0,
     "full": false
@@ -2749,7 +2723,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 20,
+    "going": 17,
     "max": 0,
     "waitlist": 0,
     "full": false
@@ -2905,7 +2879,7 @@
     "max": 0,
     "waitlist": 0,
     "full": false,
-    "left": 86,
+    "left": 83,
     "near": false
    },
    "tracks": [],
@@ -3007,7 +2981,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 76,
+    "going": 82,
     "max": 0,
     "waitlist": 0,
     "full": false,
@@ -3308,7 +3282,7 @@
    "id": "6998f7ce31fc",
    "title": "AI Builders Hamburg - Bring Your Own Laptop Edition - Dec 3",
    "start": "2026-12-03T17:30+00:00",
-   "end": "2026-12-03T21:00+00:00",
+   "end": "2026-12-03T22:00+00:00",
    "allDay": false,
    "tz": null,
    "venue": "House of AI Hamburg",
@@ -3323,7 +3297,7 @@
     "ai"
    ],
    "kind": "Meetup",
-   "url": "https://luma.com/hamburg-dec3",
+   "url": "https://luma.com/ham-dec3",
    "about": "Address: House of AI Hamburg House of AI Hamburg, Germany",
    "source": "AI Builders",
    "status": "listed",
@@ -3340,7 +3314,11 @@
    "lat": 53.55,
    "lng": 10.001,
    "firstSeen": "2026-11-15T17:32-05:00",
-   "seq": 0
+   "seq": 1,
+   "changes": [
+    "Now Dec 3 at 5:30 PM (was Dec 3 at 5:30 PM)"
+   ],
+   "changedAt": "2026-12-02T12:02-05:00"
   },
   {
    "id": "aea9de3bb6d0",
@@ -3439,7 +3417,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 8,
+    "going": 7,
     "max": 0,
     "waitlist": 0,
     "full": false
@@ -3619,7 +3597,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 2,
+    "going": 1,
     "max": 0,
     "waitlist": 0,
     "full": false
@@ -3657,7 +3635,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 11,
+    "going": 10,
     "max": 0,
     "waitlist": 0,
     "full": false
@@ -3733,7 +3711,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 2,
+    "going": 3,
     "max": 0,
     "waitlist": 0,
     "full": false
@@ -3877,7 +3855,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 28,
+    "going": 26,
     "max": 35,
     "waitlist": 0,
     "full": false
@@ -3993,7 +3971,7 @@
     "max": 0,
     "waitlist": 0,
     "full": false,
-    "left": 16,
+    "left": 15,
     "near": false
    },
    "tracks": [],
@@ -4089,7 +4067,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 6,
+    "going": 5,
     "max": 0,
     "waitlist": 0,
     "full": false
@@ -4578,7 +4556,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 4,
+    "going": 5,
     "max": 0,
     "waitlist": 0,
     "full": false
@@ -5030,7 +5008,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 2,
+    "going": 1,
     "max": 0,
     "waitlist": 0,
     "full": false
@@ -5274,7 +5252,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 20,
+    "going": 21,
     "max": 30,
     "waitlist": 0,
     "full": false
@@ -5461,7 +5439,7 @@
    "rsvp": {
     "going": 12,
     "max": 12,
-    "waitlist": 1,
+    "waitlist": 0,
     "full": true
    },
    "tracks": [],
@@ -5700,7 +5678,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 8,
+    "going": 7,
     "max": 0,
     "waitlist": 0,
     "full": false
@@ -6205,7 +6183,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 114,
+    "going": 116,
     "max": 280,
     "waitlist": 0,
     "full": false
@@ -6315,7 +6293,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 30,
+    "going": 28,
     "max": 0,
     "waitlist": 0,
     "full": false
@@ -6425,7 +6403,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 13,
+    "going": 12,
     "max": 0,
     "waitlist": 0,
     "full": false
@@ -6829,7 +6807,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 2,
+    "going": 3,
     "max": 0,
     "waitlist": 0,
     "full": false,
@@ -6905,7 +6883,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 3,
+    "going": 4,
     "max": 0,
     "waitlist": 0,
     "full": false
@@ -7305,7 +7283,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 14,
+    "going": 13,
     "max": 0,
     "waitlist": 0,
     "full": false
@@ -7383,7 +7361,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 11,
+    "going": 10,
     "max": 35,
     "waitlist": 0,
     "full": false
@@ -7560,7 +7538,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 14,
+    "going": 16,
     "max": 0,
     "waitlist": 0,
     "full": false,
@@ -7734,7 +7712,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 12,
+    "going": 13,
     "max": 0,
     "waitlist": 0,
     "full": false
@@ -8093,7 +8071,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 18,
+    "going": 19,
     "max": 40,
     "waitlist": 0,
     "full": false
@@ -8131,7 +8109,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 8,
+    "going": 6,
     "max": 0,
     "waitlist": 0,
     "full": false
@@ -8425,7 +8403,7 @@
     "max": 0,
     "waitlist": 0,
     "full": false,
-    "left": 86,
+    "left": 85,
     "near": false
    },
    "tracks": [],
@@ -8710,7 +8688,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 4,
+    "going": 3,
     "max": 0,
     "waitlist": 0,
     "full": false
@@ -9022,7 +9000,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 7,
+    "going": 6,
     "max": 15,
     "waitlist": 0,
     "full": false
@@ -9181,6 +9159,76 @@
    "lat": 40.713,
    "lng": -74.006,
    "firstSeen": "2026-11-28T21:38-05:00",
+   "seq": 0
+  },
+  {
+   "id": "28e420369a23",
+   "title": "Doing More with Limited Resources: Prioritizing Public Sector AI Projects",
+   "start": "2026-12-14T09:00-08:00",
+   "end": "2026-12-14T10:00-08:00",
+   "allDay": false,
+   "tz": "America/Los_Angeles",
+   "venue": "Online",
+   "online": true,
+   "city": "Online",
+   "country": "Online",
+   "metro": "Online",
+   "state": "",
+   "format": "Online",
+   "cost": "Check listing",
+   "tags": [
+    "ai",
+    "it"
+   ],
+   "kind": "Meetup",
+   "url": "https://www.meetup.com/seattle-business-and-technology-meetup-group/events/317671574/",
+   "about": "Seattle Business and Technology Meetup Group Are limited resources holding back your public sector AI projects? Discover how to prioritize AI initiatives that deliver greater efficiency, better public services, stronger…",
+   "source": "Seattle Business and Technology",
+   "status": "listed",
+   "cancelReason": null,
+   "rsvp": {
+    "going": 1,
+    "max": 0,
+    "waitlist": 0,
+    "full": false
+   },
+   "tracks": [],
+   "firstSeen": "2026-12-02T12:02-05:00",
+   "seq": 0
+  },
+  {
+   "id": "486f09f24f3a",
+   "title": "Doing More with Limited Resources: Prioritizing Public Sector AI Projects",
+   "start": "2026-12-14T12:00-05:00",
+   "end": "2026-12-14T13:00-05:00",
+   "allDay": false,
+   "tz": "America/New_York",
+   "venue": "Online",
+   "online": true,
+   "city": "Online",
+   "country": "Online",
+   "metro": "Online",
+   "state": "",
+   "format": "Online",
+   "cost": "Check listing",
+   "tags": [
+    "ai",
+    "it"
+   ],
+   "kind": "Meetup",
+   "url": "https://www.meetup.com/new-jersey-business-and-tech-meetup/events/317671573/",
+   "about": "New Jersey Business and Tech Meetup Are limited resources holding back your public sector AI projects? Discover how to prioritize AI initiatives that deliver greater efficiency, better public services, stronger…",
+   "source": "NJ Business and Tech",
+   "status": "listed",
+   "cancelReason": null,
+   "rsvp": {
+    "going": 1,
+    "max": 0,
+    "waitlist": 0,
+    "full": false
+   },
+   "tracks": [],
+   "firstSeen": "2026-12-02T12:02-05:00",
    "seq": 0
   },
   {
@@ -9354,7 +9402,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 4,
+    "going": 3,
     "max": 0,
     "waitlist": 0,
     "full": false
@@ -9464,7 +9512,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 13,
+    "going": 14,
     "max": 0,
     "waitlist": 0,
     "full": false
@@ -9618,7 +9666,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 15,
+    "going": 14,
     "max": 0,
     "waitlist": 0,
     "full": false
@@ -9828,6 +9876,36 @@
    "changedAt": "2026-11-26T18:15-05:00"
   },
   {
+   "id": "f01b3ed5b6ae",
+   "title": "Grounds for Discussion",
+   "start": "2026-12-15T12:30+00:00",
+   "end": "2026-12-15T14:00+00:00",
+   "allDay": false,
+   "tz": null,
+   "venue": "Hendershot's",
+   "online": false,
+   "city": "Athens",
+   "country": "United States",
+   "metro": "Athens",
+   "state": "GA",
+   "format": "In person",
+   "cost": "Check listing",
+   "tags": [
+    "ai"
+   ],
+   "kind": "Meetup",
+   "url": "https://luma.com/genai-collective",
+   "about": "Address: Hendershot's Athens, GA United States",
+   "source": "The AI Collective",
+   "status": "listed",
+   "cancelReason": null,
+   "tracks": [],
+   "lat": 33.96,
+   "lng": -83.376,
+   "firstSeen": "2026-12-02T12:02-05:00",
+   "seq": 0
+  },
+  {
    "id": "d641c1caac8c",
    "title": "Webinar | Building a Defense-in-Depth AI Security Strategy on AWS",
    "start": "2026-12-15T13:00+00:00",
@@ -9928,7 +10006,7 @@
     "max": 0,
     "waitlist": 0,
     "full": false,
-    "left": 32,
+    "left": 29,
     "near": false
    },
    "tracks": [],
@@ -10001,7 +10079,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 74,
+    "going": 72,
     "max": 90,
     "waitlist": 0,
     "full": false
@@ -10068,7 +10146,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 4,
+    "going": 3,
     "max": 0,
     "waitlist": 0,
     "full": false
@@ -10240,7 +10318,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 31,
+    "going": 34,
     "max": 0,
     "waitlist": 0,
     "full": false
@@ -10524,7 +10602,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 41,
+    "going": 43,
     "max": 50,
     "waitlist": 0,
     "full": false
@@ -10599,7 +10677,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 2,
+    "going": 1,
     "max": 0,
     "waitlist": 0,
     "full": false
@@ -10665,7 +10743,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 11,
+    "going": 10,
     "max": 0,
     "waitlist": 0,
     "full": false
@@ -10703,7 +10781,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 41,
+    "going": 44,
     "max": 0,
     "waitlist": 0,
     "full": false
@@ -10741,7 +10819,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 7,
+    "going": 6,
     "max": 0,
     "waitlist": 0,
     "full": false
@@ -11092,7 +11170,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 4,
+    "going": 5,
     "max": 0,
     "waitlist": 0,
     "full": false
@@ -11201,7 +11279,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 8,
+    "going": 7,
     "max": 60,
     "waitlist": 0,
     "full": false
@@ -11451,7 +11529,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 3,
+    "going": 2,
     "max": 0,
     "waitlist": 0,
     "full": false
@@ -11522,7 +11600,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 72,
+    "going": 75,
     "max": 0,
     "waitlist": 0,
     "full": false,
@@ -12337,6 +12415,35 @@
    "lat": 45.52,
    "lng": -122.674,
    "firstSeen": "2026-11-26T18:15-05:00",
+   "seq": 0
+  },
+  {
+   "id": "dc4f20661ece",
+   "title": "Calendar link ends Dec 31: the calendar continues in the Smart Calendars app",
+   "start": "2026-12-31",
+   "end": "2026-12-31",
+   "allDay": true,
+   "tz": null,
+   "venue": "Location on listing",
+   "online": false,
+   "city": "Location on listing",
+   "country": "Unknown",
+   "metro": "",
+   "state": "",
+   "format": "In person",
+   "cost": "Free",
+   "tags": [
+    "ai",
+    "cyber"
+   ],
+   "kind": "Event",
+   "url": "https://www.smartcalendars.ai/en/feeds?utm_source=calendar_notice&utm_medium=ics&utm_campaign=link-cut-2026",
+   "about": "This calendar’s subscription link stops updating after December 31, 2026. The calendar itself continues for free in the Smart Calendars app. Der Abo-Link dieses Kalenders wird nach dem 31. Dezember 2026 nicht mehr…",
+   "source": "Cybersecurity conference calendar (Smart Calendars)",
+   "status": "listed",
+   "cancelReason": null,
+   "tracks": [],
+   "firstSeen": "2026-12-02T12:02-05:00",
    "seq": 0
   },
   {
@@ -14816,15 +14923,18 @@
    "url": "https://www.wicys.org/event/wicys-senior-leaders-network-2-2-2/2027-01-21/",
    "about": "The Executive Leaders Network brings together top cybersecurity leaders to share insights, solve challenges, and build a trusted community of peers. In a field that is constantly changing and where leadership can often…",
    "source": "WiCyS events",
-   "status": "cancelled",
-   "cancelReason": "No longer listed by the organizer",
+   "status": "listed",
+   "cancelReason": null,
    "tracks": [
     "women",
     "leaders"
    ],
    "firstSeen": "2026-11-15T12:04-05:00",
-   "seq": 3,
-   "cancelledAt": "2026-12-02T03:00-05:00"
+   "seq": 4,
+   "changes": [
+    "Back on after being cancelled"
+   ],
+   "changedAt": "2026-12-02T12:02-05:00"
   },
   {
    "id": "365058b97122",
@@ -14848,8 +14958,8 @@
    "url": "https://www.wicys.org/event/kodi-connect-cybersecurity-ciso-leadership-pittsburgh-executive-networking-exchange/",
    "about": "WiCyS is partnering with Kodi Connect, which hosts exclusive, invite-only gatherings that unite senior cybersecurity leaders in a highly curated, collaborative setting. Through focused discussions and meaningful peer…",
    "source": "WiCyS events",
-   "status": "cancelled",
-   "cancelReason": "No longer listed by the organizer",
+   "status": "listed",
+   "cancelReason": null,
    "tracks": [
     "women",
     "leaders"
@@ -14857,8 +14967,11 @@
    "lat": 40.441,
    "lng": -80.003,
    "firstSeen": "2026-11-26T13:18-05:00",
-   "seq": 1,
-   "cancelledAt": "2026-12-02T03:00-05:00"
+   "seq": 2,
+   "changes": [
+    "Back on after being cancelled"
+   ],
+   "changedAt": "2026-12-02T12:02-05:00"
   },
   {
    "id": "7659a853e2b7",
@@ -15055,6 +15168,37 @@
    "lat": 40.76,
    "lng": -111.887,
    "firstSeen": "2026-11-26T18:15-05:00",
+   "seq": 0
+  },
+  {
+   "id": "b385a5ebd09a",
+   "title": "Where Should Your Next Dollar Go? AI Budget Allocation Across Ad Channels",
+   "start": "2027-01-21T20:00+05:30",
+   "end": "2027-01-21T21:00+05:30",
+   "allDay": false,
+   "tz": "Asia/Kolkata",
+   "venue": "Location on listing",
+   "online": false,
+   "city": "Bangalore",
+   "country": "India",
+   "metro": "Bangalore",
+   "state": "",
+   "format": "In person",
+   "cost": "Check listing",
+   "tags": [
+    "ai",
+    "cyber"
+   ],
+   "kind": "Meetup",
+   "url": "https://www.meetup.com/bangalore-cyber-security-meetup/events/317670540/",
+   "about": "Cyber Security Group Meetup Every platform says it's performing well. So where should your next dollar go? Google says one thing, Meta says another and LinkedIn says a third. Each platform grades its own homework, so…",
+   "source": "Bangalore Cyber Security",
+   "status": "listed",
+   "cancelReason": null,
+   "tracks": [],
+   "lat": 12.977,
+   "lng": 77.59,
+   "firstSeen": "2026-12-02T12:02-05:00",
    "seq": 0
   },
   {
@@ -15434,7 +15578,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 49,
+    "going": 50,
     "max": 0,
     "waitlist": 0,
     "full": false,
@@ -15508,8 +15652,8 @@
    "url": "https://www.wicys.org/event/kodi-connect-it-cio-leadership-phoenix-executive-networking-exchange/",
    "about": "WiCyS is partnering with Kodi Connect, which hosts exclusive, invite-only gatherings that unite senior cybersecurity leaders in a highly curated, collaborative setting. Through focused discussions and meaningful peer…",
    "source": "WiCyS events",
-   "status": "cancelled",
-   "cancelReason": "No longer listed by the organizer",
+   "status": "listed",
+   "cancelReason": null,
    "tracks": [
     "women",
     "leaders"
@@ -15517,8 +15661,11 @@
    "lat": 33.448,
    "lng": -112.074,
    "firstSeen": "2026-11-26T15:42-05:00",
-   "seq": 1,
-   "cancelledAt": "2026-12-02T03:00-05:00"
+   "seq": 2,
+   "changes": [
+    "Back on after being cancelled"
+   ],
+   "changedAt": "2026-12-02T12:02-05:00"
   },
   {
    "id": "22f200bd9796",
@@ -15680,8 +15827,8 @@
    "url": "https://www.wicys.org/event/kodi-connect-cybersecurity-ciso-leadership-phoenix-executive-networking-exchange/",
    "about": "WiCyS is partnering with Kodi Connect, which hosts exclusive, invite-only gatherings that unite senior cybersecurity leaders in a highly curated, collaborative setting. Through focused discussions and meaningful peer…",
    "source": "WiCyS events",
-   "status": "cancelled",
-   "cancelReason": "No longer listed by the organizer",
+   "status": "listed",
+   "cancelReason": null,
    "tracks": [
     "women",
     "leaders"
@@ -15689,8 +15836,11 @@
    "lat": 33.448,
    "lng": -112.074,
    "firstSeen": "2026-12-01T05:11-05:00",
-   "seq": 1,
-   "cancelledAt": "2026-12-02T03:00-05:00"
+   "seq": 2,
+   "changes": [
+    "Back on after being cancelled"
+   ],
+   "changedAt": "2026-12-02T12:02-05:00"
   },
   {
    "id": "isaca6cfdfaf15",
@@ -15937,6 +16087,44 @@
    "seq": 0
   },
   {
+   "id": "7f16a5dddbd3",
+   "title": "CMOs | A Private Dinner",
+   "start": "2027-02-03T02:30+00:00",
+   "end": "2027-02-03T04:30+00:00",
+   "allDay": false,
+   "tz": null,
+   "venue": "Financial District",
+   "online": false,
+   "city": "San Francisco",
+   "country": "United States",
+   "metro": "San Francisco Bay Area",
+   "state": "CA",
+   "format": "In person",
+   "cost": "Check listing",
+   "tags": [
+    "ai"
+   ],
+   "kind": "Meetup",
+   "url": "https://luma.com/71ksy4ki",
+   "about": "Address: Financial District, San Francisco, CA",
+   "source": "TechEquity AI (Silicon Valley)",
+   "status": "listed",
+   "cancelReason": null,
+   "rsvp": {
+    "going": 0,
+    "max": 0,
+    "waitlist": 0,
+    "full": false,
+    "left": 8,
+    "near": false
+   },
+   "tracks": [],
+   "lat": 37.788,
+   "lng": -122.408,
+   "firstSeen": "2026-12-02T12:02-05:00",
+   "seq": 0
+  },
+  {
    "id": "1d1dede922e4",
    "title": "DEF CON 610 Monthly Meetup",
    "start": "2027-02-03T18:00-05:00",
@@ -16060,6 +16248,37 @@
    "lat": 29.759,
    "lng": -95.368,
    "firstSeen": "2026-11-26T18:15-05:00",
+   "seq": 0
+  },
+  {
+   "id": "d2881ea87017",
+   "title": "Which Campaigns Actually Bring Revenue? Automated Attribution with Ads + CRM",
+   "start": "2027-02-04T20:00+05:30",
+   "end": "2027-02-04T21:00+05:30",
+   "allDay": false,
+   "tz": "Asia/Kolkata",
+   "venue": "Location on listing",
+   "online": false,
+   "city": "Bangalore",
+   "country": "India",
+   "metro": "Bangalore",
+   "state": "",
+   "format": "In person",
+   "cost": "Check listing",
+   "tags": [
+    "ai",
+    "cyber"
+   ],
+   "kind": "Meetup",
+   "url": "https://www.meetup.com/bangalore-cyber-security-meetup/events/317670587/",
+   "about": "Cyber Security Group Meetup Ad platforms report leads. Finance cares about revenue. The gap between the two is where marketing budgets get questioned. Most teams can say which campaigns produced leads, but very few can…",
+   "source": "Bangalore Cyber Security",
+   "status": "listed",
+   "cancelReason": null,
+   "tracks": [],
+   "lat": 12.977,
+   "lng": 77.59,
+   "firstSeen": "2026-12-02T12:02-05:00",
    "seq": 0
   },
   {
@@ -18691,6 +18910,34 @@
    "lat": 30.509,
    "lng": -97.679,
    "firstSeen": "2026-11-26T18:15-05:00",
+   "seq": 0
+  },
+  {
+   "id": "759d0a3cf62a",
+   "title": "KubeCon + CloudNativeCon Europe",
+   "start": "2027-03-15",
+   "end": "2027-03-18",
+   "allDay": true,
+   "tz": null,
+   "venue": "Location on listing",
+   "online": false,
+   "city": "Location on listing",
+   "country": "Unknown",
+   "metro": "",
+   "state": "",
+   "format": "In person",
+   "cost": "Check listing",
+   "tags": [
+    "cyber"
+   ],
+   "kind": "Conference",
+   "url": "https://openssf.org/event/kubecon-cloudnativecon-europe/",
+   "about": "",
+   "source": "OpenSSF events",
+   "status": "listed",
+   "cancelReason": null,
+   "tracks": [],
+   "firstSeen": "2026-12-02T12:02-05:00",
    "seq": 0
   },
   {

@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Lineup//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:d2881ea87017@the-lineup
+DTSTAMP:20261202T170553Z
+SEQUENCE:0
+DTSTART:20270204T143000Z
+DTEND:20270204T153000Z
+SUMMARY:Which Campaigns Actually Bring Revenue? Automated Attribution with Ads + CRM
+LOCATION:Location on listing\, Bangalore\, India
+DESCRIPTION:Cyber Security Group Meetup Ad platforms report leads. Finance cares about revenue. The gap between the two is where marketing budgets get questioned. Most teams can say which campaigns produced leads\, but very few can… https://www.meetup.com/bangalore-cyber-security-meetup/events/317670587/
+STATUS:CONFIRMED
+URL:https://www.meetup.com/bangalore-cyber-security-meetup/events/317670587/
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Tomorrow
+END:VALARM
+END:VEVENT
+END:VCALENDAR

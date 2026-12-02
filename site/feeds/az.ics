@@ -7,20 +7,8 @@ X-WR-CALNAME:The Lineup: cyber, AI + IT meetups
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
-UID:e1cebb2aa757@the-lineup
-DTSTAMP:20261202T080319Z
-SEQUENCE:0
-DTSTART:20261202T153000Z
-DTEND:20261202T183000Z
-SUMMARY:Checking the checkers: AI\, Evidence and Health Claims (w/ The AI Collective)
-LOCATION:Location on listing\, Phoenix\, United States
-DESCRIPTION:Address: Check event page for more details. https://luma.com/event/evt-qUGv2h03rWXmX1F
-STATUS:CONFIRMED
-URL:https://luma.com/event/evt-qUGv2h03rWXmX1F
-END:VEVENT
-BEGIN:VEVENT
 UID:fc345f810553@the-lineup
-DTSTAMP:20261202T080319Z
+DTSTAMP:20261202T170553Z
 SEQUENCE:0
 DTSTART:20261204T020000Z
 DTEND:20261204T043000Z
@@ -32,7 +20,7 @@ URL:https://www.meetup.com/evsecaz/events/317079517/
 END:VEVENT
 BEGIN:VEVENT
 UID:3bb14087a4e5@the-lineup
-DTSTAMP:20261202T080319Z
+DTSTAMP:20261202T170553Z
 SEQUENCE:0
 DTSTART:20261204T183000Z
 DTEND:20261204T223000Z
@@ -44,7 +32,7 @@ URL:https://www.meetup.com/protectphx/events/317607005/
 END:VEVENT
 BEGIN:VEVENT
 UID:ebcad4d6e3c5@the-lineup
-DTSTAMP:20261202T080319Z
+DTSTAMP:20261202T170553Z
 SEQUENCE:0
 DTSTART:20261211T143000Z
 DTEND:20261212T000000Z
@@ -56,7 +44,7 @@ URL:https://www.eventbrite.com/e/2026-state-of-arizona-cyber-summit-tickets-1990
 END:VEVENT
 BEGIN:VEVENT
 UID:63fe8f707af9@the-lineup
-DTSTAMP:20261202T080319Z
+DTSTAMP:20261202T170553Z
 SEQUENCE:0
 DTSTART:20261215T010000Z
 DTEND:20261215T023000Z
@@ -68,7 +56,7 @@ URL:https://www.meetup.com/protectphx/events/314852197/
 END:VEVENT
 BEGIN:VEVENT
 UID:eb773a54cbcd@the-lineup
-DTSTAMP:20261202T080319Z
+DTSTAMP:20261202T170553Z
 SEQUENCE:0
 DTSTART:20270107T170000Z
 DTEND:20270107T230000Z
@@ -80,7 +68,7 @@ URL:https://www.eventbrite.com/e/global-converged-intelligence-security-summit-t
 END:VEVENT
 BEGIN:VEVENT
 UID:eb3b682ec11c@the-lineup
-DTSTAMP:20261202T080319Z
+DTSTAMP:20261202T170553Z
 SEQUENCE:0
 DTSTART:20270108T020000Z
 DTEND:20270108T030000Z
@@ -91,8 +79,32 @@ STATUS:CONFIRMED
 URL:https://www.eventbrite.com/e/cyber-security-tickets-2003809752912
 END:VEVENT
 BEGIN:VEVENT
+UID:5220f8923261@the-lineup
+DTSTAMP:20261202T170553Z
+SEQUENCE:2
+DTSTART:20270127T170000Z
+DTEND:20270127T210000Z
+SUMMARY:Kodi Connect IT (CIO) Leadership: Phoenix | Executive Networking Exchange
+LOCATION:Phoenix\, Phoenix\, United States
+DESCRIPTION:WiCyS is partnering with Kodi Connect\, which hosts exclusive\, invite-only gatherings that unite senior cybersecurity leaders in a highly curated\, collaborative setting. Through focused discussions and meaningful peer… https://www.wicys.org/event/kodi-connect-it-cio-leadership-phoenix-executive-networking-exchange/
+STATUS:CONFIRMED
+URL:https://www.wicys.org/event/kodi-connect-it-cio-leadership-phoenix-executive-networking-exchange/
+END:VEVENT
+BEGIN:VEVENT
+UID:378bdd13089c@the-lineup
+DTSTAMP:20261202T170553Z
+SEQUENCE:2
+DTSTART:20270128T170000Z
+DTEND:20270128T210000Z
+SUMMARY:Kodi Connect Cybersecurity (CISO) Leadership: Phoenix | Executive Networking Exchange
+LOCATION:Phoenix\, Phoenix\, United States
+DESCRIPTION:WiCyS is partnering with Kodi Connect\, which hosts exclusive\, invite-only gatherings that unite senior cybersecurity leaders in a highly curated\, collaborative setting. Through focused discussions and meaningful peer… https://www.wicys.org/event/kodi-connect-cybersecurity-ciso-leadership-phoenix-executive-networking-exchange/
+STATUS:CONFIRMED
+URL:https://www.wicys.org/event/kodi-connect-cybersecurity-ciso-leadership-phoenix-executive-networking-exchange/
+END:VEVENT
+BEGIN:VEVENT
 UID:b025929dd1df@the-lineup
-DTSTAMP:20261202T080319Z
+DTSTAMP:20261202T170553Z
 SEQUENCE:0
 DTSTART:20270203T023000Z
 DTEND:20270203T040000Z

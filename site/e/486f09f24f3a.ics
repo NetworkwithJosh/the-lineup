@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Lineup//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:486f09f24f3a@the-lineup
+DTSTAMP:20261202T170553Z
+SEQUENCE:0
+DTSTART:20261214T170000Z
+DTEND:20261214T180000Z
+SUMMARY:Doing More with Limited Resources: Prioritizing Public Sector AI Projects
+LOCATION:Online
+DESCRIPTION:New Jersey Business and Tech Meetup Are limited resources holding back your public sector AI projects? Discover how to prioritize AI initiatives that deliver greater efficiency\, better public services\, stronger… https://www.meetup.com/new-jersey-business-and-tech-meetup/events/317671573/
+STATUS:CONFIRMED
+URL:https://www.meetup.com/new-jersey-business-and-tech-meetup/events/317671573/
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Tomorrow
+END:VALARM
+END:VEVENT
+END:VCALENDAR

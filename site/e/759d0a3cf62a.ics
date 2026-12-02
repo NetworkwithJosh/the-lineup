@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Lineup//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:759d0a3cf62a@the-lineup
+DTSTAMP:20261202T170553Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270315
+DTEND;VALUE=DATE:20270319
+SUMMARY:KubeCon + CloudNativeCon Europe
+LOCATION:Location on listing\, Location on listing
+DESCRIPTION:https://openssf.org/event/kubecon-cloudnativecon-europe/
+STATUS:CONFIRMED
+URL:https://openssf.org/event/kubecon-cloudnativecon-europe/
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Tomorrow
+END:VALARM
+END:VEVENT
+END:VCALENDAR

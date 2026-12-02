@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Lineup//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:28e420369a23@the-lineup
+DTSTAMP:20261202T170553Z
+SEQUENCE:0
+DTSTART:20261214T170000Z
+DTEND:20261214T180000Z
+SUMMARY:Doing More with Limited Resources: Prioritizing Public Sector AI Projects
+LOCATION:Online
+DESCRIPTION:Seattle Business and Technology Meetup Group Are limited resources holding back your public sector AI projects? Discover how to prioritize AI initiatives that deliver greater efficiency\, better public services\, stronger… https://www.meetup.com/seattle-business-and-technology-meetup-group/events/317671574/
+STATUS:CONFIRMED
+URL:https://www.meetup.com/seattle-business-and-technology-meetup-group/events/317671574/
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Tomorrow
+END:VALARM
+END:VEVENT
+END:VCALENDAR

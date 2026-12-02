@@ -5,15 +5,15 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:6998f7ce31fc@the-lineup
-DTSTAMP:20261202T080319Z
-SEQUENCE:0
+DTSTAMP:20261202T170553Z
+SEQUENCE:1
 DTSTART:20261203T173000Z
-DTEND:20261203T210000Z
+DTEND:20261203T220000Z
 SUMMARY:AI Builders Hamburg - Bring Your Own Laptop Edition - Dec 3
 LOCATION:House of AI Hamburg\, Hamburg\, Germany
-DESCRIPTION:Address: House of AI Hamburg House of AI Hamburg\, Germany https://luma.com/hamburg-dec3
+DESCRIPTION:Address: House of AI Hamburg House of AI Hamburg\, Germany https://luma.com/ham-dec3
 STATUS:CONFIRMED
-URL:https://luma.com/hamburg-dec3
+URL:https://luma.com/ham-dec3
 BEGIN:VALARM
 TRIGGER:-P1D
 ACTION:DISPLAY

@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Lineup//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:dc4f20661ece@the-lineup
+DTSTAMP:20261202T170553Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270101
+SUMMARY:Calendar link ends Dec 31: the calendar continues in the Smart Calendars app
+LOCATION:Location on listing\, Location on listing
+DESCRIPTION:This calendar’s subscription link stops updating after December 31\, 2026. The calendar itself continues for free in the Smart Calendars app. Der Abo-Link dieses Kalenders wird nach dem 31. Dezember 2026 nicht mehr… https://www.smartcalendars.ai/en/feeds?utm_source=calendar_notice&utm_medium=ics&utm_campaign=link-cut-2026
+STATUS:CONFIRMED
+URL:https://www.smartcalendars.ai/en/feeds?utm_source=calendar_notice&utm_medium=ics&utm_campaign=link-cut-2026
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Tomorrow
+END:VALARM
+END:VEVENT
+END:VCALENDAR
