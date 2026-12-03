@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Lineup//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:9bfabbe6721b@the-lineup
+DTSTAMP:20261203T211457Z
+SEQUENCE:0
+DTSTART:20261209T190000Z
+DTEND:20261209T200000Z
+SUMMARY:Ep 1: Building Digital Teammates in Microsoft Teams
+LOCATION:Online
+DESCRIPTION:Microsoft Reactor New York Want to build AI agents that work alongside people in Microsoft Teams? This session covers how to design\, build and run collaborative agents that fit naturally into the way teams already work.… https://www.meetup.com/microsoft-reactor-new-york/events/317359169/
+STATUS:CONFIRMED
+URL:https://www.meetup.com/microsoft-reactor-new-york/events/317359169/
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Tomorrow
+END:VALARM
+END:VEVENT
+END:VCALENDAR

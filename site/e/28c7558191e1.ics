@@ -5,15 +5,15 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:28c7558191e1@the-lineup
-DTSTAMP:20261203T124128Z
+DTSTAMP:20261203T211457Z
 SEQUENCE:0
 DTSTART:20261208T150000Z
 DTEND:20261208T170000Z
 SUMMARY:Vision AI - How crowded spaces are powered by VAELLA (and they are hiring!)
 LOCATION:Maria 01\, Helsinki\, Finland
-DESCRIPTION:Address: Maria 01 Event space\, 2nd floor\, Building 1 (Main building) Helsinki\, Finland https://luma.com/genai-collective
+DESCRIPTION:Address: Maria 01 Event space\, 2nd floor\, Building 1 (Main building) Helsinki\, Finland https://luma.com/aic-fi-12-8
 STATUS:CONFIRMED
-URL:https://luma.com/genai-collective
+URL:https://luma.com/aic-fi-12-8
 BEGIN:VALARM
 TRIGGER:-P1D
 ACTION:DISPLAY

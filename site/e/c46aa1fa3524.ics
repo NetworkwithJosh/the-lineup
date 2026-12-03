@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Lineup//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:c46aa1fa3524@the-lineup
+DTSTAMP:20261203T211457Z
+SEQUENCE:0
+DTSTART:20261211T140000Z
+DTEND:20261211T160000Z
+SUMMARY:AI Over Coffee #2 | What’s Actually Working with AI? - Abu Dhabi
+LOCATION:Location on listing\, Abu Dhabi\, United Arab Emirates
+DESCRIPTION:Address: Check event page for more details. https://luma.com/event/evt-cO4s8tBSjWMATo8
+STATUS:CONFIRMED
+URL:https://luma.com/event/evt-cO4s8tBSjWMATo8
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Tomorrow
+END:VALARM
+END:VEVENT
+END:VCALENDAR

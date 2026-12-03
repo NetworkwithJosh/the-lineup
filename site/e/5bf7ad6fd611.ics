@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Lineup//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:5bf7ad6fd611@the-lineup
+DTSTAMP:20261203T211457Z
+SEQUENCE:0
+DTSTART:20270203T170000Z
+DTEND:20270203T210000Z
+SUMMARY:Kodi Connect Cybersecurity (CISO) Leadership: San Francisco | Executive Networking Exchange
+LOCATION:San Francisco\, San Francisco\, United States
+DESCRIPTION:WiCyS is partnering with Kodi Connect\, which hosts exclusive\, invite-only gatherings that unite senior cybersecurity leaders in a highly curated\, collaborative setting. Through focused discussions and meaningful peer… https://www.wicys.org/event/kodi-connect-cybersecurity-ciso-leadership-san-francisco-executive-networking-exchange/
+STATUS:CONFIRMED
+URL:https://www.wicys.org/event/kodi-connect-cybersecurity-ciso-leadership-san-francisco-executive-networking-exchange/
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Tomorrow
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Lineup//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:f4266a86732e@the-lineup
+DTSTAMP:20261203T211457Z
+SEQUENCE:0
+DTSTART:20261209T180000Z
+DTEND:20261209T193000Z
+SUMMARY:(CS)²AI Online™: Challenges & Pathways for Early OT Cybersecurity Careers
+LOCATION:Online
+DESCRIPTION:Newark Cyber Security for Control Systems Almost every OT security talk ends with the same question from the audience: "How do I actually get into this field?" It's a fair question. OT security needs people badly\, yet… https://www.meetup.com/newark-cyber-security-for-control-systems/events/317687498/
+STATUS:CONFIRMED
+URL:https://www.meetup.com/newark-cyber-security-for-control-systems/events/317687498/
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Tomorrow
+END:VALARM
+END:VEVENT
+END:VCALENDAR

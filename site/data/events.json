@@ -1,13 +1,13 @@
 {
- "generatedAt": "2026-12-03T07:38-05:00",
+ "generatedAt": "2026-12-03T16:11-05:00",
  "baselineAt": "2026-11-25T12:56-05:00",
  "scraperVersion": "2.6",
  "windowDays": 180,
- "count": 586,
+ "count": 590,
  "changes": {
-  "new": 262,
-  "updated": 18,
-  "cancelled": 10
+  "new": 257,
+  "updated": 24,
+  "cancelled": 15
  },
  "sources": [
   {
@@ -89,7 +89,7 @@
   {
    "source": "Newark OT/ICS Security",
    "ok": true,
-   "events": 0
+   "events": 1
   },
   {
    "source": "Cybersecurity Careers",
@@ -144,7 +144,7 @@
   {
    "source": "NJ Business and Tech",
    "ok": true,
-   "events": 9
+   "events": 10
   },
   {
    "source": "New Jersey Red Hat Users",
@@ -349,7 +349,7 @@
   {
    "source": "Toronto OT/ICS Security",
    "ok": true,
-   "events": 0
+   "events": 1
   },
   {
    "source": "North Toronto Cloud & DevOps",
@@ -1314,7 +1314,7 @@
   {
    "source": "The AI Collective",
    "ok": true,
-   "events": 14
+   "events": 13
   },
   {
    "source": "NY AI Engineers",
@@ -1329,7 +1329,7 @@
   {
    "source": "AI Builders",
    "ok": true,
-   "events": 23
+   "events": 26
   },
   {
    "source": "TechEquity AI (Silicon Valley)",
@@ -1380,7 +1380,7 @@
    "source": "Eventbrite",
    "ok": true,
    "events": 18,
-   "note": "search failed for AK/Anchorage, AR/Little Rock, AR/Fayetteville, CA/San Francisco, CA/Los Angeles, CT/Hartford, CT/New Haven, DE/Wilmington, DE/Dover, GA/Atlanta, GA/Augusta, IA/Des Moines, IL/Chicago, KS/Wichita, KS/Kansas City, LA/New Orleans, LA/Baton Rouge, MD/Baltimore, MD/Columbia, MI/Detroit, MI/Grand Rapids, MO/St. Louis, MO/Kansas City, MT/Billings, MT/Missoula, ND/Fargo, NH/Manchester, NM/Albuquerque, NY/New York, NY/Albany, OK/Oklahoma City, OK/Tulsa, PA/Philadelphia, PA/Pittsburgh, SC/Columbia, SC/Charleston, TN/Nashville, TN/Knoxville, UT/Salt Lake City, VT/Burlington, WI/Milwaukee, WI/Madison, WY/Cheyenne"
+   "note": "search failed for AL/Huntsville, AL/Birmingham, AZ/Phoenix, AZ/Tucson, CO/Denver, CO/Colorado Springs, DC/Washington, FL/Miami, FL/Tampa, HI/Honolulu, ID/Boise, IN/Indianapolis, KY/Louisville, KY/Lexington, MA/Boston, ME/Portland, MN/Minneapolis, MS/Jackson, NC/Charlotte, NC/Raleigh, NE/Omaha, NE/Lincoln, NJ/Newark, NJ/Princeton, NV/Las Vegas, NV/Reno, OH/Columbus, OH/Cleveland, OR/Portland, RI/Providence, SD/Sioux Falls, TX/Austin, TX/Dallas, VA/Arlington, VA/Richmond, WA/Seattle, WV/Charleston"
   }
  ],
  "events": [
@@ -1915,8 +1915,8 @@
    "url": "https://www.meetup.com/microsoft-reactor-new-york/events/316696251/",
    "about": "Microsoft Reactor New York What can you build with .NET and Microsoft Foundry? Let’s find out together! Join us for a series of practical explorations featuring new SDK capabilities, cool projects, and the latest…",
    "source": "Microsoft Reactor New York",
-   "status": "listed",
-   "cancelReason": null,
+   "status": "cancelled",
+   "cancelReason": "No longer listed by the organizer",
    "rsvp": {
     "going": 9,
     "max": 0,
@@ -1925,11 +1925,12 @@
    },
    "tracks": [],
    "firstSeen": "2026-11-20T21:50-05:00",
-   "seq": 3,
+   "seq": 4,
    "changes": [
     "New venue: Online"
    ],
-   "changedAt": "2026-11-26T18:15-05:00"
+   "changedAt": "2026-11-26T18:15-05:00",
+   "cancelledAt": "2026-12-03T16:11-05:00"
   },
   {
    "id": "8210109d37b3",
@@ -1957,7 +1958,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 17,
+    "going": 16,
     "max": 0,
     "waitlist": 0,
     "full": false
@@ -1990,13 +1991,14 @@
    "url": "https://www.wicys.org/event/webinar/",
    "about": "A career in cybersecurity rarely follows a straight line. Many professionals navigate “squiggly careers” shaped by curiosity, adaptability, and the reality of balancing professional ambition with real-life…",
    "source": "WiCyS events",
-   "status": "listed",
-   "cancelReason": null,
+   "status": "cancelled",
+   "cancelReason": "No longer listed by the organizer",
    "tracks": [
     "women"
    ],
    "firstSeen": "2026-11-15T12:04-05:00",
-   "seq": 1
+   "seq": 2,
+   "cancelledAt": "2026-12-03T16:11-05:00"
   },
   {
    "id": "a634bd397f3b",
@@ -2057,8 +2059,8 @@
    "url": "https://luma.com/OpenAITraining",
    "about": "Address: 2033 Becker Dr Lawrence, KS United States",
    "source": "The AI Collective",
-   "status": "listed",
-   "cancelReason": null,
+   "status": "cancelled",
+   "cancelReason": "No longer listed by the organizer",
    "rsvp": {
     "going": 0,
     "max": 0,
@@ -2071,7 +2073,8 @@
    "lat": 38.972,
    "lng": -95.236,
    "firstSeen": "2026-11-15T17:32-05:00",
-   "seq": 0
+   "seq": 1,
+   "cancelledAt": "2026-12-03T16:11-05:00"
   },
   {
    "id": "f354ae9bcda0",
@@ -2095,8 +2098,8 @@
    "url": "https://luma.com/event/evt-KJWiTl4FjvpRPrx",
    "about": "Address: Check event page for more details.",
    "source": "The AI Collective",
-   "status": "listed",
-   "cancelReason": null,
+   "status": "cancelled",
+   "cancelReason": "No longer listed by the organizer",
    "rsvp": {
     "going": 0,
     "max": 0,
@@ -2109,7 +2112,8 @@
    "lat": 52.373,
    "lng": 4.892,
    "firstSeen": "2026-11-18T13:52-05:00",
-   "seq": 0
+   "seq": 1,
+   "cancelledAt": "2026-12-03T16:11-05:00"
   },
   {
    "id": "6998f7ce31fc",
@@ -2288,7 +2292,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 9,
+    "going": 14,
     "max": 0,
     "waitlist": 0,
     "full": false
@@ -2392,7 +2396,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 8,
+    "going": 11,
     "max": 0,
     "waitlist": 0,
     "full": false
@@ -2468,7 +2472,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 11,
+    "going": 12,
     "max": 0,
     "waitlist": 0,
     "full": false
@@ -2508,7 +2512,7 @@
    "rsvp": {
     "going": 80,
     "max": 80,
-    "waitlist": 29,
+    "waitlist": 28,
     "full": true
    },
    "tracks": [
@@ -2580,7 +2584,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 5,
+    "going": 6,
     "max": 0,
     "waitlist": 0,
     "full": false
@@ -2688,7 +2692,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 27,
+    "going": 26,
     "max": 35,
     "waitlist": 0,
     "full": false
@@ -2761,7 +2765,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 88,
+    "going": 96,
     "max": 0,
     "waitlist": 1,
     "full": true,
@@ -2804,7 +2808,7 @@
     "max": 0,
     "waitlist": 0,
     "full": false,
-    "left": 15,
+    "left": 14,
     "near": false
    },
    "tracks": [],
@@ -2900,7 +2904,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 6,
+    "going": 5,
     "max": 0,
     "waitlist": 0,
     "full": false
@@ -2979,7 +2983,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 4,
+    "going": 5,
     "max": 0,
     "waitlist": 0,
     "full": false
@@ -3608,7 +3612,7 @@
     "max": 0,
     "waitlist": 0,
     "full": false,
-    "left": 20,
+    "left": 6,
     "near": false
    },
    "tracks": [],
@@ -3811,7 +3815,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 2,
+    "going": 3,
     "max": 0,
     "waitlist": 0,
     "full": false
@@ -4129,7 +4133,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 39,
+    "going": 42,
     "max": 0,
     "waitlist": 0,
     "full": false
@@ -4519,7 +4523,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 7,
+    "going": 8,
     "max": 0,
     "waitlist": 0,
     "full": false
@@ -4768,6 +4772,14 @@
    "source": "The AI Collective",
    "status": "listed",
    "cancelReason": null,
+   "rsvp": {
+    "going": 0,
+    "max": 0,
+    "waitlist": 0,
+    "full": false,
+    "left": 57,
+    "near": false
+   },
    "tracks": [],
    "lat": 3.152,
    "lng": 101.694,
@@ -4940,11 +4952,19 @@
     "ai"
    ],
    "kind": "Meetup",
-   "url": "https://luma.com/genai-collective",
+   "url": "https://luma.com/aic-fi-12-8",
    "about": "Address: Maria 01 Event space, 2nd floor, Building 1 (Main building) Helsinki, Finland",
    "source": "The AI Collective",
    "status": "listed",
    "cancelReason": null,
+   "rsvp": {
+    "going": 0,
+    "max": 0,
+    "waitlist": 0,
+    "full": false,
+    "left": 11,
+    "near": false
+   },
    "tracks": [],
    "lat": 60.167,
    "lng": 24.944,
@@ -5054,7 +5074,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 125,
+    "going": 130,
     "max": 280,
     "waitlist": 0,
     "full": false
@@ -5164,7 +5184,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 28,
+    "going": 27,
     "max": 0,
     "waitlist": 0,
     "full": false
@@ -5385,7 +5405,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 8,
+    "going": 9,
     "max": 0,
     "waitlist": 0,
     "full": false
@@ -5673,7 +5693,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 3,
+    "going": 7,
     "max": 0,
     "waitlist": 0,
     "full": false,
@@ -5749,7 +5769,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 4,
+    "going": 6,
     "max": 0,
     "waitlist": 0,
     "full": false
@@ -6049,6 +6069,41 @@
    "seq": 0
   },
   {
+   "id": "f4266a86732e",
+   "title": "(CS)²AI Online™: Challenges & Pathways for Early OT Cybersecurity Careers",
+   "start": "2026-12-09T13:00-05:00",
+   "end": "2026-12-09T14:30-05:00",
+   "allDay": false,
+   "tz": "America/New_York",
+   "venue": "Online",
+   "online": true,
+   "city": "Online",
+   "country": "Online",
+   "metro": "Online",
+   "state": "",
+   "format": "Online",
+   "cost": "Check listing",
+   "tags": [
+    "cyber",
+    "it"
+   ],
+   "kind": "Meetup",
+   "url": "https://www.meetup.com/newark-cyber-security-for-control-systems/events/317687498/",
+   "about": "Newark Cyber Security for Control Systems Almost every OT security talk ends with the same question from the audience: \"How do I actually get into this field?\" It's a fair question. OT security needs people badly, yet…",
+   "source": "Newark OT/ICS Security",
+   "status": "listed",
+   "cancelReason": null,
+   "rsvp": {
+    "going": 1,
+    "max": 0,
+    "waitlist": 0,
+    "full": false
+   },
+   "tracks": [],
+   "firstSeen": "2026-12-03T16:11-05:00",
+   "seq": 0
+  },
+  {
    "id": "8854c9a2a421",
    "title": "AI Webinar (Diagrid and AWS) - Durable Execution for Agents",
    "start": "2026-12-09T13:00-05:00",
@@ -6081,11 +6136,42 @@
    },
    "tracks": [],
    "firstSeen": "2026-11-16T15:30-05:00",
-   "seq": 1,
-   "changes": [
-    "New venue: Online"
+   "seq": 1
+  },
+  {
+   "id": "9bfabbe6721b",
+   "title": "Ep 1: Building Digital Teammates in Microsoft Teams",
+   "start": "2026-12-09T14:00-05:00",
+   "end": "2026-12-09T15:00-05:00",
+   "allDay": false,
+   "tz": "America/New_York",
+   "venue": "Online",
+   "online": true,
+   "city": "Online",
+   "country": "Online",
+   "metro": "Online",
+   "state": "",
+   "format": "Online",
+   "cost": "Check listing",
+   "tags": [
+    "ai",
+    "it"
    ],
-   "changedAt": "2026-11-26T16:09-05:00"
+   "kind": "Meetup",
+   "url": "https://www.meetup.com/microsoft-reactor-new-york/events/317359169/",
+   "about": "Microsoft Reactor New York Want to build AI agents that work alongside people in Microsoft Teams? This session covers how to design, build and run collaborative agents that fit naturally into the way teams already work.…",
+   "source": "Microsoft Reactor New York",
+   "status": "listed",
+   "cancelReason": null,
+   "rsvp": {
+    "going": 4,
+    "max": 0,
+    "waitlist": 0,
+    "full": false
+   },
+   "tracks": [],
+   "firstSeen": "2026-12-03T16:11-05:00",
+   "seq": 0
   },
   {
    "id": "isaca5f9aaa6ca",
@@ -6149,7 +6235,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 13,
+    "going": 14,
     "max": 0,
     "waitlist": 0,
     "full": false
@@ -6404,7 +6490,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 18,
+    "going": 19,
     "max": 0,
     "waitlist": 0,
     "full": false,
@@ -6578,7 +6664,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 14,
+    "going": 15,
     "max": 0,
     "waitlist": 0,
     "full": false
@@ -6937,7 +7023,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 20,
+    "going": 22,
     "max": 40,
     "waitlist": 0,
     "full": false
@@ -7269,7 +7355,7 @@
     "max": 0,
     "waitlist": 0,
     "full": false,
-    "left": 81,
+    "left": 77,
     "near": false
    },
    "tracks": [],
@@ -7517,7 +7603,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 19,
+    "going": 20,
     "max": 0,
     "waitlist": 0,
     "full": false
@@ -7526,6 +7612,36 @@
    "lat": 30.509,
    "lng": -97.679,
    "firstSeen": "2026-11-26T18:15-05:00",
+   "seq": 0
+  },
+  {
+   "id": "c46aa1fa3524",
+   "title": "AI Over Coffee #2 | What’s Actually Working with AI? - Abu Dhabi",
+   "start": "2026-12-11T14:00+00:00",
+   "end": "2026-12-11T16:00+00:00",
+   "allDay": false,
+   "tz": null,
+   "venue": "Location on listing",
+   "online": false,
+   "city": "Abu Dhabi",
+   "country": "United Arab Emirates",
+   "metro": "Abu Dhabi",
+   "state": "",
+   "format": "In person",
+   "cost": "Check listing",
+   "tags": [
+    "ai"
+   ],
+   "kind": "Meetup",
+   "url": "https://luma.com/event/evt-cO4s8tBSjWMATo8",
+   "about": "Address: Check event page for more details.",
+   "source": "The AI Collective",
+   "status": "listed",
+   "cancelReason": null,
+   "tracks": [],
+   "lat": 24.454,
+   "lng": 54.377,
+   "firstSeen": "2026-12-03T16:11-05:00",
    "seq": 0
   },
   {
@@ -7684,7 +7800,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 11,
+    "going": 12,
     "max": 0,
     "waitlist": 0,
     "full": false
@@ -7828,11 +7944,11 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 0,
+    "going": 1,
     "max": 0,
     "waitlist": 0,
     "full": false,
-    "left": 30,
+    "left": 29,
     "near": false
    },
    "tracks": [],
@@ -8053,7 +8169,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 2,
+    "going": 3,
     "max": 0,
     "waitlist": 0,
     "full": false
@@ -8232,7 +8348,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 51,
+    "going": 53,
     "max": 0,
     "waitlist": 0,
     "full": false
@@ -8415,7 +8531,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 1,
+    "going": 2,
     "max": 0,
     "waitlist": 0,
     "full": false
@@ -8493,7 +8609,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 5,
+    "going": 6,
     "max": 0,
     "waitlist": 0,
     "full": false
@@ -8909,7 +9025,7 @@
     "max": 0,
     "waitlist": 0,
     "full": false,
-    "left": 23,
+    "left": 20,
     "near": false
    },
    "tracks": [],
@@ -9505,7 +9621,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 44,
+    "going": 46,
     "max": 50,
     "waitlist": 0,
     "full": false
@@ -9684,7 +9800,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 50,
+    "going": 52,
     "max": 0,
     "waitlist": 0,
     "full": false
@@ -10036,7 +10152,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 7,
+    "going": 8,
     "max": 0,
     "waitlist": 0,
     "full": false
@@ -10765,7 +10881,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 3,
+    "going": 4,
     "max": 0,
     "waitlist": 0,
     "full": false
@@ -10945,6 +11061,40 @@
    "lat": 40.441,
    "lng": -80.003,
    "firstSeen": "2026-11-26T18:15-05:00",
+   "seq": 0
+  },
+  {
+   "id": "a7f3a064f106",
+   "title": "Power BI Dashboard in a Day | Hands on Workshop",
+   "start": "2026-12-21T09:00-05:00",
+   "end": "2026-12-21T17:00-05:00",
+   "allDay": false,
+   "tz": "America/New_York",
+   "venue": "Online",
+   "online": true,
+   "city": "Online",
+   "country": "Online",
+   "metro": "Online",
+   "state": "",
+   "format": "Online",
+   "cost": "Free",
+   "tags": [
+    "it"
+   ],
+   "kind": "Meetup",
+   "url": "https://www.meetup.com/new-jersey-business-and-tech-meetup/events/317689242/",
+   "about": "New Jersey Business and Tech Meetup 📊 Don't Just Analyze Data. Visualize It! Join our FREE Power BI Dashboard in a Day Workshop and gain practical, hands-on experience building interactive reports and dashboards with…",
+   "source": "NJ Business and Tech",
+   "status": "listed",
+   "cancelReason": null,
+   "rsvp": {
+    "going": 1,
+    "max": 0,
+    "waitlist": 0,
+    "full": false
+   },
+   "tracks": [],
+   "firstSeen": "2026-12-03T16:11-05:00",
    "seq": 0
   },
   {
@@ -13021,7 +13171,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 3,
+    "going": 4,
     "max": 0,
     "waitlist": 0,
     "full": false,
@@ -13060,7 +13210,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 1,
+    "going": 2,
     "max": 0,
     "waitlist": 0,
     "full": false,
@@ -13928,6 +14078,36 @@
    "seq": 0
   },
   {
+   "id": "9fb0c45c6411",
+   "title": "NashSec",
+   "start": "2027-01-20T18:30-06:00",
+   "end": "2027-01-20T20:30-06:00",
+   "allDay": false,
+   "tz": "America/Chicago",
+   "venue": "Location on listing",
+   "online": false,
+   "city": "Nashville",
+   "country": "United States",
+   "metro": "Nashville",
+   "state": "TN",
+   "format": "In person",
+   "cost": "Check listing",
+   "tags": [
+    "cyber"
+   ],
+   "kind": "Meetup",
+   "url": "https://www.meetup.com/nashsec/events/317691405/",
+   "about": "NashSec 📍 Meetup Location: TBD We’re currently moving the meetup around Nashville and trying out some new venues. There are a lot of fun spots around town, so we want to switch things up and check them out! We’ll update…",
+   "source": "NashSec (Nashville)",
+   "status": "listed",
+   "cancelReason": null,
+   "tracks": [],
+   "lat": 36.162,
+   "lng": -86.774,
+   "firstSeen": "2026-12-03T16:11-05:00",
+   "seq": 0
+  },
+  {
    "id": "bf74cdfe68eb",
    "title": "NashSec",
    "start": "2027-01-20T18:30-06:00",
@@ -13949,13 +14129,14 @@
    "url": "https://www.meetup.com/nashsec/events/gtbdbvykccbbc/",
    "about": "NashSec 📍 Meetup Location: TBD We’re currently moving the meetup around Nashville and trying out some new venues. There are a lot of fun spots around town, so we want to switch things up and check them out! We’ll update…",
    "source": "NashSec (Nashville)",
-   "status": "listed",
-   "cancelReason": null,
+   "status": "cancelled",
+   "cancelReason": "No longer listed by the organizer",
    "tracks": [],
    "lat": 36.162,
    "lng": -86.774,
    "firstSeen": "2026-11-15T18:41-05:00",
-   "seq": 0
+   "seq": 1,
+   "cancelledAt": "2026-12-03T16:11-05:00"
   },
   {
    "id": "88a2cbe185ec",
@@ -13991,6 +14172,44 @@
     "Back on after being cancelled"
    ],
    "changedAt": "2026-12-02T12:02-05:00"
+  },
+  {
+   "id": "1e19b9a80a37",
+   "title": "AI Builders Dubai - Jan 21",
+   "start": "2027-01-21T14:00+00:00",
+   "end": "2027-01-21T17:00+00:00",
+   "allDay": false,
+   "tz": null,
+   "venue": "Oracle Systems Limited",
+   "online": false,
+   "city": "Dubai",
+   "country": "United Arab Emirates",
+   "metro": "Dubai",
+   "state": "",
+   "format": "In person",
+   "cost": "Check listing",
+   "tags": [
+    "ai"
+   ],
+   "kind": "Meetup",
+   "url": "https://luma.com/dxb-jan21",
+   "about": "Address: Oracle Systems Limited Oracle Systems Limited Dubai, United Arab Emirates",
+   "source": "AI Builders",
+   "status": "listed",
+   "cancelReason": null,
+   "rsvp": {
+    "going": 0,
+    "max": 0,
+    "waitlist": 0,
+    "full": false,
+    "left": null,
+    "near": false
+   },
+   "tracks": [],
+   "lat": 25.265,
+   "lng": 55.292,
+   "firstSeen": "2026-12-03T16:11-05:00",
+   "seq": 0
   },
   {
    "id": "365058b97122",
@@ -14634,7 +14853,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 53,
+    "going": 54,
     "max": 0,
     "waitlist": 0,
     "full": false,
@@ -14683,6 +14902,44 @@
    "lat": 37.336,
    "lng": -121.891,
    "firstSeen": "2026-11-24T23:36-05:00",
+   "seq": 0
+  },
+  {
+   "id": "e3b807d6b610",
+   "title": "AI Builders Dublin",
+   "start": "2027-01-27T17:00+00:00",
+   "end": "2027-01-27T20:00+00:00",
+   "allDay": false,
+   "tz": null,
+   "venue": "Oracle Block A",
+   "online": false,
+   "city": "Dublin",
+   "country": "Ireland",
+   "metro": "Dublin",
+   "state": "",
+   "format": "In person",
+   "cost": "Check listing",
+   "tags": [
+    "ai"
+   ],
+   "kind": "Meetup",
+   "url": "https://luma.com/dub-jan27",
+   "about": "Address: Oracle Block A Oracle EMEA Limited Dublin, Ireland",
+   "source": "AI Builders",
+   "status": "listed",
+   "cancelReason": null,
+   "rsvp": {
+    "going": 0,
+    "max": 0,
+    "waitlist": 0,
+    "full": false,
+    "left": null,
+    "near": false
+   },
+   "tracks": [],
+   "lat": 53.349,
+   "lng": -6.261,
+   "firstSeen": "2026-12-03T16:11-05:00",
    "seq": 0
   },
   {
@@ -15237,6 +15494,39 @@
    "lat": 37.788,
    "lng": -122.408,
    "firstSeen": "2026-12-02T12:02-05:00",
+   "seq": 0
+  },
+  {
+   "id": "5bf7ad6fd611",
+   "title": "Kodi Connect Cybersecurity (CISO) Leadership: San Francisco | Executive Networking Exchange",
+   "start": "2027-02-03T17:00+00:00",
+   "end": "2027-02-03T21:00+00:00",
+   "allDay": false,
+   "tz": "UTC",
+   "venue": "San Francisco",
+   "online": false,
+   "city": "San Francisco",
+   "country": "United States",
+   "metro": "San Francisco Bay Area",
+   "state": "CA",
+   "format": "In person",
+   "cost": "Check listing",
+   "tags": [
+    "cyber"
+   ],
+   "kind": "Meetup",
+   "url": "https://www.wicys.org/event/kodi-connect-cybersecurity-ciso-leadership-san-francisco-executive-networking-exchange/",
+   "about": "WiCyS is partnering with Kodi Connect, which hosts exclusive, invite-only gatherings that unite senior cybersecurity leaders in a highly curated, collaborative setting. Through focused discussions and meaningful peer…",
+   "source": "WiCyS events",
+   "status": "listed",
+   "cancelReason": null,
+   "tracks": [
+    "women",
+    "leaders"
+   ],
+   "lat": 37.788,
+   "lng": -122.408,
+   "firstSeen": "2026-12-03T16:11-05:00",
    "seq": 0
   },
   {
@@ -16787,7 +17077,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 29,
+    "going": 30,
     "max": 0,
     "waitlist": 0,
     "full": false,
@@ -16880,7 +17170,7 @@
     "ai"
    ],
    "kind": "Meetup",
-   "url": "https://luma.com/ams-feb24",
+   "url": "https://luma.com/ai-builders",
    "about": "Address: StartDock Coworking Prins Hendrikkade StartDock Coworking Prins Hendrikkade Amsterdam, Netherlands",
    "source": "AI Builders",
    "status": "listed",
@@ -16950,7 +17240,7 @@
     "ai"
    ],
    "kind": "Meetup",
-   "url": "https://luma.com/bcn-feb24",
+   "url": "https://luma.com/ai-builders",
    "about": "Address: eDreams ODIGEO eDreams ODIGEO Barcelona, Spain",
    "source": "AI Builders",
    "status": "listed",
@@ -18691,6 +18981,36 @@
    "lat": 28.542,
    "lng": -81.379,
    "firstSeen": "2026-11-15T18:41-05:00",
+   "seq": 0
+  },
+  {
+   "id": "89559fa95a16",
+   "title": "AI Builders Dubai - Mar 25",
+   "start": "2027-03-25T14:00+00:00",
+   "end": "2027-03-25T17:00+00:00",
+   "allDay": false,
+   "tz": null,
+   "venue": "Oracle Systems Limited",
+   "online": false,
+   "city": "Dubai",
+   "country": "United Arab Emirates",
+   "metro": "Dubai",
+   "state": "",
+   "format": "In person",
+   "cost": "Check listing",
+   "tags": [
+    "ai"
+   ],
+   "kind": "Meetup",
+   "url": "https://luma.com/ai-builders",
+   "about": "Address: Oracle Systems Limited Oracle Systems Limited Dubai, United Arab Emirates",
+   "source": "AI Builders",
+   "status": "listed",
+   "cancelReason": null,
+   "tracks": [],
+   "lat": 25.265,
+   "lng": 55.292,
+   "firstSeen": "2026-12-03T16:11-05:00",
    "seq": 0
   },
   {
