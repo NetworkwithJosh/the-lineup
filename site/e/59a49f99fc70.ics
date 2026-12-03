@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Lineup//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:59a49f99fc70@the-lineup
+DTSTAMP:20261203T124128Z
+SEQUENCE:0
+DTSTART:20261218T170000Z
+DTEND:20261219T010000Z
+SUMMARY:Find a Cofounder\, Help or Join a Startup - ATL Summit
+LOCATION:Curiosity Lab at Peachtree Corners\, Peachtree Corners\, United States
+DESCRIPTION:Address: Curiosity Lab at Peachtree Corners Peachtree Corners\, GA United States https://luma.com/wo1wfnm2
+STATUS:CONFIRMED
+URL:https://luma.com/wo1wfnm2
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Tomorrow
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Lineup//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:0a68e5ec4f02@the-lineup
+DTSTAMP:20261203T124128Z
+SEQUENCE:0
+DTSTART:20261215T030000Z
+DTEND:20261215T043000Z
+SUMMARY:All things software infrastructure
+LOCATION:Location on listing\, San Francisco\, United States
+DESCRIPTION:Noisebridge Hackerspace Bring a laptop if you can. Meeting format: Introductions. Background & goals/interests for the meeting. Lesson or Demo Questions & Discussion Readings & Exercises\, for future meetings Find past… https://www.meetup.com/noisebridge/events/317306481/
+STATUS:CONFIRMED
+URL:https://www.meetup.com/noisebridge/events/317306481/
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Tomorrow
+END:VALARM
+END:VEVENT
+END:VCALENDAR

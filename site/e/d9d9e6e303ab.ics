@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Lineup//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:d9d9e6e303ab@the-lineup
+DTSTAMP:20261203T124128Z
+SEQUENCE:0
+DTSTART:20261217T230000Z
+DTEND:20261218T013000Z
+SUMMARY:Find a Cofounder\, Help or Join a Startup
+LOCATION:ATDC\, Atlanta\, United States
+DESCRIPTION:Address: ATDC The building says "75 5th St" above the front door inside the courtyard. After you enter\, walk past the security desk and take an elevator to the 2nd floor. You'll see the check-in desk in the lobby once… https://luma.com/vowjy0iy
+STATUS:CONFIRMED
+URL:https://luma.com/vowjy0iy
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Tomorrow
+END:VALARM
+END:VEVENT
+END:VCALENDAR
