@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Lineup//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:isaca8393d9f8c@the-lineup
+DTSTAMP:20261204T190820Z
+SEQUENCE:0
+DTSTART:20270412T130000Z
+DTEND:20270414T210000Z
+SUMMARY:2027 Annual IIA and ISACA Spring Conference - IN-PERSON SESSIONS
+LOCATION:The Henry\, Dearborn\, United States
+DESCRIPTION:ISACA Detroit Chapter event. ISACA chapters are where GRC\, audit and risk people meet\; most offer CPEs. https://engage.isaca.org/detroitchapter/events/eventdescription?CalendarEventKey=650e0aa7-94d1-4305-b956-01a2417e29f7&CommunityKey=797e18bb-6902-4274-b01e-eb3c345a2e53&Home=%2fdetroitchapter%2fevents%2fcalendar
+STATUS:CONFIRMED
+URL:https://engage.isaca.org/detroitchapter/events/eventdescription?CalendarEventKey=650e0aa7-94d1-4305-b956-01a2417e29f7&CommunityKey=797e18bb-6902-4274-b01e-eb3c345a2e53&Home=%2fdetroitchapter%2fevents%2fcalendar
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Tomorrow
+END:VALARM
+END:VEVENT
+END:VCALENDAR

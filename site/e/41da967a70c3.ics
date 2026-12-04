@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Lineup//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:41da967a70c3@the-lineup
+DTSTAMP:20261204T190820Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20261215
+DTEND;VALUE=DATE:20261216
+SUMMARY:WiCyS | SANS Difference Maker Awards 2026
+LOCATION:Westin Washington DC\, Washington\, United States
+DESCRIPTION:The SANS Difference Makers Awards recognize cybersecurity professionals who go above and beyond\, including practitioners\, educators\, researchers\, and community builders whose work quietly shapes the field. The 2026… https://www.wicys.org/event/wicys-sans-difference-maker-awards-2026/
+STATUS:CONFIRMED
+URL:https://www.wicys.org/event/wicys-sans-difference-maker-awards-2026/
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Tomorrow
+END:VALARM
+END:VEVENT
+END:VCALENDAR

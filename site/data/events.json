@@ -1,13 +1,13 @@
 {
- "generatedAt": "2026-12-04T05:49-05:00",
+ "generatedAt": "2026-12-04T14:05-05:00",
  "baselineAt": "2026-11-25T12:56-05:00",
  "scraperVersion": "2.6",
  "windowDays": 180,
- "count": 572,
+ "count": 574,
  "changes": {
-  "new": 136,
-  "updated": 9,
-  "cancelled": 12
+  "new": 140,
+  "updated": 8,
+  "cancelled": 18
  },
  "sources": [
   {
@@ -109,7 +109,7 @@
   {
    "source": "AICamp NYC",
    "ok": true,
-   "events": 3
+   "events": 2
   },
   {
    "source": "NYC Big Data / AI",
@@ -179,7 +179,7 @@
   {
    "source": "OWASP Philadelphia",
    "ok": true,
-   "events": 0
+   "events": 1
   },
   {
    "source": "Cyberjutsu Philly",
@@ -1294,7 +1294,7 @@
   {
    "source": "Cycore Secure",
    "ok": true,
-   "events": 3
+   "events": 4
   },
   {
    "source": "CloudSEK Events",
@@ -1314,7 +1314,7 @@
   {
    "source": "The AI Collective",
    "ok": true,
-   "events": 13
+   "events": 12
   },
   {
    "source": "NY AI Engineers",
@@ -1374,13 +1374,13 @@
   {
    "source": "ISACA chapters",
    "ok": true,
-   "events": 34
+   "events": 37
   },
   {
    "source": "Eventbrite",
    "ok": true,
    "events": 16,
-   "note": "search failed for AK/Anchorage, AR/Little Rock, AR/Fayetteville, CA/San Francisco, CA/Los Angeles, CT/Hartford, CT/New Haven, DE/Wilmington, DE/Dover, GA/Atlanta, GA/Augusta, IA/Des Moines, IL/Chicago, KS/Wichita, KS/Kansas City, LA/New Orleans, LA/Baton Rouge, MD/Baltimore, MD/Columbia, MI/Detroit, MI/Grand Rapids, MO/St. Louis, MO/Kansas City, MT/Billings, MT/Missoula, ND/Fargo, NH/Manchester, NM/Albuquerque, NY/New York, NY/Albany, OK/Oklahoma City, OK/Tulsa, PA/Philadelphia, PA/Pittsburgh, SC/Columbia, SC/Charleston, TN/Nashville, TN/Knoxville, UT/Salt Lake City, VT/Burlington, WI/Milwaukee, WI/Madison, WY/Cheyenne"
+   "note": "search failed for AL/Huntsville, AL/Birmingham, AZ/Phoenix, AZ/Tucson, CO/Denver, CO/Colorado Springs, DC/Washington, FL/Miami, FL/Tampa, HI/Honolulu, ID/Boise, IN/Indianapolis, KY/Louisville, KY/Lexington, MA/Boston, ME/Portland, MN/Minneapolis, MS/Jackson, NC/Charlotte, NC/Raleigh, NE/Omaha, NE/Lincoln, NJ/Newark, NJ/Princeton, NV/Las Vegas, NV/Reno, OH/Columbus, OH/Cleveland, OR/Portland, RI/Providence, SD/Sioux Falls, TX/Austin, TX/Dallas, VA/Arlington, VA/Richmond, WA/Seattle, WV/Charleston"
   }
  ],
  "events": [
@@ -1768,14 +1768,15 @@
    "url": "https://www.wicys.org/event/wicys-career-changers-affiliate-how-we-made-it-in-cyber/",
    "about": "Join WiCyS Career Changers Affiliate for their first meetup. Meet the four women behind WiCyS Career Changers and hear how each of them made the leap into cybersecurity, including the messy parts. Bring your questions.…",
    "source": "WiCyS events",
-   "status": "listed",
-   "cancelReason": null,
+   "status": "cancelled",
+   "cancelReason": "No longer listed by the organizer",
    "tracks": [
     "beginner",
     "women"
    ],
    "firstSeen": "2026-12-02T03:00-05:00",
-   "seq": 0
+   "seq": 1,
+   "cancelledAt": "2026-12-04T14:05-05:00"
   },
   {
    "id": "3bb14087a4e5",
@@ -1837,8 +1838,8 @@
    "url": "https://www.meetup.com/aittg-nyc/events/317412006/",
    "about": "NYC AI Developers Group Important : Register on the event website to receive the joining link. (rsvp on meetup will NOT receive anything). This is virtual event for our AI global community, please double-check your…",
    "source": "AICamp NYC",
-   "status": "listed",
-   "cancelReason": null,
+   "status": "cancelled",
+   "cancelReason": "No longer listed by the organizer",
    "rsvp": {
     "going": 0,
     "max": 0,
@@ -1849,11 +1850,12 @@
    "lat": 40.713,
    "lng": -74.006,
    "firstSeen": "2026-11-15T17:32-05:00",
-   "seq": 2,
+   "seq": 3,
    "changes": [
     "New venue: Location on listing"
    ],
-   "changedAt": "2026-11-30T18:26-05:00"
+   "changedAt": "2026-11-30T18:26-05:00",
+   "cancelledAt": "2026-12-04T14:05-05:00"
   },
   {
    "id": "10dbcddf87a6",
@@ -1881,7 +1883,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 5,
+    "going": 6,
     "max": 0,
     "waitlist": 0,
     "full": false
@@ -2356,7 +2358,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 3,
+    "going": 4,
     "max": 0,
     "waitlist": 0,
     "full": false
@@ -2499,8 +2501,8 @@
    "url": "https://luma.com/aic-dc-12-4",
    "about": "Address: Unstuck Labs Come and meet us on 8th floor! Arlington, VA United States",
    "source": "The AI Collective",
-   "status": "listed",
-   "cancelReason": null,
+   "status": "cancelled",
+   "cancelReason": "No longer listed by the organizer",
    "rsvp": {
     "going": 0,
     "max": 0,
@@ -2513,7 +2515,8 @@
    "lat": 38.89,
    "lng": -77.084,
    "firstSeen": "2026-11-15T17:32-05:00",
-   "seq": 0
+   "seq": 1,
+   "cancelledAt": "2026-12-04T14:05-05:00"
   },
   {
    "id": "4655c24fa947",
@@ -2709,7 +2712,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 3,
+    "going": 4,
     "max": 0,
     "waitlist": 0,
     "full": false
@@ -2953,7 +2956,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 6,
+    "going": 5,
     "max": 0,
     "waitlist": 0,
     "full": false
@@ -3413,7 +3416,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 9,
+    "going": 10,
     "max": 0,
     "waitlist": 0,
     "full": false
@@ -3663,7 +3666,7 @@
     "max": 0,
     "waitlist": 0,
     "full": false,
-    "left": 51,
+    "left": 50,
     "near": false
    },
    "tracks": [],
@@ -3952,7 +3955,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 133,
+    "going": 136,
     "max": 280,
     "waitlist": 0,
     "full": false
@@ -4382,11 +4385,19 @@
     "ai"
    ],
    "kind": "Meetup",
-   "url": "https://luma.com/genai-collective",
+   "url": "https://luma.com/aic-toledo-holiday-mixer",
    "about": "Address: Maumee Bay Brew Pub Warehouse Toledo, OH United States",
    "source": "The AI Collective",
    "status": "listed",
    "cancelReason": null,
+   "rsvp": {
+    "going": 0,
+    "max": 0,
+    "waitlist": 0,
+    "full": false,
+    "left": 60,
+    "near": false
+   },
    "tracks": [],
    "lat": 41.653,
    "lng": -83.538,
@@ -4571,7 +4582,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 10,
+    "going": 11,
     "max": 0,
     "waitlist": 0,
     "full": false,
@@ -5117,6 +5128,45 @@
    "seq": 0
   },
   {
+   "id": "727654c40473",
+   "title": "Cold Brew, Hot Takes: Building Trust in AI for Life Sciences",
+   "start": "2026-12-09T18:00+00:00",
+   "end": "2026-12-09T20:00+00:00",
+   "allDay": false,
+   "tz": null,
+   "venue": "Saint Frank Coffee",
+   "online": false,
+   "city": "San Francisco",
+   "country": "United States",
+   "metro": "San Francisco Bay Area",
+   "state": "CA",
+   "format": "In person",
+   "cost": "Check listing",
+   "tags": [
+    "ai",
+    "cyber"
+   ],
+   "kind": "Meetup",
+   "url": "https://luma.com/gru39gju",
+   "about": "Address: Saint Frank Coffee San Francisco, CA United States",
+   "source": "Cycore Secure",
+   "status": "listed",
+   "cancelReason": null,
+   "rsvp": {
+    "going": 0,
+    "max": 0,
+    "waitlist": 0,
+    "full": false,
+    "left": 20,
+    "near": false
+   },
+   "tracks": [],
+   "lat": 37.788,
+   "lng": -122.408,
+   "firstSeen": "2026-12-04T14:05-05:00",
+   "seq": 0
+  },
+  {
    "id": "d7cb427e987b",
    "title": "Threat Intel Tradecraft: Live with Marcelle Lee",
    "start": "2026-12-09T18:00-05:00",
@@ -5360,7 +5410,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 19,
+    "going": 21,
     "max": 0,
     "waitlist": 0,
     "full": false,
@@ -5534,7 +5584,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 16,
+    "going": 17,
     "max": 0,
     "waitlist": 0,
     "full": false
@@ -5708,7 +5758,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 66,
+    "going": 67,
     "max": 0,
     "waitlist": 0,
     "full": false
@@ -5831,6 +5881,38 @@
    "cancelledAt": "2026-11-29T00:51-05:00"
   },
   {
+   "id": "53ace5849037",
+   "title": "WiCyS Colorado Affiliate | Cyber Sweater and Toy Drive",
+   "start": "2026-12-10T18:00+00:00",
+   "end": "2026-12-10T21:00+00:00",
+   "allDay": false,
+   "tz": "UTC",
+   "venue": "Cyber Qubits",
+   "online": false,
+   "city": "C",
+   "country": "United States",
+   "metro": "C",
+   "state": "",
+   "format": "In person",
+   "cost": "$20",
+   "tags": [
+    "cyber"
+   ],
+   "kind": "Meetup",
+   "url": "https://www.wicys.org/event/wicys-colorado-affiliate-cyber-sweater-and-toy-drive/",
+   "about": "Get ready to plug into the holiday spirit! This year, the WiCyS Colorado affiliate is swapping Ugly Sweaters for Cyber Sweaters—think neon colors, blinking LEDs, and your own creative holiday tech twist. In partnership…",
+   "source": "WiCyS events",
+   "status": "listed",
+   "cancelReason": null,
+   "tracks": [
+    "women"
+   ],
+   "lat": 42.938,
+   "lng": -87.993,
+   "firstSeen": "2026-12-04T14:05-05:00",
+   "seq": 0
+  },
+  {
    "id": "a2299449d1ae",
    "title": "Holiday Party",
    "start": "2026-12-10T18:00-05:00",
@@ -5855,7 +5937,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 13,
+    "going": 14,
     "max": 0,
     "waitlist": 0,
     "full": false
@@ -5893,7 +5975,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 24,
+    "going": 25,
     "max": 40,
     "waitlist": 0,
     "full": false
@@ -5967,7 +6049,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 8,
+    "going": 9,
     "max": 0,
     "waitlist": 0,
     "full": false
@@ -6054,6 +6136,41 @@
    "seq": 0
   },
   {
+   "id": "ec35773eff11",
+   "title": "WiCyS Austin Affiliate | Austin Cybersecurity Holiday Meeting and Celebration",
+   "start": "2026-12-10T18:30-06:00",
+   "end": "2026-12-10T21:45-06:00",
+   "allDay": false,
+   "tz": "America/Chicago",
+   "venue": "Renaissance Austin Downtown Hotel",
+   "online": false,
+   "city": "Austin",
+   "country": "United States",
+   "metro": "Austin",
+   "state": "TX",
+   "format": "In person",
+   "cost": "Check listing",
+   "tags": [
+    "cyber",
+    "it"
+   ],
+   "kind": "Meetup",
+   "url": "https://www.wicys.org/event/wicys-austin-affiliate-austin-cybersecurity-holiday-meeting-and-celebration/",
+   "about": "Join the WiCyS Austin Affiliate for the December Holiday Meeting and Celebration, a cross-cybersecurity-organization party with ISC2 Austin, ISSA Austin, Cloud Security Alliance Austin, ISACA Austin, and Cyversity…",
+   "source": "WiCyS events",
+   "status": "listed",
+   "cancelReason": null,
+   "tracks": [
+    "grc",
+    "cloud",
+    "women"
+   ],
+   "lat": 30.265,
+   "lng": -97.747,
+   "firstSeen": "2026-12-04T14:05-05:00",
+   "seq": 0
+  },
+  {
    "id": "73437c4f560b",
    "title": "Hack Manhattan Open House",
    "start": "2026-12-10T19:00-05:00",
@@ -6114,7 +6231,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 1,
+    "going": 2,
     "max": 0,
     "waitlist": 0,
     "full": false
@@ -6221,7 +6338,7 @@
     "max": 0,
     "waitlist": 0,
     "full": false,
-    "left": 74,
+    "left": 68,
     "near": false
    },
    "tracks": [],
@@ -6255,12 +6372,12 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 100,
+    "going": 98,
     "max": 0,
-    "waitlist": 1,
-    "full": true,
-    "left": 0,
-    "near": false
+    "waitlist": 0,
+    "full": false,
+    "left": 2,
+    "near": true
    },
    "tracks": [],
    "lat": 33.754,
@@ -6607,6 +6724,38 @@
    "lat": 40.498,
    "lng": -74.488,
    "firstSeen": "2026-11-29T00:38-05:00",
+   "seq": 0
+  },
+  {
+   "id": "0fae44d2af28",
+   "title": "WiCyS LA Affiliate | Walk & Give on the Esplanade",
+   "start": "2026-12-12T09:30+00:00",
+   "end": "2026-12-12T11:00+00:00",
+   "allDay": false,
+   "tz": "UTC",
+   "venue": "Redondo Beach",
+   "online": false,
+   "city": "Redondo Beach",
+   "country": "United States",
+   "metro": "Redondo Beach",
+   "state": "CA",
+   "format": "In person",
+   "cost": "Check listing",
+   "tags": [
+    "cyber"
+   ],
+   "kind": "Meetup",
+   "url": "https://www.wicys.org/event/wicys-la-affiliate-walk-give-on-the-esplanade/",
+   "about": "Time to log off and step out! Close out the year with your WiCyS LA Affiliate community on a relaxed walk-and-talk along the Esplanade, Redondo Beach’s bluff-top walkway, while giving back to our local community. Think…",
+   "source": "WiCyS events",
+   "status": "listed",
+   "cancelReason": null,
+   "tracks": [
+    "women"
+   ],
+   "lat": 33.84,
+   "lng": -118.385,
+   "firstSeen": "2026-12-04T14:05-05:00",
    "seq": 0
   },
   {
@@ -7244,7 +7393,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 54,
+    "going": 55,
     "max": 0,
     "waitlist": 0,
     "full": false
@@ -7670,6 +7819,38 @@
    "seq": 1
   },
   {
+   "id": "41da967a70c3",
+   "title": "WiCyS | SANS Difference Maker Awards 2026",
+   "start": "2026-12-15",
+   "end": "2026-12-15",
+   "allDay": true,
+   "tz": null,
+   "venue": "Westin Washington DC",
+   "online": false,
+   "city": "Washington",
+   "country": "United States",
+   "metro": "Washington DC area",
+   "state": "DC",
+   "format": "In person",
+   "cost": "Check listing",
+   "tags": [
+    "cyber"
+   ],
+   "kind": "Event",
+   "url": "https://www.wicys.org/event/wicys-sans-difference-maker-awards-2026/",
+   "about": "The SANS Difference Makers Awards recognize cybersecurity professionals who go above and beyond, including practitioners, educators, researchers, and community builders whose work quietly shapes the field. The 2026…",
+   "source": "WiCyS events",
+   "status": "listed",
+   "cancelReason": null,
+   "tracks": [
+    "women"
+   ],
+   "lat": 38.895,
+   "lng": -77.036,
+   "firstSeen": "2026-12-04T14:05-05:00",
+   "seq": 0
+  },
+  {
    "id": "f4ca16c6841e",
    "title": "Securing AI Agents with Microsoft Security Copilot, Defender & Sentinel",
    "start": "2026-12-15T09:00-08:00",
@@ -7909,7 +8090,7 @@
     "max": 0,
     "waitlist": 0,
     "full": false,
-    "left": 19,
+    "left": 17,
     "near": false
    },
    "tracks": [],
@@ -8493,7 +8674,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 46,
+    "going": 48,
     "max": 50,
     "waitlist": 0,
     "full": false
@@ -8672,7 +8853,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 53,
+    "going": 54,
     "max": 0,
     "waitlist": 0,
     "full": false
@@ -9522,7 +9703,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 27,
+    "going": 31,
     "max": 0,
     "waitlist": 0,
     "full": false,
@@ -9707,7 +9888,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 46,
+    "going": 47,
     "max": 0,
     "waitlist": 0,
     "full": false,
@@ -12226,7 +12407,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 2,
+    "going": 3,
     "max": 0,
     "waitlist": 0,
     "full": false,
@@ -14628,8 +14809,8 @@
    "url": "https://www.wicys.org/event/kodi-connect-cybersecurity-ciso-leadership-san-francisco-executive-networking-exchange/",
    "about": "WiCyS is partnering with Kodi Connect, which hosts exclusive, invite-only gatherings that unite senior cybersecurity leaders in a highly curated, collaborative setting. Through focused discussions and meaningful peer…",
    "source": "WiCyS events",
-   "status": "listed",
-   "cancelReason": null,
+   "status": "cancelled",
+   "cancelReason": "No longer listed by the organizer",
    "tracks": [
     "women",
     "leaders"
@@ -14637,7 +14818,8 @@
    "lat": 37.788,
    "lng": -122.408,
    "firstSeen": "2026-12-03T16:11-05:00",
-   "seq": 0
+   "seq": 1,
+   "cancelledAt": "2026-12-04T14:05-05:00"
   },
   {
    "id": "1d1dede922e4",
@@ -15800,14 +15982,45 @@
    "url": "https://www.wicys.org/event/wicys-minnesota-affiliate-winter-walk-talk-mall-of-america/",
    "about": "Join the WiCyS Minnesota Affiliate for the classic Minnesota winter walk! Park and meet on Level 1 at the West Mall entrance, between Nordstrom and Macy’s, just outside Urban Outfitters, and start walking shortly after…",
    "source": "WiCyS events",
-   "status": "listed",
-   "cancelReason": null,
+   "status": "cancelled",
+   "cancelReason": "No longer listed by the organizer",
    "tracks": [
     "women"
    ],
    "lat": 44.832,
    "lng": -93.32,
    "firstSeen": "2026-12-04T05:49-05:00",
+   "seq": 1,
+   "cancelledAt": "2026-12-04T14:05-05:00"
+  },
+  {
+   "id": "isaca60b2565e4",
+   "title": "ISACA Detroit Chapter CISM Certification Virtual Prep Course - Winter 2027",
+   "start": "2027-02-15T17:30:00-05:00",
+   "end": "2027-03-03T20:30:00-05:00",
+   "allDay": false,
+   "tz": "America/New_York",
+   "venue": "Online",
+   "online": true,
+   "city": "Online",
+   "country": "Online",
+   "metro": "Online",
+   "state": "",
+   "format": "Online",
+   "cost": "Check listing",
+   "tags": [
+    "cyber"
+   ],
+   "kind": "Conference",
+   "url": "https://engage.isaca.org/detroitchapter/events/eventdescription?CalendarEventKey=c6e40f9c-89aa-4e75-aa27-01a2416bbf0b&CommunityKey=797e18bb-6902-4274-b01e-eb3c345a2e53&Home=%2fdetroitchapter%2fevents%2fcalendar",
+   "about": "ISACA Detroit Chapter event. ISACA chapters are where GRC, audit and risk people meet; most offer CPEs.",
+   "source": "ISACA Detroit Chapter",
+   "status": "listed",
+   "cancelReason": null,
+   "tracks": [
+    "grc"
+   ],
+   "firstSeen": "2026-12-04T14:05-05:00",
    "seq": 0
   },
   {
@@ -16075,14 +16288,15 @@
    "url": "https://www.wicys.org/event/wicys-senior-leaders-network-2-2-2/2027-02-18/",
    "about": "The Executive Leaders Network brings together top cybersecurity leaders to share insights, solve challenges, and build a trusted community of peers. In a field that is constantly changing and where leadership can often…",
    "source": "WiCyS events",
-   "status": "listed",
-   "cancelReason": null,
+   "status": "cancelled",
+   "cancelReason": "No longer listed by the organizer",
    "tracks": [
     "women",
     "leaders"
    ],
    "firstSeen": "2026-12-04T05:49-05:00",
-   "seq": 0
+   "seq": 1,
+   "cancelledAt": "2026-12-04T14:05-05:00"
   },
   {
    "id": "3b48206ad7ad",
@@ -19238,6 +19452,38 @@
    "seq": 0
   },
   {
+   "id": "isaca8393d9f8c",
+   "title": "2027 Annual IIA and ISACA Spring Conference - IN-PERSON SESSIONS",
+   "start": "2027-04-12T09:00:00-04:00",
+   "end": "2027-04-14T17:00:00-04:00",
+   "allDay": false,
+   "tz": "America/New_York",
+   "venue": "The Henry",
+   "online": false,
+   "city": "Dearborn",
+   "country": "United States",
+   "metro": "Dearborn",
+   "state": "MI",
+   "format": "In person",
+   "cost": "Check listing",
+   "tags": [
+    "cyber"
+   ],
+   "kind": "Conference",
+   "url": "https://engage.isaca.org/detroitchapter/events/eventdescription?CalendarEventKey=650e0aa7-94d1-4305-b956-01a2417e29f7&CommunityKey=797e18bb-6902-4274-b01e-eb3c345a2e53&Home=%2fdetroitchapter%2fevents%2fcalendar",
+   "about": "ISACA Detroit Chapter event. ISACA chapters are where GRC, audit and risk people meet; most offer CPEs.",
+   "source": "ISACA Detroit Chapter",
+   "status": "listed",
+   "cancelReason": null,
+   "tracks": [
+    "grc"
+   ],
+   "lat": 42.322,
+   "lng": -83.176,
+   "firstSeen": "2026-12-04T14:05-05:00",
+   "seq": 0
+  },
+  {
    "id": "848707c86f9f",
    "title": "AI Coding Summit Asia",
    "start": "2027-04-15",
@@ -19390,6 +19636,36 @@
    "lat": 32.716,
    "lng": -117.164,
    "firstSeen": "2026-11-26T18:15-05:00",
+   "seq": 0
+  },
+  {
+   "id": "isacab842bb976",
+   "title": "2027 Annual IIA and ISACA Spring Conference - VIRTUAL SESSIONS",
+   "start": "2027-04-19T09:00:00-04:00",
+   "end": "2027-05-06T17:00:00-04:00",
+   "allDay": false,
+   "tz": "America/New_York",
+   "venue": "Online",
+   "online": true,
+   "city": "Online",
+   "country": "Online",
+   "metro": "Online",
+   "state": "",
+   "format": "Online",
+   "cost": "Check listing",
+   "tags": [
+    "cyber"
+   ],
+   "kind": "Conference",
+   "url": "https://engage.isaca.org/detroitchapter/events/eventdescription?CalendarEventKey=91202382-bc66-44cc-a919-01a241813b86&CommunityKey=797e18bb-6902-4274-b01e-eb3c345a2e53&Home=%2fdetroitchapter%2fevents%2fcalendar",
+   "about": "ISACA Detroit Chapter event. ISACA chapters are where GRC, audit and risk people meet; most offer CPEs.",
+   "source": "ISACA Detroit Chapter",
+   "status": "listed",
+   "cancelReason": null,
+   "tracks": [
+    "grc"
+   ],
+   "firstSeen": "2026-12-04T14:05-05:00",
    "seq": 0
   },
   {

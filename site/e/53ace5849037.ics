@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Lineup//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:53ace5849037@the-lineup
+DTSTAMP:20261204T190820Z
+SEQUENCE:0
+DTSTART:20261210T180000Z
+DTEND:20261210T210000Z
+SUMMARY:WiCyS Colorado Affiliate | Cyber Sweater and Toy Drive
+LOCATION:Cyber Qubits\, C\, United States
+DESCRIPTION:Get ready to plug into the holiday spirit! This year\, the WiCyS Colorado affiliate is swapping Ugly Sweaters for Cyber Sweaters—think neon colors\, blinking LEDs\, and your own creative holiday tech twist. In partnership… https://www.wicys.org/event/wicys-colorado-affiliate-cyber-sweater-and-toy-drive/
+STATUS:CONFIRMED
+URL:https://www.wicys.org/event/wicys-colorado-affiliate-cyber-sweater-and-toy-drive/
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Tomorrow
+END:VALARM
+END:VEVENT
+END:VCALENDAR

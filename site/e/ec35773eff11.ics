@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Lineup//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ec35773eff11@the-lineup
+DTSTAMP:20261204T190820Z
+SEQUENCE:0
+DTSTART:20261211T003000Z
+DTEND:20261211T034500Z
+SUMMARY:WiCyS Austin Affiliate | Austin Cybersecurity Holiday Meeting and Celebration
+LOCATION:Renaissance Austin Downtown Hotel\, Austin\, United States
+DESCRIPTION:Join the WiCyS Austin Affiliate for the December Holiday Meeting and Celebration\, a cross-cybersecurity-organization party with ISC2 Austin\, ISSA Austin\, Cloud Security Alliance Austin\, ISACA Austin\, and Cyversity… https://www.wicys.org/event/wicys-austin-affiliate-austin-cybersecurity-holiday-meeting-and-celebration/
+STATUS:CONFIRMED
+URL:https://www.wicys.org/event/wicys-austin-affiliate-austin-cybersecurity-holiday-meeting-and-celebration/
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Tomorrow
+END:VALARM
+END:VEVENT
+END:VCALENDAR
