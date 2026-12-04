@@ -1,13 +1,13 @@
 {
- "generatedAt": "2026-12-03T16:11-05:00",
+ "generatedAt": "2026-12-04T05:49-05:00",
  "baselineAt": "2026-11-25T12:56-05:00",
  "scraperVersion": "2.6",
  "windowDays": 180,
- "count": 590,
+ "count": 572,
  "changes": {
-  "new": 257,
-  "updated": 24,
-  "cancelled": 15
+  "new": 136,
+  "updated": 9,
+  "cancelled": 12
  },
  "sources": [
   {
@@ -29,7 +29,7 @@
   {
    "source": "Cybersecurity conference calendar (Smart Calendars)",
    "ok": true,
-   "events": 7
+   "events": 8
   },
   {
    "source": "Major security conferences (Smart Calendars)",
@@ -109,12 +109,12 @@
   {
    "source": "AICamp NYC",
    "ok": true,
-   "events": 4
+   "events": 3
   },
   {
    "source": "NYC Big Data / AI",
    "ok": true,
-   "events": 2
+   "events": 1
   },
   {
    "source": "Microsoft Reactor New York",
@@ -174,7 +174,7 @@
   {
    "source": "DC610 (Easton PA)",
    "ok": true,
-   "events": 5
+   "events": 6
   },
   {
    "source": "OWASP Philadelphia",
@@ -524,7 +524,7 @@
   {
    "source": "BlackHack Society Atlanta",
    "ok": true,
-   "events": 7
+   "events": 6
   },
   {
    "source": "AWS Atlanta",
@@ -707,12 +707,12 @@
   {
    "source": "Iowa InfoSec / SecDSM",
    "ok": true,
-   "events": 4
+   "events": 3
   },
   {
    "source": "Boston Hackers",
    "ok": true,
-   "events": 1
+   "events": 0
   },
   {
    "source": "Boston Cybersecurity Meetup",
@@ -1069,7 +1069,7 @@
   {
    "source": "Charlotte AI GRC",
    "ok": true,
-   "events": 1
+   "events": 0
   },
   {
    "source": "Cloud Security Alliance- San Diego",
@@ -1119,17 +1119,17 @@
   {
    "source": "EVSec",
    "ok": true,
-   "events": 1
+   "events": 0
   },
   {
    "source": "H4cK3Яs ❤️ Computer Social Club + DefCon 502 Louisville",
    "ok": true,
-   "events": 1
+   "events": 0
   },
   {
    "source": "HacDC",
    "ok": true,
-   "events": 5
+   "events": 4
   },
   {
    "source": "Hackers Guild",
@@ -1149,7 +1149,7 @@
   {
    "source": "Houston Area Hackers Anonymous",
    "ok": true,
-   "events": 6
+   "events": 5
   },
   {
    "source": "IndyAWS",
@@ -1234,7 +1234,7 @@
   {
    "source": "Rocky Mountain Artificial Intelligence Network",
    "ok": true,
-   "events": 1
+   "events": 0
   },
   {
    "source": "RVAsec Security Community",
@@ -1319,17 +1319,17 @@
   {
    "source": "NY AI Engineers",
    "ok": true,
-   "events": 1
+   "events": 0
   },
   {
    "source": "SF AI Engineers",
    "ok": true,
-   "events": 1
+   "events": 0
   },
   {
    "source": "AI Builders",
    "ok": true,
-   "events": 26
+   "events": 25
   },
   {
    "source": "TechEquity AI (Silicon Valley)",
@@ -1344,7 +1344,7 @@
   {
    "source": "confs.tech: security",
    "ok": true,
-   "events": 7
+   "events": 6
   },
   {
    "source": "confs.tech: data",
@@ -1359,7 +1359,7 @@
   {
    "source": "confs.tech: devops",
    "ok": true,
-   "events": 7
+   "events": 6
   },
   {
    "source": "confs.tech: sre",
@@ -1369,7 +1369,7 @@
   {
    "source": "confs.tech: networking",
    "ok": true,
-   "events": 4
+   "events": 3
   },
   {
    "source": "ISACA chapters",
@@ -1379,8 +1379,8 @@
   {
    "source": "Eventbrite",
    "ok": true,
-   "events": 18,
-   "note": "search failed for AL/Huntsville, AL/Birmingham, AZ/Phoenix, AZ/Tucson, CO/Denver, CO/Colorado Springs, DC/Washington, FL/Miami, FL/Tampa, HI/Honolulu, ID/Boise, IN/Indianapolis, KY/Louisville, KY/Lexington, MA/Boston, ME/Portland, MN/Minneapolis, MS/Jackson, NC/Charlotte, NC/Raleigh, NE/Omaha, NE/Lincoln, NJ/Newark, NJ/Princeton, NV/Las Vegas, NV/Reno, OH/Columbus, OH/Cleveland, OR/Portland, RI/Providence, SD/Sioux Falls, TX/Austin, TX/Dallas, VA/Arlington, VA/Richmond, WA/Seattle, WV/Charleston"
+   "events": 16,
+   "note": "search failed for AK/Anchorage, AR/Little Rock, AR/Fayetteville, CA/San Francisco, CA/Los Angeles, CT/Hartford, CT/New Haven, DE/Wilmington, DE/Dover, GA/Atlanta, GA/Augusta, IA/Des Moines, IL/Chicago, KS/Wichita, KS/Kansas City, LA/New Orleans, LA/Baton Rouge, MD/Baltimore, MD/Columbia, MI/Detroit, MI/Grand Rapids, MO/St. Louis, MO/Kansas City, MT/Billings, MT/Missoula, ND/Fargo, NH/Manchester, NM/Albuquerque, NY/New York, NY/Albany, OK/Oklahoma City, OK/Tulsa, PA/Philadelphia, PA/Pittsburgh, SC/Columbia, SC/Charleston, TN/Nashville, TN/Knoxville, UT/Salt Lake City, VT/Burlington, WI/Milwaukee, WI/Madison, WY/Cheyenne"
   }
  ],
  "events": [
@@ -1508,35 +1508,6 @@
    "seq": 0
   },
   {
-   "id": "f4d469f0a3c5",
-   "title": "ESPC",
-   "start": "2026-11-30",
-   "end": "2026-12-03",
-   "allDay": true,
-   "tz": null,
-   "venue": "Amsterdam",
-   "online": false,
-   "city": "Amsterdam",
-   "country": "Netherlands",
-   "metro": "Amsterdam",
-   "state": "",
-   "format": "In person",
-   "cost": "Check listing",
-   "tags": [
-    "cyber"
-   ],
-   "kind": "Conference",
-   "url": "https://www.sharepointeurope.com",
-   "about": "",
-   "source": "confs.tech",
-   "status": "listed",
-   "tracks": [],
-   "lat": 52.373,
-   "lng": 4.892,
-   "firstSeen": "2026-11-15T12:04-05:00",
-   "seq": 0
-  },
-  {
    "id": "5806a3a35734",
    "title": "IT Security Summit Munich",
    "start": "2026-11-30",
@@ -1567,66 +1538,6 @@
    "seq": 0
   },
   {
-   "title": "Black Hat MEA 2026",
-   "venue": "Riyadh Exhibition & Convention Center, Malham",
-   "format": "In person",
-   "cost": "Paid",
-   "tags": [
-    "cyber"
-   ],
-   "kind": "Conference",
-   "url": "https://blackhatmea.com/about-us",
-   "about": "Briefings, trainings, exhibition and a large CTF.",
-   "online": false,
-   "city": "Riyadh",
-   "country": "Saudi Arabia",
-   "metro": "Riyadh",
-   "state": "",
-   "id": "613ac9e43bab",
-   "start": "2026-12-01",
-   "end": "2026-12-03",
-   "allDay": true,
-   "tz": "Asia/Riyadh",
-   "source": "Checked by hand",
-   "status": "confirmed",
-   "tracks": [
-    "red"
-   ],
-   "lat": 24.639,
-   "lng": 46.716,
-   "firstSeen": "2026-11-15T12:04-05:00",
-   "seq": 0
-  },
-  {
-   "id": "053d08b27ba0",
-   "title": "Build It Summit",
-   "start": "2026-12-01",
-   "end": "2026-12-03",
-   "allDay": true,
-   "tz": null,
-   "venue": "Paris",
-   "online": false,
-   "city": "Paris",
-   "country": "France",
-   "metro": "Paris",
-   "state": "",
-   "format": "In person",
-   "cost": "Check listing",
-   "tags": [
-    "it"
-   ],
-   "kind": "Conference",
-   "url": "https://builditsummit.com",
-   "about": "",
-   "source": "confs.tech",
-   "status": "listed",
-   "tracks": [],
-   "lat": 48.859,
-   "lng": 2.32,
-   "firstSeen": "2026-11-15T17:32-05:00",
-   "seq": 0
-  },
-  {
    "id": "0d336f19bb9d",
    "title": "IEEE International Conference on Smart Connected Systems and Emerging Technologies (IEEE SCSETech 2026)",
    "start": "2026-12-01T17:00+00:00",
@@ -1654,38 +1565,6 @@
    "firstSeen": "2026-11-15T12:04-05:00",
    "seq": 0,
    "cancelledAt": "2026-11-15T12:05-05:00"
-  },
-  {
-   "id": "2b8aa8f981c0",
-   "title": "WiCyS Eastern Canada Affiliate | INCYBER Forum Canada 2026",
-   "start": "2026-12-02",
-   "end": "2026-12-03",
-   "allDay": true,
-   "tz": null,
-   "venue": "Rogers centre Ottawa",
-   "online": false,
-   "city": "Ottawa",
-   "country": "Canada",
-   "metro": "Ottawa",
-   "state": "",
-   "format": "In person",
-   "cost": "Check listing",
-   "tags": [
-    "cyber"
-   ],
-   "kind": "Conference",
-   "url": "https://www.wicys.org/event/wicys-eastern-canada-affiliate-incyber-forum-canada-2026/",
-   "about": "Join the WiCyS Eastern Canada Affiliate at INCYBER Forum Canada 2026, taking place on December 2–3, 2026, at Rogers Centre Ottawa. As a proud community partner, WiCyS Eastern Canada will be exhibiting at Booth No. 130.…",
-   "source": "WiCyS events",
-   "status": "listed",
-   "cancelReason": null,
-   "tracks": [
-    "women"
-   ],
-   "lat": 45.421,
-   "lng": -75.69,
-   "firstSeen": "2026-12-02T03:00-05:00",
-   "seq": 0
   },
   {
    "id": "02c41428ab8e",
@@ -1719,988 +1598,6 @@
    "lat": 17.361,
    "lng": 78.474,
    "firstSeen": "2026-12-02T03:00-05:00",
-   "seq": 0
-  },
-  {
-   "id": "9d4326a1bf6e",
-   "title": "Fonzi's Devs & Drinks",
-   "start": "2026-12-02T23:00+00:00",
-   "end": "2026-12-03T00:30+00:00",
-   "allDay": false,
-   "tz": null,
-   "venue": "Location on listing",
-   "online": false,
-   "city": "Location on listing",
-   "country": "Canada",
-   "metro": "Location on listing",
-   "state": "",
-   "format": "In person",
-   "cost": "Check listing",
-   "tags": [
-    "ai"
-   ],
-   "kind": "Meetup",
-   "url": "https://luma.com/event/evt-EIHjVVX9DzFs821",
-   "about": "Address: Check event page for more details.",
-   "source": "NY AI Engineers",
-   "status": "listed",
-   "cancelReason": null,
-   "rsvp": {
-    "going": 0,
-    "max": 0,
-    "waitlist": 0,
-    "full": false,
-    "left": null,
-    "near": false
-   },
-   "tracks": [],
-   "firstSeen": "2026-11-15T17:32-05:00",
-   "seq": 0
-  },
-  {
-   "title": "Cybersecurity Summit: Implications of AI (virtual)",
-   "venue": "Online",
-   "format": "Online",
-   "cost": "Check listing",
-   "tags": [
-    "cyber",
-    "ai"
-   ],
-   "kind": "Virtual summit",
-   "url": "https://www.govinfosecurity.com/events/cybersecurity-summit-implications-ai-virtual-e-534",
-   "about": "AI governance and AI threats for security leaders.",
-   "online": true,
-   "city": "Online",
-   "country": "Online",
-   "metro": "Online",
-   "state": "",
-   "id": "ab83da103c8d",
-   "start": "2026-12-03",
-   "end": "2026-12-03",
-   "allDay": true,
-   "tz": "America/New_York",
-   "source": "Checked by hand",
-   "status": "confirmed",
-   "tracks": [
-    "grc",
-    "ai",
-    "leaders"
-   ],
-   "firstSeen": "2026-11-15T12:04-05:00",
-   "seq": 0
-  },
-  {
-   "id": "df0b5f50eba9",
-   "title": "Fonzi's Talent on Tap",
-   "start": "2026-12-03T02:00+00:00",
-   "end": "2026-12-03T03:30+00:00",
-   "allDay": false,
-   "tz": null,
-   "venue": "Location on listing",
-   "online": false,
-   "city": "Location on listing",
-   "country": "Canada",
-   "metro": "Location on listing",
-   "state": "",
-   "format": "In person",
-   "cost": "Check listing",
-   "tags": [
-    "ai"
-   ],
-   "kind": "Meetup",
-   "url": "https://luma.com/event/evt-k5oWWl4goEQxmrw",
-   "about": "Address: Check event page for more details.",
-   "source": "SF AI Engineers",
-   "status": "listed",
-   "cancelReason": null,
-   "rsvp": {
-    "going": 82,
-    "max": 0,
-    "waitlist": 0,
-    "full": false,
-    "left": null,
-    "near": false
-   },
-   "tracks": [],
-   "firstSeen": "2026-11-15T17:32-05:00",
-   "seq": 0
-  },
-  {
-   "id": "2740ef290084",
-   "title": "Bluehost AI Builder Tour - New York",
-   "start": "2026-12-03T09:00-05:00",
-   "end": "2026-12-03T17:00-05:00",
-   "allDay": false,
-   "tz": "America/New_York",
-   "venue": "Location on listing",
-   "online": false,
-   "city": "New York",
-   "country": "United States",
-   "metro": "New York area",
-   "state": "NY",
-   "format": "In person",
-   "cost": "$30,000",
-   "tags": [
-    "ai"
-   ],
-   "kind": "Meetup",
-   "url": "https://www.meetup.com/aittg-nyc/events/317479236/",
-   "about": "NYC AI Developers Group Important : Registration on the event website is required for admission. (RSVP on meetup is turned off) Join us for the Bluehost AI Builder Tour - New York, an in-person experience bringing…",
-   "source": "AICamp NYC",
-   "status": "listed",
-   "cancelReason": null,
-   "rsvp": {
-    "going": 0,
-    "max": 0,
-    "waitlist": 0,
-    "full": false
-   },
-   "tracks": [],
-   "lat": 40.713,
-   "lng": -74.006,
-   "firstSeen": "2026-11-18T13:52-05:00",
-   "seq": 0
-  },
-  {
-   "title": "Microsoft workshop: Data Security with Purview",
-   "venue": "Microsoft NYC (confirm venue)",
-   "format": "In person",
-   "cost": "Free",
-   "tags": [
-    "cyber"
-   ],
-   "kind": "Workshop",
-   "url": "https://developer.microsoft.com/en-us/reactor/",
-   "about": "Data classification, DLP and compliance with Purview.",
-   "online": false,
-   "city": "Manhattan",
-   "country": "United States",
-   "metro": "New York area",
-   "state": "NY",
-   "id": "7c83815bc126",
-   "start": "2026-12-03T10:00-05:00",
-   "end": "2026-12-03T12:00-05:00",
-   "allDay": false,
-   "tz": "America/New_York",
-   "source": "Checked by hand",
-   "status": "verify",
-   "tracks": [
-    "grc"
-   ],
-   "lat": 40.758,
-   "lng": -73.986,
-   "firstSeen": "2026-11-15T12:04-05:00",
-   "seq": 0
-  },
-  {
-   "id": "ab61f4dc3ebc",
-   "title": ".NET + Foundry, better together",
-   "start": "2026-12-03T12:00-05:00",
-   "end": "2026-12-03T13:00-05:00",
-   "allDay": false,
-   "tz": "America/New_York",
-   "venue": "Online",
-   "online": true,
-   "city": "Online",
-   "country": "Online",
-   "metro": "Online",
-   "state": "",
-   "format": "Online",
-   "cost": "Check listing",
-   "tags": [
-    "ai",
-    "it"
-   ],
-   "kind": "Meetup",
-   "url": "https://www.meetup.com/microsoft-reactor-new-york/events/316696251/",
-   "about": "Microsoft Reactor New York What can you build with .NET and Microsoft Foundry? Let’s find out together! Join us for a series of practical explorations featuring new SDK capabilities, cool projects, and the latest…",
-   "source": "Microsoft Reactor New York",
-   "status": "cancelled",
-   "cancelReason": "No longer listed by the organizer",
-   "rsvp": {
-    "going": 9,
-    "max": 0,
-    "waitlist": 0,
-    "full": false
-   },
-   "tracks": [],
-   "firstSeen": "2026-11-20T21:50-05:00",
-   "seq": 4,
-   "changes": [
-    "New venue: Online"
-   ],
-   "changedAt": "2026-11-26T18:15-05:00",
-   "cancelledAt": "2026-12-03T16:11-05:00"
-  },
-  {
-   "id": "8210109d37b3",
-   "title": "RMAIN Winter AI Summit - Holiday Party - Cyber Security",
-   "start": "2026-12-03T12:00-07:00",
-   "end": "2026-12-03T17:00-07:00",
-   "allDay": false,
-   "tz": "America/Denver",
-   "venue": "Location on listing",
-   "online": false,
-   "city": "Denver",
-   "country": "United States",
-   "metro": "Denver",
-   "state": "CO",
-   "format": "In person",
-   "cost": "Check listing",
-   "tags": [
-    "ai",
-    "cyber"
-   ],
-   "kind": "Meetup",
-   "url": "https://www.meetup.com/rocky-mountain-artificial-intelligence-network/events/316799746/",
-   "about": "Rocky Mountain Artificial Intelligence Network Dear RMAIN Members, AI is rapidly changing the cybersecurity landscape for both attackers and defenders. Recent developments around autonomous AI agents and AI-enabled…",
-   "source": "Rocky Mountain Artificial Intelligence Network",
-   "status": "listed",
-   "cancelReason": null,
-   "rsvp": {
-    "going": 16,
-    "max": 0,
-    "waitlist": 0,
-    "full": false
-   },
-   "tracks": [],
-   "lat": 39.739,
-   "lng": -104.985,
-   "firstSeen": "2026-11-26T18:15-05:00",
-   "seq": 0
-  },
-  {
-   "id": "e85a1962f3da",
-   "title": "Webinar | How Non-Linear Careers and Changing Cyber Expectations are Creating New Opportunities for Everyone",
-   "start": "2026-12-03T13:00+00:00",
-   "end": "2026-12-03T14:00+00:00",
-   "allDay": false,
-   "tz": "UTC",
-   "venue": "Online",
-   "online": true,
-   "city": "Online",
-   "country": "Online",
-   "metro": "Online",
-   "state": "",
-   "format": "Online",
-   "cost": "Check listing",
-   "tags": [
-    "cyber"
-   ],
-   "kind": "Meetup",
-   "url": "https://www.wicys.org/event/webinar/",
-   "about": "A career in cybersecurity rarely follows a straight line. Many professionals navigate “squiggly careers” shaped by curiosity, adaptability, and the reality of balancing professional ambition with real-life…",
-   "source": "WiCyS events",
-   "status": "cancelled",
-   "cancelReason": "No longer listed by the organizer",
-   "tracks": [
-    "women"
-   ],
-   "firstSeen": "2026-11-15T12:04-05:00",
-   "seq": 2,
-   "cancelledAt": "2026-12-03T16:11-05:00"
-  },
-  {
-   "id": "a634bd397f3b",
-   "title": "CigarSec - Co-Working & Cigars before Prime!",
-   "start": "2026-12-03T14:00-06:00",
-   "end": "2026-12-03T17:00-06:00",
-   "allDay": false,
-   "tz": "America/Chicago",
-   "venue": "Location on listing",
-   "online": false,
-   "city": "Chicago",
-   "country": "United States",
-   "metro": "Chicago",
-   "state": "IL",
-   "format": "In person",
-   "cost": "Check listing",
-   "tags": [
-    "cyber",
-    "it"
-   ],
-   "kind": "Meetup",
-   "url": "https://www.meetup.com/burbsec/events/317285209/",
-   "about": "BurbSec Chicago: The Midwest's Favorite Cybersecurity Events Attention all IT enthusiasts and cigar aficionados! Get ready to kick off BurbsecPrime in style with CigarSec, the ultimate pre-event meetup that combines the…",
-   "source": "BurbSec (Chicago)",
-   "status": "listed",
-   "cancelReason": null,
-   "rsvp": {
-    "going": 9,
-    "max": 0,
-    "waitlist": 0,
-    "full": false
-   },
-   "tracks": [],
-   "lat": 41.876,
-   "lng": -87.624,
-   "firstSeen": "2026-11-15T17:32-05:00",
-   "seq": 0
-  },
-  {
-   "id": "2b44fe7f838d",
-   "title": "OpenAI Technical Practitioner Training (Lawrence, KS)",
-   "start": "2026-12-03T15:00+00:00",
-   "end": "2026-12-03T18:00+00:00",
-   "allDay": false,
-   "tz": null,
-   "venue": "2033 Becker Dr",
-   "online": false,
-   "city": "Lawrence",
-   "country": "United States",
-   "metro": "Lawrence",
-   "state": "KS",
-   "format": "In person",
-   "cost": "Check listing",
-   "tags": [
-    "ai"
-   ],
-   "kind": "Meetup",
-   "url": "https://luma.com/OpenAITraining",
-   "about": "Address: 2033 Becker Dr Lawrence, KS United States",
-   "source": "The AI Collective",
-   "status": "cancelled",
-   "cancelReason": "No longer listed by the organizer",
-   "rsvp": {
-    "going": 0,
-    "max": 0,
-    "waitlist": 0,
-    "full": false,
-    "left": 5,
-    "near": true
-   },
-   "tracks": [],
-   "lat": 38.972,
-   "lng": -95.236,
-   "firstSeen": "2026-11-15T17:32-05:00",
-   "seq": 1,
-   "cancelledAt": "2026-12-03T16:11-05:00"
-  },
-  {
-   "id": "f354ae9bcda0",
-   "title": "AI on the Software Development Life Cycle | The AI Collective × Amsterdam JUG",
-   "start": "2026-12-03T17:00+00:00",
-   "end": "2026-12-03T20:00+00:00",
-   "allDay": false,
-   "tz": null,
-   "venue": "Location on listing",
-   "online": false,
-   "city": "Amsterdam",
-   "country": "Netherlands",
-   "metro": "Amsterdam",
-   "state": "",
-   "format": "In person",
-   "cost": "Check listing",
-   "tags": [
-    "ai"
-   ],
-   "kind": "Meetup",
-   "url": "https://luma.com/event/evt-KJWiTl4FjvpRPrx",
-   "about": "Address: Check event page for more details.",
-   "source": "The AI Collective",
-   "status": "cancelled",
-   "cancelReason": "No longer listed by the organizer",
-   "rsvp": {
-    "going": 0,
-    "max": 0,
-    "waitlist": 0,
-    "full": false,
-    "left": 17,
-    "near": false
-   },
-   "tracks": [],
-   "lat": 52.373,
-   "lng": 4.892,
-   "firstSeen": "2026-11-18T13:52-05:00",
-   "seq": 1,
-   "cancelledAt": "2026-12-03T16:11-05:00"
-  },
-  {
-   "id": "6998f7ce31fc",
-   "title": "AI Builders Hamburg - Bring Your Own Laptop Edition - Dec 3",
-   "start": "2026-12-03T17:30+00:00",
-   "end": "2026-12-03T22:00+00:00",
-   "allDay": false,
-   "tz": null,
-   "venue": "House of AI Hamburg",
-   "online": false,
-   "city": "Hamburg",
-   "country": "Germany",
-   "metro": "Hamburg",
-   "state": "",
-   "format": "In person",
-   "cost": "Check listing",
-   "tags": [
-    "ai"
-   ],
-   "kind": "Meetup",
-   "url": "https://luma.com/ham-dec3",
-   "about": "Address: House of AI Hamburg House of AI Hamburg, Germany",
-   "source": "AI Builders",
-   "status": "listed",
-   "cancelReason": null,
-   "rsvp": {
-    "going": 0,
-    "max": 0,
-    "waitlist": 0,
-    "full": false,
-    "left": null,
-    "near": false
-   },
-   "tracks": [],
-   "lat": 53.55,
-   "lng": 10.001,
-   "firstSeen": "2026-11-15T17:32-05:00",
-   "seq": 1,
-   "changes": [
-    "Now Dec 3 at 5:30 PM (was Dec 3 at 5:30 PM)"
-   ],
-   "changedAt": "2026-12-02T12:02-05:00"
-  },
-  {
-   "id": "aea9de3bb6d0",
-   "title": "Charlotte AI GRC Meetup",
-   "start": "2026-12-03T17:30-05:00",
-   "end": "2026-12-03T20:00-05:00",
-   "allDay": false,
-   "tz": "America/New_York",
-   "venue": "Location on listing",
-   "online": false,
-   "city": "Charlotte",
-   "country": "United States",
-   "metro": "Charlotte",
-   "state": "NC",
-   "format": "In person",
-   "cost": "Check listing",
-   "tags": [
-    "ai",
-    "cyber"
-   ],
-   "kind": "Meetup",
-   "url": "https://www.meetup.com/charlotte-ai-grc/events/317307048/",
-   "about": "Charlotte AI GRC Join us for the first Charlotte AI GRC meetup, a relaxed happy hour for the people who do the day-to-day work in governance, risk and compliance. No panels, no presentations, no sales pitches. Just good…",
-   "source": "Charlotte AI GRC",
-   "status": "listed",
-   "cancelReason": null,
-   "rsvp": {
-    "going": 12,
-    "max": 0,
-    "waitlist": 0,
-    "full": false
-   },
-   "tracks": [
-    "grc"
-   ],
-   "lat": 35.227,
-   "lng": -80.843,
-   "firstSeen": "2026-11-29T13:43-05:00",
-   "seq": 0
-  },
-  {
-   "id": "eb7c6bddaccf",
-   "title": "CYBERSECURITY MENTORING & NETWORKING EVENT: CONNECT, LEARN & GROW!",
-   "start": "2026-12-03T17:30:00-05:00",
-   "end": "2026-12-03T20:00:00-05:00",
-   "allDay": false,
-   "tz": "America/Detroit",
-   "venue": "Walsh College",
-   "online": false,
-   "city": "Troy",
-   "country": "United States",
-   "metro": "Troy",
-   "state": "MI",
-   "format": "In person",
-   "cost": "Check listing",
-   "tags": [
-    "cyber"
-   ],
-   "kind": "Event",
-   "url": "https://www.eventbrite.com/e/cybersecurity-mentoring-networking-event-connect-learn-grow-tickets-2003940192059",
-   "about": "Ready to expand your cybersecurity network, connect with mentors, strengthen your leadership skills, and discover new career opportunities?",
-   "source": "Eventbrite",
-   "status": "listed",
-   "cancelReason": null,
-   "tracks": [
-    "beginner",
-    "leaders"
-   ],
-   "lat": 42.606,
-   "lng": -83.15,
-   "firstSeen": "2026-11-29T00:51-05:00",
-   "seq": 0
-  },
-  {
-   "id": "8fc2cf243991",
-   "title": "“H4cK3Яs ❤️ Computer” Social Club + DefCon 502 Louisville",
-   "start": "2026-12-03T18:00-05:00",
-   "end": "2026-12-03T20:00-05:00",
-   "allDay": false,
-   "tz": "America/New_York",
-   "venue": "Location on listing",
-   "online": false,
-   "city": "Louisville",
-   "country": "United States",
-   "metro": "Louisville",
-   "state": "KY",
-   "format": "In person",
-   "cost": "Check listing",
-   "tags": [
-    "cyber"
-   ],
-   "kind": "Meetup",
-   "url": "https://www.meetup.com/h4ck3%D1%8Fs-%EF%B8%8F-computer-social-club-defcon-502-louisville/events/317264530/",
-   "about": "H4cK3Яs ❤️ Computer Social Club + DefCon 502 Louisville ❤️ Computer? Terminally online? Is ur favorite language DOS? Come make some new IRL friends over low-stakes 🍸 and 🍢! Welcoming all programmers, hax0rs, creative…",
-   "source": "H4cK3Яs ❤️ Computer Social Club + DefCon 502 Louisville",
-   "status": "listed",
-   "cancelReason": null,
-   "rsvp": {
-    "going": 7,
-    "max": 0,
-    "waitlist": 0,
-    "full": false
-   },
-   "tracks": [
-    "red"
-   ],
-   "lat": 38.254,
-   "lng": -85.759,
-   "firstSeen": "2026-11-26T18:15-05:00",
-   "seq": 0
-  },
-  {
-   "id": "0c638af75784",
-   "title": "Burbsec Prime - Sponsor Ops Available!",
-   "start": "2026-12-03T18:00-06:00",
-   "end": "2026-12-03T20:00-06:00",
-   "allDay": false,
-   "tz": "America/Chicago",
-   "venue": "Location on listing",
-   "online": false,
-   "city": "Chicago",
-   "country": "United States",
-   "metro": "Chicago",
-   "state": "IL",
-   "format": "In person",
-   "cost": "Check listing",
-   "tags": [
-    "cyber"
-   ],
-   "kind": "Meetup",
-   "url": "https://www.meetup.com/burbsec/events/317373436/",
-   "about": "BurbSec Chicago: The Midwest's Favorite Cybersecurity Events 🚀🔐 Unlock the Excitement at Burbsec Prime! 🍻🎉 Are you ready for a night of geeking out, making new friends, and expanding your network in the world of…",
-   "source": "BurbSec (Chicago)",
-   "status": "listed",
-   "cancelReason": null,
-   "rsvp": {
-    "going": 14,
-    "max": 0,
-    "waitlist": 0,
-    "full": false
-   },
-   "tracks": [],
-   "lat": 41.876,
-   "lng": -87.624,
-   "firstSeen": "2026-11-15T17:32-05:00",
-   "seq": 0
-  },
-  {
-   "id": "730fdfe10a9f",
-   "title": "SecDSM Monthly Meeting",
-   "start": "2026-12-03T18:00-06:00",
-   "end": "2026-12-03T21:00-06:00",
-   "allDay": false,
-   "tz": "America/Chicago",
-   "venue": "Location on listing",
-   "online": false,
-   "city": "West Des Moines",
-   "country": "United States",
-   "metro": "West Des Moines",
-   "state": "IA",
-   "format": "In person",
-   "cost": "Check listing",
-   "tags": [
-    "cyber"
-   ],
-   "kind": "Meetup",
-   "url": "https://www.meetup.com/iowa-infosec/events/317265556/",
-   "about": "Iowa InfoSec Talk Time: 7:00PM Speaker: Craig Leabhart Talk Title: Everything is a Date Abstract: Tips and tricks to make Excel work for you. Because why work harder when you can work smarter. About Craig Leabhart: CTI…",
-   "source": "Iowa InfoSec / SecDSM",
-   "status": "listed",
-   "cancelReason": null,
-   "rsvp": {
-    "going": 4,
-    "max": 0,
-    "waitlist": 0,
-    "full": false
-   },
-   "tracks": [
-    "blue"
-   ],
-   "lat": 41.564,
-   "lng": -93.759,
-   "firstSeen": "2026-11-16T08:15-05:00",
-   "seq": 0
-  },
-  {
-   "id": "eb49184b10e0",
-   "title": "WOVEN: An Exhibition by Pa'lante x The Cyber Ox",
-   "start": "2026-12-03T18:00:00-05:00",
-   "end": "2026-12-03T22:00:00-05:00",
-   "allDay": false,
-   "tz": "America/New_York",
-   "venue": "Cyber Ox Studio",
-   "online": false,
-   "city": "Miami",
-   "country": "United States",
-   "metro": "Miami",
-   "state": "FL",
-   "format": "In person",
-   "cost": "Check listing",
-   "tags": [
-    "cyber"
-   ],
-   "kind": "Event",
-   "url": "https://www.eventbrite.com/e/woven-an-exhibition-by-palante-x-the-cyber-ox-tickets-2005291356428",
-   "about": "An exhibition exploring identity, material memory and place through work by 11 artists, with a surround sound installation by P1NO.",
-   "source": "Eventbrite",
-   "status": "listed",
-   "cancelReason": null,
-   "tracks": [],
-   "lat": 25.774,
-   "lng": -80.194,
-   "firstSeen": "2026-11-26T18:39-05:00",
-   "seq": 0
-  },
-  {
-   "id": "f921a3d7b48a",
-   "title": "Ethical Hacker Tactics, CTF & Tech Talks Monthly by BlackHack Society",
-   "start": "2026-12-03T18:30-05:00",
-   "end": "2026-12-03T20:30-05:00",
-   "allDay": false,
-   "tz": "America/New_York",
-   "venue": "Location on listing",
-   "online": false,
-   "city": "Atlanta",
-   "country": "United States",
-   "metro": "Atlanta",
-   "state": "GA",
-   "format": "In person",
-   "cost": "Check listing",
-   "tags": [
-    "cyber"
-   ],
-   "kind": "Meetup",
-   "url": "https://www.meetup.com/blackhack-society-atlanta/events/317364983/",
-   "about": "BlackHack Society - Atlanta BlackHack Society - Home for Ethical Hackers @ Freeside Atlanta BlackHack Society of Atlanta hosts a monthly offensive security hacking practice session at Freeside Atlanta! Make sure to…",
-   "source": "BlackHack Society Atlanta",
-   "status": "listed",
-   "cancelReason": null,
-   "rsvp": {
-    "going": 11,
-    "max": 0,
-    "waitlist": 0,
-    "full": false
-   },
-   "tracks": [
-    "red"
-   ],
-   "lat": 33.754,
-   "lng": -84.39,
-   "firstSeen": "2026-11-15T18:41-05:00",
-   "seq": 0
-  },
-  {
-   "id": "1a3523a4b390",
-   "title": "Open Hack Night",
-   "start": "2026-12-03T18:30-05:00",
-   "end": "2026-12-03T21:00-05:00",
-   "allDay": false,
-   "tz": "America/New_York",
-   "venue": "Location on listing",
-   "online": false,
-   "city": "Pittsburgh",
-   "country": "United States",
-   "metro": "Pittsburgh",
-   "state": "PA",
-   "format": "In person",
-   "cost": "Check listing",
-   "tags": [
-    "cyber"
-   ],
-   "kind": "Meetup",
-   "url": "https://www.meetup.com/hackersguild/events/317421951/",
-   "about": "Hackers Guild Join us to discover how Hackers Guild is the best place in SW PA for tech people to learn, work, and build community! Every Thursday from 6:30 to 9:00 PM, Hackers Guild hosts Open Hack Night, our standing…",
-   "source": "Hackers Guild",
-   "status": "listed",
-   "cancelReason": null,
-   "rsvp": {
-    "going": 1,
-    "max": 0,
-    "waitlist": 0,
-    "full": false
-   },
-   "tracks": [
-    "red"
-   ],
-   "lat": 40.441,
-   "lng": -80.003,
-   "firstSeen": "2026-11-26T18:15-05:00",
-   "seq": 0
-  },
-  {
-   "id": "9754b1cec4c7",
-   "title": "Breaking Video Game Anti-Tamper",
-   "start": "2026-12-03T18:30-06:00",
-   "end": "2026-12-03T20:30-06:00",
-   "allDay": false,
-   "tz": "America/Chicago",
-   "venue": "Location on listing",
-   "online": false,
-   "city": "Madison",
-   "country": "United States",
-   "metro": "Madison",
-   "state": "WI",
-   "format": "In person",
-   "cost": "Check listing",
-   "tags": [
-    "cyber"
-   ],
-   "kind": "Meetup",
-   "url": "https://www.meetup.com/dc608madison/events/317594667/",
-   "about": "DC608 Join us for our monthly meetup! This month's speaker is Truman Kilen with their talk Breaking Video Game Anti-Tamper. Modern video games are shipping with more and more protection layers, from DRM, to anti-tamper…",
-   "source": "DCG Madison",
-   "status": "listed",
-   "cancelReason": null,
-   "rsvp": {
-    "going": 12,
-    "max": 0,
-    "waitlist": 0,
-    "full": false
-   },
-   "tracks": [
-    "red"
-   ],
-   "lat": 43.075,
-   "lng": -89.384,
-   "firstSeen": "2026-11-26T13:18-05:00",
-   "seq": 0
-  },
-  {
-   "id": "c3f211ecd544",
-   "title": "Boston Hackers - December Meetup",
-   "start": "2026-12-03T19:00-05:00",
-   "end": "2026-12-03T21:00-05:00",
-   "allDay": false,
-   "tz": "America/New_York",
-   "venue": "**",
-   "online": false,
-   "city": "Boston",
-   "country": "United States",
-   "metro": "Boston area",
-   "state": "MA",
-   "format": "In person",
-   "cost": "Check listing",
-   "tags": [
-    "cyber"
-   ],
-   "kind": "Meetup",
-   "url": "https://www.meetup.com/boston-hackers/events/316815206/",
-   "about": "Boston Hackers Where: K logix headquarters @ 1319 Beacon St 1, Brookline, MA 02446 Learn more about us! Travel & Parking: Venue is Accessible from the T (green line) via the Coolidge Corner station. Street and garage…",
-   "source": "Boston Hackers",
-   "status": "listed",
-   "cancelReason": null,
-   "rsvp": {
-    "going": 80,
-    "max": 80,
-    "waitlist": 28,
-    "full": true
-   },
-   "tracks": [
-    "red"
-   ],
-   "lat": 42.359,
-   "lng": -71.058,
-   "firstSeen": "2026-11-26T13:18-05:00",
-   "seq": 0
-  },
-  {
-   "id": "28bc8f80dd9d",
-   "title": "Hack Manhattan Open House",
-   "start": "2026-12-03T19:00-05:00",
-   "end": "2026-12-03T22:00-05:00",
-   "allDay": false,
-   "tz": "America/New_York",
-   "venue": "Location on listing",
-   "online": false,
-   "city": "New York",
-   "country": "United States",
-   "metro": "New York area",
-   "state": "NY",
-   "format": "In person",
-   "cost": "Check listing",
-   "tags": [
-    "cyber"
-   ],
-   "kind": "Meetup",
-   "url": "https://www.meetup.com/hackmanhattan/events/317422135/",
-   "about": "Hack Manhattan Bring your latest project and connect with local makers, creators, artists and more and learn about starting your own maker journey! Whether it's woodworking or electronics, programming or craftwork, Hack…",
-   "source": "Hack Manhattan",
-   "status": "listed",
-   "cancelReason": null,
-   "rsvp": {
-    "going": 4,
-    "max": 0,
-    "waitlist": 0,
-    "full": false
-   },
-   "tracks": [],
-   "lat": 40.713,
-   "lng": -74.006,
-   "firstSeen": "2026-11-26T18:15-05:00",
-   "seq": 0
-  },
-  {
-   "id": "448dbcc78faa",
-   "title": "Hardware Hacking Night",
-   "start": "2026-12-03T19:00-05:00",
-   "end": "2026-12-03T21:00-05:00",
-   "allDay": false,
-   "tz": "America/New_York",
-   "venue": "Location on listing",
-   "online": false,
-   "city": "Washington",
-   "country": "United States",
-   "metro": "Washington DC area",
-   "state": "DC",
-   "format": "In person",
-   "cost": "Free",
-   "tags": [
-    "cyber"
-   ],
-   "kind": "Meetup",
-   "url": "https://www.meetup.com/hac-dc/events/317422573/",
-   "about": "HacDC Want to mess with some electronics? Or perhaps contribute to HacDC's main group project? HacDC's latest event brings hardware projects to the community. We will focus primarily on the main project (Space Blimp!)…",
-   "source": "HacDC",
-   "status": "listed",
-   "cancelReason": null,
-   "rsvp": {
-    "going": 6,
-    "max": 0,
-    "waitlist": 0,
-    "full": false
-   },
-   "tracks": [],
-   "lat": 38.895,
-   "lng": -77.036,
-   "firstSeen": "2026-11-26T18:15-05:00",
-   "seq": 0
-  },
-  {
-   "id": "a243081ece01",
-   "title": "WiCyS Threat Ops Affiliate | Beyond the Accuracy Score: Can We Trust ML-Based Malware Detection?",
-   "start": "2026-12-03T19:00-05:00",
-   "end": "2026-12-03T20:00-05:00",
-   "allDay": false,
-   "tz": "America/New_York",
-   "venue": "Online",
-   "online": true,
-   "city": "Online",
-   "country": "Online",
-   "metro": "Online",
-   "state": "",
-   "format": "Online",
-   "cost": "Check listing",
-   "tags": [
-    "ai",
-    "cyber"
-   ],
-   "kind": "Meetup",
-   "url": "https://www.wicys.org/event/wicys-threat-ops-affiliate-beyond-the-accuracy-score-can-we-trust-ml-based-malware-detection/",
-   "about": "Join WiCyS Threat Ops Affiliate for their December event. A malware detection tool can perform well in testing and still miss threats or flag harmless files in practice. Drawing on recent Android malware research…",
-   "source": "WiCyS events",
-   "status": "listed",
-   "cancelReason": null,
-   "tracks": [
-    "blue",
-    "women"
-   ],
-   "firstSeen": "2026-12-02T03:00-05:00",
-   "seq": 0
-  },
-  {
-   "id": "3e8c80b922cc",
-   "title": "HAHA - Meeting",
-   "start": "2026-12-03T19:00-06:00",
-   "end": "2026-12-03T22:00-06:00",
-   "allDay": false,
-   "tz": "America/Chicago",
-   "venue": "Location on listing",
-   "online": false,
-   "city": "Houston",
-   "country": "United States",
-   "metro": "Houston",
-   "state": "TX",
-   "format": "In person",
-   "cost": "Check listing",
-   "tags": [
-    "cyber",
-    "it"
-   ],
-   "kind": "Meetup",
-   "url": "https://www.meetup.com/houston-area-hackers-association/events/317301089/",
-   "about": "Houston Area Hackers Anonymous Welcome to another meeting of Houston Area's Hacker's Anonymous! For those that do not know, this is a spawn of the AHA group in Austin. As such, this will be pretty similar, but local to…",
-   "source": "Houston Area Hackers Anonymous",
-   "status": "listed",
-   "cancelReason": null,
-   "rsvp": {
-    "going": 11,
-    "max": 0,
-    "waitlist": 0,
-    "full": false
-   },
-   "tracks": [
-    "red"
-   ],
-   "lat": 29.759,
-   "lng": -95.368,
-   "firstSeen": "2026-11-26T18:15-05:00",
-   "seq": 0
-  },
-  {
-   "id": "fc345f810553",
-   "title": "EVSec CitySec Meet-up: Security & Beer",
-   "start": "2026-12-03T19:00-07:00",
-   "end": "2026-12-03T21:30-07:00",
-   "allDay": false,
-   "tz": "America/Phoenix",
-   "venue": "Location on listing",
-   "online": false,
-   "city": "Scottsdale",
-   "country": "United States",
-   "metro": "Scottsdale",
-   "state": "AZ",
-   "format": "In person",
-   "cost": "Check listing",
-   "tags": [
-    "cyber",
-    "it"
-   ],
-   "kind": "Meetup",
-   "url": "https://www.meetup.com/evsecaz/events/317079517/",
-   "about": "EVSec Do you work in the IT Industry and harbor a great interest and passion for Information Security? Are you interested in learning more about Network Security, System hardening, Penetration Testing, Application…",
-   "source": "EVSec",
-   "status": "listed",
-   "cancelReason": null,
-   "rsvp": {
-    "going": 26,
-    "max": 35,
-    "waitlist": 0,
-    "full": false
-   },
-   "tracks": [],
-   "lat": 33.597,
-   "lng": -111.891,
-   "firstSeen": "2026-11-26T18:15-05:00",
    "seq": 0
   },
   {
@@ -2801,8 +1698,8 @@
    "url": "https://luma.com/event/evt-pBKW8j8QhoYmrfT",
    "about": "",
    "source": "The AI Collective",
-   "status": "listed",
-   "cancelReason": null,
+   "status": "cancelled",
+   "cancelReason": "No longer listed by the organizer",
    "rsvp": {
     "going": 0,
     "max": 0,
@@ -2815,7 +1712,8 @@
    "lat": 59.325,
    "lng": 18.071,
    "firstSeen": "2026-11-15T17:32-05:00",
-   "seq": 0
+   "seq": 1,
+   "cancelledAt": "2026-12-04T05:49-05:00"
   },
   {
    "id": "3b5bcfdd1828",
@@ -2990,11 +1888,7 @@
    },
    "tracks": [],
    "firstSeen": "2026-11-25T22:46-05:00",
-   "seq": 1,
-   "changes": [
-    "New venue: Online"
-   ],
-   "changedAt": "2026-11-26T18:15-05:00"
+   "seq": 1
   },
   {
    "id": "6af7212c7865",
@@ -3612,8 +2506,8 @@
     "max": 0,
     "waitlist": 0,
     "full": false,
-    "left": 6,
-    "near": false
+    "left": 2,
+    "near": true
    },
    "tracks": [],
    "lat": 38.89,
@@ -3891,7 +2785,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 3,
+    "going": 2,
     "max": 0,
     "waitlist": 0,
     "full": false
@@ -4214,11 +3108,7 @@
    },
    "tracks": [],
    "firstSeen": "2026-11-15T18:41-05:00",
-   "seq": 1,
-   "changes": [
-    "New venue: Online"
-   ],
-   "changedAt": "2026-11-26T18:15-05:00"
+   "seq": 1
   },
   {
    "id": "ef7b15ad0d41",
@@ -4523,7 +3413,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 8,
+    "going": 9,
     "max": 0,
     "waitlist": 0,
     "full": false
@@ -4607,11 +3497,7 @@
     "red"
    ],
    "firstSeen": "2026-11-17T22:08-05:00",
-   "seq": 1,
-   "changes": [
-    "New venue: Online"
-   ],
-   "changedAt": "2026-11-26T18:15-05:00"
+   "seq": 1
   },
   {
    "id": "62537c24091a",
@@ -4638,7 +3524,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 11,
+    "going": 12,
     "max": 0,
     "waitlist": 0,
     "full": false
@@ -4777,7 +3663,7 @@
     "max": 0,
     "waitlist": 0,
     "full": false,
-    "left": 57,
+    "left": 51,
     "near": false
    },
    "tracks": [],
@@ -4819,11 +3705,7 @@
    },
    "tracks": [],
    "firstSeen": "2026-11-26T13:18-05:00",
-   "seq": 1,
-   "changes": [
-    "New venue: Online"
-   ],
-   "changedAt": "2026-11-26T18:15-05:00"
+   "seq": 1
   },
   {
    "id": "c929ac90a9e9",
@@ -4892,11 +3774,7 @@
    },
    "tracks": [],
    "firstSeen": "2026-11-16T15:30-05:00",
-   "seq": 1,
-   "changes": [
-    "New venue: Online"
-   ],
-   "changedAt": "2026-11-26T18:15-05:00"
+   "seq": 1
   },
   {
    "id": "f56c23eca08a",
@@ -5074,7 +3952,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 130,
+    "going": 133,
     "max": 280,
     "waitlist": 0,
     "full": false
@@ -5693,7 +4571,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 7,
+    "going": 10,
     "max": 0,
     "waitlist": 0,
     "full": false,
@@ -5816,11 +4694,7 @@
    },
    "tracks": [],
    "firstSeen": "2026-11-26T13:18-05:00",
-   "seq": 1,
-   "changes": [
-    "New venue: Online"
-   ],
-   "changedAt": "2026-11-26T18:15-05:00"
+   "seq": 1
   },
   {
    "id": "isaca823062a8c",
@@ -6033,11 +4907,7 @@
    },
    "tracks": [],
    "firstSeen": "2026-11-23T17:03-05:00",
-   "seq": 1,
-   "changes": [
-    "New venue: Online"
-   ],
-   "changedAt": "2026-11-26T18:15-05:00"
+   "seq": 1
   },
   {
    "id": "860466f8789e",
@@ -6235,7 +5105,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 14,
+    "going": 15,
     "max": 0,
     "waitlist": 0,
     "full": false
@@ -6313,7 +5183,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 10,
+    "going": 12,
     "max": 35,
     "waitlist": 0,
     "full": false
@@ -6383,7 +5253,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 9,
+    "going": 11,
     "max": 0,
     "waitlist": 0,
     "full": false
@@ -6664,7 +5534,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 15,
+    "going": 16,
     "max": 0,
     "waitlist": 0,
     "full": false
@@ -6769,7 +5639,7 @@
     "max": 0,
     "waitlist": 0,
     "full": false,
-    "left": 97,
+    "left": 95,
     "near": false
    },
    "tracks": [],
@@ -6916,7 +5786,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 20,
+    "going": 21,
     "max": 0,
     "waitlist": 0,
     "full": false
@@ -7023,7 +5893,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 22,
+    "going": 24,
     "max": 40,
     "waitlist": 0,
     "full": false
@@ -7320,11 +6190,7 @@
    },
    "tracks": [],
    "firstSeen": "2026-11-26T17:15-05:00",
-   "seq": 1,
-   "changes": [
-    "New venue: Online"
-   ],
-   "changedAt": "2026-11-26T18:15-05:00"
+   "seq": 1
   },
   {
    "id": "f117399e656c",
@@ -7355,7 +6221,7 @@
     "max": 0,
     "waitlist": 0,
     "full": false,
-    "left": 77,
+    "left": 74,
     "near": false
    },
    "tracks": [],
@@ -7642,6 +6508,36 @@
    "lat": 24.454,
    "lng": 54.377,
    "firstSeen": "2026-12-03T16:11-05:00",
+   "seq": 0
+  },
+  {
+   "id": "aa76cb557747",
+   "title": "Founders Mixer by FWS X AI Collective",
+   "start": "2026-12-11T15:00+00:00",
+   "end": "2026-12-11T18:00+00:00",
+   "allDay": false,
+   "tz": null,
+   "venue": "Millennium Lakeview Hotel",
+   "online": false,
+   "city": "Dubai",
+   "country": "United Arab Emirates",
+   "metro": "Dubai",
+   "state": "",
+   "format": "In person",
+   "cost": "Check listing",
+   "tags": [
+    "ai"
+   ],
+   "kind": "Meetup",
+   "url": "https://luma.com/genai-collective",
+   "about": "Address: Millennium Lakeview Hotel دبي, United Arab Emirates",
+   "source": "The AI Collective",
+   "status": "listed",
+   "cancelReason": null,
+   "tracks": [],
+   "lat": 25.265,
+   "lng": 55.292,
+   "firstSeen": "2026-12-04T05:49-05:00",
    "seq": 0
   },
   {
@@ -8348,7 +7244,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 53,
+    "going": 54,
     "max": 0,
     "waitlist": 0,
     "full": false
@@ -8648,7 +7544,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 15,
+    "going": 16,
     "max": 0,
     "waitlist": 0,
     "full": false
@@ -8771,11 +7667,7 @@
     "red"
    ],
    "firstSeen": "2026-11-24T23:36-05:00",
-   "seq": 1,
-   "changes": [
-    "New venue: Online"
-   ],
-   "changedAt": "2026-11-26T18:15-05:00"
+   "seq": 1
   },
   {
    "id": "f4ca16c6841e",
@@ -8814,11 +7706,7 @@
     "ai"
    ],
    "firstSeen": "2026-11-26T13:18-05:00",
-   "seq": 1,
-   "changes": [
-    "New venue: Online"
-   ],
-   "changedAt": "2026-11-26T18:15-05:00"
+   "seq": 1
   },
   {
    "title": "Microsoft workshop: Defender for Cloud posture management",
@@ -8888,11 +7776,7 @@
     "ai"
    ],
    "firstSeen": "2026-11-18T13:52-05:00",
-   "seq": 1,
-   "changes": [
-    "New venue: Online"
-   ],
-   "changedAt": "2026-11-26T18:15-05:00"
+   "seq": 1
   },
   {
    "id": "f01b3ed5b6ae",
@@ -9025,7 +7909,7 @@
     "max": 0,
     "waitlist": 0,
     "full": false,
-    "left": 20,
+    "left": 19,
     "near": false
    },
    "tracks": [],
@@ -9098,7 +7982,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 75,
+    "going": 77,
     "max": 90,
     "waitlist": 0,
     "full": false
@@ -9346,11 +8230,7 @@
     "red"
    ],
    "firstSeen": "2026-11-26T17:15-05:00",
-   "seq": 1,
-   "changes": [
-    "New venue: Online"
-   ],
-   "changedAt": "2026-11-26T18:15-05:00"
+   "seq": 1
   },
   {
    "id": "e8e9ab1eeb8f",
@@ -9450,11 +8330,7 @@
    },
    "tracks": [],
    "firstSeen": "2026-11-26T13:18-05:00",
-   "seq": 1,
-   "changes": [
-    "New venue: Online"
-   ],
-   "changedAt": "2026-11-26T18:15-05:00"
+   "seq": 1
   },
   {
    "id": "86321fbc6c3c",
@@ -9489,11 +8365,7 @@
    },
    "tracks": [],
    "firstSeen": "2026-11-15T17:32-05:00",
-   "seq": 2,
-   "changes": [
-    "New venue: Online"
-   ],
-   "changedAt": "2026-11-26T18:15-05:00"
+   "seq": 2
   },
   {
    "id": "87f74fdc2a89",
@@ -9800,7 +8672,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 52,
+    "going": 53,
     "max": 0,
     "waitlist": 0,
     "full": false
@@ -10045,11 +8917,7 @@
    },
    "tracks": [],
    "firstSeen": "2026-11-26T13:18-05:00",
-   "seq": 1,
-   "changes": [
-    "New venue: Online"
-   ],
-   "changedAt": "2026-11-26T18:15-05:00"
+   "seq": 1
   },
   {
    "id": "fa87929cd955",
@@ -10083,11 +8951,7 @@
    },
    "tracks": [],
    "firstSeen": "2026-11-18T13:52-05:00",
-   "seq": 1,
-   "changes": [
-    "New venue: Online"
-   ],
-   "changedAt": "2026-11-26T18:15-05:00"
+   "seq": 1
   },
   {
    "id": "119f4c3c0404",
@@ -10189,7 +9053,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 5,
+    "going": 6,
     "max": 0,
     "waitlist": 0,
     "full": false
@@ -10619,7 +9483,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 75,
+    "going": 76,
     "max": 0,
     "waitlist": 0,
     "full": false,
@@ -10843,7 +9707,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 44,
+    "going": 46,
     "max": 0,
     "waitlist": 0,
     "full": false,
@@ -10892,6 +9756,37 @@
    "lat": 39.953,
    "lng": -75.164,
    "firstSeen": "2026-11-18T13:52-05:00",
+   "seq": 0
+  },
+  {
+   "id": "fa0eafcc9aac",
+   "title": "LOCAL 5G, AI & CYBER GROUP WORKSHOP: LoneStar Fabric invited speaker SRS and OCUDU roadmap",
+   "start": "2026-12-18T18:30+00:00",
+   "end": "2026-12-19T00:30+00:00",
+   "allDay": false,
+   "tz": null,
+   "venue": "Bldg: San Pedro I",
+   "online": false,
+   "city": "San Antonio",
+   "country": "United States",
+   "metro": "San Antonio",
+   "state": "TX",
+   "format": "In person",
+   "cost": "Check listing",
+   "tags": [
+    "ai",
+    "cyber"
+   ],
+   "kind": "Meetup",
+   "url": "https://events.vtools.ieee.org/m/599556",
+   "about": "",
+   "source": "Cybersecurity conference calendar (Smart Calendars)",
+   "status": "listed",
+   "cancelReason": null,
+   "tracks": [],
+   "lat": 29.425,
+   "lng": -98.495,
+   "firstSeen": "2026-12-04T05:49-05:00",
    "seq": 0
   },
   {
@@ -11312,6 +10207,42 @@
    "seq": 0
   },
   {
+   "id": "f31da7f3d117",
+   "title": "CitrusSec Meetup",
+   "start": "2026-12-23T19:00-05:00",
+   "end": "2026-12-23T21:00-05:00",
+   "allDay": false,
+   "tz": "America/New_York",
+   "venue": "Location on listing",
+   "online": false,
+   "city": "Orlando",
+   "country": "United States",
+   "metro": "Orlando",
+   "state": "FL",
+   "format": "In person",
+   "cost": "Check listing",
+   "tags": [
+    "cyber"
+   ],
+   "kind": "Meetup",
+   "url": "https://www.meetup.com/centralflcitysec/events/317695191/",
+   "about": "Central Florida CitySec CitrusSec is a Central Florida CitySec group located in the Orlando area. CitrusSec's goal is to discuss topics of interest in a non-work, non-vendor setting; preferably while drinking.",
+   "source": "Central FL CitySec (CitrusSec / CigarCitySec)",
+   "status": "listed",
+   "cancelReason": null,
+   "rsvp": {
+    "going": 2,
+    "max": 0,
+    "waitlist": 0,
+    "full": false
+   },
+   "tracks": [],
+   "lat": 28.542,
+   "lng": -81.379,
+   "firstSeen": "2026-12-04T05:49-05:00",
+   "seq": 0
+  },
+  {
    "id": "a8e42695f33d",
    "title": "CitrusSec Meetup",
    "start": "2026-12-23T19:00-05:00",
@@ -11333,8 +10264,8 @@
    "url": "https://www.meetup.com/centralflcitysec/events/mlhwctyjcqbfc/",
    "about": "Central Florida CitySec CitrusSec is a Central Florida CitySec group located in the Orlando area. CitrusSec's goal is to discuss topics of interest in a non-work, non-vendor setting; preferably while drinking.",
    "source": "Central FL CitySec (CitrusSec / CigarCitySec)",
-   "status": "listed",
-   "cancelReason": null,
+   "status": "cancelled",
+   "cancelReason": "No longer listed by the organizer",
    "rsvp": {
     "going": 2,
     "max": 0,
@@ -11345,7 +10276,8 @@
    "lat": 28.542,
    "lng": -81.379,
    "firstSeen": "2026-11-15T18:41-05:00",
-   "seq": 0
+   "seq": 1,
+   "cancelledAt": "2026-12-04T05:49-05:00"
   },
   {
    "id": "45f58208a84a",
@@ -11371,6 +10303,12 @@
    "source": "BurbSec (Chicago)",
    "status": "listed",
    "cancelReason": null,
+   "rsvp": {
+    "going": 2,
+    "max": 0,
+    "waitlist": 0,
+    "full": false
+   },
    "tracks": [],
    "lat": 41.876,
    "lng": -87.624,
@@ -11401,12 +10339,54 @@
    "source": "Hackers Guild",
    "status": "listed",
    "cancelReason": null,
+   "rsvp": {
+    "going": 1,
+    "max": 0,
+    "waitlist": 0,
+    "full": false
+   },
    "tracks": [
     "red"
    ],
    "lat": 40.441,
    "lng": -80.003,
    "firstSeen": "2026-11-26T18:15-05:00",
+   "seq": 0
+  },
+  {
+   "id": "310d71bf821d",
+   "title": "Hack Manhattan Open House",
+   "start": "2026-12-24T19:00-05:00",
+   "end": "2026-12-24T22:00-05:00",
+   "allDay": false,
+   "tz": "America/New_York",
+   "venue": "Location on listing",
+   "online": false,
+   "city": "New York",
+   "country": "United States",
+   "metro": "New York area",
+   "state": "NY",
+   "format": "In person",
+   "cost": "Check listing",
+   "tags": [
+    "cyber"
+   ],
+   "kind": "Meetup",
+   "url": "https://www.meetup.com/hackmanhattan/events/jzzxktyjcqbgc/",
+   "about": "Hack Manhattan Bring your latest project and connect with local makers, creators, artists and more and learn about starting your own maker journey! Whether it's woodworking or electronics, programming or craftwork, Hack…",
+   "source": "Hack Manhattan",
+   "status": "listed",
+   "cancelReason": null,
+   "rsvp": {
+    "going": 1,
+    "max": 0,
+    "waitlist": 0,
+    "full": false
+   },
+   "tracks": [],
+   "lat": 40.713,
+   "lng": -74.006,
+   "firstSeen": "2026-12-04T05:49-05:00",
    "seq": 0
   },
   {
@@ -11433,6 +10413,12 @@
    "source": "HacDC",
    "status": "listed",
    "cancelReason": null,
+   "rsvp": {
+    "going": 1,
+    "max": 0,
+    "waitlist": 0,
+    "full": false
+   },
    "tracks": [],
    "lat": 38.895,
    "lng": -77.036,
@@ -12715,6 +11701,36 @@
    "seq": 0
   },
   {
+   "id": "69196762b61d",
+   "title": "Burbsec Prime - Sponsor Ops Available!",
+   "start": "2027-01-07T18:00-06:00",
+   "end": "2027-01-07T20:00-06:00",
+   "allDay": false,
+   "tz": "America/Chicago",
+   "venue": "Location on listing",
+   "online": false,
+   "city": "Chicago",
+   "country": "United States",
+   "metro": "Chicago",
+   "state": "IL",
+   "format": "In person",
+   "cost": "Check listing",
+   "tags": [
+    "cyber"
+   ],
+   "kind": "Meetup",
+   "url": "https://www.meetup.com/burbsec/events/317624369/",
+   "about": "BurbSec Chicago: The Midwest's Favorite Cybersecurity Events 🚀🔐 Unlock the Excitement at Burbsec Prime! 🍻🎉 Are you ready for a night of geeking out, making new friends, and expanding your network in the world of…",
+   "source": "BurbSec (Chicago)",
+   "status": "listed",
+   "cancelReason": null,
+   "tracks": [],
+   "lat": 41.876,
+   "lng": -87.624,
+   "firstSeen": "2026-12-04T05:49-05:00",
+   "seq": 0
+  },
+  {
    "id": "75ac5122faad",
    "title": "SecDSM Monthly Meeting",
    "start": "2027-01-07T18:00-06:00",
@@ -13519,6 +12535,36 @@
    "lat": 33.754,
    "lng": -84.39,
    "firstSeen": "2026-11-23T17:03-05:00",
+   "seq": 0
+  },
+  {
+   "id": "46212a4edfb0",
+   "title": "BurbSec Southeast - Sponsors Welcome",
+   "start": "2027-01-14T17:00-06:00",
+   "end": "2027-01-14T20:00-06:00",
+   "allDay": false,
+   "tz": "America/Chicago",
+   "venue": "Location on listing",
+   "online": false,
+   "city": "Chicago",
+   "country": "United States",
+   "metro": "Chicago",
+   "state": "IL",
+   "format": "In person",
+   "cost": "Check listing",
+   "tags": [
+    "cyber"
+   ],
+   "kind": "Meetup",
+   "url": "https://www.meetup.com/burbsec/events/316614479/",
+   "about": "BurbSec Chicago: The Midwest's Favorite Cybersecurity Events 🚀🔐 Unlock the Excitement at Burbsec Southeast! 🍻🎉 Are you ready for a night of geeking out, making new friends, and expanding your network in the world of…",
+   "source": "BurbSec (Chicago)",
+   "status": "listed",
+   "cancelReason": null,
+   "tracks": [],
+   "lat": 41.876,
+   "lng": -87.624,
+   "firstSeen": "2026-12-04T05:49-05:00",
    "seq": 0
   },
   {
@@ -14853,7 +13899,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 54,
+    "going": 56,
     "max": 0,
     "waitlist": 0,
     "full": false,
@@ -15184,6 +14230,38 @@
    "changedAt": "2026-12-02T12:02-05:00"
   },
   {
+   "id": "771a9f44dd4d",
+   "title": "Open Hack Night",
+   "start": "2027-01-28T18:30-05:00",
+   "end": "2027-01-28T21:00-05:00",
+   "allDay": false,
+   "tz": "America/New_York",
+   "venue": "Location on listing",
+   "online": false,
+   "city": "Pittsburgh",
+   "country": "United States",
+   "metro": "Pittsburgh",
+   "state": "PA",
+   "format": "In person",
+   "cost": "Check listing",
+   "tags": [
+    "cyber"
+   ],
+   "kind": "Meetup",
+   "url": "https://www.meetup.com/hackersguild/events/gvwzbvykccblc/",
+   "about": "Hackers Guild Join us to discover how Hackers Guild is the best place in SW PA for tech people to learn, work, and build community! Every Thursday from 6:30 to 9:00 PM, Hackers Guild hosts Open Hack Night, our standing…",
+   "source": "Hackers Guild",
+   "status": "listed",
+   "cancelReason": null,
+   "tracks": [
+    "red"
+   ],
+   "lat": 40.441,
+   "lng": -80.003,
+   "firstSeen": "2026-12-04T05:49-05:00",
+   "seq": 0
+  },
+  {
    "id": "isaca6cfdfaf15",
    "title": "Inaugural Cyber Gala & Awards",
    "start": "2027-01-29T19:00:00-05:00",
@@ -15303,6 +14381,38 @@
     "leaders"
    ],
    "firstSeen": "2026-12-03T07:38-05:00",
+   "seq": 0
+  },
+  {
+   "id": "4a09e48c522b",
+   "title": "DC608 Coding Night",
+   "start": "2027-02-01T19:30-06:00",
+   "end": "2027-02-01T20:30-06:00",
+   "allDay": false,
+   "tz": "America/Chicago",
+   "venue": "Location on listing",
+   "online": false,
+   "city": "Madison",
+   "country": "United States",
+   "metro": "Madison",
+   "state": "WI",
+   "format": "In person",
+   "cost": "Check listing",
+   "tags": [
+    "cyber"
+   ],
+   "kind": "Meetup",
+   "url": "https://www.meetup.com/dc608madison/events/hgpsttykcdbcb/",
+   "about": "DC608 Join the event on our Discord! Attention coding enthusiasts and tech aficionados of all skill levels! Join us for a night of coding camaraderie at one of DC608's Coding Nights! Whether you're a seasoned programmer…",
+   "source": "DCG Madison",
+   "status": "listed",
+   "cancelReason": null,
+   "tracks": [
+    "red"
+   ],
+   "lat": 43.075,
+   "lng": -89.384,
+   "firstSeen": "2026-12-04T05:49-05:00",
    "seq": 0
   },
   {
@@ -16669,6 +15779,38 @@
    "seq": 0
   },
   {
+   "id": "43bf98699365",
+   "title": "WiCyS Minnesota Affiliate | Winter Walk & Talk: Mall of America",
+   "start": "2027-02-13T09:00-06:00",
+   "end": "2027-02-13T11:00-06:00",
+   "allDay": false,
+   "tz": "America/Chicago",
+   "venue": "Mall of America West Mall Entrance",
+   "online": false,
+   "city": "Bloomington",
+   "country": "United States",
+   "metro": "Bloomington",
+   "state": "MN",
+   "format": "In person",
+   "cost": "Free",
+   "tags": [
+    "cyber"
+   ],
+   "kind": "Meetup",
+   "url": "https://www.wicys.org/event/wicys-minnesota-affiliate-winter-walk-talk-mall-of-america/",
+   "about": "Join the WiCyS Minnesota Affiliate for the classic Minnesota winter walk! Park and meet on Level 1 at the West Mall entrance, between Nordstrom and Macy’s, just outside Urban Outfitters, and start walking shortly after…",
+   "source": "WiCyS events",
+   "status": "listed",
+   "cancelReason": null,
+   "tracks": [
+    "women"
+   ],
+   "lat": 44.832,
+   "lng": -93.32,
+   "firstSeen": "2026-12-04T05:49-05:00",
+   "seq": 0
+  },
+  {
    "id": "eb1a66970b1c",
    "title": "CyberForge | National Entreprenuership Week | Cybersecurity",
    "start": "2027-02-16T10:00:00-05:00",
@@ -16909,6 +16051,37 @@
    "lat": 36.162,
    "lng": -86.774,
    "firstSeen": "2026-11-15T18:41-05:00",
+   "seq": 0
+  },
+  {
+   "id": "1b4111aa626f",
+   "title": "WiCyS | Executive Leaders Network",
+   "start": "2027-02-18",
+   "end": "2027-02-18",
+   "allDay": true,
+   "tz": null,
+   "venue": "Online",
+   "online": true,
+   "city": "Online",
+   "country": "Online",
+   "metro": "Online",
+   "state": "",
+   "format": "Online",
+   "cost": "Check listing",
+   "tags": [
+    "cyber"
+   ],
+   "kind": "Event",
+   "url": "https://www.wicys.org/event/wicys-senior-leaders-network-2-2-2/2027-02-18/",
+   "about": "The Executive Leaders Network brings together top cybersecurity leaders to share insights, solve challenges, and build a trusted community of peers. In a field that is constantly changing and where leadership can often…",
+   "source": "WiCyS events",
+   "status": "listed",
+   "cancelReason": null,
+   "tracks": [
+    "women",
+    "leaders"
+   ],
+   "firstSeen": "2026-12-04T05:49-05:00",
    "seq": 0
   },
   {
@@ -17170,7 +16343,7 @@
     "ai"
    ],
    "kind": "Meetup",
-   "url": "https://luma.com/ai-builders",
+   "url": "https://luma.com/ams-feb24",
    "about": "Address: StartDock Coworking Prins Hendrikkade StartDock Coworking Prins Hendrikkade Amsterdam, Netherlands",
    "source": "AI Builders",
    "status": "listed",
@@ -21640,6 +20813,38 @@
    "lat": 40.758,
    "lng": -73.986,
    "firstSeen": "2026-12-03T07:38-05:00",
+   "seq": 0
+  },
+  {
+   "id": "f7473c6a9167",
+   "title": "DEF CON 610 Monthly Meetup",
+   "start": "2027-06-02T18:00-04:00",
+   "end": "2027-06-02T21:00-04:00",
+   "allDay": false,
+   "tz": "America/New_York",
+   "venue": "Location on listing",
+   "online": false,
+   "city": "Easton",
+   "country": "United States",
+   "metro": "Easton",
+   "state": "PA",
+   "format": "In person",
+   "cost": "Check listing",
+   "tags": [
+    "cyber"
+   ],
+   "kind": "Meetup",
+   "url": "https://www.meetup.com/defcon610/events/nqlpxtykcjbdb/",
+   "about": "DEF CON 610 Welcome to DEF CON 610! Please join us the First Wednesday of the month at The Vault Brewing in Easton! Schedule: 6pm - 7pm Setup / Meet & Greet 7pm - Swap Starts General Stuff We Always Have: Lock picking…",
+   "source": "DC610 (Easton PA)",
+   "status": "listed",
+   "cancelReason": null,
+   "tracks": [
+    "red"
+   ],
+   "lat": 40.692,
+   "lng": -75.21,
+   "firstSeen": "2026-12-04T05:49-05:00",
    "seq": 0
   }
  ]

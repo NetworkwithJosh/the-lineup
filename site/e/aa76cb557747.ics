@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Lineup//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:aa76cb557747@the-lineup
+DTSTAMP:20261204T105244Z
+SEQUENCE:0
+DTSTART:20261211T150000Z
+DTEND:20261211T180000Z
+SUMMARY:Founders Mixer by FWS X AI Collective
+LOCATION:Millennium Lakeview Hotel\, Dubai\, United Arab Emirates
+DESCRIPTION:Address: Millennium Lakeview Hotel دبي\, United Arab Emirates https://luma.com/genai-collective
+STATUS:CONFIRMED
+URL:https://luma.com/genai-collective
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Tomorrow
+END:VALARM
+END:VEVENT
+END:VCALENDAR

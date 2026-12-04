@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Lineup//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:69196762b61d@the-lineup
+DTSTAMP:20261204T105244Z
+SEQUENCE:0
+DTSTART:20270108T000000Z
+DTEND:20270108T020000Z
+SUMMARY:Burbsec Prime - Sponsor Ops Available!
+LOCATION:Location on listing\, Chicago\, United States
+DESCRIPTION:BurbSec Chicago: The Midwest's Favorite Cybersecurity Events 🚀🔐 Unlock the Excitement at Burbsec Prime! 🍻🎉 Are you ready for a night of geeking out\, making new friends\, and expanding your network in the world of… https://www.meetup.com/burbsec/events/317624369/
+STATUS:CONFIRMED
+URL:https://www.meetup.com/burbsec/events/317624369/
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Tomorrow
+END:VALARM
+END:VEVENT
+END:VCALENDAR

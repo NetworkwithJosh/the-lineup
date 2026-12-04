@@ -7,20 +7,8 @@ X-WR-CALNAME:The Lineup: cyber, AI + IT meetups
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
-UID:c3f211ecd544@the-lineup
-DTSTAMP:20261203T211458Z
-SEQUENCE:0
-DTSTART:20261204T000000Z
-DTEND:20261204T020000Z
-SUMMARY:Boston Hackers - December Meetup
-LOCATION:**\, Boston\, United States
-DESCRIPTION:Boston Hackers Where: K logix headquarters @ 1319 Beacon St 1\, Brookline\, MA 02446 Learn more about us! Travel & Parking: Venue is Accessible from the T (green line) via the Coolidge Corner station. Street and garage… https://www.meetup.com/boston-hackers/events/316815206/
-STATUS:CONFIRMED
-URL:https://www.meetup.com/boston-hackers/events/316815206/
-END:VEVENT
-BEGIN:VEVENT
 UID:022df97364f4@the-lineup
-DTSTAMP:20261203T211458Z
+DTSTAMP:20261204T105244Z
 SEQUENCE:0
 DTSTART:20261210T180000Z
 DTEND:20261210T210000Z
@@ -32,7 +20,7 @@ URL:https://www.meetup.com/the-boston-amazon-web-services-meetup-group/events/31
 END:VEVENT
 BEGIN:VEVENT
 UID:ebd30d3bc837@the-lineup
-DTSTAMP:20261203T211458Z
+DTSTAMP:20261204T105244Z
 SEQUENCE:0
 DTSTART:20270116T020000Z
 DTEND:20270116T070000Z

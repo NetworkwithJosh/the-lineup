@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Lineup//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:f7473c6a9167@the-lineup
+DTSTAMP:20261204T105244Z
+SEQUENCE:0
+DTSTART:20270602T220000Z
+DTEND:20270603T010000Z
+SUMMARY:DEF CON 610 Monthly Meetup
+LOCATION:Location on listing\, Easton\, United States
+DESCRIPTION:DEF CON 610 Welcome to DEF CON 610! Please join us the First Wednesday of the month at The Vault Brewing in Easton! Schedule: 6pm - 7pm Setup / Meet & Greet 7pm - Swap Starts General Stuff We Always Have: Lock picking… https://www.meetup.com/defcon610/events/nqlpxtykcjbdb/
+STATUS:CONFIRMED
+URL:https://www.meetup.com/defcon610/events/nqlpxtykcjbdb/
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Tomorrow
+END:VALARM
+END:VEVENT
+END:VCALENDAR
