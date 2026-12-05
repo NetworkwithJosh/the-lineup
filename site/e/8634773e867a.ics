@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Lineup//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:8634773e867a@the-lineup
+DTSTAMP:20261205T030856Z
+SEQUENCE:0
+DTSTART:20261206T213000Z
+DTEND:20261206T230000Z
+SUMMARY:Can an Agentic AI System Hack A Java Service? A Live AI Pentest with ARTEX
+LOCATION:Online
+DESCRIPTION:STL CYBER Meetup Can an LLM-powered agentic AI system run a penetration test from start to finish? Join us online and watch one try\, live. ​In this session I'll demo ARTEX\, an open-source\, LLM-driven penetration testing… https://www.meetup.com/stl-cyber-meetup/events/317710402/
+STATUS:CONFIRMED
+URL:https://www.meetup.com/stl-cyber-meetup/events/317710402/
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Tomorrow
+END:VALARM
+END:VEVENT
+END:VCALENDAR

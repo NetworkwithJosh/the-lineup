@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Lineup//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:4b901cbb348d@the-lineup
+DTSTAMP:20261205T030856Z
+SEQUENCE:0
+DTSTART:20261210T190000Z
+DTEND:20261210T200000Z
+SUMMARY:Ep 2: Build your AI Teammate in Teams
+LOCATION:Online
+DESCRIPTION:Microsoft Reactor New York Ready to bring an AI teammate into Microsoft Teams? In this hands-on session\, we'll go from zero to a working agent\, step by step. We'll start by setting up a starter AI teammate and… https://www.meetup.com/microsoft-reactor-new-york/events/317359257/
+STATUS:CONFIRMED
+URL:https://www.meetup.com/microsoft-reactor-new-york/events/317359257/
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Tomorrow
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Lineup//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:8bd270215658@the-lineup
+DTSTAMP:20261205T030856Z
+SEQUENCE:0
+DTSTART:20270127T233000Z
+DTEND:20270128T013000Z
+SUMMARY:Where AI data leaves the firm: 4 tabletop exercises
+LOCATION:Location on listing\, Miami\, United States
+DESCRIPTION:AI Security Engineers - Miami\, FL Where AI data leaves the firm: four tabletop exercises on Shadow AI\, prompts\, autonomous agents\, and RAG Summary Staff already send customer data and internal material to AI tools… https://www.meetup.com/ai-security-engineers-miami/events/317705420/
+STATUS:CONFIRMED
+URL:https://www.meetup.com/ai-security-engineers-miami/events/317705420/
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Tomorrow
+END:VALARM
+END:VEVENT
+END:VCALENDAR
