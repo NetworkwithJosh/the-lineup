@@ -1,13 +1,13 @@
 {
- "generatedAt": "2026-12-04T22:06-05:00",
+ "generatedAt": "2026-12-05T13:47-05:00",
  "baselineAt": "2026-11-25T12:56-05:00",
  "scraperVersion": "2.6",
  "windowDays": 180,
- "count": 579,
+ "count": 551,
  "changes": {
-  "new": 146,
+  "new": 147,
   "updated": 5,
-  "cancelled": 25
+  "cancelled": 18
  },
  "sources": [
   {
@@ -29,7 +29,7 @@
   {
    "source": "Cybersecurity conference calendar (Smart Calendars)",
    "ok": true,
-   "events": 8
+   "events": 6
   },
   {
    "source": "Major security conferences (Smart Calendars)",
@@ -814,7 +814,7 @@
   {
    "source": "DC862 (North Jersey)",
    "ok": true,
-   "events": 1
+   "events": 0
   },
   {
    "source": "NYC Cybersecurity Meetup",
@@ -1049,7 +1049,7 @@
   {
    "source": "ATX 2600",
    "ok": true,
-   "events": 6
+   "events": 5
   },
   {
    "source": "Austin Startup Pitch and Networking Group",
@@ -1084,7 +1084,7 @@
   {
    "source": "Cybersecurity & Technology Explorers",
    "ok": true,
-   "events": 1
+   "events": 0
   },
   {
    "source": "Dallas Hackers Association",
@@ -1094,7 +1094,7 @@
   {
    "source": "dc414",
    "ok": true,
-   "events": 6
+   "events": 5
   },
   {
    "source": "DC512",
@@ -1124,7 +1124,7 @@
   {
    "source": "H4cK3Яs ❤️ Computer Social Club + DefCon 502 Louisville",
    "ok": true,
-   "events": 0
+   "events": 1
   },
   {
    "source": "HacDC",
@@ -1149,7 +1149,7 @@
   {
    "source": "Houston Area Hackers Anonymous",
    "ok": true,
-   "events": 5
+   "events": 6
   },
   {
    "source": "IndyAWS",
@@ -1199,7 +1199,7 @@
   {
    "source": "OC2600",
    "ok": true,
-   "events": 6
+   "events": 5
   },
   {
    "source": "Open Web Application Security Project San Diego (OWASP-SD)",
@@ -1224,7 +1224,7 @@
   {
    "source": "Rabbit-Labs Learning Lab",
    "ok": true,
-   "events": 1
+   "events": 0
   },
   {
    "source": "RainSec - PDX Information Security Meetup",
@@ -1239,7 +1239,7 @@
   {
    "source": "RVAsec Security Community",
    "ok": true,
-   "events": 3
+   "events": 2
   },
   {
    "source": "San Diego Cyber Group",
@@ -1254,7 +1254,7 @@
   {
    "source": "Seattle 2600",
    "ok": true,
-   "events": 1
+   "events": 0
   },
   {
    "source": "SeattleJS Hackers",
@@ -1304,17 +1304,17 @@
   {
    "source": "Aikido Security",
    "ok": true,
-   "events": 2
+   "events": 1
   },
   {
    "source": "Alchemy Cyber",
    "ok": true,
-   "events": 1
+   "events": 0
   },
   {
    "source": "The AI Collective",
    "ok": true,
-   "events": 12
+   "events": 13
   },
   {
    "source": "NY AI Engineers",
@@ -1334,7 +1334,7 @@
   {
    "source": "TechEquity AI (Silicon Valley)",
    "ok": true,
-   "events": 8
+   "events": 9
   },
   {
    "source": "AI Collective Atlanta",
@@ -1344,7 +1344,7 @@
   {
    "source": "confs.tech: security",
    "ok": true,
-   "events": 6
+   "events": 5
   },
   {
    "source": "confs.tech: data",
@@ -1359,7 +1359,7 @@
   {
    "source": "confs.tech: devops",
    "ok": true,
-   "events": 6
+   "events": 4
   },
   {
    "source": "confs.tech: sre",
@@ -1379,7 +1379,7 @@
   {
    "source": "Eventbrite",
    "ok": true,
-   "events": 16,
+   "events": 15,
    "note": "search failed for AL/Huntsville, AL/Birmingham, AZ/Phoenix, AZ/Tucson, CO/Denver, CO/Colorado Springs, DC/Washington, FL/Miami, FL/Tampa, HI/Honolulu, ID/Boise, IN/Indianapolis, KY/Louisville, KY/Lexington, MA/Boston, ME/Portland, MN/Minneapolis, MS/Jackson, NC/Charlotte, NC/Raleigh, NE/Omaha, NE/Lincoln, NJ/Newark, NJ/Princeton, NV/Las Vegas, NV/Reno, OH/Columbus, OH/Cleveland, OR/Portland, RI/Providence, SD/Sioux Falls, TX/Austin, TX/Dallas, VA/Arlington, VA/Richmond, WA/Seattle, WV/Charleston"
   }
  ],
@@ -1444,1400 +1444,6 @@
     "leaders"
    ],
    "firstSeen": "2026-11-17T14:12-05:00",
-   "seq": 0
-  },
-  {
-   "title": "AWS re:Invent 2026",
-   "venue": "Venetian, Caesars Forum, MGM, Wynn",
-   "format": "In person + free keynote stream",
-   "cost": "Paid",
-   "tags": [
-    "ai",
-    "cyber"
-   ],
-   "kind": "Conference",
-   "url": "https://web.govevents.com/details/98147/aws-reinvent-2026",
-   "about": "Cloud and agentic AI. Anthropic and OpenAI are listed sponsors.",
-   "online": false,
-   "city": "Las Vegas",
-   "country": "United States",
-   "metro": "Las Vegas",
-   "state": "NV",
-   "id": "94b71d483531",
-   "start": "2026-11-30",
-   "end": "2026-12-04",
-   "allDay": true,
-   "tz": "America/Los_Angeles",
-   "source": "Checked by hand",
-   "status": "confirmed",
-   "tracks": [
-    "cloud"
-   ],
-   "lat": 36.167,
-   "lng": -115.148,
-   "firstSeen": "2026-11-15T12:04-05:00",
-   "seq": 0
-  },
-  {
-   "id": "96bb4d1df3ee",
-   "title": "DevOpsCon Munich",
-   "start": "2026-11-30",
-   "end": "2026-12-04",
-   "allDay": true,
-   "tz": null,
-   "venue": "Munich",
-   "online": false,
-   "city": "Munich",
-   "country": "Germany",
-   "metro": "Munich",
-   "state": "",
-   "format": "In person + online",
-   "cost": "Check listing",
-   "tags": [
-    "it"
-   ],
-   "kind": "Conference",
-   "url": "https://devopscon.io/muenchen",
-   "about": "",
-   "source": "confs.tech",
-   "status": "listed",
-   "tracks": [],
-   "lat": 48.137,
-   "lng": 11.575,
-   "firstSeen": "2026-11-15T17:32-05:00",
-   "seq": 0
-  },
-  {
-   "id": "5806a3a35734",
-   "title": "IT Security Summit Munich",
-   "start": "2026-11-30",
-   "end": "2026-12-04",
-   "allDay": true,
-   "tz": null,
-   "venue": "Munich",
-   "online": false,
-   "city": "Munich",
-   "country": "Germany",
-   "metro": "Munich",
-   "state": "",
-   "format": "In person + online",
-   "cost": "Check listing",
-   "tags": [
-    "cyber",
-    "it"
-   ],
-   "kind": "Conference",
-   "url": "https://it-security-summit.com/munich",
-   "about": "",
-   "source": "confs.tech",
-   "status": "listed",
-   "tracks": [],
-   "lat": 48.137,
-   "lng": 11.575,
-   "firstSeen": "2026-11-15T12:04-05:00",
-   "seq": 0
-  },
-  {
-   "id": "0d336f19bb9d",
-   "title": "IEEE International Conference on Smart Connected Systems and Emerging Technologies (IEEE SCSETech 2026)",
-   "start": "2026-12-01T17:00+00:00",
-   "end": "2026-12-04T01:00+00:00",
-   "allDay": false,
-   "tz": null,
-   "venue": "Online",
-   "online": true,
-   "city": "Online",
-   "country": "Online",
-   "metro": "Online",
-   "state": "",
-   "format": "Online",
-   "cost": "Check listing",
-   "tags": [
-    "cyber"
-   ],
-   "kind": "Meetup",
-   "url": "https://events.vtools.ieee.org/m/562920",
-   "about": "",
-   "source": "Cybersecurity conference calendar (Smart Calendars)",
-   "status": "cancelled",
-   "cancelReason": "Cancelled by the organizer",
-   "tracks": [],
-   "firstSeen": "2026-11-15T12:04-05:00",
-   "seq": 0,
-   "cancelledAt": "2026-11-15T12:05-05:00"
-  },
-  {
-   "id": "626dd9e82f04",
-   "title": "Aikido Security Networking Happy Hour",
-   "start": "2026-12-03T23:00+00:00",
-   "end": "2026-12-04T02:00+00:00",
-   "allDay": false,
-   "tz": null,
-   "venue": "Location on listing",
-   "online": false,
-   "city": "Location on listing",
-   "country": "Unknown",
-   "metro": "",
-   "state": "",
-   "format": "In person",
-   "cost": "Check listing",
-   "tags": [
-    "cyber"
-   ],
-   "kind": "Meetup",
-   "url": "https://luma.com/event/evt-1JqwZlvcnXdGHCH",
-   "about": "Address: Check event page for more details.",
-   "source": "Aikido Security",
-   "status": "listed",
-   "cancelReason": null,
-   "rsvp": {
-    "going": 0,
-    "max": 0,
-    "waitlist": 0,
-    "full": false,
-    "left": null,
-    "near": false
-   },
-   "tracks": [],
-   "firstSeen": "2026-11-19T13:59-05:00",
-   "seq": 1
-  },
-  {
-   "id": "3f866d62f1d9",
-   "title": "CISO Strategy Salon - AWS ReInvent 2026",
-   "start": "2026-12-04T01:00+00:00",
-   "end": "2026-12-04T04:00+00:00",
-   "allDay": false,
-   "tz": null,
-   "venue": "Location on listing",
-   "online": false,
-   "city": "Location on listing",
-   "country": "Unknown",
-   "metro": "",
-   "state": "",
-   "format": "In person",
-   "cost": "Check listing",
-   "tags": [
-    "cyber",
-    "it"
-   ],
-   "kind": "Meetup",
-   "url": "https://luma.com/event/evt-HeCfXvtAE0v3JGX",
-   "about": "Address: Check event page for more details.",
-   "source": "Alchemy Cyber",
-   "status": "listed",
-   "cancelReason": null,
-   "rsvp": {
-    "going": 96,
-    "max": 0,
-    "waitlist": 1,
-    "full": true,
-    "left": 0,
-    "near": false
-   },
-   "tracks": [
-    "cloud",
-    "leaders"
-   ],
-   "firstSeen": "2026-11-15T12:04-05:00",
-   "seq": 1
-  },
-  {
-   "id": "318d156cd597",
-   "title": "Beyond AI Readiness: Architecting the Intelligent Enterprise (w/ The AI Collective)",
-   "start": "2026-12-04T09:00+00:00",
-   "end": "2026-12-04T10:00+00:00",
-   "allDay": false,
-   "tz": null,
-   "venue": "Location on listing",
-   "online": false,
-   "city": "Stockholm",
-   "country": "Sweden",
-   "metro": "Stockholm",
-   "state": "",
-   "format": "In person",
-   "cost": "Check listing",
-   "tags": [
-    "ai"
-   ],
-   "kind": "Meetup",
-   "url": "https://luma.com/event/evt-pBKW8j8QhoYmrfT",
-   "about": "",
-   "source": "The AI Collective",
-   "status": "cancelled",
-   "cancelReason": "No longer listed by the organizer",
-   "rsvp": {
-    "going": 0,
-    "max": 0,
-    "waitlist": 0,
-    "full": false,
-    "left": 14,
-    "near": false
-   },
-   "tracks": [],
-   "lat": 59.325,
-   "lng": 18.071,
-   "firstSeen": "2026-11-15T17:32-05:00",
-   "seq": 1,
-   "cancelledAt": "2026-12-04T05:49-05:00"
-  },
-  {
-   "id": "3b5bcfdd1828",
-   "title": "IEEE ComSoc WICE Workshop on 6G - AI, Cybersecurity & Next-Generation Communications",
-   "start": "2026-12-04T09:30+00:00",
-   "end": "2026-12-04T12:00+00:00",
-   "allDay": false,
-   "tz": null,
-   "venue": "Room: 4.1.D03",
-   "online": false,
-   "city": "Madrid",
-   "country": "Spain",
-   "metro": "Madrid",
-   "state": "",
-   "format": "In person",
-   "cost": "Check listing",
-   "tags": [
-    "ai",
-    "cyber"
-   ],
-   "kind": "Meetup",
-   "url": "https://events.vtools.ieee.org/m/595742",
-   "about": "",
-   "source": "Cybersecurity conference calendar (Smart Calendars)",
-   "status": "listed",
-   "cancelReason": null,
-   "tracks": [],
-   "lat": 40.417,
-   "lng": -3.704,
-   "firstSeen": "2026-11-20T21:50-05:00",
-   "seq": 0
-  },
-  {
-   "id": "74c345378cf7",
-   "title": "WiCyS Career Changers Affiliate | How We Made It in Cyber",
-   "start": "2026-12-04T11:00-06:00",
-   "end": "2026-12-04T12:00-06:00",
-   "allDay": false,
-   "tz": "America/Chicago",
-   "venue": "Online",
-   "online": true,
-   "city": "Online",
-   "country": "Online",
-   "metro": "Online",
-   "state": "",
-   "format": "Online",
-   "cost": "Check listing",
-   "tags": [
-    "cyber"
-   ],
-   "kind": "Meetup",
-   "url": "https://www.wicys.org/event/wicys-career-changers-affiliate-how-we-made-it-in-cyber/",
-   "about": "Join WiCyS Career Changers Affiliate for their first meetup. Meet the four women behind WiCyS Career Changers and hear how each of them made the leap into cybersecurity, including the messy parts. Bring your questions.…",
-   "source": "WiCyS events",
-   "status": "cancelled",
-   "cancelReason": "No longer listed by the organizer",
-   "tracks": [
-    "beginner",
-    "women"
-   ],
-   "firstSeen": "2026-12-02T03:00-05:00",
-   "seq": 1,
-   "cancelledAt": "2026-12-04T14:05-05:00"
-  },
-  {
-   "id": "3bb14087a4e5",
-   "title": "Phoenix ISACA December Chapter Meeting",
-   "start": "2026-12-04T11:30-07:00",
-   "end": "2026-12-04T15:30-07:00",
-   "allDay": false,
-   "tz": "America/Phoenix",
-   "venue": "Location on listing",
-   "online": false,
-   "city": "Phoenix",
-   "country": "United States",
-   "metro": "Phoenix",
-   "state": "AZ",
-   "format": "In person",
-   "cost": "Free",
-   "tags": [
-    "cyber"
-   ],
-   "kind": "Meetup",
-   "url": "https://www.meetup.com/protectphx/events/317607005/",
-   "about": "PROTECTPHX Save the date for this event. This is a special invite for you to attend the Phoenix Chapter of ISACA December meeting. Because of this invitation you don't have to be a member to come. And if you can't make…",
-   "source": "We Protect PHX",
-   "status": "cancelled",
-   "cancelReason": "No longer listed by the organizer",
-   "rsvp": {
-    "going": 5,
-    "max": 0,
-    "waitlist": 0,
-    "full": false
-   },
-   "tracks": [
-    "grc"
-   ],
-   "lat": 33.448,
-   "lng": -112.074,
-   "firstSeen": "2026-11-27T14:29-05:00",
-   "seq": 1,
-   "cancelledAt": "2026-12-04T22:06-05:00"
-  },
-  {
-   "id": "3e99aac4d3a8",
-   "title": "Google AI Deep Dive (Ep 6) - Platform Engineering on GKE using Gemini",
-   "start": "2026-12-04T12:00-05:00",
-   "end": "2026-12-04T13:00-05:00",
-   "allDay": false,
-   "tz": "America/New_York",
-   "venue": "Location on listing",
-   "online": false,
-   "city": "New York",
-   "country": "United States",
-   "metro": "New York area",
-   "state": "NY",
-   "format": "In person",
-   "cost": "Check listing",
-   "tags": [
-    "ai"
-   ],
-   "kind": "Meetup",
-   "url": "https://www.meetup.com/aittg-nyc/events/317412006/",
-   "about": "NYC AI Developers Group Important : Register on the event website to receive the joining link. (rsvp on meetup will NOT receive anything). This is virtual event for our AI global community, please double-check your…",
-   "source": "AICamp NYC",
-   "status": "cancelled",
-   "cancelReason": "No longer listed by the organizer",
-   "rsvp": {
-    "going": 0,
-    "max": 0,
-    "waitlist": 0,
-    "full": false
-   },
-   "tracks": [],
-   "lat": 40.713,
-   "lng": -74.006,
-   "firstSeen": "2026-11-15T17:32-05:00",
-   "seq": 3,
-   "changes": [
-    "New venue: Location on listing"
-   ],
-   "changedAt": "2026-11-30T18:26-05:00",
-   "cancelledAt": "2026-12-04T14:05-05:00"
-  },
-  {
-   "id": "10dbcddf87a6",
-   "title": "Toma mejores decisiones con Copilot: de la información a la acción",
-   "start": "2026-12-04T16:00-05:00",
-   "end": "2026-12-04T17:00-05:00",
-   "allDay": false,
-   "tz": "America/New_York",
-   "venue": "Online",
-   "online": true,
-   "city": "Online",
-   "country": "Online",
-   "metro": "Online",
-   "state": "",
-   "format": "Online",
-   "cost": "Check listing",
-   "tags": [
-    "ai",
-    "it"
-   ],
-   "kind": "Meetup",
-   "url": "https://www.meetup.com/microsoft-reactor-new-york/events/316558049/",
-   "about": "Microsoft Reactor New York En esta sesión práctica aprenderemos a utilizar Microsoft Copilot como apoyo para estructurar y analizar decisiones, construyendo juntos un framework sencillo que nos permita evaluar…",
-   "source": "Microsoft Reactor New York",
-   "status": "cancelled",
-   "cancelReason": "No longer listed by the organizer",
-   "rsvp": {
-    "going": 6,
-    "max": 0,
-    "waitlist": 0,
-    "full": false
-   },
-   "tracks": [],
-   "firstSeen": "2026-11-25T22:46-05:00",
-   "seq": 2,
-   "cancelledAt": "2026-12-04T22:06-05:00"
-  },
-  {
-   "id": "6af7212c7865",
-   "title": "Bangor 2600",
-   "start": "2026-12-04T17:00-05:00",
-   "end": "2026-12-04T19:00-05:00",
-   "allDay": false,
-   "tz": "America/New_York",
-   "venue": "Bangor Makerspace, 34 Freedom Pkwy",
-   "online": false,
-   "city": "Hermon",
-   "country": "United States",
-   "metro": "Hermon",
-   "state": "ME",
-   "format": "In person",
-   "cost": "Free",
-   "tags": [
-    "cyber"
-   ],
-   "kind": "Meetup",
-   "url": "https://2600.com/meetings/mtg.html",
-   "about": "Monthly 2600 hacker meetup, first Friday, open to anyone. Listed on 2600.com; meetings can lapse, so check before going.",
-   "source": "Standing meetup",
-   "status": "recurring",
-   "tracks": [
-    "red"
-   ],
-   "lat": 44.81,
-   "lng": -68.912,
-   "firstSeen": "2026-11-26T13:24-05:00",
-   "seq": 0
-  },
-  {
-   "id": "f9cf3778b11a",
-   "title": "Boise 2600",
-   "start": "2026-12-04T17:00-05:00",
-   "end": "2026-12-04T19:00-05:00",
-   "allDay": false,
-   "tz": "America/New_York",
-   "venue": "BSU Student Union building, upstairs from the main entrance",
-   "online": false,
-   "city": "Boise",
-   "country": "United States",
-   "metro": "Boise",
-   "state": "ID",
-   "format": "In person",
-   "cost": "Free",
-   "tags": [
-    "cyber"
-   ],
-   "kind": "Meetup",
-   "url": "https://2600.com/meetings/mtg.html",
-   "about": "Monthly 2600 hacker meetup, first Friday, open to anyone. Listed on 2600.com; meetings can lapse, so check before going.",
-   "source": "Standing meetup",
-   "status": "recurring",
-   "tracks": [
-    "red"
-   ],
-   "lat": 43.617,
-   "lng": -116.201,
-   "firstSeen": "2026-11-26T13:24-05:00",
-   "seq": 0
-  },
-  {
-   "id": "6e673c2c0f7a",
-   "title": "Bozeman 2600",
-   "start": "2026-12-04T17:00-05:00",
-   "end": "2026-12-04T19:00-05:00",
-   "allDay": false,
-   "tz": "America/New_York",
-   "venue": "Barnes & Noble cafe, 2825 W Main St",
-   "online": false,
-   "city": "Bozeman",
-   "country": "United States",
-   "metro": "Bozeman",
-   "state": "MT",
-   "format": "In person",
-   "cost": "Free",
-   "tags": [
-    "cyber"
-   ],
-   "kind": "Meetup",
-   "url": "https://2600.com/meetings/mtg.html",
-   "about": "Monthly 2600 hacker meetup, first Friday, open to anyone. Listed on 2600.com; meetings can lapse, so check before going.",
-   "source": "Standing meetup",
-   "status": "recurring",
-   "tracks": [
-    "red"
-   ],
-   "lat": 45.679,
-   "lng": -111.044,
-   "firstSeen": "2026-11-26T13:24-05:00",
-   "seq": 0
-  },
-  {
-   "id": "f0390acb2aa9",
-   "title": "Charleston WV 2600",
-   "start": "2026-12-04T17:00-05:00",
-   "end": "2026-12-04T19:00-05:00",
-   "allDay": false,
-   "tz": "America/New_York",
-   "venue": "KDE Technology, 111 Hale St",
-   "online": false,
-   "city": "Charleston",
-   "country": "United States",
-   "metro": "Charleston",
-   "state": "WV",
-   "format": "In person",
-   "cost": "Free",
-   "tags": [
-    "cyber"
-   ],
-   "kind": "Meetup",
-   "url": "https://2600.com/meetings/mtg.html",
-   "about": "Monthly 2600 hacker meetup, first Friday, open to anyone. Listed on 2600.com; meetings can lapse, so check before going.",
-   "source": "Standing meetup",
-   "status": "recurring",
-   "tracks": [
-    "red"
-   ],
-   "lat": 38.351,
-   "lng": -81.633,
-   "firstSeen": "2026-11-26T13:24-05:00",
-   "seq": 0
-  },
-  {
-   "id": "b2c7d1c4012f",
-   "title": "NYC2600",
-   "start": "2026-12-04T17:00-05:00",
-   "end": "2026-12-04T19:00-05:00",
-   "allDay": false,
-   "tz": "America/New_York",
-   "venue": "Citigroup Center food court, 601 Lexington Ave",
-   "online": false,
-   "city": "Manhattan",
-   "country": "United States",
-   "metro": "New York area",
-   "state": "NY",
-   "format": "In person",
-   "cost": "Free",
-   "tags": [
-    "cyber"
-   ],
-   "kind": "Meetup",
-   "url": "https://www.2600.com/meetings",
-   "about": "Long-running hacker meetup. Not posted every month, so check before going.",
-   "source": "Standing meetup",
-   "status": "recurring",
-   "tracks": [
-    "red"
-   ],
-   "lat": 40.758,
-   "lng": -73.986,
-   "firstSeen": "2026-11-15T12:04-05:00",
-   "seq": 0
-  },
-  {
-   "id": "482836778654",
-   "title": "New Orleans 2600",
-   "start": "2026-12-04T17:00-05:00",
-   "end": "2026-12-04T19:00-05:00",
-   "allDay": false,
-   "tz": "America/New_York",
-   "venue": "Z'otz Cafe, 8210 Oak St",
-   "online": false,
-   "city": "New Orleans",
-   "country": "United States",
-   "metro": "New Orleans",
-   "state": "LA",
-   "format": "In person",
-   "cost": "Free",
-   "tags": [
-    "cyber"
-   ],
-   "kind": "Meetup",
-   "url": "https://2600.com/meetings/mtg.html",
-   "about": "Monthly 2600 hacker meetup, first Friday, open to anyone. Listed on 2600.com; meetings can lapse, so check before going.",
-   "source": "Standing meetup",
-   "status": "recurring",
-   "tracks": [
-    "red"
-   ],
-   "lat": 29.957,
-   "lng": -90.063,
-   "firstSeen": "2026-11-26T13:24-05:00",
-   "seq": 0
-  },
-  {
-   "id": "ad4111f79e75",
-   "title": "South Bend 2600",
-   "start": "2026-12-04T17:00-05:00",
-   "end": "2026-12-04T19:00-05:00",
-   "allDay": false,
-   "tz": "America/New_York",
-   "venue": "Cloud Walking Cafe",
-   "online": false,
-   "city": "South Bend",
-   "country": "United States",
-   "metro": "South Bend",
-   "state": "IN",
-   "format": "In person",
-   "cost": "Free",
-   "tags": [
-    "cyber"
-   ],
-   "kind": "Meetup",
-   "url": "https://2600.com/meetings/mtg.html",
-   "about": "Monthly 2600 hacker meetup, first Friday, open to anyone. Listed on 2600.com; meetings can lapse, so check before going.",
-   "source": "Standing meetup",
-   "status": "recurring",
-   "tracks": [
-    "red"
-   ],
-   "lat": 41.683,
-   "lng": -86.25,
-   "firstSeen": "2026-11-26T13:24-05:00",
-   "seq": 0
-  },
-  {
-   "id": "821507dbe0ce",
-   "title": "St. Louis 2600",
-   "start": "2026-12-04T17:00-05:00",
-   "end": "2026-12-04T19:00-05:00",
-   "allDay": false,
-   "tz": "America/New_York",
-   "venue": "Arch Reactor Hackerspace, 2215 Scott Ave",
-   "online": false,
-   "city": "St. Louis",
-   "country": "United States",
-   "metro": "St. Louis",
-   "state": "MO",
-   "format": "In person",
-   "cost": "Free",
-   "tags": [
-    "cyber"
-   ],
-   "kind": "Meetup",
-   "url": "https://2600.com/meetings/mtg.html",
-   "about": "Monthly 2600 hacker meetup, first Friday, open to anyone. Listed on 2600.com; meetings can lapse, so check before going.",
-   "source": "Standing meetup",
-   "status": "recurring",
-   "tracks": [
-    "red"
-   ],
-   "lat": 38.625,
-   "lng": -90.19,
-   "firstSeen": "2026-11-26T13:24-05:00",
-   "seq": 0
-  },
-  {
-   "id": "11e856fa1414",
-   "title": "Missoula 2600",
-   "start": "2026-12-04T17:30-05:00",
-   "end": "2026-12-04T19:30-05:00",
-   "allDay": false,
-   "tz": "America/New_York",
-   "venue": "Barnes & Noble cafe",
-   "online": false,
-   "city": "Missoula",
-   "country": "United States",
-   "metro": "Missoula",
-   "state": "MT",
-   "format": "In person",
-   "cost": "Free",
-   "tags": [
-    "cyber"
-   ],
-   "kind": "Meetup",
-   "url": "https://2600.com/meetings/mtg.html",
-   "about": "Monthly 2600 hacker meetup, first Friday, open to anyone. Listed on 2600.com; meetings can lapse, so check before going.",
-   "source": "Standing meetup",
-   "status": "recurring",
-   "tracks": [
-    "red"
-   ],
-   "lat": 46.87,
-   "lng": -113.995,
-   "firstSeen": "2026-11-26T13:24-05:00",
-   "seq": 0
-  },
-  {
-   "id": "e851b0c16c3d",
-   "title": "Burlington-area 2600",
-   "start": "2026-12-04T18:00-05:00",
-   "end": "2026-12-04T20:00-05:00",
-   "allDay": false,
-   "tz": "America/New_York",
-   "venue": "Old Town Cafe & Comics, 31 Cottonwood Dr, Suite 106",
-   "online": false,
-   "city": "Williston",
-   "country": "United States",
-   "metro": "Williston",
-   "state": "VT",
-   "format": "In person",
-   "cost": "Free",
-   "tags": [
-    "cyber"
-   ],
-   "kind": "Meetup",
-   "url": "https://2600.com/meetings/mtg.html",
-   "about": "Monthly 2600 hacker meetup, first Friday, open to anyone. Listed on 2600.com; meetings can lapse, so check before going.",
-   "source": "Standing meetup",
-   "status": "recurring",
-   "tracks": [
-    "red"
-   ],
-   "lat": 44.439,
-   "lng": -73.073,
-   "firstSeen": "2026-11-26T13:24-05:00",
-   "seq": 0
-  },
-  {
-   "id": "2530e7d3f08c",
-   "title": "Cheshire 2600",
-   "start": "2026-12-04T18:00-05:00",
-   "end": "2026-12-04T20:00-05:00",
-   "allDay": false,
-   "tz": "America/New_York",
-   "venue": "Counter Weight Brewing Company, 7 Diana Ct",
-   "online": false,
-   "city": "Cheshire",
-   "country": "United States",
-   "metro": "Cheshire",
-   "state": "CT",
-   "format": "In person",
-   "cost": "Free",
-   "tags": [
-    "cyber"
-   ],
-   "kind": "Meetup",
-   "url": "https://2600.com/meetings/mtg.html",
-   "about": "Monthly 2600 hacker meetup, first Friday, open to anyone. Listed on 2600.com; meetings can lapse, so check before going.",
-   "source": "Standing meetup",
-   "status": "recurring",
-   "tracks": [
-    "red"
-   ],
-   "lat": 41.499,
-   "lng": -72.901,
-   "firstSeen": "2026-11-26T13:24-05:00",
-   "seq": 0
-  },
-  {
-   "id": "fad5e8275c0a",
-   "title": "Lansing 2600",
-   "start": "2026-12-04T18:00-05:00",
-   "end": "2026-12-04T20:00-05:00",
-   "allDay": false,
-   "tz": "America/New_York",
-   "venue": "Meridian Mall food court",
-   "online": false,
-   "city": "Lansing",
-   "country": "United States",
-   "metro": "Lansing",
-   "state": "MI",
-   "format": "In person",
-   "cost": "Free",
-   "tags": [
-    "cyber"
-   ],
-   "kind": "Meetup",
-   "url": "https://2600.com/meetings/mtg.html",
-   "about": "Monthly 2600 hacker meetup, first Friday, open to anyone. Listed on 2600.com; meetings can lapse, so check before going.",
-   "source": "Standing meetup",
-   "status": "recurring",
-   "tracks": [
-    "red"
-   ],
-   "lat": 42.734,
-   "lng": -84.555,
-   "firstSeen": "2026-11-26T13:24-05:00",
-   "seq": 0
-  },
-  {
-   "id": "655502189f4a",
-   "title": "Monthly 2600 Meeting!",
-   "start": "2026-12-04T18:00-05:00",
-   "end": "2026-12-04T20:00-05:00",
-   "allDay": false,
-   "tz": "America/New_York",
-   "venue": "483 Moreland Ave NE Ste 3",
-   "online": false,
-   "city": "Atlanta",
-   "country": "United States",
-   "metro": "Atlanta",
-   "state": "GA",
-   "format": "In person",
-   "cost": "Check listing",
-   "tags": [
-    "cyber"
-   ],
-   "kind": "Meetup",
-   "url": "https://www.meetup.com/ethical-hackers/events/315395636/",
-   "about": "Ethical Hackers, Penetration Testers, & Information Security Check the 2600 website for more details: . Video chat is at: Monthly meeting usually involves a CTF (if you want to participate), in which case bring a…",
-   "source": "DC404 (DEF CON Atlanta)",
-   "status": "cancelled",
-   "cancelReason": "No longer listed by the organizer",
-   "rsvp": {
-    "going": 5,
-    "max": 0,
-    "waitlist": 0,
-    "full": false
-   },
-   "tracks": [
-    "red"
-   ],
-   "lat": 33.754,
-   "lng": -84.39,
-   "firstSeen": "2026-11-15T18:41-05:00",
-   "seq": 1,
-   "cancelledAt": "2026-12-04T22:06-05:00"
-  },
-  {
-   "id": "cb67b98fcbb8",
-   "title": "Oklahoma City 2600",
-   "start": "2026-12-04T18:00-05:00",
-   "end": "2026-12-04T20:00-05:00",
-   "allDay": false,
-   "tz": "America/New_York",
-   "venue": "Big Truck Tacos, 530 NW 23rd St",
-   "online": false,
-   "city": "Oklahoma City",
-   "country": "United States",
-   "metro": "Oklahoma City",
-   "state": "OK",
-   "format": "In person",
-   "cost": "Free",
-   "tags": [
-    "cyber"
-   ],
-   "kind": "Meetup",
-   "url": "https://2600.com/meetings/mtg.html",
-   "about": "Monthly 2600 hacker meetup, first Friday, open to anyone. Listed on 2600.com; meetings can lapse, so check before going.",
-   "source": "Standing meetup",
-   "status": "recurring",
-   "tracks": [
-    "red"
-   ],
-   "lat": 35.473,
-   "lng": -97.517,
-   "firstSeen": "2026-11-26T13:24-05:00",
-   "seq": 0
-  },
-  {
-   "id": "2e5c041a96b4",
-   "title": "Open House",
-   "start": "2026-12-04T18:00-05:00",
-   "end": "2026-12-04T21:00-05:00",
-   "allDay": false,
-   "tz": "America/New_York",
-   "venue": "Location on listing",
-   "online": false,
-   "city": "Philadelphia",
-   "country": "United States",
-   "metro": "Philadelphia area",
-   "state": "PA",
-   "format": "In person",
-   "cost": "Check listing",
-   "tags": [
-    "cyber"
-   ],
-   "kind": "Meetup",
-   "url": "https://www.meetup.com/dc_215/events/316815980/",
-   "about": "DC215 Join us at Ex Machina Parlor and Reclaimers Hall as we celebrate the hacker spirit! Show off your latest toy or project. Whether it's your war driving rig or your shiny new Flipper Zero we want to see what you're…",
-   "source": "DC215 (DEF CON Philly)",
-   "status": "cancelled",
-   "cancelReason": "No longer listed by the organizer",
-   "rsvp": {
-    "going": 4,
-    "max": 0,
-    "waitlist": 0,
-    "full": false
-   },
-   "tracks": [
-    "red"
-   ],
-   "lat": 39.953,
-   "lng": -75.164,
-   "firstSeen": "2026-11-15T17:32-05:00",
-   "seq": 1,
-   "cancelledAt": "2026-12-04T22:06-05:00"
-  },
-  {
-   "id": "364d2b6995d7",
-   "title": "Salt Lake City 2600",
-   "start": "2026-12-04T18:00-05:00",
-   "end": "2026-12-04T20:00-05:00",
-   "allDay": false,
-   "tz": "America/New_York",
-   "venue": "801labs Hackerspace, 353 E 200 S, Ste B",
-   "online": false,
-   "city": "Salt Lake City",
-   "country": "United States",
-   "metro": "Salt Lake City",
-   "state": "UT",
-   "format": "In person",
-   "cost": "Free",
-   "tags": [
-    "cyber"
-   ],
-   "kind": "Meetup",
-   "url": "https://2600.com/meetings/mtg.html",
-   "about": "Monthly 2600 hacker meetup, first Friday, open to anyone. Listed on 2600.com; meetings can lapse, so check before going.",
-   "source": "Standing meetup",
-   "status": "recurring",
-   "tracks": [
-    "red"
-   ],
-   "lat": 40.76,
-   "lng": -111.887,
-   "firstSeen": "2026-11-26T13:24-05:00",
-   "seq": 0
-  },
-  {
-   "id": "ad4805dca341",
-   "title": "#2600 Meetup",
-   "start": "2026-12-04T18:00-07:00",
-   "end": "2026-12-04T21:00-07:00",
-   "allDay": false,
-   "tz": "America/Denver",
-   "venue": "Location on listing",
-   "online": false,
-   "city": "Salt Lake City",
-   "country": "United States",
-   "metro": "Salt Lake City",
-   "state": "UT",
-   "format": "In person",
-   "cost": "Check listing",
-   "tags": [
-    "cyber"
-   ],
-   "kind": "Meetup",
-   "url": "https://www.meetup.com/801labs/events/317364403/",
-   "about": "801 LABS 2600 is an old-school hacker 'zine that is released quarterly and has awesome in-depth content for the enthusiast among us. is the site, and you can find 2600 rooms in many places online. 2600 is one of the…",
-   "source": "801 LABS",
-   "status": "listed",
-   "cancelReason": null,
-   "rsvp": {
-    "going": 1,
-    "max": 0,
-    "waitlist": 0,
-    "full": false
-   },
-   "tracks": [
-    "red"
-   ],
-   "lat": 40.76,
-   "lng": -111.887,
-   "firstSeen": "2026-11-26T18:15-05:00",
-   "seq": 0
-  },
-  {
-   "id": "0984de69d3f3",
-   "title": "⚡ Seattle 2600 Monthly Meetup (December 6, 2026) ⚡",
-   "start": "2026-12-04T18:00-08:00",
-   "end": "2026-12-04T20:00-08:00",
-   "allDay": false,
-   "tz": "America/Los_Angeles",
-   "venue": "** Gearhouse Coffee \\(",
-   "online": false,
-   "city": "Seattle",
-   "country": "United States",
-   "metro": "Seattle",
-   "state": "WA",
-   "format": "In person",
-   "cost": "Check listing",
-   "tags": [
-    "cyber"
-   ],
-   "kind": "Meetup",
-   "url": "https://www.meetup.com/seattle-2600/events/317541479/",
-   "about": "Seattle 2600 Looking for your community of tech enthusiasts, privacy advocates, and hardware tinkerers? Look no further. Born from the global legacy of 2600 Magazine —the legendary, anarchist-flavored quarterly by and…",
-   "source": "Seattle 2600",
-   "status": "listed",
-   "cancelReason": null,
-   "rsvp": {
-    "going": 3,
-    "max": 10,
-    "waitlist": 0,
-    "full": false
-   },
-   "tracks": [
-    "grc",
-    "red"
-   ],
-   "lat": 47.604,
-   "lng": -122.33,
-   "firstSeen": "2026-11-26T18:15-05:00",
-   "seq": 0
-  },
-  {
-   "id": "5ffa5da6cfaa",
-   "title": "Founder Fridays: The AI Collective x Unstuck Labs",
-   "start": "2026-12-04T18:30+00:00",
-   "end": "2026-12-04T20:30+00:00",
-   "allDay": false,
-   "tz": null,
-   "venue": "Unstuck Labs",
-   "online": false,
-   "city": "Arlington",
-   "country": "United States",
-   "metro": "Washington DC area",
-   "state": "VA",
-   "format": "In person",
-   "cost": "Check listing",
-   "tags": [
-    "ai"
-   ],
-   "kind": "Meetup",
-   "url": "https://luma.com/aic-dc-12-4",
-   "about": "Address: Unstuck Labs Come and meet us on 8th floor! Arlington, VA United States",
-   "source": "The AI Collective",
-   "status": "cancelled",
-   "cancelReason": "No longer listed by the organizer",
-   "rsvp": {
-    "going": 0,
-    "max": 0,
-    "waitlist": 0,
-    "full": false,
-    "left": 2,
-    "near": true
-   },
-   "tracks": [],
-   "lat": 38.89,
-   "lng": -77.084,
-   "firstSeen": "2026-11-15T17:32-05:00",
-   "seq": 1,
-   "cancelledAt": "2026-12-04T14:05-05:00"
-  },
-  {
-   "id": "4655c24fa947",
-   "title": "DC862 - Holiday Party 2026",
-   "start": "2026-12-04T19:00-05:00",
-   "end": "2026-12-04T23:00-05:00",
-   "allDay": false,
-   "tz": "America/New_York",
-   "venue": "Location on listing",
-   "online": false,
-   "city": "Clifton",
-   "country": "United States",
-   "metro": "New York area",
-   "state": "NJ",
-   "format": "In person",
-   "cost": "$10",
-   "tags": [
-    "cyber"
-   ],
-   "kind": "Meetup",
-   "url": "https://www.meetup.com/defcon862/events/317266306/",
-   "about": "DC862 🏴‍☠️ (DEF CON Group) ☠️ Happy Holidays from DC862! We look forward to seeing you at this fun-filled evening? 🎋 Hacker Jeopary hosted by OiScout 👚 Ugly sweater contest hosted by special guests: Digital Ascent 🎮…",
-   "source": "DC862 (North Jersey)",
-   "status": "listed",
-   "cancelReason": null,
-   "rsvp": {
-    "going": 5,
-    "max": 10,
-    "waitlist": 0,
-    "full": false
-   },
-   "tracks": [
-    "red"
-   ],
-   "lat": 40.858,
-   "lng": -74.164,
-   "firstSeen": "2026-11-26T13:18-05:00",
-   "seq": 0
-  },
-  {
-   "id": "4aeea8fd51c0",
-   "title": "Fort Smith 2600",
-   "start": "2026-12-04T19:00-05:00",
-   "end": "2026-12-04T21:00-05:00",
-   "allDay": false,
-   "tz": "America/New_York",
-   "venue": "Fab Lab Fort Smith, 805 N Greenwood Ave",
-   "online": false,
-   "city": "Fort Smith",
-   "country": "United States",
-   "metro": "Fort Smith",
-   "state": "AR",
-   "format": "In person",
-   "cost": "Free",
-   "tags": [
-    "cyber"
-   ],
-   "kind": "Meetup",
-   "url": "https://2600.com/meetings/mtg.html",
-   "about": "Monthly 2600 hacker meetup, first Friday, open to anyone. Listed on 2600.com; meetings can lapse, so check before going.",
-   "source": "Standing meetup",
-   "status": "recurring",
-   "tracks": [
-    "red"
-   ],
-   "lat": 35.388,
-   "lng": -94.427,
-   "firstSeen": "2026-11-26T13:24-05:00",
-   "seq": 0
-  },
-  {
-   "id": "732950e68aa6",
-   "title": "Peterborough 2600",
-   "start": "2026-12-04T19:00-05:00",
-   "end": "2026-12-04T21:00-05:00",
-   "allDay": false,
-   "tz": "America/New_York",
-   "venue": "Mi Jalisco, 19 Wilton Rd",
-   "online": false,
-   "city": "Peterborough",
-   "country": "United States",
-   "metro": "Peterborough",
-   "state": "NH",
-   "format": "In person",
-   "cost": "Free",
-   "tags": [
-    "cyber"
-   ],
-   "kind": "Meetup",
-   "url": "https://2600.com/meetings/mtg.html",
-   "about": "Monthly 2600 hacker meetup, first Friday, open to anyone. Listed on 2600.com; meetings can lapse, so check before going.",
-   "source": "Standing meetup",
-   "status": "recurring",
-   "tracks": [
-    "red"
-   ],
-   "lat": 42.878,
-   "lng": -71.949,
-   "firstSeen": "2026-11-26T13:24-05:00",
-   "seq": 0
-  },
-  {
-   "id": "d9a032e7384b",
-   "title": "Rabbit-Labs & DC862 Holiday Party",
-   "start": "2026-12-04T19:00-05:00",
-   "end": "2026-12-04T23:00-05:00",
-   "allDay": false,
-   "tz": "America/New_York",
-   "venue": "Location on listing",
-   "online": false,
-   "city": "Parlin",
-   "country": "United States",
-   "metro": "Parlin",
-   "state": "NJ",
-   "format": "In person",
-   "cost": "$10",
-   "tags": [
-    "cyber"
-   ],
-   "kind": "Meetup",
-   "url": "https://www.meetup.com/rabbit-labs/events/317290158/",
-   "about": "Rabbit-Labs Learning Lab Happy Holidays from Rabbit-Labs! Join us on December 4th for a jam-packed night full of festive fun. Wear your best Ugly Holiday Sweater! Winner gets a prize! Ugly sweater contest hosted by…",
-   "source": "Rabbit-Labs Learning Lab",
-   "status": "listed",
-   "cancelReason": null,
-   "rsvp": {
-    "going": 2,
-    "max": 30,
-    "waitlist": 0,
-    "full": false
-   },
-   "tracks": [
-    "red"
-   ],
-   "lat": 40.463,
-   "lng": -74.311,
-   "firstSeen": "2026-11-26T18:15-05:00",
-   "seq": 0
-  },
-  {
-   "id": "ad42ec4ff41e",
-   "title": "Raleigh 2600",
-   "start": "2026-12-04T19:00-05:00",
-   "end": "2026-12-04T21:00-05:00",
-   "allDay": false,
-   "tz": "America/New_York",
-   "venue": "Transfer Co Food Hall, 500 E Davie St",
-   "online": false,
-   "city": "Raleigh",
-   "country": "United States",
-   "metro": "Raleigh",
-   "state": "NC",
-   "format": "In person",
-   "cost": "Free",
-   "tags": [
-    "cyber"
-   ],
-   "kind": "Meetup",
-   "url": "https://2600.com/meetings/mtg.html",
-   "about": "Monthly 2600 hacker meetup, first Friday, open to anyone. Listed on 2600.com; meetings can lapse, so check before going.",
-   "source": "Standing meetup",
-   "status": "recurring",
-   "tracks": [
-    "red"
-   ],
-   "lat": 35.78,
-   "lng": -78.639,
-   "firstSeen": "2026-11-26T13:24-05:00",
-   "seq": 0
-  },
-  {
-   "id": "088229a35bde",
-   "title": "ATX 2600",
-   "start": "2026-12-04T19:00-06:00",
-   "end": "2026-12-04T22:00-06:00",
-   "allDay": false,
-   "tz": "America/Chicago",
-   "venue": "Location on listing",
-   "online": false,
-   "city": "Austin",
-   "country": "United States",
-   "metro": "Austin",
-   "state": "TX",
-   "format": "In person",
-   "cost": "Check listing",
-   "tags": [
-    "cyber"
-   ],
-   "kind": "Meetup",
-   "url": "https://www.meetup.com/atx-2600/events/313486927/",
-   "about": "ATX 2600 Hack the Planet!",
-   "source": "ATX 2600",
-   "status": "listed",
-   "cancelReason": null,
-   "rsvp": {
-    "going": 4,
-    "max": 0,
-    "waitlist": 0,
-    "full": false
-   },
-   "tracks": [
-    "red"
-   ],
-   "lat": 30.265,
-   "lng": -97.747,
-   "firstSeen": "2026-11-26T18:15-05:00",
-   "seq": 0
-  },
-  {
-   "id": "9f44f35bdaca",
-   "title": "dc414 - Public Hacker Meetup",
-   "start": "2026-12-04T19:00-06:00",
-   "end": "2026-12-04T22:00-06:00",
-   "allDay": false,
-   "tz": "America/Chicago",
-   "venue": "Location on listing",
-   "online": false,
-   "city": "West Allis",
-   "country": "United States",
-   "metro": "West Allis",
-   "state": "WI",
-   "format": "In person",
-   "cost": "Check listing",
-   "tags": [
-    "cyber"
-   ],
-   "kind": "Meetup",
-   "url": "https://www.meetup.com/dc414group/events/317434819/",
-   "about": "dc414 Come join us and connect with your fellow hackers at our monthly dc414 meeting. Food and drink available at the bar, and is welcome in the meeting. For more details visit dc414.org ( or email info@dc414.org \\-\\…",
-   "source": "dc414",
-   "status": "listed",
-   "cancelReason": null,
-   "rsvp": {
-    "going": 1,
-    "max": 0,
-    "waitlist": 0,
-    "full": false
-   },
-   "tracks": [
-    "red"
-   ],
-   "lat": 43.017,
-   "lng": -88.007,
-   "firstSeen": "2026-11-26T18:15-05:00",
-   "seq": 0
-  },
-  {
-   "id": "7f114bab2e97",
-   "title": "OC2600 | Hacker Social",
-   "start": "2026-12-04T19:00-08:00",
-   "end": "2026-12-04T23:00-08:00",
-   "allDay": false,
-   "tz": "America/Los_Angeles",
-   "venue": "Location on listing",
-   "online": false,
-   "city": "Fullerton",
-   "country": "United States",
-   "metro": "Fullerton",
-   "state": "CA",
-   "format": "In person",
-   "cost": "Free",
-   "tags": [
-    "cyber"
-   ],
-   "kind": "Meetup",
-   "url": "https://www.meetup.com/oc2600/events/317025783/",
-   "about": "OC2600 OC2600 is an amazing family of hackers that focuses on emerging ideas and concepts while socializing to improve the human condition. At OC2600 meetups, we help each other by sharing our knowledge with others! We…",
-   "source": "OC2600",
-   "status": "listed",
-   "cancelReason": null,
-   "rsvp": {
-    "going": 2,
-    "max": 0,
-    "waitlist": 0,
-    "full": false
-   },
-   "tracks": [
-    "red"
-   ],
-   "lat": 33.871,
-   "lng": -117.929,
-   "firstSeen": "2026-11-26T18:15-05:00",
-   "seq": 0
-  },
-  {
-   "id": "992ef1546fda",
-   "title": "Showcase Showdown",
-   "start": "2026-12-04T19:00-08:00",
-   "end": "2026-12-04T23:59-08:00",
-   "allDay": false,
-   "tz": "America/Los_Angeles",
-   "venue": "Location on listing",
-   "online": false,
-   "city": "San Francisco",
-   "country": "United States",
-   "metro": "San Francisco Bay Area",
-   "state": "CA",
-   "format": "In person",
-   "cost": "Check listing",
-   "tags": [
-    "cyber"
-   ],
-   "kind": "Meetup",
-   "url": "https://www.meetup.com/noisebridge/events/317435904/",
-   "about": "Noisebridge Hackerspace WIKI: Showcase Showdown 2nd & 4th Fridays Showcase Showdown is an indie game showcase and fighting game tourney featuring Smash Melee competition. WHEN: 2 nd and 4th Fridays at Noisebridge at…",
-   "source": "Noisebridge Hackerspace",
-   "status": "listed",
-   "cancelReason": null,
-   "rsvp": {
-    "going": 3,
-    "max": 0,
-    "waitlist": 0,
-    "full": false
-   },
-   "tracks": [],
-   "lat": 37.788,
-   "lng": -122.408,
-   "firstSeen": "2026-11-26T18:15-05:00",
-   "seq": 0
-  },
-  {
-   "id": "ebe67062debf",
-   "title": "️ NYC Cybersecurity & InfoSec Social Mixer – Every Friday @ 7PM",
-   "start": "2026-12-04T19:00:00-05:00",
-   "end": "2026-12-04T21:00:00-05:00",
-   "allDay": false,
-   "tz": "America/New_York",
-   "venue": "The Irish American Pub",
-   "online": false,
-   "city": "New York",
-   "country": "United States",
-   "metro": "New York area",
-   "state": "NY",
-   "format": "In person",
-   "cost": "Check listing",
-   "tags": [
-    "cyber"
-   ],
-   "kind": "Event",
-   "url": "https://www.eventbrite.com/e/nyc-cybersecurity-infosec-social-mixer-every-friday-7pm-tickets-1507681488919",
-   "about": "Calling all cybersecurity professionals, ethical hackers, SOC analysts",
-   "source": "Eventbrite",
-   "status": "listed",
-   "cancelReason": null,
-   "tracks": [
-    "blue",
-    "red"
-   ],
-   "lat": 40.713,
-   "lng": -74.006,
-   "firstSeen": "2026-11-29T00:51-05:00",
    "seq": 0
   },
   {
@@ -2923,8 +1529,8 @@
    "url": "https://www.meetup.com/cybersecurity-technology-explorers/events/317481729/",
    "about": "Cybersecurity & Technology Explorers Welcome to the Very First Meeting of the Cybersecurity & Technology Explorers! Thank you so much for being part of our inaugural event! Whether you’re a total beginner looking to get…",
    "source": "Cybersecurity & Technology Explorers",
-   "status": "listed",
-   "cancelReason": null,
+   "status": "cancelled",
+   "cancelReason": "No longer listed by the organizer",
    "rsvp": {
     "going": 5,
     "max": 0,
@@ -2937,7 +1543,8 @@
    "lat": 42.585,
    "lng": -87.821,
    "firstSeen": "2026-11-26T18:15-05:00",
-   "seq": 0
+   "seq": 1,
+   "cancelledAt": "2026-12-05T13:47-05:00"
   },
   {
    "id": "b98d86321ee4",
@@ -2961,8 +1568,8 @@
    "url": "https://www.meetup.com/rvasec/events/316498140/",
    "about": "RVAsec Security Community Please join the RVASec Discord for more information: RVAsec Discord Topic: Please see Discord Server for more information. Schedule: 9:30am - 9:45am: arrival and general socializing 9:45am …",
    "source": "RVAsec Security Community",
-   "status": "listed",
-   "cancelReason": null,
+   "status": "cancelled",
+   "cancelReason": "No longer listed by the organizer",
    "rsvp": {
     "going": 21,
     "max": 30,
@@ -2973,7 +1580,8 @@
    "lat": 37.539,
    "lng": -77.434,
    "firstSeen": "2026-11-26T18:15-05:00",
-   "seq": 0
+   "seq": 1,
+   "cancelledAt": "2026-12-05T13:47-05:00"
   },
   {
    "id": "bd1f11801d63",
@@ -3000,7 +1608,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 43,
+    "going": 47,
     "max": 0,
     "waitlist": 0,
     "full": false
@@ -3218,7 +1826,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 1,
+    "going": 5,
     "max": 0,
     "waitlist": 0,
     "full": false
@@ -3534,7 +2142,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 13,
+    "going": 14,
     "max": 0,
     "waitlist": 0,
     "full": false
@@ -3610,7 +2218,7 @@
     "max": 0,
     "waitlist": 0,
     "full": false,
-    "left": 160,
+    "left": 148,
     "near": false
    },
    "tracks": [],
@@ -3712,7 +2320,7 @@
     "max": 0,
     "waitlist": 0,
     "full": false,
-    "left": 50,
+    "left": 49,
     "near": false
    },
    "tracks": [],
@@ -3851,7 +2459,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 14,
+    "going": 15,
     "max": 0,
     "waitlist": 0,
     "full": false
@@ -3889,7 +2497,7 @@
     "max": 0,
     "waitlist": 0,
     "full": false,
-    "left": 9,
+    "left": 6,
     "near": false
    },
    "tracks": [],
@@ -4001,7 +2609,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 136,
+    "going": 137,
     "max": 280,
     "waitlist": 0,
     "full": false
@@ -4040,7 +2648,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 7,
+    "going": 10,
     "max": 0,
     "waitlist": 0,
     "full": false
@@ -4221,7 +2829,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 14,
+    "going": 15,
     "max": 0,
     "waitlist": 0,
     "full": false
@@ -4332,7 +2940,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 9,
+    "going": 10,
     "max": 0,
     "waitlist": 0,
     "full": false
@@ -4628,7 +3236,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 15,
+    "going": 20,
     "max": 0,
     "waitlist": 0,
     "full": false,
@@ -4704,7 +3312,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 6,
+    "going": 7,
     "max": 0,
     "waitlist": 0,
     "full": false
@@ -5199,11 +3807,11 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 1,
+    "going": 3,
     "max": 0,
     "waitlist": 0,
     "full": false,
-    "left": 19,
+    "left": 17,
     "near": false
    },
    "tracks": [],
@@ -5626,7 +4234,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 20,
+    "going": 22,
     "max": 0,
     "waitlist": 0,
     "full": false
@@ -5835,7 +4443,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 70,
+    "going": 72,
     "max": 0,
     "waitlist": 0,
     "full": false
@@ -5949,7 +4557,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 21,
+    "going": 22,
     "max": 0,
     "waitlist": 0,
     "full": false
@@ -6451,7 +5059,7 @@
     "max": 0,
     "waitlist": 0,
     "full": false,
-    "left": 67,
+    "left": 65,
     "near": false
    },
    "tracks": [],
@@ -6659,7 +5267,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 2,
+    "going": 4,
     "max": 0,
     "waitlist": 0,
     "full": false
@@ -6699,7 +5307,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 20,
+    "going": 22,
     "max": 0,
     "waitlist": 0,
     "full": false
@@ -6997,7 +5605,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 1,
+    "going": 2,
     "max": 0,
     "waitlist": 0,
     "full": false
@@ -7116,6 +5724,44 @@
    "seq": 0
   },
   {
+   "id": "81fa77057674",
+   "title": "The $100 Grok Bot Challenge",
+   "start": "2026-12-12T18:00+00:00",
+   "end": "2026-12-13T03:00+00:00",
+   "allDay": false,
+   "tz": null,
+   "venue": "San Francisco",
+   "online": false,
+   "city": "San Francisco",
+   "country": "United States",
+   "metro": "San Francisco Bay Area",
+   "state": "CA",
+   "format": "In person",
+   "cost": "$100",
+   "tags": [
+    "ai"
+   ],
+   "kind": "Meetup",
+   "url": "https://luma.com/3rk5p3p0",
+   "about": "Address: San Francisco San Francisco, CA United States",
+   "source": "TechEquity AI (Silicon Valley)",
+   "status": "listed",
+   "cancelReason": null,
+   "rsvp": {
+    "going": 0,
+    "max": 0,
+    "waitlist": 0,
+    "full": false,
+    "left": null,
+    "near": false
+   },
+   "tracks": [],
+   "lat": 37.788,
+   "lng": -122.408,
+   "firstSeen": "2026-12-05T13:47-05:00",
+   "seq": 0
+  },
+  {
    "id": "5ec063fe4ea0",
    "title": "NYC Red Team Study Group!",
    "start": "2026-12-12T18:00-05:00",
@@ -7140,7 +5786,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 6,
+    "going": 7,
     "max": 15,
     "waitlist": 0,
     "full": false
@@ -7506,7 +6152,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 58,
+    "going": 60,
     "max": 0,
     "waitlist": 0,
     "full": false
@@ -7728,7 +6374,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 6,
+    "going": 7,
     "max": 0,
     "waitlist": 0,
     "full": false
@@ -7930,6 +6576,42 @@
    ],
    "firstSeen": "2026-11-24T23:36-05:00",
    "seq": 1
+  },
+  {
+   "id": "6eaa7195992d",
+   "title": "Mozzi On Arduino (Circuit Hacking Mondays)",
+   "start": "2026-12-14T19:30-08:00",
+   "end": "2026-12-14T21:30-08:00",
+   "allDay": false,
+   "tz": "America/Los_Angeles",
+   "venue": "Location on listing",
+   "online": false,
+   "city": "San Francisco",
+   "country": "United States",
+   "metro": "San Francisco Bay Area",
+   "state": "CA",
+   "format": "In person",
+   "cost": "Check listing",
+   "tags": [
+    "cyber"
+   ],
+   "kind": "Meetup",
+   "url": "https://www.meetup.com/noisebridge/events/317172032/",
+   "about": "Noisebridge Hackerspace Mozzi is a library of audio functions that run on Arduino and ESP 32 microprocessors. Mozzi is a well documented collection of audio programs with example sketches, detailed notes and a support…",
+   "source": "Noisebridge Hackerspace",
+   "status": "listed",
+   "cancelReason": null,
+   "rsvp": {
+    "going": 2,
+    "max": 0,
+    "waitlist": 0,
+    "full": false
+   },
+   "tracks": [],
+   "lat": 37.788,
+   "lng": -122.408,
+   "firstSeen": "2026-12-05T13:47-05:00",
+   "seq": 0
   },
   {
    "id": "41da967a70c3",
@@ -8203,7 +6885,7 @@
     "max": 0,
     "waitlist": 0,
     "full": false,
-    "left": 17,
+    "left": 9,
     "near": false
    },
    "tracks": [],
@@ -8276,7 +6958,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 77,
+    "going": 79,
     "max": 90,
     "waitlist": 0,
     "full": false
@@ -8515,7 +7197,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 34,
+    "going": 35,
     "max": 0,
     "waitlist": 0,
     "full": false
@@ -8589,6 +7271,36 @@
     "grc"
    ],
    "firstSeen": "2026-11-15T12:04-05:00",
+   "seq": 0
+  },
+  {
+   "id": "5c955720e74f",
+   "title": "Build & Pitch: Cria e Apresenta o Teu Projeto num Dia",
+   "start": "2026-12-16T09:30+00:00",
+   "end": "2026-12-16T18:00+00:00",
+   "allDay": false,
+   "tz": null,
+   "venue": "Coimbra",
+   "online": false,
+   "city": "Coimbra",
+   "country": "Portugal",
+   "metro": "Coimbra",
+   "state": "",
+   "format": "In person",
+   "cost": "Check listing",
+   "tags": [
+    "ai"
+   ],
+   "kind": "Meetup",
+   "url": "https://luma.com/genai-collective",
+   "about": "Address: Coimbra Coimbra, Portugal",
+   "source": "The AI Collective",
+   "status": "listed",
+   "cancelReason": null,
+   "tracks": [],
+   "lat": 40.211,
+   "lng": -8.429,
+   "firstSeen": "2026-12-05T13:47-05:00",
    "seq": 0
   },
   {
@@ -8863,10 +7575,10 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 49,
+    "going": 50,
     "max": 50,
-    "waitlist": 0,
-    "full": false
+    "waitlist": 1,
+    "full": true
    },
    "tracks": [],
    "lat": 53.349,
@@ -9038,7 +7750,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 55,
+    "going": 58,
     "max": 0,
     "waitlist": 0,
     "full": false
@@ -9355,6 +8067,44 @@
    "lat": 37.539,
    "lng": -77.434,
    "firstSeen": "2026-11-26T18:15-05:00",
+   "seq": 0
+  },
+  {
+   "id": "bc023232490e",
+   "title": "“H4cK3Яs ❤️ Computer” Social Club + DefCon 502 Louisville",
+   "start": "2026-12-17T17:45-05:00",
+   "end": "2026-12-17T20:00-05:00",
+   "allDay": false,
+   "tz": "America/New_York",
+   "venue": "Location on listing",
+   "online": false,
+   "city": "Louisville",
+   "country": "United States",
+   "metro": "Louisville",
+   "state": "KY",
+   "format": "In person",
+   "cost": "Check listing",
+   "tags": [
+    "cyber"
+   ],
+   "kind": "Meetup",
+   "url": "https://www.meetup.com/h4ck3%D1%8Fs-%EF%B8%8F-computer-social-club-defcon-502-louisville/events/317715259/",
+   "about": "H4cK3Яs ❤️ Computer Social Club + DefCon 502 Louisville ❤️ Computer? Terminally online? Is ur favorite language DOS? Come make some new IRL friends over low-stakes 🍸 and 🍢! Welcoming all programmers, hax0rs, creative…",
+   "source": "H4cK3Яs ❤️ Computer Social Club + DefCon 502 Louisville",
+   "status": "listed",
+   "cancelReason": null,
+   "rsvp": {
+    "going": 1,
+    "max": 0,
+    "waitlist": 0,
+    "full": false
+   },
+   "tracks": [
+    "red"
+   ],
+   "lat": 38.254,
+   "lng": -85.759,
+   "firstSeen": "2026-12-05T13:47-05:00",
    "seq": 0
   },
   {
@@ -9849,7 +8599,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 77,
+    "going": 79,
     "max": 0,
     "waitlist": 0,
     "full": false,
@@ -9864,7 +8614,7 @@
   },
   {
    "id": "d9d9e6e303ab",
-   "title": "Find a Cofounder, Help or Join a Startup",
+   "title": "Find a Cofounder, Help or Join a Startup - ATL Division Championship",
    "start": "2026-12-17T23:00+00:00",
    "end": "2026-12-18T01:30+00:00",
    "allDay": false,
@@ -9888,7 +8638,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 41,
+    "going": 43,
     "max": 0,
     "waitlist": 0,
     "full": false,
@@ -10069,7 +8819,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 47,
+    "going": 48,
     "max": 0,
     "waitlist": 0,
     "full": false,
@@ -10938,6 +9688,44 @@
    "cancelledAt": "2026-12-04T22:06-05:00"
   },
   {
+   "id": "ce66e22ff3d7",
+   "title": "Study Hall / Work on CTFs",
+   "start": "2026-12-26T11:00-05:00",
+   "end": "2026-12-26T13:00-05:00",
+   "allDay": false,
+   "tz": "America/New_York",
+   "venue": "Location on listing",
+   "online": false,
+   "city": "Philadelphia",
+   "country": "United States",
+   "metro": "Philadelphia area",
+   "state": "PA",
+   "format": "In person",
+   "cost": "Check listing",
+   "tags": [
+    "cyber"
+   ],
+   "kind": "Meetup",
+   "url": "https://www.meetup.com/dc_215/events/317714025/",
+   "about": "DC215 Time to get together and work on or just discuss the CTF.",
+   "source": "DC215 (DEF CON Philly)",
+   "status": "listed",
+   "cancelReason": null,
+   "rsvp": {
+    "going": 2,
+    "max": 0,
+    "waitlist": 0,
+    "full": false
+   },
+   "tracks": [
+    "red"
+   ],
+   "lat": 39.953,
+   "lng": -75.164,
+   "firstSeen": "2026-12-05T13:47-05:00",
+   "seq": 0
+  },
+  {
    "id": "4b56132467ac",
    "title": "Study Hall / Work on CTFs",
    "start": "2026-12-26T11:00-05:00",
@@ -10959,15 +9747,16 @@
    "url": "https://www.meetup.com/dc_215/events/pplcztyjcqbjc/",
    "about": "DC215 Time to get together and work on or just discuss the CTF.",
    "source": "DC215 (DEF CON Philly)",
-   "status": "listed",
-   "cancelReason": null,
+   "status": "cancelled",
+   "cancelReason": "No longer listed by the organizer",
    "tracks": [
     "red"
    ],
    "lat": 39.953,
    "lng": -75.164,
    "firstSeen": "2026-11-15T17:32-05:00",
-   "seq": 0
+   "seq": 1,
+   "cancelledAt": "2026-12-05T13:47-05:00"
   },
   {
    "title": "40C3: Chaos Communication Congress",
@@ -12738,7 +11527,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 3,
+    "going": 7,
     "max": 0,
     "waitlist": 0,
     "full": false,
@@ -14411,7 +13200,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 56,
+    "going": 57,
     "max": 0,
     "waitlist": 0,
     "full": false,
@@ -19445,6 +18234,38 @@
    "seq": 0
   },
   {
+   "id": "e7bc6fb8f143",
+   "title": "#2600 Meetup",
+   "start": "2027-04-02T18:00-06:00",
+   "end": "2027-04-02T21:00-06:00",
+   "allDay": false,
+   "tz": "America/Denver",
+   "venue": "Location on listing",
+   "online": false,
+   "city": "Salt Lake City",
+   "country": "United States",
+   "metro": "Salt Lake City",
+   "state": "UT",
+   "format": "In person",
+   "cost": "Check listing",
+   "tags": [
+    "cyber"
+   ],
+   "kind": "Meetup",
+   "url": "https://www.meetup.com/801labs/events/mphzbvykcgbdb/",
+   "about": "801 LABS 2600 is an old-school hacker 'zine that is released quarterly and has awesome in-depth content for the enthusiast among us. is the site, and you can find 2600 rooms in many places online. 2600 is one of the…",
+   "source": "801 LABS",
+   "status": "listed",
+   "cancelReason": null,
+   "tracks": [
+    "red"
+   ],
+   "lat": 40.76,
+   "lng": -111.887,
+   "firstSeen": "2026-12-05T13:47-05:00",
+   "seq": 0
+  },
+  {
    "id": "bfbaf29c38f0",
    "title": "Fort Smith 2600",
    "start": "2027-04-02T19:00-04:00",
@@ -21552,6 +20373,39 @@
    "lat": 40.692,
    "lng": -75.21,
    "firstSeen": "2026-12-04T05:49-05:00",
+   "seq": 0
+  },
+  {
+   "id": "9020abe10647",
+   "title": "HAHA - Meeting",
+   "start": "2027-06-03T19:00-05:00",
+   "end": "2027-06-03T22:00-05:00",
+   "allDay": false,
+   "tz": "America/Chicago",
+   "venue": "Location on listing",
+   "online": false,
+   "city": "Houston",
+   "country": "United States",
+   "metro": "Houston",
+   "state": "TX",
+   "format": "In person",
+   "cost": "Check listing",
+   "tags": [
+    "cyber",
+    "it"
+   ],
+   "kind": "Meetup",
+   "url": "https://www.meetup.com/houston-area-hackers-association/events/qflhwtykcjbfb/",
+   "about": "Houston Area Hackers Anonymous Welcome to another meeting of Houston Area's Hacker's Anonymous! For those that do not know, this is a spawn of the AHA group in Austin. As such, this will be pretty similar, but local to…",
+   "source": "Houston Area Hackers Anonymous",
+   "status": "listed",
+   "cancelReason": null,
+   "tracks": [
+    "red"
+   ],
+   "lat": 29.759,
+   "lng": -95.368,
+   "firstSeen": "2026-12-05T13:47-05:00",
    "seq": 0
   }
  ]

@@ -5,11 +5,11 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:d9d9e6e303ab@the-lineup
-DTSTAMP:20261205T030856Z
+DTSTAMP:20261205T185053Z
 SEQUENCE:0
 DTSTART:20261217T230000Z
 DTEND:20261218T013000Z
-SUMMARY:Find a Cofounder\, Help or Join a Startup
+SUMMARY:Find a Cofounder\, Help or Join a Startup - ATL Division Championship
 LOCATION:ATDC\, Atlanta\, United States
 DESCRIPTION:Address: ATDC The building says "75 5th St" above the front door inside the courtyard. After you enter\, walk past the security desk and take an elevator to the 2nd floor. You'll see the check-in desk in the lobby once… https://luma.com/vowjy0iy
 STATUS:CONFIRMED

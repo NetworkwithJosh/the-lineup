@@ -7,32 +7,8 @@ X-WR-CALNAME:The Lineup: cyber, AI + IT meetups
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
-UID:4655c24fa947@the-lineup
-DTSTAMP:20261205T030856Z
-SEQUENCE:0
-DTSTART:20261205T000000Z
-DTEND:20261205T040000Z
-SUMMARY:DC862 - Holiday Party 2026
-LOCATION:Location on listing\, Clifton\, United States
-DESCRIPTION:DC862 🏴‍☠️ (DEF CON Group) ☠️ Happy Holidays from DC862! We look forward to seeing you at this fun-filled evening? 🎋 Hacker Jeopary hosted by OiScout 👚 Ugly sweater contest hosted by special guests: Digital Ascent 🎮… https://www.meetup.com/defcon862/events/317266306/
-STATUS:CONFIRMED
-URL:https://www.meetup.com/defcon862/events/317266306/
-END:VEVENT
-BEGIN:VEVENT
-UID:d9a032e7384b@the-lineup
-DTSTAMP:20261205T030856Z
-SEQUENCE:0
-DTSTART:20261205T000000Z
-DTEND:20261205T040000Z
-SUMMARY:Rabbit-Labs & DC862 Holiday Party
-LOCATION:Location on listing\, Parlin\, United States
-DESCRIPTION:Rabbit-Labs Learning Lab Happy Holidays from Rabbit-Labs! Join us on December 4th for a jam-packed night full of festive fun. Wear your best Ugly Holiday Sweater! Winner gets a prize! Ugly sweater contest hosted by… https://www.meetup.com/rabbit-labs/events/317290158/
-STATUS:CONFIRMED
-URL:https://www.meetup.com/rabbit-labs/events/317290158/
-END:VEVENT
-BEGIN:VEVENT
 UID:isaca7c1f0f59e@the-lineup
-DTSTAMP:20261205T030856Z
+DTSTAMP:20261205T185053Z
 SEQUENCE:0
 DTSTART:20261209T000000Z
 DTEND:20261209T010000Z
@@ -44,7 +20,7 @@ URL:https://engage.isaca.org/newjerseychapter/events/eventdescription?CalendarEv
 END:VEVENT
 BEGIN:VEVENT
 UID:isaca33ee7e61a@the-lineup
-DTSTAMP:20261205T030856Z
+DTSTAMP:20261205T185053Z
 SEQUENCE:0
 DTSTART:20261211T000000Z
 DTEND:20261211T013000Z
@@ -56,7 +32,7 @@ URL:https://engage.isaca.org/newjerseychapter/events/eventdescription?CalendarEv
 END:VEVENT
 BEGIN:VEVENT
 UID:isacad8726c3a6@the-lineup
-DTSTAMP:20261205T030856Z
+DTSTAMP:20261205T185053Z
 SEQUENCE:0
 DTSTART:20261211T230000Z
 DTEND:20261212T030000Z
