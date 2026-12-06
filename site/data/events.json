@@ -1,13 +1,13 @@
 {
- "generatedAt": "2026-12-05T13:47-05:00",
+ "generatedAt": "2026-12-05T21:46-05:00",
  "baselineAt": "2026-11-25T12:56-05:00",
  "scraperVersion": "2.6",
  "windowDays": 180,
- "count": 551,
+ "count": 550,
  "changes": {
   "new": 147,
   "updated": 5,
-  "cancelled": 18
+  "cancelled": 20
  },
  "sources": [
   {
@@ -1144,7 +1144,7 @@
   {
    "source": "HackMiami %27",
    "ok": true,
-   "events": 1
+   "events": 0
   },
   {
    "source": "Houston Area Hackers Anonymous",
@@ -1605,8 +1605,8 @@
    "url": "https://www.meetup.com/hackmiami/events/316245755/",
    "about": "HackMiami %27 Hackers, BBQ, Drones & Good Times! It's that time of year again! Join HackMiami for our annual Winter Hacker Fest , where South Florida's hacker community comes together for an afternoon of BBQ, flying…",
    "source": "HackMiami %27",
-   "status": "listed",
-   "cancelReason": null,
+   "status": "cancelled",
+   "cancelReason": "No longer listed by the organizer",
    "rsvp": {
     "going": 47,
     "max": 0,
@@ -1619,7 +1619,8 @@
    "lat": 26.063,
    "lng": -80.233,
    "firstSeen": "2026-11-26T18:15-05:00",
-   "seq": 0
+   "seq": 1,
+   "cancelledAt": "2026-12-05T21:46-05:00"
   },
   {
    "id": "c26a36cb2936",
@@ -1643,8 +1644,8 @@
    "url": "https://www.meetup.com/noisebridge/events/317532338/",
    "about": "Noisebridge Hackerspace Design and layout for musical electronic devices The topic is designing music electronics. Making your own guitar pedals, synth modules, or stand alone musical devices? Lets talk about where to…",
    "source": "Noisebridge Hackerspace",
-   "status": "listed",
-   "cancelReason": null,
+   "status": "cancelled",
+   "cancelReason": "No longer listed by the organizer",
    "rsvp": {
     "going": 10,
     "max": 20,
@@ -1655,7 +1656,8 @@
    "lat": 37.788,
    "lng": -122.408,
    "firstSeen": "2026-11-26T18:15-05:00",
-   "seq": 0
+   "seq": 1,
+   "cancelledAt": "2026-12-05T21:46-05:00"
   },
   {
    "id": "28b1c5d5e557",
@@ -1755,7 +1757,7 @@
    "rsvp": {
     "going": 12,
     "max": 12,
-    "waitlist": 0,
+    "waitlist": 1,
     "full": true
    },
    "tracks": [],
@@ -1826,7 +1828,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 5,
+    "going": 6,
     "max": 0,
     "waitlist": 0,
     "full": false
@@ -2031,7 +2033,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 10,
+    "going": 12,
     "max": 0,
     "waitlist": 0,
     "full": false
@@ -2142,7 +2144,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 14,
+    "going": 15,
     "max": 0,
     "waitlist": 0,
     "full": false
@@ -2218,7 +2220,7 @@
     "max": 0,
     "waitlist": 0,
     "full": false,
-    "left": 148,
+    "left": 147,
     "near": false
    },
    "tracks": [],
@@ -2320,7 +2322,7 @@
     "max": 0,
     "waitlist": 0,
     "full": false,
-    "left": 49,
+    "left": 48,
     "near": false
    },
    "tracks": [],
@@ -2609,7 +2611,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 137,
+    "going": 140,
     "max": 280,
     "waitlist": 0,
     "full": false
@@ -2792,7 +2794,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 2,
+    "going": 4,
     "max": 0,
     "waitlist": 0,
     "full": false
@@ -2940,7 +2942,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 10,
+    "going": 11,
     "max": 0,
     "waitlist": 0,
     "full": false
@@ -3011,7 +3013,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 13,
+    "going": 15,
     "max": 0,
     "waitlist": 0,
     "full": false
@@ -3770,7 +3772,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 15,
+    "going": 16,
     "max": 0,
     "waitlist": 0,
     "full": false
@@ -4234,7 +4236,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 22,
+    "going": 23,
     "max": 0,
     "waitlist": 0,
     "full": false
@@ -4271,7 +4273,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 9,
+    "going": 10,
     "max": 0,
     "waitlist": 0,
     "full": false
@@ -4443,7 +4445,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 72,
+    "going": 74,
     "max": 0,
     "waitlist": 0,
     "full": false
@@ -4916,7 +4918,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 1,
+    "going": 2,
     "max": 0,
     "waitlist": 0,
     "full": false
@@ -5059,7 +5061,7 @@
     "max": 0,
     "waitlist": 0,
     "full": false,
-    "left": 65,
+    "left": 61,
     "near": false
    },
    "tracks": [],
@@ -5307,7 +5309,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 22,
+    "going": 23,
     "max": 0,
     "waitlist": 0,
     "full": false
@@ -5566,7 +5568,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 12,
+    "going": 13,
     "max": 0,
     "waitlist": 0,
     "full": false
@@ -6152,7 +6154,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 60,
+    "going": 62,
     "max": 0,
     "waitlist": 0,
     "full": false
@@ -6566,7 +6568,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 1,
+    "going": 2,
     "max": 0,
     "waitlist": 0,
     "full": false
@@ -6958,7 +6960,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 79,
+    "going": 80,
     "max": 90,
     "waitlist": 0,
     "full": false
@@ -7197,7 +7199,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 35,
+    "going": 36,
     "max": 0,
     "waitlist": 0,
     "full": false
@@ -7275,7 +7277,7 @@
   },
   {
    "id": "5c955720e74f",
-   "title": "Build & Pitch: Cria e Apresenta o Teu Projeto num Dia",
+   "title": "Build & Pitch: No-Code Hackathon",
    "start": "2026-12-16T09:30+00:00",
    "end": "2026-12-16T18:00+00:00",
    "allDay": false,
@@ -7289,7 +7291,8 @@
    "format": "In person",
    "cost": "Check listing",
    "tags": [
-    "ai"
+    "ai",
+    "cyber"
    ],
    "kind": "Meetup",
    "url": "https://luma.com/genai-collective",
@@ -7750,7 +7753,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 58,
+    "going": 60,
     "max": 0,
     "waitlist": 0,
     "full": false
@@ -7833,6 +7836,44 @@
    "lat": 40.713,
    "lng": -74.006,
    "firstSeen": "2026-12-01T05:11-05:00",
+   "seq": 0
+  },
+  {
+   "id": "a722fec1a81b",
+   "title": "Gamebridge Game Development Meetup",
+   "start": "2026-12-16T19:00-08:00",
+   "end": "2026-12-16T21:00-08:00",
+   "allDay": false,
+   "tz": "America/Los_Angeles",
+   "venue": "272 Capp St",
+   "online": false,
+   "city": "San Francisco",
+   "country": "United States",
+   "metro": "San Francisco Bay Area",
+   "state": "CA",
+   "format": "In person",
+   "cost": "Free",
+   "tags": [
+    "cyber"
+   ],
+   "kind": "Meetup",
+   "url": "https://www.meetup.com/noisebridge/events/317602307/",
+   "about": "Noisebridge Hackerspace THE MEETUP IS HAPPENING IN PERSON AND ONLINE VIA STREAMING ON OUR DISCORD SERVER. ( IN THE \"Church Classroom\" CHANNEL. Learn to make games, music and art in free beginner-friendly class meetups…",
+   "source": "Noisebridge Hackerspace",
+   "status": "listed",
+   "cancelReason": null,
+   "rsvp": {
+    "going": 1,
+    "max": 0,
+    "waitlist": 0,
+    "full": false
+   },
+   "tracks": [
+    "beginner"
+   ],
+   "lat": 37.788,
+   "lng": -122.408,
+   "firstSeen": "2026-12-05T21:46-05:00",
    "seq": 0
   },
   {
@@ -8599,7 +8640,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 79,
+    "going": 80,
     "max": 0,
     "waitlist": 0,
     "full": false,
@@ -8638,7 +8679,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 43,
+    "going": 44,
     "max": 0,
     "waitlist": 0,
     "full": false,

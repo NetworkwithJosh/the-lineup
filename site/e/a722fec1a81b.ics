@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Lineup//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:a722fec1a81b@the-lineup
+DTSTAMP:20261206T024925Z
+SEQUENCE:0
+DTSTART:20261217T030000Z
+DTEND:20261217T050000Z
+SUMMARY:Gamebridge Game Development Meetup
+LOCATION:272 Capp St\, San Francisco\, United States
+DESCRIPTION:Noisebridge Hackerspace THE MEETUP IS HAPPENING IN PERSON AND ONLINE VIA STREAMING ON OUR DISCORD SERVER. ( IN THE "Church Classroom" CHANNEL. Learn to make games\, music and art in free beginner-friendly class meetups… https://www.meetup.com/noisebridge/events/317602307/
+STATUS:CONFIRMED
+URL:https://www.meetup.com/noisebridge/events/317602307/
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Tomorrow
+END:VALARM
+END:VEVENT
+END:VCALENDAR
