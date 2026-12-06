@@ -38,7 +38,27 @@ h2{font:500 .78rem/1 "Geist Mono",ui-monospace,monospace;letter-spacing:.08em;te
 .states a{display:flex;justify-content:space-between;padding:12px 14px;border:1px solid var(--line);border-radius:8px;text-decoration:none;background:var(--card)}
 .states span{color:var(--dim);font-family:"Geist Mono",monospace}
 .foot{color:var(--dim);font-size:.85rem;margin-top:36px}
+.join{margin:0 0 30px;padding:16px;border:1px solid var(--acc);border-radius:10px;background:var(--card)}
+.join[hidden]{display:none}.join b{display:block;margin:0 0 4px}.join p{margin:0 0 10px;color:var(--soft);font-size:.9rem}
+.join form{display:flex;gap:8px;flex-wrap:wrap}.join input{flex:1 1 200px;min-width:0;min-height:42px;padding:.55rem .75rem;border-radius:8px;border:1px solid var(--line);background:var(--bg);color:var(--ink);font:inherit}
+.join button{cursor:pointer;font:inherit}.join small{display:block;margin-top:8px;color:var(--dim);font-size:.75rem}.join small a{color:var(--soft)}
 """
+
+JOIN_JS = """<script>(function(){var b=document.getElementById('join');if(!b)return;
+try{for(var i=0;i<localStorage.length;i++)if(/^sb-.*-auth-token$/.test(localStorage.key(i)))return;}catch(e){}
+b.hidden=false;var f=b.querySelector('form'),m=b.querySelector('small'),btn=f.querySelector('button');
+f.onsubmit=function(ev){ev.preventDefault();var em=f.email.value.trim();btn.disabled=true;btn.textContent='Sending\\u2026';
+(function go(){if(!window.lineupSignup)return setTimeout(go,100);window.lineupSignup(em,b.dataset.st,function(err){btn.disabled=false;btn.textContent='Send me the list';
+m.textContent=err?err:'Check your inbox for a link from The Lineup (peek in spam). Tap it and you\\u2019re in.';});})();};})();</script>"""
+
+
+def join_box(st: str, name: str, n: int) -> str:
+    return (f'<div class="join" id="join" data-st="{html.escape(st)}" hidden><b>Get {html.escape(name)}’s meetups every Monday</b>'
+            f'<p>{n} upcoming right now. One short email a week with what’s new near you. Free.</p>'
+            '<form><input type="email" name="email" required placeholder="you@email.com" autocomplete="email" aria-label="Email">'
+            '<button class="btn btn--solid" type="submit">Send me the list</button></form>'
+            '<small>Unsubscribe anytime. 18+ only; joining means you agree to the <a href="/terms/">terms</a>.</small></div>'
+            + JOIN_JS + '<script src="/acct.js?v=8" defer></script>')
 
 
 def slug(name: str) -> str:
@@ -290,7 +310,7 @@ def build(events: list[dict], state_names: dict, write_ics, now: datetime, site:
                 f'<div class="cta"><a class="btn btn--solid" href="{app}">See what you can make after work</a>'
                 f'<a class="btn" href="{webcal}">Subscribe to {e(name)} only</a>'
                 f'<a class="btn" href="https://calendar.google.com/calendar/r?cid={quote(webcal, safe="")}" rel="noopener">Add to Google Calendar</a>'
-                f'<a class="btn" href="/us/">All states</a></div>' + "".join(rows))
+                f'<a class="btn" href="/us/">All states</a></div>' + join_box(st, name, len(evs)) + "".join(rows))
         p = site / "us" / slug(name)
         p.mkdir(parents=True, exist_ok=True)
         (p / "index.html").write_text(page(title, desc, f"{BASE}/us/{slug(name)}/", body, ld))

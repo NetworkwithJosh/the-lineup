@@ -44,7 +44,13 @@
 
 // Private page counter for the owner's /admin/ dashboard. Anonymous: page path + referring site only. No cookies, no IP, no ids.
 (function () {
-  if (location.hostname !== "thelineup.dev" || /^\/admin\//.test(location.pathname)) return;
+  if (location.hostname !== "thelineup.dev") return;
+  // The owner: opening /admin/ once marks this browser so your own visits stop counting.
+  try { if (/^\/admin\//.test(location.pathname)) { localStorage.setItem("lineup_owner", "1"); return; } if (localStorage.getItem("lineup_owner")) return; } catch (e) { return; }
+  // Skip search-engine crawlers, link previews and automated browsers.
+  var ua = navigator.userAgent || "";
+  if (navigator.webdriver || /bot|crawl|spider|slurp|headless|lighthouse|preview|facebookexternalhit|embedly|quora|pinterest|vkshare|whatsapp|skype|bingpreview|google-inspectiontool|chrome-lighthouse|python|curl|wget/i.test(ua)) return;
+  if (!navigator.languages || !navigator.languages.length) return;
   // "Have I been counted today / this week / this month?" lives only in this browser. Nothing identifying is sent.
   function firstVisit() {
     var d = new Date(), day = d.toISOString().slice(0, 10), mon = day.slice(0, 7);
@@ -62,9 +68,17 @@
   var ref = "";
   try { var r = document.referrer && new URL(document.referrer); if (r && r.hostname !== location.hostname) ref = r.hostname; } catch (e) {}
   if (!ref) { var u = new URLSearchParams(location.search).get("source") || new URLSearchParams(location.search).get("utm_source"); if (u) ref = u; }
-  try {
-    fetch("https://pwthxugduzlcceedxqwk.supabase.co/rest/v1/rpc/hit", { method: "POST", keepalive: true,
-      headers: { "apikey": "sb_publishable_Xx5NcuHzeKpRc_D9l8eSOQ_t_sGck7r", "Content-Type": "application/json" },
-      body: JSON.stringify(Object.assign({ p: location.pathname, r: ref }, firstVisit())) }).catch(function () {});
-  } catch (e) {}
+  // Count only after a person has had the page in front of them for 2 seconds (crawlers render and leave).
+  var sent = false;
+  function send() {
+    if (sent || document.visibilityState !== "visible") return;
+    sent = true;
+    try {
+      fetch("https://pwthxugduzlcceedxqwk.supabase.co/rest/v1/rpc/hit", { method: "POST", keepalive: true,
+        headers: { "apikey": "sb_publishable_Xx5NcuHzeKpRc_D9l8eSOQ_t_sGck7r", "Content-Type": "application/json" },
+        body: JSON.stringify(Object.assign({ p: location.pathname, r: ref }, firstVisit())) }).catch(function () {});
+    } catch (e) {}
+  }
+  setTimeout(send, 2000);
+  document.addEventListener("visibilitychange", function () { if (document.visibilityState === "visible") setTimeout(send, 2000); });
 })();
