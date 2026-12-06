@@ -1,0 +1,26 @@
+name: Weekly post images
+
+on:
+  schedule:
+    - cron: "7 23 * * 0"   # Sundays ~6 PM New York: images for the coming Mon-Sun
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  images:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install pillow
+      - name: Make this week's images and email them privately
+        env:
+          RESEND_API_KEY: ${{ secrets.RESEND_API_KEY }}
+          REPORT_TO: ${{ vars.REPORT_TO }}
+        run: python scraper/weekly.py

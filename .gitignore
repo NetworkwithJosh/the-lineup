@@ -1,3 +1,4 @@
 scrollcraft/builds/*/lab/
 __pycache__/
 .env
+scraper/weekly-out/
