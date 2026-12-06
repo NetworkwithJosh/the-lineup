@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-06T13:44-05:00",
+ "generatedAt": "2026-12-06T14:52-05:00",
  "baselineAt": "2026-11-25T12:56-05:00",
  "scraperVersion": "2.6",
  "windowDays": 180,
@@ -2117,7 +2117,7 @@
     "max": 0,
     "waitlist": 0,
     "full": false,
-    "left": 143,
+    "left": 141,
     "near": false
    },
    "tracks": [],
@@ -2358,7 +2358,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 15,
+    "going": 16,
     "max": 0,
     "waitlist": 0,
     "full": false
@@ -4179,7 +4179,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 24,
+    "going": 25,
     "max": 0,
     "waitlist": 0,
     "full": false
@@ -4463,7 +4463,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 23,
+    "going": 24,
     "max": 0,
     "waitlist": 0,
     "full": false
@@ -5004,7 +5004,7 @@
     "max": 0,
     "waitlist": 0,
     "full": false,
-    "left": 52,
+    "left": 51,
     "near": false
    },
    "tracks": [],
@@ -6869,8 +6869,8 @@
     "max": 0,
     "waitlist": 0,
     "full": false,
-    "left": 6,
-    "near": false
+    "left": 5,
+    "near": true
    },
    "tracks": [],
    "lat": 52.517,
@@ -8231,7 +8231,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 10,
+    "going": 11,
     "max": 0,
     "waitlist": 0,
     "full": false
@@ -8772,7 +8772,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 80,
+    "going": 82,
     "max": 0,
     "waitlist": 0,
     "full": false,
