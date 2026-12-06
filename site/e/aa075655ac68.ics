@@ -5,15 +5,15 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:aa075655ac68@the-lineup
-DTSTAMP:20261206T024925Z
+DTSTAMP:20261206T184728Z
 SEQUENCE:0
 DTSTART:20261210T013000Z
 DTEND:20261210T043000Z
 SUMMARY:AI x Bio Pitch Contest
 LOCATION:AWS Builder Loft\, San Francisco\, United States
-DESCRIPTION:Address: AWS Builder Loft San Francisco\, CA United States https://luma.com/genai-collective
+DESCRIPTION:Address: AWS Builder Loft San Francisco\, CA United States https://luma.com/dec9thaixbiopitch
 STATUS:CONFIRMED
-URL:https://luma.com/genai-collective
+URL:https://luma.com/dec9thaixbiopitch
 BEGIN:VALARM
 TRIGGER:-P1D
 ACTION:DISPLAY

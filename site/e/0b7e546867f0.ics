@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Lineup//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:0b7e546867f0@the-lineup
+DTSTAMP:20261206T184728Z
+SEQUENCE:0
+DTSTART:20270225T010000Z
+DTEND:20270225T030000Z
+SUMMARY:Cyber Ops - Meet Up
+LOCATION:Location on listing\, San Antonio\, United States
+DESCRIPTION:San Antonio Cyber Ops Training Academy Meetup Group Attention Cybersecurity Enthusiast! Are you an individual who is looking to learn\, improve or apply your skills in cybersecurity? If you are motivated to obtain a role… https://www.meetup.com/san-antonio-cyber-ops-academy-meetup-group/events/tsdcgtykcdbgc/
+STATUS:CONFIRMED
+URL:https://www.meetup.com/san-antonio-cyber-ops-academy-meetup-group/events/tsdcgtykcdbgc/
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Tomorrow
+END:VALARM
+END:VEVENT
+END:VCALENDAR

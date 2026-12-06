@@ -1,13 +1,13 @@
 {
- "generatedAt": "2026-12-05T21:46-05:00",
+ "generatedAt": "2026-12-06T13:44-05:00",
  "baselineAt": "2026-11-25T12:56-05:00",
  "scraperVersion": "2.6",
  "windowDays": 180,
- "count": 550,
+ "count": 585,
  "changes": {
-  "new": 147,
-  "updated": 5,
-  "cancelled": 20
+  "new": 124,
+  "updated": 7,
+  "cancelled": 23
  },
  "sources": [
   {
@@ -29,7 +29,7 @@
   {
    "source": "Cybersecurity conference calendar (Smart Calendars)",
    "ok": true,
-   "events": 6
+   "events": 5
   },
   {
    "source": "Major security conferences (Smart Calendars)",
@@ -863,7 +863,7 @@
   {
    "source": "Hack The Box Mumbai",
    "ok": true,
-   "events": 0
+   "events": 1
   },
   {
    "source": "Hack The Box Chennai",
@@ -1049,7 +1049,7 @@
   {
    "source": "ATX 2600",
    "ok": true,
-   "events": 5
+   "events": 6
   },
   {
    "source": "Austin Startup Pitch and Networking Group",
@@ -1077,6 +1077,11 @@
    "events": 0
   },
   {
+   "source": "Colorado Quantum",
+   "ok": true,
+   "events": 1
+  },
+  {
    "source": "CYBERLUNCH",
    "ok": true,
    "events": 4
@@ -1094,7 +1099,7 @@
   {
    "source": "dc414",
    "ok": true,
-   "events": 5
+   "events": 6
   },
   {
    "source": "DC512",
@@ -1184,7 +1189,7 @@
   {
    "source": "Miami Startup Pitch and Networking Group",
    "ok": true,
-   "events": 3
+   "events": 2
   },
   {
    "source": "Noisebridge Hackerspace",
@@ -1199,7 +1204,7 @@
   {
    "source": "OC2600",
    "ok": true,
-   "events": 5
+   "events": 6
   },
   {
    "source": "Open Web Application Security Project San Diego (OWASP-SD)",
@@ -1213,6 +1218,11 @@
   },
   {
    "source": "OWASP Portland, Maine",
+   "ok": true,
+   "events": 1
+  },
+  {
+   "source": "OWASP Northern Virginia Chapter",
    "ok": true,
    "events": 1
   },
@@ -1232,6 +1242,11 @@
    "events": 6
   },
   {
+   "source": "Reno Tech and Cybersecurity Social Group",
+   "ok": true,
+   "events": 1
+  },
+  {
    "source": "Rocky Mountain Artificial Intelligence Network",
    "ok": true,
    "events": 0
@@ -1240,6 +1255,11 @@
    "source": "RVAsec Security Community",
    "ok": true,
    "events": 2
+  },
+  {
+   "source": "San Antonio Cyber Ops Training Academy Meetup Group",
+   "ok": true,
+   "events": 6
   },
   {
    "source": "San Diego Cyber Group",
@@ -1257,6 +1277,16 @@
    "events": 0
   },
   {
+   "source": "Seattle Hackers Anonymous",
+   "ok": true,
+   "events": 1
+  },
+  {
+   "source": "Seattle JS",
+   "ok": true,
+   "events": 8
+  },
+  {
    "source": "SeattleJS Hackers",
    "ok": true,
    "events": 6
@@ -1265,6 +1295,11 @@
    "source": "Startup Pitch & Networking – NYC",
    "ok": true,
    "events": 2
+  },
+  {
+   "source": "Steel City Information Security",
+   "ok": true,
+   "events": 1
   },
   {
    "source": "Symbol Crash: Proper Hacker Training",
@@ -1280,6 +1315,11 @@
    "source": "TechLife Cincinnati",
    "ok": true,
    "events": 4
+  },
+  {
+   "source": "Unallocated Space",
+   "ok": true,
+   "events": 1
   },
   {
    "source": "WoSEC Dallas: Women of Security",
@@ -1314,7 +1354,7 @@
   {
    "source": "The AI Collective",
    "ok": true,
-   "events": 13
+   "events": 14
   },
   {
    "source": "NY AI Engineers",
@@ -1476,203 +1516,19 @@
    "seq": 0
   },
   {
-   "id": "9da8c0f58e2a",
-   "title": "CyberShield: Student Workshop on Cybersecurity Essentials and Digital Safety",
-   "start": "2026-12-05T03:30+00:00",
-   "end": "2026-12-05T10:30+00:00",
-   "allDay": false,
-   "tz": null,
-   "venue": "kozhikode",
-   "online": false,
-   "city": "Kerala",
-   "country": "India",
-   "metro": "Kerala",
-   "state": "",
-   "format": "In person",
-   "cost": "Check listing",
-   "tags": [
-    "cyber"
-   ],
-   "kind": "Meetup",
-   "url": "https://events.vtools.ieee.org/m/580275",
-   "about": "",
-   "source": "Cybersecurity conference calendar (Smart Calendars)",
-   "status": "listed",
-   "cancelReason": null,
-   "tracks": [
-    "beginner"
-   ],
-   "lat": 10.353,
-   "lng": 76.512,
-   "firstSeen": "2026-11-15T12:04-05:00",
-   "seq": 0
-  },
-  {
-   "id": "566a7db0b05f",
-   "title": "Coffee and Conversation on personal Cybersecurity",
-   "start": "2026-12-05T09:00-06:00",
-   "end": "2026-12-05T10:00-06:00",
-   "allDay": false,
-   "tz": "America/Chicago",
-   "venue": "Location on listing",
-   "online": false,
-   "city": "Kenosha",
-   "country": "United States",
-   "metro": "Kenosha",
-   "state": "WI",
-   "format": "In person",
-   "cost": "Check listing",
-   "tags": [
-    "cyber"
-   ],
-   "kind": "Meetup",
-   "url": "https://www.meetup.com/cybersecurity-technology-explorers/events/317481729/",
-   "about": "Cybersecurity & Technology Explorers Welcome to the Very First Meeting of the Cybersecurity & Technology Explorers! Thank you so much for being part of our inaugural event! Whether you’re a total beginner looking to get…",
-   "source": "Cybersecurity & Technology Explorers",
-   "status": "cancelled",
-   "cancelReason": "No longer listed by the organizer",
-   "rsvp": {
-    "going": 5,
-    "max": 0,
-    "waitlist": 0,
-    "full": false
-   },
-   "tracks": [
-    "beginner"
-   ],
-   "lat": 42.585,
-   "lng": -87.821,
-   "firstSeen": "2026-11-26T18:15-05:00",
-   "seq": 1,
-   "cancelledAt": "2026-12-05T13:47-05:00"
-  },
-  {
-   "id": "b98d86321ee4",
-   "title": "RVAsec SecFun - CI/CD Pipeline Security",
-   "start": "2026-12-05T09:30-05:00",
-   "end": "2026-12-05T12:30-05:00",
-   "allDay": false,
-   "tz": "America/New_York",
-   "venue": "Location on listing",
-   "online": false,
-   "city": "Richmond",
-   "country": "United States",
-   "metro": "Richmond",
-   "state": "VA",
-   "format": "In person",
-   "cost": "Check listing",
-   "tags": [
-    "cyber"
-   ],
-   "kind": "Meetup",
-   "url": "https://www.meetup.com/rvasec/events/316498140/",
-   "about": "RVAsec Security Community Please join the RVASec Discord for more information: RVAsec Discord Topic: Please see Discord Server for more information. Schedule: 9:30am - 9:45am: arrival and general socializing 9:45am …",
-   "source": "RVAsec Security Community",
-   "status": "cancelled",
-   "cancelReason": "No longer listed by the organizer",
-   "rsvp": {
-    "going": 21,
-    "max": 30,
-    "waitlist": 0,
-    "full": false
-   },
-   "tracks": [],
-   "lat": 37.539,
-   "lng": -77.434,
-   "firstSeen": "2026-11-26T18:15-05:00",
-   "seq": 1,
-   "cancelledAt": "2026-12-05T13:47-05:00"
-  },
-  {
-   "id": "bd1f11801d63",
-   "title": "Winter hacker fest",
-   "start": "2026-12-05T12:00-05:00",
-   "end": "2026-12-05T17:00-05:00",
-   "allDay": false,
-   "tz": "America/New_York",
-   "venue": "Location on listing",
-   "online": false,
-   "city": "Davie",
-   "country": "United States",
-   "metro": "Davie",
-   "state": "FL",
-   "format": "In person",
-   "cost": "Check listing",
-   "tags": [
-    "cyber"
-   ],
-   "kind": "Meetup",
-   "url": "https://www.meetup.com/hackmiami/events/316245755/",
-   "about": "HackMiami %27 Hackers, BBQ, Drones & Good Times! It's that time of year again! Join HackMiami for our annual Winter Hacker Fest , where South Florida's hacker community comes together for an afternoon of BBQ, flying…",
-   "source": "HackMiami %27",
-   "status": "cancelled",
-   "cancelReason": "No longer listed by the organizer",
-   "rsvp": {
-    "going": 47,
-    "max": 0,
-    "waitlist": 0,
-    "full": false
-   },
-   "tracks": [
-    "red"
-   ],
-   "lat": 26.063,
-   "lng": -80.233,
-   "firstSeen": "2026-11-26T18:15-05:00",
-   "seq": 1,
-   "cancelledAt": "2026-12-05T21:46-05:00"
-  },
-  {
-   "id": "c26a36cb2936",
-   "title": "Designing Interfaces for Musical Devices!",
-   "start": "2026-12-05T13:00-08:00",
-   "end": "2026-12-05T15:00-08:00",
-   "allDay": false,
-   "tz": "America/Los_Angeles",
-   "venue": "Location on listing",
-   "online": false,
-   "city": "San Francisco",
-   "country": "United States",
-   "metro": "San Francisco Bay Area",
-   "state": "CA",
-   "format": "In person",
-   "cost": "Check listing",
-   "tags": [
-    "cyber"
-   ],
-   "kind": "Meetup",
-   "url": "https://www.meetup.com/noisebridge/events/317532338/",
-   "about": "Noisebridge Hackerspace Design and layout for musical electronic devices The topic is designing music electronics. Making your own guitar pedals, synth modules, or stand alone musical devices? Lets talk about where to…",
-   "source": "Noisebridge Hackerspace",
-   "status": "cancelled",
-   "cancelReason": "No longer listed by the organizer",
-   "rsvp": {
-    "going": 10,
-    "max": 20,
-    "waitlist": 0,
-    "full": false
-   },
-   "tracks": [],
-   "lat": 37.788,
-   "lng": -122.408,
-   "firstSeen": "2026-11-26T18:15-05:00",
-   "seq": 1,
-   "cancelledAt": "2026-12-05T21:46-05:00"
-  },
-  {
    "id": "28b1c5d5e557",
    "title": "PyLadiesCon 2026",
    "start": "2026-12-05T19:00-06:00",
    "end": "2026-12-07T21:00-06:00",
    "allDay": false,
    "tz": "America/Chicago",
-   "venue": "Online",
-   "online": true,
-   "city": "Online",
-   "country": "Online",
-   "metro": "Online",
-   "state": "",
-   "format": "Online",
+   "venue": "Location on listing",
+   "online": false,
+   "city": "Chicago",
+   "country": "United States",
+   "metro": "Chicago",
+   "state": "IL",
+   "format": "In person",
    "cost": "Free",
    "tags": [
     "it"
@@ -1690,8 +1546,14 @@
     "full": false
    },
    "tracks": [],
+   "lat": 41.876,
+   "lng": -87.624,
    "firstSeen": "2026-11-15T18:41-05:00",
-   "seq": 1
+   "seq": 2,
+   "changes": [
+    "New venue: Location on listing"
+   ],
+   "changedAt": "2026-12-06T13:44-05:00"
   },
   {
    "id": "ef7b15ad0d41",
@@ -1715,8 +1577,8 @@
    "url": "https://www.meetup.com/atlanta-white-hat-hacking-the-acropolis-guard-meetup/events/317453419/",
    "about": "Atlanta White Hat Hacking, The Acropolis Guard Meetup Cafe Intermezzo off Ashford Dunwoody, across the street from Perimeter Mall, is accessible by MARTA (take the red-line to Dunwoody Station, walk through the mall…",
    "source": "Atlanta White Hat Hacking, The Acropolis Guard Meetup",
-   "status": "listed",
-   "cancelReason": null,
+   "status": "cancelled",
+   "cancelReason": "No longer listed by the organizer",
    "rsvp": {
     "going": 1,
     "max": 0,
@@ -1727,6 +1589,41 @@
    "lat": 33.946,
    "lng": -84.334,
    "firstSeen": "2026-11-26T18:15-05:00",
+   "seq": 1,
+   "cancelledAt": "2026-12-06T13:44-05:00"
+  },
+  {
+   "id": "3bf3fd7092bf",
+   "title": "1 Hour Hackathon + Presentations!",
+   "start": "2026-12-06T11:00-08:00",
+   "end": "2026-12-06T13:00-08:00",
+   "allDay": false,
+   "tz": "America/Los_Angeles",
+   "venue": "Online",
+   "online": true,
+   "city": "Online",
+   "country": "Online",
+   "metro": "Online",
+   "state": "",
+   "format": "Online",
+   "cost": "Check listing",
+   "tags": [
+    "cyber"
+   ],
+   "kind": "Meetup",
+   "url": "https://www.meetup.com/seattlejs/events/316724933/",
+   "about": "Seattle JS Join us every other week for a Seattle JS Hackathon session stewarded through frg.earth . These sessions are for builders, researchers, designers, and technically curious people who want focused time to make…",
+   "source": "Seattle JS",
+   "status": "listed",
+   "cancelReason": null,
+   "rsvp": {
+    "going": 1,
+    "max": 0,
+    "waitlist": 0,
+    "full": false
+   },
+   "tracks": [],
+   "firstSeen": "2026-12-06T13:44-05:00",
    "seq": 0
   },
   {
@@ -1757,7 +1654,7 @@
    "rsvp": {
     "going": 12,
     "max": 12,
-    "waitlist": 1,
+    "waitlist": 0,
     "full": true
    },
    "tracks": [],
@@ -1791,10 +1688,10 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 4,
+    "going": 3,
     "max": 4,
     "waitlist": 0,
-    "full": true
+    "full": false
    },
    "tracks": [],
    "lat": 37.788,
@@ -1828,7 +1725,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 6,
+    "going": 7,
     "max": 0,
     "waitlist": 0,
     "full": false
@@ -2033,7 +1930,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 12,
+    "going": 13,
     "max": 0,
     "waitlist": 0,
     "full": false
@@ -2144,7 +2041,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 15,
+    "going": 16,
     "max": 0,
     "waitlist": 0,
     "full": false
@@ -2220,7 +2117,7 @@
     "max": 0,
     "waitlist": 0,
     "full": false,
-    "left": 147,
+    "left": 143,
     "near": false
    },
    "tracks": [],
@@ -2322,7 +2219,7 @@
     "max": 0,
     "waitlist": 0,
     "full": false,
-    "left": 48,
+    "left": 46,
     "near": false
    },
    "tracks": [],
@@ -2499,8 +2396,8 @@
     "max": 0,
     "waitlist": 0,
     "full": false,
-    "left": 6,
-    "near": false
+    "left": 4,
+    "near": true
    },
    "tracks": [],
    "lat": 60.167,
@@ -2611,7 +2508,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 140,
+    "going": 142,
     "max": 280,
     "waitlist": 0,
     "full": false
@@ -2650,7 +2547,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 10,
+    "going": 11,
     "max": 0,
     "waitlist": 0,
     "full": false
@@ -2733,6 +2630,43 @@
    "seq": 0
   },
   {
+   "id": "079160223a3e",
+   "title": "Artificial intelligence, ML, DeepTech: Business & Startups Networking Mixer",
+   "start": "2026-12-08T19:00-05:00",
+   "end": "2026-12-08T22:00-05:00",
+   "allDay": false,
+   "tz": "America/New_York",
+   "venue": "Location on listing",
+   "online": false,
+   "city": "Miami",
+   "country": "United States",
+   "metro": "Miami",
+   "state": "FL",
+   "format": "In person",
+   "cost": "Check listing",
+   "tags": [
+    "ai",
+    "cyber"
+   ],
+   "kind": "Meetup",
+   "url": "https://www.meetup.com/miami-startup-pitch-and-networking-group/events/316812417/",
+   "about": "Miami Startup Pitch and Networking Group ✨ To join this event, please make sure to book your ticket here Spaces are limited, and only registered guests with a ticket will be able to attend. Don’t miss out! Artificial…",
+   "source": "Miami Startup Pitch and Networking Group",
+   "status": "listed",
+   "cancelReason": null,
+   "rsvp": {
+    "going": 18,
+    "max": 0,
+    "waitlist": 0,
+    "full": false
+   },
+   "tracks": [],
+   "lat": 25.774,
+   "lng": -80.194,
+   "firstSeen": "2026-12-06T13:44-05:00",
+   "seq": 0
+  },
+  {
    "id": "d4fb8e3db01f",
    "title": "Artificial intelligence, ML, DeepTech: Business & Startups Networking Mixer",
    "start": "2026-12-08T19:00-05:00",
@@ -2755,8 +2689,8 @@
    "url": "https://www.meetup.com/miami-startup-pitch-and-networking-group/events/316812393/",
    "about": "Miami Startup Pitch and Networking Group ✨ To join this event, please make sure to book your ticket here Spaces are limited, and only registered guests with a ticket will be able to attend. Don’t miss out! Artificial…",
    "source": "Miami Startup Pitch and Networking Group",
-   "status": "listed",
-   "cancelReason": null,
+   "status": "cancelled",
+   "cancelReason": "No longer listed by the organizer",
    "rsvp": {
     "going": 3,
     "max": 0,
@@ -2767,7 +2701,8 @@
    "lat": 25.774,
    "lng": -80.194,
    "firstSeen": "2026-11-29T13:43-05:00",
-   "seq": 0
+   "seq": 1,
+   "cancelledAt": "2026-12-06T13:44-05:00"
   },
   {
    "id": "116497664efc",
@@ -2942,7 +2877,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 11,
+    "going": 12,
     "max": 0,
     "waitlist": 0,
     "full": false
@@ -3238,7 +3173,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 20,
+    "going": 24,
     "max": 0,
     "waitlist": 0,
     "full": false,
@@ -3772,7 +3707,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 16,
+    "going": 17,
     "max": 0,
     "waitlist": 0,
     "full": false
@@ -4026,11 +3961,19 @@
     "it"
    ],
    "kind": "Meetup",
-   "url": "https://luma.com/genai-collective",
+   "url": "https://luma.com/dec9thaixbiopitch",
    "about": "Address: AWS Builder Loft San Francisco, CA United States",
    "source": "The AI Collective",
    "status": "listed",
    "cancelReason": null,
+   "rsvp": {
+    "going": 238,
+    "max": 0,
+    "waitlist": 0,
+    "full": false,
+    "left": null,
+    "near": false
+   },
    "tracks": [],
    "lat": 37.788,
    "lng": -122.408,
@@ -4236,7 +4179,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 23,
+    "going": 24,
     "max": 0,
     "waitlist": 0,
     "full": false
@@ -4445,7 +4388,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 74,
+    "going": 75,
     "max": 0,
     "waitlist": 0,
     "full": false
@@ -4520,7 +4463,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 22,
+    "going": 23,
     "max": 0,
     "waitlist": 0,
     "full": false
@@ -4698,7 +4641,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 26,
+    "going": 28,
     "max": 40,
     "waitlist": 0,
     "full": false
@@ -4845,7 +4788,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 1,
+    "going": 2,
     "max": 0,
     "waitlist": 0,
     "full": false
@@ -5061,7 +5004,7 @@
     "max": 0,
     "waitlist": 0,
     "full": false,
-    "left": 61,
+    "left": 52,
     "near": false
    },
    "tracks": [],
@@ -5541,6 +5484,45 @@
    "lat": 39.1,
    "lng": -94.578,
    "firstSeen": "2026-11-29T00:51-05:00",
+   "seq": 0
+  },
+  {
+   "id": "2f777079a0f6",
+   "title": "Hack The Box Meetup: #21",
+   "start": "2026-12-12T10:30+05:30",
+   "end": "2026-12-12T14:30+05:30",
+   "allDay": false,
+   "tz": "Asia/Kolkata",
+   "venue": "Location on listing",
+   "online": false,
+   "city": "Mumbai",
+   "country": "India",
+   "metro": "Mumbai",
+   "state": "",
+   "format": "In person",
+   "cost": "Check listing",
+   "tags": [
+    "cyber",
+    "it"
+   ],
+   "kind": "Meetup",
+   "url": "https://www.meetup.com/hack-the-box-meetup-mumbai-in/events/317723445/",
+   "about": "Hack The Box Meetup: Mumbai, IN Join us at Hack The Box's Mumbai Meetup! Suitable for any background or skill level, come and join us for hands-on cybersecurity challenges, talks, networking and fun. Whether you're a…",
+   "source": "Hack The Box Mumbai",
+   "status": "listed",
+   "cancelReason": null,
+   "rsvp": {
+    "going": 23,
+    "max": 150,
+    "waitlist": 0,
+    "full": false
+   },
+   "tracks": [
+    "red"
+   ],
+   "lat": 19.055,
+   "lng": 72.869,
+   "firstSeen": "2026-12-06T13:44-05:00",
    "seq": 0
   },
   {
@@ -6154,7 +6136,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 62,
+    "going": 63,
     "max": 0,
     "waitlist": 0,
     "full": false
@@ -6262,7 +6244,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 16,
+    "going": 18,
     "max": 85,
     "waitlist": 0,
     "full": false
@@ -6376,7 +6358,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 7,
+    "going": 8,
     "max": 0,
     "waitlist": 0,
     "full": false
@@ -6887,13 +6869,49 @@
     "max": 0,
     "waitlist": 0,
     "full": false,
-    "left": 9,
+    "left": 6,
     "near": false
    },
    "tracks": [],
    "lat": 52.517,
    "lng": 13.395,
    "firstSeen": "2026-11-15T17:32-05:00",
+   "seq": 0
+  },
+  {
+   "id": "28b637748da4",
+   "title": "Pittsburgh ISSA Holiday Meetup",
+   "start": "2026-12-15T17:30-05:00",
+   "end": "2026-12-15T20:30-05:00",
+   "allDay": false,
+   "tz": "America/New_York",
+   "venue": "Location on listing",
+   "online": false,
+   "city": "Pittsburgh",
+   "country": "United States",
+   "metro": "Pittsburgh",
+   "state": "PA",
+   "format": "In person",
+   "cost": "Check listing",
+   "tags": [
+    "cyber"
+   ],
+   "kind": "Meetup",
+   "url": "https://www.meetup.com/steel-city-infosec/events/317652478/",
+   "about": "Steel City Information Security Pittsburgh ISSA Holiday Meetup Join us on December 15, 2026, at 5:30 PM for an evening of networking, cybersecurity discussion, and holiday cheer at Dave & Buster's Pittsburgh (North…",
+   "source": "Steel City Information Security",
+   "status": "listed",
+   "cancelReason": null,
+   "rsvp": {
+    "going": 9,
+    "max": 0,
+    "waitlist": 0,
+    "full": false
+   },
+   "tracks": [],
+   "lat": 40.441,
+   "lng": -80.003,
+   "firstSeen": "2026-12-06T13:44-05:00",
    "seq": 0
   },
   {
@@ -6918,8 +6936,8 @@
    "url": "https://www.meetup.com/seattlejshackers/events/317516263/",
    "about": "SeattleJS Hackers Welcome to Code Katas with Seattle JS Hackers This event will be held in-person, participants will also need to join our Discord to post solutions and get links to Katas. Doors open at 5:30pm and event…",
    "source": "SeattleJS Hackers",
-   "status": "listed",
-   "cancelReason": null,
+   "status": "cancelled",
+   "cancelReason": "No longer listed by the organizer",
    "rsvp": {
     "going": 4,
     "max": 0,
@@ -6932,6 +6950,45 @@
    "lat": 47.604,
    "lng": -122.33,
    "firstSeen": "2026-11-29T13:43-05:00",
+   "seq": 1,
+   "cancelledAt": "2026-12-06T13:44-05:00"
+  },
+  {
+   "id": "74f6d1413acc",
+   "title": "Code Katas with Seattle JS Hackers",
+   "start": "2026-12-15T17:30-08:00",
+   "end": "2026-12-15T20:00-08:00",
+   "allDay": false,
+   "tz": "America/Los_Angeles",
+   "venue": "Location on listing",
+   "online": false,
+   "city": "Seattle",
+   "country": "United States",
+   "metro": "Seattle",
+   "state": "WA",
+   "format": "In person",
+   "cost": "Check listing",
+   "tags": [
+    "cyber"
+   ],
+   "kind": "Meetup",
+   "url": "https://www.meetup.com/seattlejs/events/317588056/",
+   "about": "Seattle JS Welcome to Code Katas with Seattle JS Hackers This event will be held in-person, participants will also need to join our Discord to post solutions and get links to Katas. Doors open at 5:30pm and event…",
+   "source": "Seattle JS",
+   "status": "listed",
+   "cancelReason": null,
+   "rsvp": {
+    "going": 2,
+    "max": 0,
+    "waitlist": 0,
+    "full": false
+   },
+   "tracks": [
+    "red"
+   ],
+   "lat": 47.604,
+   "lng": -122.33,
+   "firstSeen": "2026-12-06T13:44-05:00",
    "seq": 0
   },
   {
@@ -7580,7 +7637,7 @@
    "rsvp": {
     "going": 50,
     "max": 50,
-    "waitlist": 1,
+    "waitlist": 2,
     "full": true
    },
    "tracks": [],
@@ -7753,7 +7810,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 60,
+    "going": 61,
     "max": 0,
     "waitlist": 0,
     "full": false
@@ -8108,6 +8165,81 @@
    "lat": 37.539,
    "lng": -77.434,
    "firstSeen": "2026-11-26T18:15-05:00",
+   "seq": 0
+  },
+  {
+   "id": "57161fc55f21",
+   "title": "Holiday Happy Hour",
+   "start": "2026-12-17T17:30-05:00",
+   "end": "2026-12-17T19:30-05:00",
+   "allDay": false,
+   "tz": "America/New_York",
+   "venue": "Location on listing",
+   "online": false,
+   "city": "Reston",
+   "country": "United States",
+   "metro": "Washington DC area",
+   "state": "VA",
+   "format": "In person",
+   "cost": "Check listing",
+   "tags": [
+    "cyber",
+    "it"
+   ],
+   "kind": "Meetup",
+   "url": "https://www.meetup.com/owasp-northern-virginia-chapter/events/317661610/",
+   "about": "OWASP Northern Virginia Chapter Join us as we wrap up 2026 with a relaxed holiday social to swap InfoSec war stories, reflect on the year, and share ideas for next year. It’s a great opportunity to connect (or…",
+   "source": "OWASP Northern Virginia Chapter",
+   "status": "listed",
+   "cancelReason": null,
+   "rsvp": {
+    "going": 21,
+    "max": 0,
+    "waitlist": 0,
+    "full": false
+   },
+   "tracks": [
+    "appsec"
+   ],
+   "lat": 38.959,
+   "lng": -77.359,
+   "firstSeen": "2026-12-06T13:44-05:00",
+   "seq": 0
+  },
+  {
+   "id": "ea1599ed69d9",
+   "title": "Post-Quantum Cybersecurity: Exploring the Quantum Threat Landscape",
+   "start": "2026-12-17T17:30-07:00",
+   "end": "2026-12-17T19:30-07:00",
+   "allDay": false,
+   "tz": "America/Denver",
+   "venue": "Location on listing",
+   "online": false,
+   "city": "Boulder",
+   "country": "United States",
+   "metro": "Boulder",
+   "state": "CO",
+   "format": "In person",
+   "cost": "Check listing",
+   "tags": [
+    "cyber"
+   ],
+   "kind": "Meetup",
+   "url": "https://www.meetup.com/colorado-quantum/events/317644569/",
+   "about": "Colorado Quantum 5:30–6:00 p.m. — Networking; food and drinks available for purchase 6:00–7:00 p.m. — Presentation 7:00–7:30 p.m. — Q&A and networking Description Quantum computing is moving from a theoretical threat to…",
+   "source": "Colorado Quantum",
+   "status": "listed",
+   "cancelReason": null,
+   "rsvp": {
+    "going": 10,
+    "max": 0,
+    "waitlist": 0,
+    "full": false
+   },
+   "tracks": [],
+   "lat": 40.015,
+   "lng": -105.271,
+   "firstSeen": "2026-12-06T13:44-05:00",
    "seq": 0
   },
   {
@@ -8679,7 +8811,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 44,
+    "going": 45,
     "max": 0,
     "waitlist": 0,
     "full": false,
@@ -8943,6 +9075,44 @@
    "seq": 0
   },
   {
+   "id": "26a1aa41c74c",
+   "title": "Cyber Security / DC443 Meetup",
+   "start": "2026-12-18T19:00-05:00",
+   "end": "2026-12-18T21:00-05:00",
+   "allDay": false,
+   "tz": "America/New_York",
+   "venue": "Location on listing",
+   "online": false,
+   "city": "Millersville",
+   "country": "United States",
+   "metro": "Millersville",
+   "state": "MD",
+   "format": "In person",
+   "cost": "Check listing",
+   "tags": [
+    "cyber"
+   ],
+   "kind": "Meetup",
+   "url": "https://www.meetup.com/unallocated-space/events/317622891/",
+   "about": "Unallocated Space SUMMARY: The DEF CON Group 443, also known as DC443, is an interest group designed to discuss general hacking and its culture, information security (InfoSec), and related topics. Our group’s interests…",
+   "source": "Unallocated Space",
+   "status": "listed",
+   "cancelReason": null,
+   "rsvp": {
+    "going": 1,
+    "max": 0,
+    "waitlist": 0,
+    "full": false
+   },
+   "tracks": [
+    "red"
+   ],
+   "lat": 39.06,
+   "lng": -76.648,
+   "firstSeen": "2026-12-06T13:44-05:00",
+   "seq": 0
+  },
+  {
    "id": "5bce2a4ab826",
    "title": "WiCyS Austin Affiliate | Monthly Social",
    "start": "2026-12-19T09:00-06:00",
@@ -9071,6 +9241,40 @@
    "firstSeen": "2026-11-26T18:15-05:00",
    "seq": 1,
    "cancelledAt": "2026-11-30T18:26-05:00"
+  },
+  {
+   "id": "89cdd1d10226",
+   "title": "1 Hour Hackathon + Presentations!",
+   "start": "2026-12-20T11:00-08:00",
+   "end": "2026-12-20T13:00-08:00",
+   "allDay": false,
+   "tz": "America/Los_Angeles",
+   "venue": "Online",
+   "online": true,
+   "city": "Online",
+   "country": "Online",
+   "metro": "Online",
+   "state": "",
+   "format": "Online",
+   "cost": "Check listing",
+   "tags": [
+    "cyber"
+   ],
+   "kind": "Meetup",
+   "url": "https://www.meetup.com/seattlejs/events/316724934/",
+   "about": "Seattle JS Join us every other week for a Seattle JS Hackathon session stewarded through frg.earth . These sessions are for builders, researchers, designers, and technically curious people who want focused time to make…",
+   "source": "Seattle JS",
+   "status": "listed",
+   "cancelReason": null,
+   "rsvp": {
+    "going": 1,
+    "max": 0,
+    "waitlist": 0,
+    "full": false
+   },
+   "tracks": [],
+   "firstSeen": "2026-12-06T13:44-05:00",
+   "seq": 0
   },
   {
    "id": "52c213a16fa7",
@@ -9310,7 +9514,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 4,
+    "going": 5,
     "max": 0,
     "waitlist": 0,
     "full": false
@@ -9431,6 +9635,42 @@
    "firstSeen": "2026-11-15T18:41-05:00",
    "seq": 1,
    "cancelledAt": "2026-12-04T05:49-05:00"
+  },
+  {
+   "id": "12902e2e6cc5",
+   "title": "Cyber Ops - Meet Up",
+   "start": "2026-12-23T19:00-06:00",
+   "end": "2026-12-23T21:00-06:00",
+   "allDay": false,
+   "tz": "America/Chicago",
+   "venue": "Location on listing",
+   "online": false,
+   "city": "San Antonio",
+   "country": "United States",
+   "metro": "San Antonio",
+   "state": "TX",
+   "format": "In person",
+   "cost": "Check listing",
+   "tags": [
+    "cyber"
+   ],
+   "kind": "Meetup",
+   "url": "https://www.meetup.com/san-antonio-cyber-ops-academy-meetup-group/events/317666250/",
+   "about": "San Antonio Cyber Ops Training Academy Meetup Group Attention Cybersecurity Enthusiast! Are you an individual who is looking to learn, improve or apply your skills in cybersecurity? If you are motivated to obtain a role…",
+   "source": "San Antonio Cyber Ops Training Academy Meetup Group",
+   "status": "listed",
+   "cancelReason": null,
+   "rsvp": {
+    "going": 1,
+    "max": 0,
+    "waitlist": 0,
+    "full": false
+   },
+   "tracks": [],
+   "lat": 29.425,
+   "lng": -98.495,
+   "firstSeen": "2026-12-06T13:44-05:00",
+   "seq": 0
   },
   {
    "id": "617dd6487d2c",
@@ -9854,6 +10094,12 @@
    "source": "Atlanta White Hat Hacking, The Acropolis Guard Meetup",
    "status": "listed",
    "cancelReason": null,
+   "rsvp": {
+    "going": 1,
+    "max": 0,
+    "waitlist": 0,
+    "full": false
+   },
    "tracks": [],
    "lat": 33.946,
    "lng": -84.334,
@@ -9949,6 +10195,38 @@
    "lat": 45.52,
    "lng": -122.674,
    "firstSeen": "2026-11-26T18:15-05:00",
+   "seq": 0
+  },
+  {
+   "id": "ae8c12653d0b",
+   "title": "SHA 0x05",
+   "start": "2026-12-29T19:00-08:00",
+   "end": "2026-12-29T21:00-08:00",
+   "allDay": false,
+   "tz": "America/Los_Angeles",
+   "venue": "Location on listing",
+   "online": false,
+   "city": "Seattle",
+   "country": "United States",
+   "metro": "Seattle",
+   "state": "WA",
+   "format": "In person",
+   "cost": "Check listing",
+   "tags": [
+    "cyber"
+   ],
+   "kind": "Meetup",
+   "url": "https://www.meetup.com/seattle-hackers-anonymous/events/317695732/",
+   "about": "Seattle Hackers Anonymous Our meetings are almost always the last Tuesday of the month from 7pm to 9pm that offer short 5-10 minute presentations about a large range of topics including computer security, physical…",
+   "source": "Seattle Hackers Anonymous",
+   "status": "listed",
+   "cancelReason": null,
+   "tracks": [
+    "red"
+   ],
+   "lat": 47.604,
+   "lng": -122.33,
+   "firstSeen": "2026-12-06T13:44-05:00",
    "seq": 0
   },
   {
@@ -10762,6 +11040,36 @@
    "seq": 0
   },
   {
+   "id": "b8f581589283",
+   "title": "New Year. New Papers. ft. AIC Delhi Paper Club",
+   "start": "2027-01-03T05:30+00:00",
+   "end": "2027-01-03T08:00+00:00",
+   "allDay": false,
+   "tz": null,
+   "venue": "Location on listing",
+   "online": false,
+   "city": "Delhi",
+   "country": "India",
+   "metro": "Delhi",
+   "state": "",
+   "format": "In person",
+   "cost": "Check listing",
+   "tags": [
+    "ai"
+   ],
+   "kind": "Meetup",
+   "url": "https://luma.com/event/evt-8GuW4hmzAznxlpy",
+   "about": "Address: Check event page for more details.",
+   "source": "The AI Collective",
+   "status": "listed",
+   "cancelReason": null,
+   "tracks": [],
+   "lat": 28.666,
+   "lng": 77.217,
+   "firstSeen": "2026-12-06T13:44-05:00",
+   "seq": 0
+  },
+  {
    "id": "4a4c1806c935",
    "title": "First Discussion at Cafe Intermezzo (Dunwoody): The Apple FBI iPhone case",
    "start": "2027-01-03T09:30-05:00",
@@ -10951,6 +11259,37 @@
    "seq": 0
   },
   {
+   "id": "9d0dfbb1cf21",
+   "title": "CINPA Monthly Meeting",
+   "start": "2027-01-06T18:30-05:00",
+   "end": "2027-01-06T20:30-05:00",
+   "allDay": false,
+   "tz": "America/New_York",
+   "venue": "Location on listing",
+   "online": false,
+   "city": "Cincinnati",
+   "country": "United States",
+   "metro": "Cincinnati",
+   "state": "OH",
+   "format": "In person",
+   "cost": "Check listing",
+   "tags": [
+    "cyber",
+    "it"
+   ],
+   "kind": "Meetup",
+   "url": "https://www.meetup.com/techlife-cincinnati/events/317726214/",
+   "about": "TechLife Cincinnati DO NOT USE MEETUP RSVP - USE THE LINK in the text in the Comments N.B.: Check comments here (below) or each month for new meeting LINK. Cincinnati Networking Professionals Association - CINPA Monthly…",
+   "source": "TechLife Cincinnati",
+   "status": "listed",
+   "cancelReason": null,
+   "tracks": [],
+   "lat": 39.101,
+   "lng": -84.513,
+   "firstSeen": "2026-12-06T13:44-05:00",
+   "seq": 0
+  },
+  {
    "id": "8e091bc55b8b",
    "title": "CINPA Monthly Meeting",
    "start": "2027-01-06T18:30-05:00",
@@ -10973,13 +11312,14 @@
    "url": "https://www.meetup.com/techlife-cincinnati/events/wtrrptykccbjb/",
    "about": "TechLife Cincinnati DO NOT USE MEETUP RSVP - USE THE LINK in the text in the Comments N.B.: Check comments here (below) or each month for new meeting LINK. Cincinnati Networking Professionals Association - CINPA Monthly…",
    "source": "TechLife Cincinnati",
-   "status": "listed",
-   "cancelReason": null,
+   "status": "cancelled",
+   "cancelReason": "No longer listed by the organizer",
    "tracks": [],
    "lat": 39.101,
    "lng": -84.513,
    "firstSeen": "2026-11-26T18:15-05:00",
-   "seq": 0
+   "seq": 1,
+   "cancelledAt": "2026-12-06T13:44-05:00"
   },
   {
    "id": "eb773a54cbcd",
@@ -11568,7 +11908,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 7,
+    "going": 8,
     "max": 0,
     "waitlist": 0,
     "full": false,
@@ -11744,6 +12084,37 @@
    "lat": 52.232,
    "lng": 21.007,
    "firstSeen": "2026-11-15T17:32-05:00",
+   "seq": 0
+  },
+  {
+   "id": "1407b2a17057",
+   "title": "IT And Cyber Meetup- Sponsored by NICE & Bridgepointe",
+   "start": "2027-01-13T18:00-08:00",
+   "end": "2027-01-13T20:00-08:00",
+   "allDay": false,
+   "tz": "America/Los_Angeles",
+   "venue": "Location on listing",
+   "online": false,
+   "city": "Reno",
+   "country": "United States",
+   "metro": "Reno",
+   "state": "NV",
+   "format": "In person",
+   "cost": "Check listing",
+   "tags": [
+    "cyber",
+    "it"
+   ],
+   "kind": "Meetup",
+   "url": "https://www.meetup.com/reno-tech-and-cybersecurity-social-group/events/317704370/",
+   "about": "Reno Tech and Cybersecurity Social Group Come socialize with the regions leading technology professionals. Topics of discussion include IT, Cybersecurity, Data Center, Compute, Development, Software, WAN/LAN Networking…",
+   "source": "Reno Tech and Cybersecurity Social Group",
+   "status": "listed",
+   "cancelReason": null,
+   "tracks": [],
+   "lat": 39.526,
+   "lng": -119.813,
+   "firstSeen": "2026-12-06T13:44-05:00",
    "seq": 0
   },
   {
@@ -12253,6 +12624,39 @@
    "url": "https://www.meetup.com/seattlejshackers/events/lzwxvtykccbzb/",
    "about": "SeattleJS Hackers Welcome to Code Katas with Seattle JS Hackers This event will be held in-person, participants will also need to join our Discord to post solutions and get links to Katas. Doors open at 5:30pm and event…",
    "source": "SeattleJS Hackers",
+   "status": "cancelled",
+   "cancelReason": "No longer listed by the organizer",
+   "tracks": [
+    "red"
+   ],
+   "lat": 47.604,
+   "lng": -122.33,
+   "firstSeen": "2026-11-29T13:43-05:00",
+   "seq": 1,
+   "cancelledAt": "2026-12-06T13:44-05:00"
+  },
+  {
+   "id": "b4448ca34e9d",
+   "title": "Code Katas with Seattle JS Hackers",
+   "start": "2027-01-19T17:30-08:00",
+   "end": "2027-01-19T20:00-08:00",
+   "allDay": false,
+   "tz": "America/Los_Angeles",
+   "venue": "Location on listing",
+   "online": false,
+   "city": "Seattle",
+   "country": "United States",
+   "metro": "Seattle",
+   "state": "WA",
+   "format": "In person",
+   "cost": "Check listing",
+   "tags": [
+    "cyber"
+   ],
+   "kind": "Meetup",
+   "url": "https://www.meetup.com/seattlejs/events/tzwxvtykccbzb/",
+   "about": "Seattle JS Welcome to Code Katas with Seattle JS Hackers This event will be held in-person, participants will also need to join our Discord to post solutions and get links to Katas. Doors open at 5:30pm and event…",
+   "source": "Seattle JS",
    "status": "listed",
    "cancelReason": null,
    "tracks": [
@@ -12260,7 +12664,7 @@
    ],
    "lat": 47.604,
    "lng": -122.33,
-   "firstSeen": "2026-11-29T13:43-05:00",
+   "firstSeen": "2026-12-06T13:44-05:00",
    "seq": 0
   },
   {
@@ -13529,6 +13933,36 @@
    "lat": 28.542,
    "lng": -81.379,
    "firstSeen": "2026-11-15T18:41-05:00",
+   "seq": 0
+  },
+  {
+   "id": "6e2a9ec6a9f8",
+   "title": "Cyber Ops - Meet Up",
+   "start": "2027-01-27T19:00-06:00",
+   "end": "2027-01-27T21:00-06:00",
+   "allDay": false,
+   "tz": "America/Chicago",
+   "venue": "Location on listing",
+   "online": false,
+   "city": "San Antonio",
+   "country": "United States",
+   "metro": "San Antonio",
+   "state": "TX",
+   "format": "In person",
+   "cost": "Check listing",
+   "tags": [
+    "cyber"
+   ],
+   "kind": "Meetup",
+   "url": "https://www.meetup.com/san-antonio-cyber-ops-academy-meetup-group/events/tsdcgtykccbkc/",
+   "about": "San Antonio Cyber Ops Training Academy Meetup Group Attention Cybersecurity Enthusiast! Are you an individual who is looking to learn, improve or apply your skills in cybersecurity? If you are motivated to obtain a role…",
+   "source": "San Antonio Cyber Ops Training Academy Meetup Group",
+   "status": "listed",
+   "cancelReason": null,
+   "tracks": [],
+   "lat": 29.425,
+   "lng": -98.495,
+   "firstSeen": "2026-12-06T13:44-05:00",
    "seq": 0
   },
   {
@@ -15191,6 +15625,36 @@
    "cancelledAt": "2026-12-04T14:05-05:00"
   },
   {
+   "id": "e3951da4c7f2",
+   "title": "First Discussion at Cafe Intermezzo (Dunwoody): The Apple FBI iPhone case",
+   "start": "2027-02-14T09:30-05:00",
+   "end": "2027-02-14T11:15-05:00",
+   "allDay": false,
+   "tz": "America/New_York",
+   "venue": "Location on listing",
+   "online": false,
+   "city": "Dunwoody",
+   "country": "United States",
+   "metro": "Dunwoody",
+   "state": "GA",
+   "format": "In person",
+   "cost": "Check listing",
+   "tags": [
+    "cyber"
+   ],
+   "kind": "Meetup",
+   "url": "https://www.meetup.com/atlanta-white-hat-hacking-the-acropolis-guard-meetup/events/mkrjslykcdbsb/",
+   "about": "Atlanta White Hat Hacking, The Acropolis Guard Meetup Cafe Intermezzo off Ashford Dunwoody, across the street from Perimeter Mall, is accessible by MARTA (take the red-line to Dunwoody Station, walk through the mall…",
+   "source": "Atlanta White Hat Hacking, The Acropolis Guard Meetup",
+   "status": "listed",
+   "cancelReason": null,
+   "tracks": [],
+   "lat": 33.946,
+   "lng": -84.334,
+   "firstSeen": "2026-12-06T13:44-05:00",
+   "seq": 0
+  },
+  {
    "id": "isaca60b2565e4",
    "title": "ISACA Detroit Chapter CISM Certification Virtual Prep Course - Winter 2027",
    "start": "2027-02-15T17:30:00-05:00",
@@ -15273,6 +15737,39 @@
    "url": "https://www.meetup.com/seattlejshackers/events/lzwxvtykcdbvb/",
    "about": "SeattleJS Hackers Welcome to Code Katas with Seattle JS Hackers This event will be held in-person, participants will also need to join our Discord to post solutions and get links to Katas. Doors open at 5:30pm and event…",
    "source": "SeattleJS Hackers",
+   "status": "cancelled",
+   "cancelReason": "No longer listed by the organizer",
+   "tracks": [
+    "red"
+   ],
+   "lat": 47.604,
+   "lng": -122.33,
+   "firstSeen": "2026-11-29T13:43-05:00",
+   "seq": 1,
+   "cancelledAt": "2026-12-06T13:44-05:00"
+  },
+  {
+   "id": "ced5830e91fe",
+   "title": "Code Katas with Seattle JS Hackers",
+   "start": "2027-02-16T17:30-08:00",
+   "end": "2027-02-16T20:00-08:00",
+   "allDay": false,
+   "tz": "America/Los_Angeles",
+   "venue": "Location on listing",
+   "online": false,
+   "city": "Seattle",
+   "country": "United States",
+   "metro": "Seattle",
+   "state": "WA",
+   "format": "In person",
+   "cost": "Check listing",
+   "tags": [
+    "cyber"
+   ],
+   "kind": "Meetup",
+   "url": "https://www.meetup.com/seattlejs/events/tzwxvtykcdbvb/",
+   "about": "Seattle JS Welcome to Code Katas with Seattle JS Hackers This event will be held in-person, participants will also need to join our Discord to post solutions and get links to Katas. Doors open at 5:30pm and event…",
+   "source": "Seattle JS",
    "status": "listed",
    "cancelReason": null,
    "tracks": [
@@ -15280,7 +15777,7 @@
    ],
    "lat": 47.604,
    "lng": -122.33,
-   "firstSeen": "2026-11-29T13:43-05:00",
+   "firstSeen": "2026-12-06T13:44-05:00",
    "seq": 0
   },
   {
@@ -15903,6 +16400,36 @@
    "lat": 28.542,
    "lng": -81.379,
    "firstSeen": "2026-11-15T18:41-05:00",
+   "seq": 0
+  },
+  {
+   "id": "0b7e546867f0",
+   "title": "Cyber Ops - Meet Up",
+   "start": "2027-02-24T19:00-06:00",
+   "end": "2027-02-24T21:00-06:00",
+   "allDay": false,
+   "tz": "America/Chicago",
+   "venue": "Location on listing",
+   "online": false,
+   "city": "San Antonio",
+   "country": "United States",
+   "metro": "San Antonio",
+   "state": "TX",
+   "format": "In person",
+   "cost": "Check listing",
+   "tags": [
+    "cyber"
+   ],
+   "kind": "Meetup",
+   "url": "https://www.meetup.com/san-antonio-cyber-ops-academy-meetup-group/events/tsdcgtykcdbgc/",
+   "about": "San Antonio Cyber Ops Training Academy Meetup Group Attention Cybersecurity Enthusiast! Are you an individual who is looking to learn, improve or apply your skills in cybersecurity? If you are motivated to obtain a role…",
+   "source": "San Antonio Cyber Ops Training Academy Meetup Group",
+   "status": "listed",
+   "cancelReason": null,
+   "tracks": [],
+   "lat": 29.425,
+   "lng": -98.495,
+   "firstSeen": "2026-12-06T13:44-05:00",
    "seq": 0
   },
   {
@@ -17130,6 +17657,39 @@
    "url": "https://www.meetup.com/seattlejshackers/events/lzwxvtykcfbvb/",
    "about": "SeattleJS Hackers Welcome to Code Katas with Seattle JS Hackers This event will be held in-person, participants will also need to join our Discord to post solutions and get links to Katas. Doors open at 5:30pm and event…",
    "source": "SeattleJS Hackers",
+   "status": "cancelled",
+   "cancelReason": "No longer listed by the organizer",
+   "tracks": [
+    "red"
+   ],
+   "lat": 47.604,
+   "lng": -122.33,
+   "firstSeen": "2026-11-29T13:43-05:00",
+   "seq": 1,
+   "cancelledAt": "2026-12-06T13:44-05:00"
+  },
+  {
+   "id": "ff4c71c98c9f",
+   "title": "Code Katas with Seattle JS Hackers",
+   "start": "2027-03-16T17:30-07:00",
+   "end": "2027-03-16T20:00-07:00",
+   "allDay": false,
+   "tz": "America/Los_Angeles",
+   "venue": "Location on listing",
+   "online": false,
+   "city": "Seattle",
+   "country": "United States",
+   "metro": "Seattle",
+   "state": "WA",
+   "format": "In person",
+   "cost": "Check listing",
+   "tags": [
+    "cyber"
+   ],
+   "kind": "Meetup",
+   "url": "https://www.meetup.com/seattlejs/events/tzwxvtykcfbvb/",
+   "about": "Seattle JS Welcome to Code Katas with Seattle JS Hackers This event will be held in-person, participants will also need to join our Discord to post solutions and get links to Katas. Doors open at 5:30pm and event…",
+   "source": "Seattle JS",
    "status": "listed",
    "cancelReason": null,
    "tracks": [
@@ -17137,7 +17697,7 @@
    ],
    "lat": 47.604,
    "lng": -122.33,
-   "firstSeen": "2026-11-29T13:43-05:00",
+   "firstSeen": "2026-12-06T13:44-05:00",
    "seq": 0
   },
   {
@@ -17597,6 +18157,36 @@
    "lat": 28.542,
    "lng": -81.379,
    "firstSeen": "2026-11-15T18:41-05:00",
+   "seq": 0
+  },
+  {
+   "id": "595ca92e4824",
+   "title": "Cyber Ops - Meet Up",
+   "start": "2027-03-24T19:00-05:00",
+   "end": "2027-03-24T21:00-05:00",
+   "allDay": false,
+   "tz": "America/Chicago",
+   "venue": "Location on listing",
+   "online": false,
+   "city": "San Antonio",
+   "country": "United States",
+   "metro": "San Antonio",
+   "state": "TX",
+   "format": "In person",
+   "cost": "Check listing",
+   "tags": [
+    "cyber"
+   ],
+   "kind": "Meetup",
+   "url": "https://www.meetup.com/san-antonio-cyber-ops-academy-meetup-group/events/tsdcgtykcfbgc/",
+   "about": "San Antonio Cyber Ops Training Academy Meetup Group Attention Cybersecurity Enthusiast! Are you an individual who is looking to learn, improve or apply your skills in cybersecurity? If you are motivated to obtain a role…",
+   "source": "San Antonio Cyber Ops Training Academy Meetup Group",
+   "status": "listed",
+   "cancelReason": null,
+   "tracks": [],
+   "lat": 29.425,
+   "lng": -98.495,
+   "firstSeen": "2026-12-06T13:44-05:00",
    "seq": 0
   },
   {
@@ -18951,6 +19541,39 @@
    "url": "https://www.meetup.com/seattlejshackers/events/lzwxvtykcgbbc/",
    "about": "SeattleJS Hackers Welcome to Code Katas with Seattle JS Hackers This event will be held in-person, participants will also need to join our Discord to post solutions and get links to Katas. Doors open at 5:30pm and event…",
    "source": "SeattleJS Hackers",
+   "status": "cancelled",
+   "cancelReason": "No longer listed by the organizer",
+   "tracks": [
+    "red"
+   ],
+   "lat": 47.604,
+   "lng": -122.33,
+   "firstSeen": "2026-11-29T13:43-05:00",
+   "seq": 1,
+   "cancelledAt": "2026-12-06T13:44-05:00"
+  },
+  {
+   "id": "dacafabc2500",
+   "title": "Code Katas with Seattle JS Hackers",
+   "start": "2027-04-20T17:30-07:00",
+   "end": "2027-04-20T20:00-07:00",
+   "allDay": false,
+   "tz": "America/Los_Angeles",
+   "venue": "Location on listing",
+   "online": false,
+   "city": "Seattle",
+   "country": "United States",
+   "metro": "Seattle",
+   "state": "WA",
+   "format": "In person",
+   "cost": "Check listing",
+   "tags": [
+    "cyber"
+   ],
+   "kind": "Meetup",
+   "url": "https://www.meetup.com/seattlejs/events/tzwxvtykcgbbc/",
+   "about": "Seattle JS Welcome to Code Katas with Seattle JS Hackers This event will be held in-person, participants will also need to join our Discord to post solutions and get links to Katas. Doors open at 5:30pm and event…",
+   "source": "Seattle JS",
    "status": "listed",
    "cancelReason": null,
    "tracks": [
@@ -18958,7 +19581,7 @@
    ],
    "lat": 47.604,
    "lng": -122.33,
-   "firstSeen": "2026-11-29T13:43-05:00",
+   "firstSeen": "2026-12-06T13:44-05:00",
    "seq": 0
   },
   {
@@ -19174,6 +19797,36 @@
    "lat": 28.542,
    "lng": -81.379,
    "firstSeen": "2026-11-15T18:41-05:00",
+   "seq": 0
+  },
+  {
+   "id": "4c7228b67e1c",
+   "title": "Cyber Ops - Meet Up",
+   "start": "2027-04-28T19:00-05:00",
+   "end": "2027-04-28T21:00-05:00",
+   "allDay": false,
+   "tz": "America/Chicago",
+   "venue": "Location on listing",
+   "online": false,
+   "city": "San Antonio",
+   "country": "United States",
+   "metro": "San Antonio",
+   "state": "TX",
+   "format": "In person",
+   "cost": "Check listing",
+   "tags": [
+    "cyber"
+   ],
+   "kind": "Meetup",
+   "url": "https://www.meetup.com/san-antonio-cyber-ops-academy-meetup-group/events/tsdcgtykcgblc/",
+   "about": "San Antonio Cyber Ops Training Academy Meetup Group Attention Cybersecurity Enthusiast! Are you an individual who is looking to learn, improve or apply your skills in cybersecurity? If you are motivated to obtain a role…",
+   "source": "San Antonio Cyber Ops Training Academy Meetup Group",
+   "status": "listed",
+   "cancelReason": null,
+   "tracks": [],
+   "lat": 29.425,
+   "lng": -98.495,
+   "firstSeen": "2026-12-06T13:44-05:00",
    "seq": 0
   },
   {
@@ -20067,6 +20720,39 @@
    "url": "https://www.meetup.com/seattlejshackers/events/lzwxvtykchbxb/",
    "about": "SeattleJS Hackers Welcome to Code Katas with Seattle JS Hackers This event will be held in-person, participants will also need to join our Discord to post solutions and get links to Katas. Doors open at 5:30pm and event…",
    "source": "SeattleJS Hackers",
+   "status": "cancelled",
+   "cancelReason": "No longer listed by the organizer",
+   "tracks": [
+    "red"
+   ],
+   "lat": 47.604,
+   "lng": -122.33,
+   "firstSeen": "2026-11-29T13:43-05:00",
+   "seq": 1,
+   "cancelledAt": "2026-12-06T13:44-05:00"
+  },
+  {
+   "id": "0bb177099186",
+   "title": "Code Katas with Seattle JS Hackers",
+   "start": "2027-05-18T17:30-07:00",
+   "end": "2027-05-18T20:00-07:00",
+   "allDay": false,
+   "tz": "America/Los_Angeles",
+   "venue": "Location on listing",
+   "online": false,
+   "city": "Seattle",
+   "country": "United States",
+   "metro": "Seattle",
+   "state": "WA",
+   "format": "In person",
+   "cost": "Check listing",
+   "tags": [
+    "cyber"
+   ],
+   "kind": "Meetup",
+   "url": "https://www.meetup.com/seattlejs/events/tzwxvtykchbxb/",
+   "about": "Seattle JS Welcome to Code Katas with Seattle JS Hackers This event will be held in-person, participants will also need to join our Discord to post solutions and get links to Katas. Doors open at 5:30pm and event…",
+   "source": "Seattle JS",
    "status": "listed",
    "cancelReason": null,
    "tracks": [
@@ -20074,7 +20760,7 @@
    ],
    "lat": 47.604,
    "lng": -122.33,
-   "firstSeen": "2026-11-29T13:43-05:00",
+   "firstSeen": "2026-12-06T13:44-05:00",
    "seq": 0
   },
   {
@@ -20323,6 +21009,36 @@
    "seq": 0
   },
   {
+   "id": "a33ff9200293",
+   "title": "Cyber Ops - Meet Up",
+   "start": "2027-05-26T19:00-05:00",
+   "end": "2027-05-26T21:00-05:00",
+   "allDay": false,
+   "tz": "America/Chicago",
+   "venue": "Location on listing",
+   "online": false,
+   "city": "San Antonio",
+   "country": "United States",
+   "metro": "San Antonio",
+   "state": "TX",
+   "format": "In person",
+   "cost": "Check listing",
+   "tags": [
+    "cyber"
+   ],
+   "kind": "Meetup",
+   "url": "https://www.meetup.com/san-antonio-cyber-ops-academy-meetup-group/events/tsdcgtykchbjc/",
+   "about": "San Antonio Cyber Ops Training Academy Meetup Group Attention Cybersecurity Enthusiast! Are you an individual who is looking to learn, improve or apply your skills in cybersecurity? If you are motivated to obtain a role…",
+   "source": "San Antonio Cyber Ops Training Academy Meetup Group",
+   "status": "listed",
+   "cancelReason": null,
+   "tracks": [],
+   "lat": 29.425,
+   "lng": -98.495,
+   "firstSeen": "2026-12-06T13:44-05:00",
+   "seq": 0
+  },
+  {
    "id": "fb63282e5630",
    "title": "Microsoft Reactor: MVP Feature Series",
    "start": "2027-06-01T18:00-04:00",
@@ -20447,6 +21163,629 @@
    "lat": 29.759,
    "lng": -95.368,
    "firstSeen": "2026-12-05T13:47-05:00",
+   "seq": 0
+  },
+  {
+   "id": "fdfab04dc72d",
+   "title": "Bangor 2600",
+   "start": "2027-06-04T17:00-04:00",
+   "end": "2027-06-04T19:00-04:00",
+   "allDay": false,
+   "tz": "America/New_York",
+   "venue": "Bangor Makerspace, 34 Freedom Pkwy",
+   "online": false,
+   "city": "Hermon",
+   "country": "United States",
+   "metro": "Hermon",
+   "state": "ME",
+   "format": "In person",
+   "cost": "Free",
+   "tags": [
+    "cyber"
+   ],
+   "kind": "Meetup",
+   "url": "https://2600.com/meetings/mtg.html",
+   "about": "Monthly 2600 hacker meetup, first Friday, open to anyone. Listed on 2600.com; meetings can lapse, so check before going.",
+   "source": "Standing meetup",
+   "status": "recurring",
+   "tracks": [
+    "red"
+   ],
+   "lat": 44.81,
+   "lng": -68.912,
+   "firstSeen": "2026-12-06T13:44-05:00",
+   "seq": 0
+  },
+  {
+   "id": "94240d9f33cb",
+   "title": "Boise 2600",
+   "start": "2027-06-04T17:00-04:00",
+   "end": "2027-06-04T19:00-04:00",
+   "allDay": false,
+   "tz": "America/New_York",
+   "venue": "BSU Student Union building, upstairs from the main entrance",
+   "online": false,
+   "city": "Boise",
+   "country": "United States",
+   "metro": "Boise",
+   "state": "ID",
+   "format": "In person",
+   "cost": "Free",
+   "tags": [
+    "cyber"
+   ],
+   "kind": "Meetup",
+   "url": "https://2600.com/meetings/mtg.html",
+   "about": "Monthly 2600 hacker meetup, first Friday, open to anyone. Listed on 2600.com; meetings can lapse, so check before going.",
+   "source": "Standing meetup",
+   "status": "recurring",
+   "tracks": [
+    "red"
+   ],
+   "lat": 43.617,
+   "lng": -116.201,
+   "firstSeen": "2026-12-06T13:44-05:00",
+   "seq": 0
+  },
+  {
+   "id": "81430fef2d50",
+   "title": "Bozeman 2600",
+   "start": "2027-06-04T17:00-04:00",
+   "end": "2027-06-04T19:00-04:00",
+   "allDay": false,
+   "tz": "America/New_York",
+   "venue": "Barnes & Noble cafe, 2825 W Main St",
+   "online": false,
+   "city": "Bozeman",
+   "country": "United States",
+   "metro": "Bozeman",
+   "state": "MT",
+   "format": "In person",
+   "cost": "Free",
+   "tags": [
+    "cyber"
+   ],
+   "kind": "Meetup",
+   "url": "https://2600.com/meetings/mtg.html",
+   "about": "Monthly 2600 hacker meetup, first Friday, open to anyone. Listed on 2600.com; meetings can lapse, so check before going.",
+   "source": "Standing meetup",
+   "status": "recurring",
+   "tracks": [
+    "red"
+   ],
+   "lat": 45.679,
+   "lng": -111.044,
+   "firstSeen": "2026-12-06T13:44-05:00",
+   "seq": 0
+  },
+  {
+   "id": "b91a2b59cb1b",
+   "title": "Charleston WV 2600",
+   "start": "2027-06-04T17:00-04:00",
+   "end": "2027-06-04T19:00-04:00",
+   "allDay": false,
+   "tz": "America/New_York",
+   "venue": "KDE Technology, 111 Hale St",
+   "online": false,
+   "city": "Charleston",
+   "country": "United States",
+   "metro": "Charleston",
+   "state": "WV",
+   "format": "In person",
+   "cost": "Free",
+   "tags": [
+    "cyber"
+   ],
+   "kind": "Meetup",
+   "url": "https://2600.com/meetings/mtg.html",
+   "about": "Monthly 2600 hacker meetup, first Friday, open to anyone. Listed on 2600.com; meetings can lapse, so check before going.",
+   "source": "Standing meetup",
+   "status": "recurring",
+   "tracks": [
+    "red"
+   ],
+   "lat": 38.351,
+   "lng": -81.633,
+   "firstSeen": "2026-12-06T13:44-05:00",
+   "seq": 0
+  },
+  {
+   "id": "c653a51f935c",
+   "title": "NYC2600",
+   "start": "2027-06-04T17:00-04:00",
+   "end": "2027-06-04T19:00-04:00",
+   "allDay": false,
+   "tz": "America/New_York",
+   "venue": "Citigroup Center food court, 601 Lexington Ave",
+   "online": false,
+   "city": "Manhattan",
+   "country": "United States",
+   "metro": "New York area",
+   "state": "NY",
+   "format": "In person",
+   "cost": "Free",
+   "tags": [
+    "cyber"
+   ],
+   "kind": "Meetup",
+   "url": "https://www.2600.com/meetings",
+   "about": "Long-running hacker meetup. Not posted every month, so check before going.",
+   "source": "Standing meetup",
+   "status": "recurring",
+   "tracks": [
+    "red"
+   ],
+   "lat": 40.758,
+   "lng": -73.986,
+   "firstSeen": "2026-12-06T13:44-05:00",
+   "seq": 0
+  },
+  {
+   "id": "9f97b25a5d73",
+   "title": "New Orleans 2600",
+   "start": "2027-06-04T17:00-04:00",
+   "end": "2027-06-04T19:00-04:00",
+   "allDay": false,
+   "tz": "America/New_York",
+   "venue": "Z'otz Cafe, 8210 Oak St",
+   "online": false,
+   "city": "New Orleans",
+   "country": "United States",
+   "metro": "New Orleans",
+   "state": "LA",
+   "format": "In person",
+   "cost": "Free",
+   "tags": [
+    "cyber"
+   ],
+   "kind": "Meetup",
+   "url": "https://2600.com/meetings/mtg.html",
+   "about": "Monthly 2600 hacker meetup, first Friday, open to anyone. Listed on 2600.com; meetings can lapse, so check before going.",
+   "source": "Standing meetup",
+   "status": "recurring",
+   "tracks": [
+    "red"
+   ],
+   "lat": 29.957,
+   "lng": -90.063,
+   "firstSeen": "2026-12-06T13:44-05:00",
+   "seq": 0
+  },
+  {
+   "id": "51207b9f57ea",
+   "title": "South Bend 2600",
+   "start": "2027-06-04T17:00-04:00",
+   "end": "2027-06-04T19:00-04:00",
+   "allDay": false,
+   "tz": "America/New_York",
+   "venue": "Cloud Walking Cafe",
+   "online": false,
+   "city": "South Bend",
+   "country": "United States",
+   "metro": "South Bend",
+   "state": "IN",
+   "format": "In person",
+   "cost": "Free",
+   "tags": [
+    "cyber"
+   ],
+   "kind": "Meetup",
+   "url": "https://2600.com/meetings/mtg.html",
+   "about": "Monthly 2600 hacker meetup, first Friday, open to anyone. Listed on 2600.com; meetings can lapse, so check before going.",
+   "source": "Standing meetup",
+   "status": "recurring",
+   "tracks": [
+    "red"
+   ],
+   "lat": 41.683,
+   "lng": -86.25,
+   "firstSeen": "2026-12-06T13:44-05:00",
+   "seq": 0
+  },
+  {
+   "id": "07eec5a412f9",
+   "title": "St. Louis 2600",
+   "start": "2027-06-04T17:00-04:00",
+   "end": "2027-06-04T19:00-04:00",
+   "allDay": false,
+   "tz": "America/New_York",
+   "venue": "Arch Reactor Hackerspace, 2215 Scott Ave",
+   "online": false,
+   "city": "St. Louis",
+   "country": "United States",
+   "metro": "St. Louis",
+   "state": "MO",
+   "format": "In person",
+   "cost": "Free",
+   "tags": [
+    "cyber"
+   ],
+   "kind": "Meetup",
+   "url": "https://2600.com/meetings/mtg.html",
+   "about": "Monthly 2600 hacker meetup, first Friday, open to anyone. Listed on 2600.com; meetings can lapse, so check before going.",
+   "source": "Standing meetup",
+   "status": "recurring",
+   "tracks": [
+    "red"
+   ],
+   "lat": 38.625,
+   "lng": -90.19,
+   "firstSeen": "2026-12-06T13:44-05:00",
+   "seq": 0
+  },
+  {
+   "id": "7d2c1c805b68",
+   "title": "Missoula 2600",
+   "start": "2027-06-04T17:30-04:00",
+   "end": "2027-06-04T19:30-04:00",
+   "allDay": false,
+   "tz": "America/New_York",
+   "venue": "Barnes & Noble cafe",
+   "online": false,
+   "city": "Missoula",
+   "country": "United States",
+   "metro": "Missoula",
+   "state": "MT",
+   "format": "In person",
+   "cost": "Free",
+   "tags": [
+    "cyber"
+   ],
+   "kind": "Meetup",
+   "url": "https://2600.com/meetings/mtg.html",
+   "about": "Monthly 2600 hacker meetup, first Friday, open to anyone. Listed on 2600.com; meetings can lapse, so check before going.",
+   "source": "Standing meetup",
+   "status": "recurring",
+   "tracks": [
+    "red"
+   ],
+   "lat": 46.87,
+   "lng": -113.995,
+   "firstSeen": "2026-12-06T13:44-05:00",
+   "seq": 0
+  },
+  {
+   "id": "29156f40910f",
+   "title": "Burlington-area 2600",
+   "start": "2027-06-04T18:00-04:00",
+   "end": "2027-06-04T20:00-04:00",
+   "allDay": false,
+   "tz": "America/New_York",
+   "venue": "Old Town Cafe & Comics, 31 Cottonwood Dr, Suite 106",
+   "online": false,
+   "city": "Williston",
+   "country": "United States",
+   "metro": "Williston",
+   "state": "VT",
+   "format": "In person",
+   "cost": "Free",
+   "tags": [
+    "cyber"
+   ],
+   "kind": "Meetup",
+   "url": "https://2600.com/meetings/mtg.html",
+   "about": "Monthly 2600 hacker meetup, first Friday, open to anyone. Listed on 2600.com; meetings can lapse, so check before going.",
+   "source": "Standing meetup",
+   "status": "recurring",
+   "tracks": [
+    "red"
+   ],
+   "lat": 44.439,
+   "lng": -73.073,
+   "firstSeen": "2026-12-06T13:44-05:00",
+   "seq": 0
+  },
+  {
+   "id": "9fbdc3b8ff15",
+   "title": "Cheshire 2600",
+   "start": "2027-06-04T18:00-04:00",
+   "end": "2027-06-04T20:00-04:00",
+   "allDay": false,
+   "tz": "America/New_York",
+   "venue": "Counter Weight Brewing Company, 7 Diana Ct",
+   "online": false,
+   "city": "Cheshire",
+   "country": "United States",
+   "metro": "Cheshire",
+   "state": "CT",
+   "format": "In person",
+   "cost": "Free",
+   "tags": [
+    "cyber"
+   ],
+   "kind": "Meetup",
+   "url": "https://2600.com/meetings/mtg.html",
+   "about": "Monthly 2600 hacker meetup, first Friday, open to anyone. Listed on 2600.com; meetings can lapse, so check before going.",
+   "source": "Standing meetup",
+   "status": "recurring",
+   "tracks": [
+    "red"
+   ],
+   "lat": 41.499,
+   "lng": -72.901,
+   "firstSeen": "2026-12-06T13:44-05:00",
+   "seq": 0
+  },
+  {
+   "id": "04d3993243bd",
+   "title": "Lansing 2600",
+   "start": "2027-06-04T18:00-04:00",
+   "end": "2027-06-04T20:00-04:00",
+   "allDay": false,
+   "tz": "America/New_York",
+   "venue": "Meridian Mall food court",
+   "online": false,
+   "city": "Lansing",
+   "country": "United States",
+   "metro": "Lansing",
+   "state": "MI",
+   "format": "In person",
+   "cost": "Free",
+   "tags": [
+    "cyber"
+   ],
+   "kind": "Meetup",
+   "url": "https://2600.com/meetings/mtg.html",
+   "about": "Monthly 2600 hacker meetup, first Friday, open to anyone. Listed on 2600.com; meetings can lapse, so check before going.",
+   "source": "Standing meetup",
+   "status": "recurring",
+   "tracks": [
+    "red"
+   ],
+   "lat": 42.734,
+   "lng": -84.555,
+   "firstSeen": "2026-12-06T13:44-05:00",
+   "seq": 0
+  },
+  {
+   "id": "c88b695cce2a",
+   "title": "Oklahoma City 2600",
+   "start": "2027-06-04T18:00-04:00",
+   "end": "2027-06-04T20:00-04:00",
+   "allDay": false,
+   "tz": "America/New_York",
+   "venue": "Big Truck Tacos, 530 NW 23rd St",
+   "online": false,
+   "city": "Oklahoma City",
+   "country": "United States",
+   "metro": "Oklahoma City",
+   "state": "OK",
+   "format": "In person",
+   "cost": "Free",
+   "tags": [
+    "cyber"
+   ],
+   "kind": "Meetup",
+   "url": "https://2600.com/meetings/mtg.html",
+   "about": "Monthly 2600 hacker meetup, first Friday, open to anyone. Listed on 2600.com; meetings can lapse, so check before going.",
+   "source": "Standing meetup",
+   "status": "recurring",
+   "tracks": [
+    "red"
+   ],
+   "lat": 35.473,
+   "lng": -97.517,
+   "firstSeen": "2026-12-06T13:44-05:00",
+   "seq": 0
+  },
+  {
+   "id": "a96c026b6030",
+   "title": "Salt Lake City 2600",
+   "start": "2027-06-04T18:00-04:00",
+   "end": "2027-06-04T20:00-04:00",
+   "allDay": false,
+   "tz": "America/New_York",
+   "venue": "801labs Hackerspace, 353 E 200 S, Ste B",
+   "online": false,
+   "city": "Salt Lake City",
+   "country": "United States",
+   "metro": "Salt Lake City",
+   "state": "UT",
+   "format": "In person",
+   "cost": "Free",
+   "tags": [
+    "cyber"
+   ],
+   "kind": "Meetup",
+   "url": "https://2600.com/meetings/mtg.html",
+   "about": "Monthly 2600 hacker meetup, first Friday, open to anyone. Listed on 2600.com; meetings can lapse, so check before going.",
+   "source": "Standing meetup",
+   "status": "recurring",
+   "tracks": [
+    "red"
+   ],
+   "lat": 40.76,
+   "lng": -111.887,
+   "firstSeen": "2026-12-06T13:44-05:00",
+   "seq": 0
+  },
+  {
+   "id": "a333424d112a",
+   "title": "Fort Smith 2600",
+   "start": "2027-06-04T19:00-04:00",
+   "end": "2027-06-04T21:00-04:00",
+   "allDay": false,
+   "tz": "America/New_York",
+   "venue": "Fab Lab Fort Smith, 805 N Greenwood Ave",
+   "online": false,
+   "city": "Fort Smith",
+   "country": "United States",
+   "metro": "Fort Smith",
+   "state": "AR",
+   "format": "In person",
+   "cost": "Free",
+   "tags": [
+    "cyber"
+   ],
+   "kind": "Meetup",
+   "url": "https://2600.com/meetings/mtg.html",
+   "about": "Monthly 2600 hacker meetup, first Friday, open to anyone. Listed on 2600.com; meetings can lapse, so check before going.",
+   "source": "Standing meetup",
+   "status": "recurring",
+   "tracks": [
+    "red"
+   ],
+   "lat": 35.388,
+   "lng": -94.427,
+   "firstSeen": "2026-12-06T13:44-05:00",
+   "seq": 0
+  },
+  {
+   "id": "5bdb37f0c8af",
+   "title": "Peterborough 2600",
+   "start": "2027-06-04T19:00-04:00",
+   "end": "2027-06-04T21:00-04:00",
+   "allDay": false,
+   "tz": "America/New_York",
+   "venue": "Mi Jalisco, 19 Wilton Rd",
+   "online": false,
+   "city": "Peterborough",
+   "country": "United States",
+   "metro": "Peterborough",
+   "state": "NH",
+   "format": "In person",
+   "cost": "Free",
+   "tags": [
+    "cyber"
+   ],
+   "kind": "Meetup",
+   "url": "https://2600.com/meetings/mtg.html",
+   "about": "Monthly 2600 hacker meetup, first Friday, open to anyone. Listed on 2600.com; meetings can lapse, so check before going.",
+   "source": "Standing meetup",
+   "status": "recurring",
+   "tracks": [
+    "red"
+   ],
+   "lat": 42.878,
+   "lng": -71.949,
+   "firstSeen": "2026-12-06T13:44-05:00",
+   "seq": 0
+  },
+  {
+   "id": "c17745e300d1",
+   "title": "Raleigh 2600",
+   "start": "2027-06-04T19:00-04:00",
+   "end": "2027-06-04T21:00-04:00",
+   "allDay": false,
+   "tz": "America/New_York",
+   "venue": "Transfer Co Food Hall, 500 E Davie St",
+   "online": false,
+   "city": "Raleigh",
+   "country": "United States",
+   "metro": "Raleigh",
+   "state": "NC",
+   "format": "In person",
+   "cost": "Free",
+   "tags": [
+    "cyber"
+   ],
+   "kind": "Meetup",
+   "url": "https://2600.com/meetings/mtg.html",
+   "about": "Monthly 2600 hacker meetup, first Friday, open to anyone. Listed on 2600.com; meetings can lapse, so check before going.",
+   "source": "Standing meetup",
+   "status": "recurring",
+   "tracks": [
+    "red"
+   ],
+   "lat": 35.78,
+   "lng": -78.639,
+   "firstSeen": "2026-12-06T13:44-05:00",
+   "seq": 0
+  },
+  {
+   "id": "e547f03929de",
+   "title": "ATX 2600",
+   "start": "2027-06-04T19:00-05:00",
+   "end": "2027-06-04T22:00-05:00",
+   "allDay": false,
+   "tz": "America/Chicago",
+   "venue": "Location on listing",
+   "online": false,
+   "city": "Austin",
+   "country": "United States",
+   "metro": "Austin",
+   "state": "TX",
+   "format": "In person",
+   "cost": "Check listing",
+   "tags": [
+    "cyber"
+   ],
+   "kind": "Meetup",
+   "url": "https://www.meetup.com/atx-2600/events/tppxtsykcjbgb/",
+   "about": "ATX 2600 Hack the Planet!",
+   "source": "ATX 2600",
+   "status": "listed",
+   "cancelReason": null,
+   "tracks": [
+    "red"
+   ],
+   "lat": 30.265,
+   "lng": -97.747,
+   "firstSeen": "2026-12-06T13:44-05:00",
+   "seq": 0
+  },
+  {
+   "id": "184a7dad499e",
+   "title": "dc414 - Public Hacker Meetup",
+   "start": "2027-06-04T19:00-05:00",
+   "end": "2027-06-04T22:00-05:00",
+   "allDay": false,
+   "tz": "America/Chicago",
+   "venue": "Location on listing",
+   "online": false,
+   "city": "West Allis",
+   "country": "United States",
+   "metro": "West Allis",
+   "state": "WI",
+   "format": "In person",
+   "cost": "Check listing",
+   "tags": [
+    "cyber"
+   ],
+   "kind": "Meetup",
+   "url": "https://www.meetup.com/dc414group/events/cpdkbvykcjbgb/",
+   "about": "dc414 Come join us and connect with your fellow hackers at our monthly dc414 meeting. Food and drink available at the bar, and is welcome in the meeting. For more details visit dc414.org ( or email info@dc414.org \\-\\…",
+   "source": "dc414",
+   "status": "listed",
+   "cancelReason": null,
+   "tracks": [
+    "red"
+   ],
+   "lat": 43.017,
+   "lng": -88.007,
+   "firstSeen": "2026-12-06T13:44-05:00",
+   "seq": 0
+  },
+  {
+   "id": "04f34c837b7c",
+   "title": "OC2600 | Hacker Social",
+   "start": "2027-06-04T19:00-07:00",
+   "end": "2027-06-04T23:00-07:00",
+   "allDay": false,
+   "tz": "America/Los_Angeles",
+   "venue": "Location on listing",
+   "online": false,
+   "city": "Fullerton",
+   "country": "United States",
+   "metro": "Fullerton",
+   "state": "CA",
+   "format": "In person",
+   "cost": "Free",
+   "tags": [
+    "cyber"
+   ],
+   "kind": "Meetup",
+   "url": "https://www.meetup.com/oc2600/events/svpgktykcjbgb/",
+   "about": "OC2600 OC2600 is an amazing family of hackers that focuses on emerging ideas and concepts while socializing to improve the human condition. At OC2600 meetups, we help each other by sharing our knowledge with others! We…",
+   "source": "OC2600",
+   "status": "listed",
+   "cancelReason": null,
+   "tracks": [
+    "red"
+   ],
+   "lat": 33.871,
+   "lng": -117.929,
+   "firstSeen": "2026-12-06T13:44-05:00",
    "seq": 0
   }
  ]

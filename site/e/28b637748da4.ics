@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Lineup//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:28b637748da4@the-lineup
+DTSTAMP:20261206T184728Z
+SEQUENCE:0
+DTSTART:20261215T223000Z
+DTEND:20261216T013000Z
+SUMMARY:Pittsburgh ISSA Holiday Meetup
+LOCATION:Location on listing\, Pittsburgh\, United States
+DESCRIPTION:Steel City Information Security Pittsburgh ISSA Holiday Meetup Join us on December 15\, 2026\, at 5:30 PM for an evening of networking\, cybersecurity discussion\, and holiday cheer at Dave & Buster's Pittsburgh (North… https://www.meetup.com/steel-city-infosec/events/317652478/
+STATUS:CONFIRMED
+URL:https://www.meetup.com/steel-city-infosec/events/317652478/
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Tomorrow
+END:VALARM
+END:VEVENT
+END:VCALENDAR

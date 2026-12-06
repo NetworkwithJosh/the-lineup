@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Lineup//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ae8c12653d0b@the-lineup
+DTSTAMP:20261206T184728Z
+SEQUENCE:0
+DTSTART:20261230T030000Z
+DTEND:20261230T050000Z
+SUMMARY:SHA 0x05
+LOCATION:Location on listing\, Seattle\, United States
+DESCRIPTION:Seattle Hackers Anonymous Our meetings are almost always the last Tuesday of the month from 7pm to 9pm that offer short 5-10 minute presentations about a large range of topics including computer security\, physical… https://www.meetup.com/seattle-hackers-anonymous/events/317695732/
+STATUS:CONFIRMED
+URL:https://www.meetup.com/seattle-hackers-anonymous/events/317695732/
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Tomorrow
+END:VALARM
+END:VEVENT
+END:VCALENDAR

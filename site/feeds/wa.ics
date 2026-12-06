@@ -7,20 +7,20 @@ X-WR-CALNAME:The Lineup: cyber, AI + IT meetups
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
-UID:d07b11e93f62@the-lineup
-DTSTAMP:20261206T024925Z
+UID:74f6d1413acc@the-lineup
+DTSTAMP:20261206T184728Z
 SEQUENCE:0
 DTSTART:20261216T013000Z
 DTEND:20261216T040000Z
-SUMMARY:Code Katas
+SUMMARY:Code Katas with Seattle JS Hackers
 LOCATION:Location on listing\, Seattle\, United States
-DESCRIPTION:SeattleJS Hackers Welcome to Code Katas with Seattle JS Hackers This event will be held in-person\, participants will also need to join our Discord to post solutions and get links to Katas. Doors open at 5:30pm and event… https://www.meetup.com/seattlejshackers/events/317516263/
+DESCRIPTION:Seattle JS Welcome to Code Katas with Seattle JS Hackers This event will be held in-person\, participants will also need to join our Discord to post solutions and get links to Katas. Doors open at 5:30pm and event… https://www.meetup.com/seattlejs/events/317588056/
 STATUS:CONFIRMED
-URL:https://www.meetup.com/seattlejshackers/events/317516263/
+URL:https://www.meetup.com/seattlejs/events/317588056/
 END:VEVENT
 BEGIN:VEVENT
 UID:7002dc22bf3f@the-lineup
-DTSTAMP:20261206T024925Z
+DTSTAMP:20261206T184728Z
 SEQUENCE:0
 DTSTART:20261218T020000Z
 DTEND:20261218T040000Z
@@ -31,20 +31,32 @@ STATUS:CONFIRMED
 URL:https://www.meetup.com/symbol-crash-proper-hacker-training/events/317332271/
 END:VEVENT
 BEGIN:VEVENT
-UID:c7d5da4ba90f@the-lineup
-DTSTAMP:20261206T024925Z
+UID:ae8c12653d0b@the-lineup
+DTSTAMP:20261206T184728Z
+SEQUENCE:0
+DTSTART:20261230T030000Z
+DTEND:20261230T050000Z
+SUMMARY:SHA 0x05
+LOCATION:Location on listing\, Seattle\, United States
+DESCRIPTION:Seattle Hackers Anonymous Our meetings are almost always the last Tuesday of the month from 7pm to 9pm that offer short 5-10 minute presentations about a large range of topics including computer security\, physical… https://www.meetup.com/seattle-hackers-anonymous/events/317695732/
+STATUS:CONFIRMED
+URL:https://www.meetup.com/seattle-hackers-anonymous/events/317695732/
+END:VEVENT
+BEGIN:VEVENT
+UID:b4448ca34e9d@the-lineup
+DTSTAMP:20261206T184728Z
 SEQUENCE:0
 DTSTART:20270120T013000Z
 DTEND:20270120T040000Z
-SUMMARY:Code Katas
+SUMMARY:Code Katas with Seattle JS Hackers
 LOCATION:Location on listing\, Seattle\, United States
-DESCRIPTION:SeattleJS Hackers Welcome to Code Katas with Seattle JS Hackers This event will be held in-person\, participants will also need to join our Discord to post solutions and get links to Katas. Doors open at 5:30pm and event… https://www.meetup.com/seattlejshackers/events/lzwxvtykccbzb/
+DESCRIPTION:Seattle JS Welcome to Code Katas with Seattle JS Hackers This event will be held in-person\, participants will also need to join our Discord to post solutions and get links to Katas. Doors open at 5:30pm and event… https://www.meetup.com/seattlejs/events/tzwxvtykccbzb/
 STATUS:CONFIRMED
-URL:https://www.meetup.com/seattlejshackers/events/lzwxvtykccbzb/
+URL:https://www.meetup.com/seattlejs/events/tzwxvtykccbzb/
 END:VEVENT
 BEGIN:VEVENT
 UID:08fc85f3bbaf@the-lineup
-DTSTAMP:20261206T024925Z
+DTSTAMP:20261206T184728Z
 SEQUENCE:0
 DTSTART:20270122T020000Z
 DTEND:20270122T040000Z
@@ -55,20 +67,20 @@ STATUS:CONFIRMED
 URL:https://www.meetup.com/symbol-crash-proper-hacker-training/events/tpdkktykccbcc/
 END:VEVENT
 BEGIN:VEVENT
-UID:da4a7df500ff@the-lineup
-DTSTAMP:20261206T024925Z
+UID:ced5830e91fe@the-lineup
+DTSTAMP:20261206T184728Z
 SEQUENCE:0
 DTSTART:20270217T013000Z
 DTEND:20270217T040000Z
-SUMMARY:Code Katas
+SUMMARY:Code Katas with Seattle JS Hackers
 LOCATION:Location on listing\, Seattle\, United States
-DESCRIPTION:SeattleJS Hackers Welcome to Code Katas with Seattle JS Hackers This event will be held in-person\, participants will also need to join our Discord to post solutions and get links to Katas. Doors open at 5:30pm and event… https://www.meetup.com/seattlejshackers/events/lzwxvtykcdbvb/
+DESCRIPTION:Seattle JS Welcome to Code Katas with Seattle JS Hackers This event will be held in-person\, participants will also need to join our Discord to post solutions and get links to Katas. Doors open at 5:30pm and event… https://www.meetup.com/seattlejs/events/tzwxvtykcdbvb/
 STATUS:CONFIRMED
-URL:https://www.meetup.com/seattlejshackers/events/lzwxvtykcdbvb/
+URL:https://www.meetup.com/seattlejs/events/tzwxvtykcdbvb/
 END:VEVENT
 BEGIN:VEVENT
 UID:4d7a48b8dd2b@the-lineup
-DTSTAMP:20261206T024925Z
+DTSTAMP:20261206T184728Z
 SEQUENCE:0
 DTSTART:20270219T020000Z
 DTEND:20270219T040000Z
@@ -79,20 +91,20 @@ STATUS:CONFIRMED
 URL:https://www.meetup.com/symbol-crash-proper-hacker-training/events/tpdkktykcdbxb/
 END:VEVENT
 BEGIN:VEVENT
-UID:9b666b9e3080@the-lineup
-DTSTAMP:20261206T024925Z
+UID:ff4c71c98c9f@the-lineup
+DTSTAMP:20261206T184728Z
 SEQUENCE:0
 DTSTART:20270317T003000Z
 DTEND:20270317T030000Z
-SUMMARY:Code Katas
+SUMMARY:Code Katas with Seattle JS Hackers
 LOCATION:Location on listing\, Seattle\, United States
-DESCRIPTION:SeattleJS Hackers Welcome to Code Katas with Seattle JS Hackers This event will be held in-person\, participants will also need to join our Discord to post solutions and get links to Katas. Doors open at 5:30pm and event… https://www.meetup.com/seattlejshackers/events/lzwxvtykcfbvb/
+DESCRIPTION:Seattle JS Welcome to Code Katas with Seattle JS Hackers This event will be held in-person\, participants will also need to join our Discord to post solutions and get links to Katas. Doors open at 5:30pm and event… https://www.meetup.com/seattlejs/events/tzwxvtykcfbvb/
 STATUS:CONFIRMED
-URL:https://www.meetup.com/seattlejshackers/events/lzwxvtykcfbvb/
+URL:https://www.meetup.com/seattlejs/events/tzwxvtykcfbvb/
 END:VEVENT
 BEGIN:VEVENT
 UID:71a2fb598e78@the-lineup
-DTSTAMP:20261206T024925Z
+DTSTAMP:20261206T184728Z
 SEQUENCE:0
 DTSTART:20270319T010000Z
 DTEND:20270319T030000Z
@@ -104,7 +116,7 @@ URL:https://www.meetup.com/symbol-crash-proper-hacker-training/events/tpdkktykcf
 END:VEVENT
 BEGIN:VEVENT
 UID:f3434dd78c2d@the-lineup
-DTSTAMP:20261206T024925Z
+DTSTAMP:20261206T184728Z
 SEQUENCE:0
 DTSTART:20270416T010000Z
 DTEND:20270416T030000Z
@@ -115,32 +127,32 @@ STATUS:CONFIRMED
 URL:https://www.meetup.com/symbol-crash-proper-hacker-training/events/tpdkktykcgbtb/
 END:VEVENT
 BEGIN:VEVENT
-UID:457179ed71ef@the-lineup
-DTSTAMP:20261206T024925Z
+UID:dacafabc2500@the-lineup
+DTSTAMP:20261206T184728Z
 SEQUENCE:0
 DTSTART:20270421T003000Z
 DTEND:20270421T030000Z
-SUMMARY:Code Katas
+SUMMARY:Code Katas with Seattle JS Hackers
 LOCATION:Location on listing\, Seattle\, United States
-DESCRIPTION:SeattleJS Hackers Welcome to Code Katas with Seattle JS Hackers This event will be held in-person\, participants will also need to join our Discord to post solutions and get links to Katas. Doors open at 5:30pm and event… https://www.meetup.com/seattlejshackers/events/lzwxvtykcgbbc/
+DESCRIPTION:Seattle JS Welcome to Code Katas with Seattle JS Hackers This event will be held in-person\, participants will also need to join our Discord to post solutions and get links to Katas. Doors open at 5:30pm and event… https://www.meetup.com/seattlejs/events/tzwxvtykcgbbc/
 STATUS:CONFIRMED
-URL:https://www.meetup.com/seattlejshackers/events/lzwxvtykcgbbc/
+URL:https://www.meetup.com/seattlejs/events/tzwxvtykcgbbc/
 END:VEVENT
 BEGIN:VEVENT
-UID:da71cbbb3f2e@the-lineup
-DTSTAMP:20261206T024925Z
+UID:0bb177099186@the-lineup
+DTSTAMP:20261206T184728Z
 SEQUENCE:0
 DTSTART:20270519T003000Z
 DTEND:20270519T030000Z
-SUMMARY:Code Katas
+SUMMARY:Code Katas with Seattle JS Hackers
 LOCATION:Location on listing\, Seattle\, United States
-DESCRIPTION:SeattleJS Hackers Welcome to Code Katas with Seattle JS Hackers This event will be held in-person\, participants will also need to join our Discord to post solutions and get links to Katas. Doors open at 5:30pm and event… https://www.meetup.com/seattlejshackers/events/lzwxvtykchbxb/
+DESCRIPTION:Seattle JS Welcome to Code Katas with Seattle JS Hackers This event will be held in-person\, participants will also need to join our Discord to post solutions and get links to Katas. Doors open at 5:30pm and event… https://www.meetup.com/seattlejs/events/tzwxvtykchbxb/
 STATUS:CONFIRMED
-URL:https://www.meetup.com/seattlejshackers/events/lzwxvtykchbxb/
+URL:https://www.meetup.com/seattlejs/events/tzwxvtykchbxb/
 END:VEVENT
 BEGIN:VEVENT
 UID:31350b5a1c65@the-lineup
-DTSTAMP:20261206T024925Z
+DTSTAMP:20261206T184728Z
 SEQUENCE:0
 DTSTART:20270521T010000Z
 DTEND:20270521T030000Z

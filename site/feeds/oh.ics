@@ -8,7 +8,7 @@ REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
 UID:a6b258a0ac4d@the-lineup
-DTSTAMP:20261206T024925Z
+DTSTAMP:20261206T184728Z
 SEQUENCE:1
 DTSTART:20261208T223000Z
 DTEND:20261209T010000Z
@@ -20,7 +20,7 @@ URL:https://luma.com/aic-toledo-holiday-mixer
 END:VEVENT
 BEGIN:VEVENT
 UID:38c429875cc9@the-lineup
-DTSTAMP:20261206T024925Z
+DTSTAMP:20261206T184728Z
 SEQUENCE:0
 DTSTART:20261217T233000Z
 DTEND:20261218T020000Z
@@ -31,20 +31,20 @@ STATUS:CONFIRMED
 URL:https://www.meetup.com/techlife-cincinnati/events/315297851/
 END:VEVENT
 BEGIN:VEVENT
-UID:8e091bc55b8b@the-lineup
-DTSTAMP:20261206T024925Z
+UID:9d0dfbb1cf21@the-lineup
+DTSTAMP:20261206T184728Z
 SEQUENCE:0
 DTSTART:20270106T233000Z
 DTEND:20270107T013000Z
 SUMMARY:CINPA Monthly Meeting
 LOCATION:Location on listing\, Cincinnati\, United States
-DESCRIPTION:TechLife Cincinnati DO NOT USE MEETUP RSVP - USE THE LINK in the text in the Comments N.B.: Check comments here (below) or each month for new meeting LINK. Cincinnati Networking Professionals Association - CINPA Monthly… https://www.meetup.com/techlife-cincinnati/events/wtrrptykccbjb/
+DESCRIPTION:TechLife Cincinnati DO NOT USE MEETUP RSVP - USE THE LINK in the text in the Comments N.B.: Check comments here (below) or each month for new meeting LINK. Cincinnati Networking Professionals Association - CINPA Monthly… https://www.meetup.com/techlife-cincinnati/events/317726214/
 STATUS:CONFIRMED
-URL:https://www.meetup.com/techlife-cincinnati/events/wtrrptykccbjb/
+URL:https://www.meetup.com/techlife-cincinnati/events/317726214/
 END:VEVENT
 BEGIN:VEVENT
 UID:9a8d4061f76a@the-lineup
-DTSTAMP:20261206T024925Z
+DTSTAMP:20261206T184728Z
 SEQUENCE:0
 DTSTART:20270121T233000Z
 DTEND:20270122T020000Z
@@ -56,7 +56,7 @@ URL:https://www.meetup.com/techlife-cincinnati/events/316997800/
 END:VEVENT
 BEGIN:VEVENT
 UID:0062a4124e66@the-lineup
-DTSTAMP:20261206T024925Z
+DTSTAMP:20261206T184728Z
 SEQUENCE:0
 DTSTART:20270203T233000Z
 DTEND:20270204T013000Z

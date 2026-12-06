@@ -71,6 +71,10 @@
 42.359,
 -71.058
 ],
+"Boulder|CO|United States": [
+40.015,
+-105.271
+],
 "Bozeman|MT|United States": [
 45.679,
 -111.044
@@ -340,6 +344,10 @@
 25.774,
 -80.194
 ],
+"Millersville|MD|United States": [
+39.06,
+-76.648
+],
 "Minneapolis|MN|United States": [
 44.977,
 -93.265
@@ -347,6 +355,10 @@
 "Missoula|MT|United States": [
 46.87,
 -113.995
+],
+"Mumbai||India": [
+19.055,
+72.869
 ],
 "Munich||Germany": [
 48.137,
@@ -456,6 +468,10 @@
 "Redondo Beach|CA|United States": [
 33.84,
 -118.385
+],
+"Reno|NV|United States": [
+39.526,
+-119.813
 ],
 "Reston|VA|United States": [
 38.959,

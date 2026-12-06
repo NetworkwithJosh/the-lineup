@@ -7,8 +7,20 @@ X-WR-CALNAME:The Lineup: cyber, AI + IT meetups
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
+UID:26a1aa41c74c@the-lineup
+DTSTAMP:20261206T184728Z
+SEQUENCE:0
+DTSTART:20261219T000000Z
+DTEND:20261219T020000Z
+SUMMARY:Cyber Security / DC443 Meetup
+LOCATION:Location on listing\, Millersville\, United States
+DESCRIPTION:Unallocated Space SUMMARY: The DEF CON Group 443\, also known as DC443\, is an interest group designed to discuss general hacking and its culture\, information security (InfoSec)\, and related topics. Our group’s interests… https://www.meetup.com/unallocated-space/events/317622891/
+STATUS:CONFIRMED
+URL:https://www.meetup.com/unallocated-space/events/317622891/
+END:VEVENT
+BEGIN:VEVENT
 UID:eb54bc6bdc2b@the-lineup
-DTSTAMP:20261206T024925Z
+DTSTAMP:20261206T184728Z
 SEQUENCE:0
 DTSTART:20270126T210000Z
 DTEND:20270127T000000Z

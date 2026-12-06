@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Lineup//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:1407b2a17057@the-lineup
+DTSTAMP:20261206T184728Z
+SEQUENCE:0
+DTSTART:20270114T020000Z
+DTEND:20270114T040000Z
+SUMMARY:IT And Cyber Meetup- Sponsored by NICE & Bridgepointe
+LOCATION:Location on listing\, Reno\, United States
+DESCRIPTION:Reno Tech and Cybersecurity Social Group Come socialize with the regions leading technology professionals. Topics of discussion include IT\, Cybersecurity\, Data Center\, Compute\, Development\, Software\, WAN/LAN Networking… https://www.meetup.com/reno-tech-and-cybersecurity-social-group/events/317704370/
+STATUS:CONFIRMED
+URL:https://www.meetup.com/reno-tech-and-cybersecurity-social-group/events/317704370/
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Tomorrow
+END:VALARM
+END:VEVENT
+END:VCALENDAR

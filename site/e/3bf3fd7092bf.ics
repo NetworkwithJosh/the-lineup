@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Lineup//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:3bf3fd7092bf@the-lineup
+DTSTAMP:20261206T184728Z
+SEQUENCE:0
+DTSTART:20261206T190000Z
+DTEND:20261206T210000Z
+SUMMARY:1 Hour Hackathon + Presentations!
+LOCATION:Online
+DESCRIPTION:Seattle JS Join us every other week for a Seattle JS Hackathon session stewarded through frg.earth . These sessions are for builders\, researchers\, designers\, and technically curious people who want focused time to make… https://www.meetup.com/seattlejs/events/316724933/
+STATUS:CONFIRMED
+URL:https://www.meetup.com/seattlejs/events/316724933/
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Tomorrow
+END:VALARM
+END:VEVENT
+END:VCALENDAR

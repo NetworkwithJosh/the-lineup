@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Lineup//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:26a1aa41c74c@the-lineup
+DTSTAMP:20261206T184728Z
+SEQUENCE:0
+DTSTART:20261219T000000Z
+DTEND:20261219T020000Z
+SUMMARY:Cyber Security / DC443 Meetup
+LOCATION:Location on listing\, Millersville\, United States
+DESCRIPTION:Unallocated Space SUMMARY: The DEF CON Group 443\, also known as DC443\, is an interest group designed to discuss general hacking and its culture\, information security (InfoSec)\, and related topics. Our group’s interests… https://www.meetup.com/unallocated-space/events/317622891/
+STATUS:CONFIRMED
+URL:https://www.meetup.com/unallocated-space/events/317622891/
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Tomorrow
+END:VALARM
+END:VEVENT
+END:VCALENDAR
