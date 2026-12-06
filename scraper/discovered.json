@@ -135,6 +135,16 @@
       "found": "2026-11-26"
     },
     {
+      "slug": "colorado-quantum",
+      "name": "Colorado Quantum",
+      "tags": [
+        "cyber"
+      ],
+      "home": "Boulder, CO",
+      "require_keywords": true,
+      "found": "2026-12-06"
+    },
+    {
       "slug": "cyberlunch",
       "name": "CYBERLUNCH",
       "tags": [
@@ -415,6 +425,16 @@
       "found": "2026-11-26"
     },
     {
+      "slug": "OWASP-Northern-Virginia-Chapter",
+      "name": "OWASP Northern Virginia Chapter",
+      "tags": [
+        "cyber"
+      ],
+      "home": "Reston, VA",
+      "require_keywords": true,
+      "found": "2026-12-06"
+    },
+    {
       "slug": "owasp-phoenix-chapter",
       "name": "OWASP Phoenix Chapter",
       "tags": [
@@ -445,6 +465,16 @@
       "found": "2026-11-26"
     },
     {
+      "slug": "reno-tech-and-cybersecurity-social-group",
+      "name": "Reno Tech and Cybersecurity Social Group",
+      "tags": [
+        "cyber"
+      ],
+      "home": "Reno, NV",
+      "require_keywords": true,
+      "found": "2026-12-06"
+    },
+    {
       "slug": "rocky-mountain-artificial-intelligence-network",
       "name": "Rocky Mountain Artificial Intelligence Network",
       "tags": [
@@ -463,6 +493,16 @@
       "home": "Richmond, VA",
       "require_keywords": true,
       "found": "2026-11-26"
+    },
+    {
+      "slug": "san-antonio-cyber-ops-academy-meetup-group",
+      "name": "San Antonio Cyber Ops Training Academy Meetup Group",
+      "tags": [
+        "cyber"
+      ],
+      "home": "San Antonio, TX",
+      "require_keywords": true,
+      "found": "2026-12-06"
     },
     {
       "slug": "san-diego-cyber-meetup",
@@ -495,6 +535,26 @@
       "found": "2026-11-26"
     },
     {
+      "slug": "seattle-hackers-anonymous",
+      "name": "Seattle Hackers Anonymous",
+      "tags": [
+        "cyber"
+      ],
+      "home": "Seattle, WA",
+      "require_keywords": true,
+      "found": "2026-12-06"
+    },
+    {
+      "slug": "seattlejs",
+      "name": "Seattle JS",
+      "tags": [
+        "cyber"
+      ],
+      "home": "Seattle, WA",
+      "require_keywords": true,
+      "found": "2026-12-06"
+    },
+    {
       "slug": "seattlejshackers",
       "name": "SeattleJS Hackers",
       "tags": [
@@ -513,6 +573,16 @@
       "home": "New York, NY",
       "require_keywords": true,
       "found": "2026-11-29"
+    },
+    {
+      "slug": "Steel-City-InfoSec",
+      "name": "Steel City Information Security",
+      "tags": [
+        "cyber"
+      ],
+      "home": "Pittsburgh, PA",
+      "require_keywords": true,
+      "found": "2026-12-06"
     },
     {
       "slug": "Symbol-Crash-Proper-Hacker-Training",
@@ -543,6 +613,16 @@
       "home": "Cincinnati, OH",
       "require_keywords": true,
       "found": "2026-11-26"
+    },
+    {
+      "slug": "unallocated-space",
+      "name": "Unallocated Space",
+      "tags": [
+        "cyber"
+      ],
+      "home": "Millersville, MD",
+      "require_keywords": true,
+      "found": "2026-12-06"
     },
     {
       "slug": "WIST-Dallas-Women-in-Security-and-Tech",
