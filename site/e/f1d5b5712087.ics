@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Lineup//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:f1d5b5712087@the-lineup
+DTSTAMP:20261206T200959Z
+SEQUENCE:0
+DTSTART:20261209T223000Z
+DTEND:20261210T013000Z
+SUMMARY:Startup Fundraising 2027: What Investors Really Want
+LOCATION:Location on listing\, Jersey City\, United States
+DESCRIPTION:Jersey City Tech Meetup YOU ​MUST REGISTER ON LUMA TO ATTEND A funded founder and investor roundtable What are these investors thinking?! Our " Inside the Startup Investor Mind " event back in May was a hit\, and… https://www.meetup.com/jersey-city-tech-meetup/events/317163923/
+STATUS:CONFIRMED
+URL:https://www.meetup.com/jersey-city-tech-meetup/events/317163923/
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Tomorrow
+END:VALARM
+END:VEVENT
+END:VCALENDAR

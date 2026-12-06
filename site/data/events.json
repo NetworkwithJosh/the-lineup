@@ -1,11 +1,11 @@
 {
- "generatedAt": "2026-12-06T14:52-05:00",
+ "generatedAt": "2026-12-06T15:07-05:00",
  "baselineAt": "2026-11-25T12:56-05:00",
  "scraperVersion": "2.6",
  "windowDays": 180,
- "count": 585,
+ "count": 592,
  "changes": {
-  "new": 124,
+  "new": 131,
   "updated": 7,
   "cancelled": 23
  },
@@ -1017,6 +1017,36 @@
    "events": 1
   },
   {
+   "source": "Jersey City Tech Meetup",
+   "ok": true,
+   "events": 1
+  },
+  {
+   "source": "NJ Code & Coffee",
+   "ok": true,
+   "events": 2
+  },
+  {
+   "source": "NJ Tech Meetup",
+   "ok": true,
+   "events": 0
+  },
+  {
+   "source": "Princeton Tech Meetup",
+   "ok": true,
+   "events": 0
+  },
+  {
+   "source": "New Jersey AI Meetup",
+   "ok": true,
+   "events": 0
+  },
+  {
+   "source": "New Jersey AI Meetup (Plainsboro)",
+   "ok": true,
+   "events": 0
+  },
+  {
    "source": "801 LABS",
    "ok": true,
    "events": 6
@@ -1378,6 +1408,16 @@
   },
   {
    "source": "AI Collective Atlanta",
+   "ok": true,
+   "events": 4
+  },
+  {
+   "source": "North Jersey Tech Collective",
+   "ok": true,
+   "events": 0
+  },
+  {
+   "source": "TechUnited:NJ",
    "ok": true,
    "events": 4
   },
@@ -3719,6 +3759,43 @@
    "seq": 0
   },
   {
+   "id": "f1d5b5712087",
+   "title": "Startup Fundraising 2027: What Investors Really Want",
+   "start": "2026-12-09T17:30-05:00",
+   "end": "2026-12-09T20:30-05:00",
+   "allDay": false,
+   "tz": "America/New_York",
+   "venue": "Location on listing",
+   "online": false,
+   "city": "Jersey City",
+   "country": "United States",
+   "metro": "New York area",
+   "state": "NJ",
+   "format": "In person",
+   "cost": "Check listing",
+   "tags": [
+    "ai",
+    "it"
+   ],
+   "kind": "Meetup",
+   "url": "https://www.meetup.com/jersey-city-tech-meetup/events/317163923/",
+   "about": "Jersey City Tech Meetup YOU ​MUST REGISTER ON LUMA TO ATTEND A funded founder and investor roundtable What are these investors thinking?! Our \" Inside the Startup Investor Mind \" event back in May was a hit, and…",
+   "source": "Jersey City Tech Meetup",
+   "status": "listed",
+   "cancelReason": null,
+   "rsvp": {
+    "going": 3,
+    "max": 100,
+    "waitlist": 0,
+    "full": false
+   },
+   "tracks": [],
+   "lat": 40.722,
+   "lng": -74.047,
+   "firstSeen": "2026-12-06T15:07-05:00",
+   "seq": 0
+  },
+  {
    "id": "727654c40473",
    "title": "Cold Brew, Hot Takes: Building Trust in AI for Life Sciences",
    "start": "2026-12-09T18:00+00:00",
@@ -5052,6 +5129,45 @@
    "seq": 0
   },
   {
+   "id": "2525175306fc",
+   "title": "AI Demo Night #15 – Brought to you by TechUnited & BetterFutureLabs",
+   "start": "2026-12-10T23:30+00:00",
+   "end": "2026-12-11T01:30+00:00",
+   "allDay": false,
+   "tz": null,
+   "venue": "Brown Rudnick LLP",
+   "online": false,
+   "city": "New York",
+   "country": "United States",
+   "metro": "New York area",
+   "state": "NY",
+   "format": "In person",
+   "cost": "Check listing",
+   "tags": [
+    "ai",
+    "it"
+   ],
+   "kind": "Meetup",
+   "url": "https://luma.com/aidn-dec",
+   "about": "Address: Brown Rudnick LLP New York, NY United States",
+   "source": "TechUnited:NJ",
+   "status": "listed",
+   "cancelReason": null,
+   "rsvp": {
+    "going": 0,
+    "max": 0,
+    "waitlist": 0,
+    "full": false,
+    "left": 59,
+    "near": false
+   },
+   "tracks": [],
+   "lat": 40.713,
+   "lng": -74.006,
+   "firstSeen": "2026-12-06T15:07-05:00",
+   "seq": 0
+  },
+  {
    "id": "8a2520a6ff2a",
    "title": "Securing Tomorrow: Aikido Security Dinner | Nashville",
    "start": "2026-12-11T02:00+00:00",
@@ -5667,6 +5783,78 @@
    "lat": 1.29,
    "lng": 103.852,
    "firstSeen": "2026-11-25T12:45-05:00",
+   "seq": 0
+  },
+  {
+   "id": "217d2920904d",
+   "title": "NJ Code & Coffee - December meetup",
+   "start": "2026-12-12T14:00-05:00",
+   "end": "2026-12-12T17:00-05:00",
+   "allDay": false,
+   "tz": "America/New_York",
+   "venue": "Location on listing",
+   "online": false,
+   "city": "Newark",
+   "country": "United States",
+   "metro": "New York area",
+   "state": "NJ",
+   "format": "In person",
+   "cost": "Check listing",
+   "tags": [
+    "it"
+   ],
+   "kind": "Meetup",
+   "url": "https://www.meetup.com/nj-code-coffee/events/316133469/",
+   "about": "NJ Code & Coffee Calling all New Jersey techies to the monthly NJ Code and Coffee tech community meetup at the EqualSpace ES550 Tech & Innovation campus! Code and Coffee is an inclusive, informal networking/co-working…",
+   "source": "NJ Code & Coffee",
+   "status": "listed",
+   "cancelReason": null,
+   "rsvp": {
+    "going": 61,
+    "max": 0,
+    "waitlist": 0,
+    "full": false
+   },
+   "tracks": [],
+   "lat": 40.736,
+   "lng": -74.172,
+   "firstSeen": "2026-12-06T15:07-05:00",
+   "seq": 0
+  },
+  {
+   "id": "8528af0798a9",
+   "title": "Optimizing React Apps",
+   "start": "2026-12-12T15:00-05:00",
+   "end": "2026-12-12T16:00-05:00",
+   "allDay": false,
+   "tz": "America/New_York",
+   "venue": "Location on listing",
+   "online": false,
+   "city": "Newark",
+   "country": "United States",
+   "metro": "New York area",
+   "state": "NJ",
+   "format": "In person",
+   "cost": "Check listing",
+   "tags": [
+    "it"
+   ],
+   "kind": "Meetup",
+   "url": "https://www.meetup.com/nj-code-coffee/events/317213249/",
+   "about": "NJ Code & Coffee Is your React app slow, and you're not sure why? Join us for a hands-on talk on React performance — no theory-only slides, every claim gets proven live. Charles Inwald walks through the real culprits…",
+   "source": "NJ Code & Coffee",
+   "status": "listed",
+   "cancelReason": null,
+   "rsvp": {
+    "going": 15,
+    "max": 0,
+    "waitlist": 0,
+    "full": false
+   },
+   "tracks": [],
+   "lat": 40.736,
+   "lng": -74.172,
+   "firstSeen": "2026-12-06T15:07-05:00",
    "seq": 0
   },
   {
@@ -12346,6 +12534,45 @@
    "seq": 0
   },
   {
+   "id": "8a4ef0320536",
+   "title": "AI Demo Night #16 – Brought to you by TechUnited & BetterFutureLabs",
+   "start": "2027-01-14T23:30+00:00",
+   "end": "2027-01-15T01:30+00:00",
+   "allDay": false,
+   "tz": null,
+   "venue": "Location on listing",
+   "online": false,
+   "city": "Newark",
+   "country": "United States",
+   "metro": "New York area",
+   "state": "NJ",
+   "format": "In person",
+   "cost": "Check listing",
+   "tags": [
+    "ai",
+    "it"
+   ],
+   "kind": "Meetup",
+   "url": "https://luma.com/event/evt-yqvPSGDvjLNwicx",
+   "about": "",
+   "source": "TechUnited:NJ",
+   "status": "listed",
+   "cancelReason": null,
+   "rsvp": {
+    "going": 0,
+    "max": 0,
+    "waitlist": 0,
+    "full": false,
+    "left": 100,
+    "near": false
+   },
+   "tracks": [],
+   "lat": 40.736,
+   "lng": -74.172,
+   "firstSeen": "2026-12-06T15:07-05:00",
+   "seq": 0
+  },
+  {
    "id": "501c3397609d",
    "title": "Third Friday Lockpicking Workshop",
    "start": "2027-01-15T18:00-05:00",
@@ -15560,6 +15787,45 @@
    "seq": 0
   },
   {
+   "id": "1b0798013c4c",
+   "title": "AI Demo Night #17 – Brought to you by TechUnited & BetterFutureLabs",
+   "start": "2027-02-11T23:30+00:00",
+   "end": "2027-02-12T01:30+00:00",
+   "allDay": false,
+   "tz": null,
+   "venue": "Location on listing",
+   "online": false,
+   "city": "Newark",
+   "country": "United States",
+   "metro": "New York area",
+   "state": "NJ",
+   "format": "In person",
+   "cost": "Check listing",
+   "tags": [
+    "ai",
+    "it"
+   ],
+   "kind": "Meetup",
+   "url": "https://luma.com/event/evt-DYIFGHK0Da2Jjs9",
+   "about": "",
+   "source": "TechUnited:NJ",
+   "status": "listed",
+   "cancelReason": null,
+   "rsvp": {
+    "going": 0,
+    "max": 0,
+    "waitlist": 0,
+    "full": false,
+    "left": 99,
+    "near": false
+   },
+   "tracks": [],
+   "lat": 40.736,
+   "lng": -74.172,
+   "firstSeen": "2026-12-06T15:07-05:00",
+   "seq": 0
+  },
+  {
    "id": "d5f30c042a31",
    "title": "🍕 CYBERLUNCH 🔐 - FEBRUARY 2027",
    "start": "2027-02-12T12:00-06:00",
@@ -17458,6 +17724,45 @@
    "lat": 41.876,
    "lng": -87.624,
    "firstSeen": "2026-11-15T18:41-05:00",
+   "seq": 0
+  },
+  {
+   "id": "b07e9c1e1b10",
+   "title": "AI Demo Night #18 – Brought to you by TechUnited & BetterFutureLabs",
+   "start": "2027-03-11T23:30+00:00",
+   "end": "2027-03-12T01:30+00:00",
+   "allDay": false,
+   "tz": null,
+   "venue": "Location on listing",
+   "online": false,
+   "city": "Newark",
+   "country": "United States",
+   "metro": "New York area",
+   "state": "NJ",
+   "format": "In person",
+   "cost": "Check listing",
+   "tags": [
+    "ai",
+    "it"
+   ],
+   "kind": "Meetup",
+   "url": "https://luma.com/event/evt-46XynEA8MBSTxSi",
+   "about": "",
+   "source": "TechUnited:NJ",
+   "status": "listed",
+   "cancelReason": null,
+   "rsvp": {
+    "going": 0,
+    "max": 0,
+    "waitlist": 0,
+    "full": false,
+    "left": 100,
+    "near": false
+   },
+   "tracks": [],
+   "lat": 40.736,
+   "lng": -74.172,
+   "firstSeen": "2026-12-06T15:07-05:00",
    "seq": 0
   },
   {

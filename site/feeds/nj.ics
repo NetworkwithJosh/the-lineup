@@ -8,7 +8,7 @@ REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
 UID:isaca7c1f0f59e@the-lineup
-DTSTAMP:20261206T195547Z
+DTSTAMP:20261206T200959Z
 SEQUENCE:0
 DTSTART:20261209T000000Z
 DTEND:20261209T010000Z
@@ -19,8 +19,20 @@ STATUS:CONFIRMED
 URL:https://engage.isaca.org/newjerseychapter/events/eventdescription?CalendarEventKey=05e5e460-7471-4f9b-a393-01a10906e0d6&CommunityKey=3de06995-136a-4983-8ad6-433ba10225ff&Home=%2fnewjerseychapter%2fevents%2fcalendar
 END:VEVENT
 BEGIN:VEVENT
+UID:f1d5b5712087@the-lineup
+DTSTAMP:20261206T200959Z
+SEQUENCE:0
+DTSTART:20261209T223000Z
+DTEND:20261210T013000Z
+SUMMARY:Startup Fundraising 2027: What Investors Really Want
+LOCATION:Location on listing\, Jersey City\, United States
+DESCRIPTION:Jersey City Tech Meetup YOU ​MUST REGISTER ON LUMA TO ATTEND A funded founder and investor roundtable What are these investors thinking?! Our " Inside the Startup Investor Mind " event back in May was a hit\, and… https://www.meetup.com/jersey-city-tech-meetup/events/317163923/
+STATUS:CONFIRMED
+URL:https://www.meetup.com/jersey-city-tech-meetup/events/317163923/
+END:VEVENT
+BEGIN:VEVENT
 UID:isaca33ee7e61a@the-lineup
-DTSTAMP:20261206T195547Z
+DTSTAMP:20261206T200959Z
 SEQUENCE:0
 DTSTART:20261211T000000Z
 DTEND:20261211T013000Z
@@ -32,7 +44,7 @@ URL:https://engage.isaca.org/newjerseychapter/events/eventdescription?CalendarEv
 END:VEVENT
 BEGIN:VEVENT
 UID:isacad8726c3a6@the-lineup
-DTSTAMP:20261206T195547Z
+DTSTAMP:20261206T200959Z
 SEQUENCE:0
 DTSTART:20261211T230000Z
 DTEND:20261212T030000Z
@@ -41,5 +53,65 @@ LOCATION:THE IMPERIA\, Somerset\, United States
 DESCRIPTION:ISACA New Jersey Chapter event. ISACA chapters are where GRC\, audit and risk people meet\; most offer CPEs. https://engage.isaca.org/newjerseychapter/events/eventdescription?CalendarEventKey=df9fc4ac-5cbe-4ad6-80d2-01a18e5db7a8&CommunityKey=3de06995-136a-4983-8ad6-433ba10225ff&Home=%2fnewjerseychapter%2fevents%2fcalendar
 STATUS:CONFIRMED
 URL:https://engage.isaca.org/newjerseychapter/events/eventdescription?CalendarEventKey=df9fc4ac-5cbe-4ad6-80d2-01a18e5db7a8&CommunityKey=3de06995-136a-4983-8ad6-433ba10225ff&Home=%2fnewjerseychapter%2fevents%2fcalendar
+END:VEVENT
+BEGIN:VEVENT
+UID:217d2920904d@the-lineup
+DTSTAMP:20261206T200959Z
+SEQUENCE:0
+DTSTART:20261212T190000Z
+DTEND:20261212T220000Z
+SUMMARY:NJ Code & Coffee - December meetup
+LOCATION:Location on listing\, Newark\, United States
+DESCRIPTION:NJ Code & Coffee Calling all New Jersey techies to the monthly NJ Code and Coffee tech community meetup at the EqualSpace ES550 Tech & Innovation campus! Code and Coffee is an inclusive\, informal networking/co-working… https://www.meetup.com/nj-code-coffee/events/316133469/
+STATUS:CONFIRMED
+URL:https://www.meetup.com/nj-code-coffee/events/316133469/
+END:VEVENT
+BEGIN:VEVENT
+UID:8528af0798a9@the-lineup
+DTSTAMP:20261206T200959Z
+SEQUENCE:0
+DTSTART:20261212T200000Z
+DTEND:20261212T210000Z
+SUMMARY:Optimizing React Apps
+LOCATION:Location on listing\, Newark\, United States
+DESCRIPTION:NJ Code & Coffee Is your React app slow\, and you're not sure why? Join us for a hands-on talk on React performance — no theory-only slides\, every claim gets proven live. Charles Inwald walks through the real culprits… https://www.meetup.com/nj-code-coffee/events/317213249/
+STATUS:CONFIRMED
+URL:https://www.meetup.com/nj-code-coffee/events/317213249/
+END:VEVENT
+BEGIN:VEVENT
+UID:8a4ef0320536@the-lineup
+DTSTAMP:20261206T200959Z
+SEQUENCE:0
+DTSTART:20270114T233000Z
+DTEND:20270115T013000Z
+SUMMARY:AI Demo Night #16 – Brought to you by TechUnited & BetterFutureLabs
+LOCATION:Location on listing\, Newark\, United States
+DESCRIPTION:https://luma.com/event/evt-yqvPSGDvjLNwicx
+STATUS:CONFIRMED
+URL:https://luma.com/event/evt-yqvPSGDvjLNwicx
+END:VEVENT
+BEGIN:VEVENT
+UID:1b0798013c4c@the-lineup
+DTSTAMP:20261206T200959Z
+SEQUENCE:0
+DTSTART:20270211T233000Z
+DTEND:20270212T013000Z
+SUMMARY:AI Demo Night #17 – Brought to you by TechUnited & BetterFutureLabs
+LOCATION:Location on listing\, Newark\, United States
+DESCRIPTION:https://luma.com/event/evt-DYIFGHK0Da2Jjs9
+STATUS:CONFIRMED
+URL:https://luma.com/event/evt-DYIFGHK0Da2Jjs9
+END:VEVENT
+BEGIN:VEVENT
+UID:b07e9c1e1b10@the-lineup
+DTSTAMP:20261206T200959Z
+SEQUENCE:0
+DTSTART:20270311T233000Z
+DTEND:20270312T013000Z
+SUMMARY:AI Demo Night #18 – Brought to you by TechUnited & BetterFutureLabs
+LOCATION:Location on listing\, Newark\, United States
+DESCRIPTION:https://luma.com/event/evt-46XynEA8MBSTxSi
+STATUS:CONFIRMED
+URL:https://luma.com/event/evt-46XynEA8MBSTxSi
 END:VEVENT
 END:VCALENDAR

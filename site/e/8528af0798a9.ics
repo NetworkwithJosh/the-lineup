@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Lineup//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:8528af0798a9@the-lineup
+DTSTAMP:20261206T200959Z
+SEQUENCE:0
+DTSTART:20261212T200000Z
+DTEND:20261212T210000Z
+SUMMARY:Optimizing React Apps
+LOCATION:Location on listing\, Newark\, United States
+DESCRIPTION:NJ Code & Coffee Is your React app slow\, and you're not sure why? Join us for a hands-on talk on React performance — no theory-only slides\, every claim gets proven live. Charles Inwald walks through the real culprits… https://www.meetup.com/nj-code-coffee/events/317213249/
+STATUS:CONFIRMED
+URL:https://www.meetup.com/nj-code-coffee/events/317213249/
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Tomorrow
+END:VALARM
+END:VEVENT
+END:VCALENDAR
