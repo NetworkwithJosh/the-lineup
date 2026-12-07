@@ -5,11 +5,11 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:fa0eafcc9aac@the-lineup
-DTSTAMP:20261206T200959Z
+DTSTAMP:20261207T025637Z
 SEQUENCE:0
 DTSTART:20261218T183000Z
 DTEND:20261219T003000Z
-SUMMARY:LOCAL 5G\, AI & CYBER GROUP WORKSHOP: LoneStar Fabric invited speaker SRS and OCUDU roadmap
+SUMMARY:IEEE Lone Star Section – Advanced Wireless\, AI\, Quantum & Cybersecurity Consortium Technical Workshop: Invited Speakers - Software Radio Systems (SRS) and OCUDU Roadmap
 LOCATION:Bldg: San Pedro I\, San Antonio\, United States
 DESCRIPTION:https://events.vtools.ieee.org/m/599556
 STATUS:CONFIRMED

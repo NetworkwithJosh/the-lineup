@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Lineup//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:a87ed7152e8e@the-lineup
+DTSTAMP:20261207T025637Z
+SEQUENCE:0
+DTSTART:20261216T223000Z
+DTEND:20261217T013000Z
+SUMMARY:Agent Demo Night (w/ The AI Collective)
+LOCATION:Tech North Atlanta\, Alpharetta\, United States
+DESCRIPTION:Address: Tech North Atlanta Ste 130 Alpharetta\, GA United States https://luma.com/genai-collective
+STATUS:CONFIRMED
+URL:https://luma.com/genai-collective
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Tomorrow
+END:VALARM
+END:VEVENT
+END:VCALENDAR

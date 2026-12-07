@@ -8,7 +8,7 @@ REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
 UID:022df97364f4@the-lineup
-DTSTAMP:20261206T200959Z
+DTSTAMP:20261207T025637Z
 SEQUENCE:0
 DTSTART:20261210T180000Z
 DTEND:20261210T210000Z
@@ -19,8 +19,20 @@ STATUS:CONFIRMED
 URL:https://www.meetup.com/the-boston-amazon-web-services-meetup-group/events/317650413/
 END:VEVENT
 BEGIN:VEVENT
+UID:f461945d520e@the-lineup
+DTSTAMP:20261207T025637Z
+SEQUENCE:0
+DTSTART:20261217T233000Z
+DTEND:20261218T013000Z
+SUMMARY:Boston Security December Meetup
+LOCATION:Location on listing\, Boston\, United States
+DESCRIPTION:Boston Security Meetup Important Notices Registration and check-in. We use Meetup's QR code check-in\, so only registered attendees get in. There is no entry without a confirmed RSVP. Bring a photo ID. Our venues give… https://www.meetup.com/the-boston-security-meetup/events/317698823/
+STATUS:CONFIRMED
+URL:https://www.meetup.com/the-boston-security-meetup/events/317698823/
+END:VEVENT
+BEGIN:VEVENT
 UID:ebd30d3bc837@the-lineup
-DTSTAMP:20261206T200959Z
+DTSTAMP:20261207T025637Z
 SEQUENCE:0
 DTSTART:20270116T020000Z
 DTEND:20270116T070000Z

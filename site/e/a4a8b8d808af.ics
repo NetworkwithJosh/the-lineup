@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Lineup//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:a4a8b8d808af@the-lineup
+DTSTAMP:20261207T025637Z
+SEQUENCE:0
+DTSTART:20261214T000000Z
+DTEND:20261214T020000Z
+SUMMARY:Coding without AI
+LOCATION:Location on listing\, San Francisco\, United States
+DESCRIPTION:Noisebridge Hackerspace This is a meetup for people that want to practice writing code by hand without the use of AI. It's about keeping up our skills and bring back the fun of writing code. This is not an anti AI… https://www.meetup.com/noisebridge/events/317730138/
+STATUS:CONFIRMED
+URL:https://www.meetup.com/noisebridge/events/317730138/
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Tomorrow
+END:VALARM
+END:VEVENT
+END:VCALENDAR

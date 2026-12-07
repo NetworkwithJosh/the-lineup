@@ -1,13 +1,13 @@
 {
- "generatedAt": "2026-12-06T15:07-05:00",
+ "generatedAt": "2026-12-06T21:53-05:00",
  "baselineAt": "2026-11-25T12:56-05:00",
  "scraperVersion": "2.6",
  "windowDays": 180,
- "count": 592,
+ "count": 599,
  "changes": {
-  "new": 131,
+  "new": 140,
   "updated": 7,
-  "cancelled": 23
+  "cancelled": 27
  },
  "sources": [
   {
@@ -29,7 +29,7 @@
   {
    "source": "Cybersecurity conference calendar (Smart Calendars)",
    "ok": true,
-   "events": 5
+   "events": 6
   },
   {
    "source": "Major security conferences (Smart Calendars)",
@@ -189,7 +189,7 @@
   {
    "source": "Boston Security Meetup",
    "ok": true,
-   "events": 0
+   "events": 1
   },
   {
    "source": "Boston Security Group",
@@ -224,7 +224,7 @@
   {
    "source": "Bay Area AI Security Research",
    "ok": true,
-   "events": 0
+   "events": 5
   },
   {
    "source": "AI Security Community",
@@ -569,7 +569,7 @@
   {
    "source": "STL Cyber (St. Louis)",
    "ok": true,
-   "events": 1
+   "events": 0
   },
   {
    "source": "OWASP Cleveland",
@@ -717,7 +717,7 @@
   {
    "source": "Boston Cybersecurity Meetup",
    "ok": true,
-   "events": 0
+   "events": 1
   },
   {
    "source": "CSA Boston",
@@ -1314,7 +1314,7 @@
   {
    "source": "Seattle JS",
    "ok": true,
-   "events": 8
+   "events": 7
   },
   {
    "source": "SeattleJS Hackers",
@@ -1384,7 +1384,7 @@
   {
    "source": "The AI Collective",
    "ok": true,
-   "events": 14
+   "events": 15
   },
   {
    "source": "NY AI Engineers",
@@ -1409,7 +1409,7 @@
   {
    "source": "AI Collective Atlanta",
    "ok": true,
-   "events": 4
+   "events": 5
   },
   {
    "source": "North Jersey Tech Collective",
@@ -1654,8 +1654,8 @@
    "url": "https://www.meetup.com/seattlejs/events/316724933/",
    "about": "Seattle JS Join us every other week for a Seattle JS Hackathon session stewarded through frg.earth . These sessions are for builders, researchers, designers, and technically curious people who want focused time to make…",
    "source": "Seattle JS",
-   "status": "listed",
-   "cancelReason": null,
+   "status": "cancelled",
+   "cancelReason": "No longer listed by the organizer",
    "rsvp": {
     "going": 1,
     "max": 0,
@@ -1664,7 +1664,8 @@
    },
    "tracks": [],
    "firstSeen": "2026-12-06T13:44-05:00",
-   "seq": 0
+   "seq": 1,
+   "cancelledAt": "2026-12-06T21:53-05:00"
   },
   {
    "id": "671e250ef235",
@@ -1689,8 +1690,8 @@
    "url": "https://www.meetup.com/hackmanhattan/events/316952669/",
    "about": "Hack Manhattan This group will learn about system administration topics with hands-on collaborative learning on a homelab setup of four Dell servers. A description of this session's plan in down below. We’ll deploy…",
    "source": "Hack Manhattan",
-   "status": "listed",
-   "cancelReason": null,
+   "status": "cancelled",
+   "cancelReason": "No longer listed by the organizer",
    "rsvp": {
     "going": 12,
     "max": 12,
@@ -1701,7 +1702,8 @@
    "lat": 40.713,
    "lng": -74.006,
    "firstSeen": "2026-11-26T18:15-05:00",
-   "seq": 0
+   "seq": 1,
+   "cancelledAt": "2026-12-06T21:53-05:00"
   },
   {
    "id": "d9c4d904c8b1",
@@ -1725,8 +1727,8 @@
    "url": "https://www.meetup.com/noisebridge/events/317307970/",
    "about": "Noisebridge Hackerspace Learn how to be safe while using the laser cutter! We have a 150W, CO2 laser cutter with a 3 x 4 ft bed. This training is required to use the laser cutter because we don't want people setting our…",
    "source": "Noisebridge Hackerspace",
-   "status": "listed",
-   "cancelReason": null,
+   "status": "cancelled",
+   "cancelReason": "No longer listed by the organizer",
    "rsvp": {
     "going": 3,
     "max": 4,
@@ -1737,7 +1739,8 @@
    "lat": 37.788,
    "lng": -122.408,
    "firstSeen": "2026-11-26T18:15-05:00",
-   "seq": 0
+   "seq": 1,
+   "cancelledAt": "2026-12-06T21:53-05:00"
   },
   {
    "id": "8634773e867a",
@@ -1762,8 +1765,8 @@
    "url": "https://www.meetup.com/stl-cyber-meetup/events/317710402/",
    "about": "STL CYBER Meetup Can an LLM-powered agentic AI system run a penetration test from start to finish? Join us online and watch one try, live. ​In this session I'll demo ARTEX, an open-source, LLM-driven penetration testing…",
    "source": "STL Cyber (St. Louis)",
-   "status": "listed",
-   "cancelReason": null,
+   "status": "cancelled",
+   "cancelReason": "No longer listed by the organizer",
    "rsvp": {
     "going": 7,
     "max": 0,
@@ -1774,7 +1777,8 @@
     "red"
    ],
    "firstSeen": "2026-12-04T22:06-05:00",
-   "seq": 0
+   "seq": 1,
+   "cancelledAt": "2026-12-06T21:53-05:00"
   },
   {
    "title": "Black Hat Europe 2026",
@@ -1970,7 +1974,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 13,
+    "going": 14,
     "max": 0,
     "waitlist": 0,
     "full": false
@@ -2081,7 +2085,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 16,
+    "going": 18,
     "max": 0,
     "waitlist": 0,
     "full": false
@@ -2157,7 +2161,7 @@
     "max": 0,
     "waitlist": 0,
     "full": false,
-    "left": 141,
+    "left": 133,
     "near": false
    },
    "tracks": [],
@@ -2259,7 +2263,7 @@
     "max": 0,
     "waitlist": 0,
     "full": false,
-    "left": 46,
+    "left": 43,
     "near": false
    },
    "tracks": [],
@@ -2436,7 +2440,7 @@
     "max": 0,
     "waitlist": 0,
     "full": false,
-    "left": 4,
+    "left": 3,
     "near": true
    },
    "tracks": [],
@@ -2548,7 +2552,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 142,
+    "going": 143,
     "max": 280,
     "waitlist": 0,
     "full": false
@@ -2630,6 +2634,35 @@
    "lat": 40.713,
    "lng": -74.006,
    "firstSeen": "2026-11-29T00:38-05:00",
+   "seq": 0
+  },
+  {
+   "id": "05f16ef9177e",
+   "title": "A deep dive into AI & CYBERSECURITY",
+   "start": "2026-12-08T19:00+00:00",
+   "end": "2026-12-08T20:30+00:00",
+   "allDay": false,
+   "tz": null,
+   "venue": "Online",
+   "online": true,
+   "city": "Online",
+   "country": "Online",
+   "metro": "Online",
+   "state": "",
+   "format": "Online",
+   "cost": "Check listing",
+   "tags": [
+    "ai",
+    "cyber"
+   ],
+   "kind": "Meetup",
+   "url": "https://events.vtools.ieee.org/m/600422",
+   "about": "",
+   "source": "Cybersecurity conference calendar (Smart Calendars)",
+   "status": "listed",
+   "cancelReason": null,
+   "tracks": [],
+   "firstSeen": "2026-12-06T21:53-05:00",
    "seq": 0
   },
   {
@@ -2769,7 +2802,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 4,
+    "going": 5,
     "max": 0,
     "waitlist": 0,
     "full": false
@@ -2843,7 +2876,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 2,
+    "going": 3,
     "max": 0,
     "waitlist": 0,
     "full": false
@@ -2880,7 +2913,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 2,
+    "going": 3,
     "max": 0,
     "waitlist": 0,
     "full": false
@@ -3289,7 +3322,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 7,
+    "going": 8,
     "max": 0,
     "waitlist": 0,
     "full": false
@@ -3897,7 +3930,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 12,
+    "going": 13,
     "max": 35,
     "waitlist": 0,
     "full": false
@@ -4044,7 +4077,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 238,
+    "going": 240,
     "max": 0,
     "waitlist": 0,
     "full": false,
@@ -4256,7 +4289,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 25,
+    "going": 26,
     "max": 0,
     "waitlist": 0,
     "full": false
@@ -4579,7 +4612,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 22,
+    "going": 23,
     "max": 0,
     "waitlist": 0,
     "full": false
@@ -5081,7 +5114,7 @@
     "max": 0,
     "waitlist": 0,
     "full": false,
-    "left": 51,
+    "left": 49,
     "near": false
    },
    "tracks": [],
@@ -5158,7 +5191,7 @@
     "max": 0,
     "waitlist": 0,
     "full": false,
-    "left": 59,
+    "left": 58,
     "near": false
    },
    "tracks": [],
@@ -5628,7 +5661,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 23,
+    "going": 25,
     "max": 150,
     "waitlist": 0,
     "full": false
@@ -5810,7 +5843,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 61,
+    "going": 63,
     "max": 0,
     "waitlist": 0,
     "full": false
@@ -5819,6 +5852,47 @@
    "lat": 40.736,
    "lng": -74.172,
    "firstSeen": "2026-12-06T15:07-05:00",
+   "seq": 0
+  },
+  {
+   "id": "460c416a6f46",
+   "title": "Breaking Models 🚨AI Security",
+   "start": "2026-12-12T14:30-08:00",
+   "end": "2026-12-12T16:30-08:00",
+   "allDay": false,
+   "tz": "America/Los_Angeles",
+   "venue": "Location on listing",
+   "online": false,
+   "city": "San Francisco",
+   "country": "United States",
+   "metro": "San Francisco Bay Area",
+   "state": "CA",
+   "format": "In person",
+   "cost": "Check listing",
+   "tags": [
+    "ai",
+    "cyber"
+   ],
+   "kind": "Meetup",
+   "url": "https://www.meetup.com/bay-area-ai-security-research/events/317727776/",
+   "about": "Breaking Models 🚨 AI Security Research Breaking Models 🚨 AI Security AI security meetup. Real attacks on AI apps, live demos, and what actually stops them. Beginners welcome. Build the LLM gateway (hands-on) (OWASP…",
+   "source": "Bay Area AI Security Research",
+   "status": "listed",
+   "cancelReason": null,
+   "rsvp": {
+    "going": 1,
+    "max": 0,
+    "waitlist": 0,
+    "full": false
+   },
+   "tracks": [
+    "beginner",
+    "appsec",
+    "ai"
+   ],
+   "lat": 37.788,
+   "lng": -122.408,
+   "firstSeen": "2026-12-06T21:53-05:00",
    "seq": 0
   },
   {
@@ -5846,7 +5920,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 15,
+    "going": 16,
     "max": 0,
     "waitlist": 0,
     "full": false
@@ -5958,7 +6032,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 7,
+    "going": 8,
     "max": 15,
     "waitlist": 0,
     "full": false
@@ -6079,6 +6153,43 @@
    "lat": 37.788,
    "lng": -122.408,
    "firstSeen": "2026-12-01T05:11-05:00",
+   "seq": 0
+  },
+  {
+   "id": "a4a8b8d808af",
+   "title": "Coding without AI",
+   "start": "2026-12-13T16:00-08:00",
+   "end": "2026-12-13T18:00-08:00",
+   "allDay": false,
+   "tz": "America/Los_Angeles",
+   "venue": "Location on listing",
+   "online": false,
+   "city": "San Francisco",
+   "country": "United States",
+   "metro": "San Francisco Bay Area",
+   "state": "CA",
+   "format": "In person",
+   "cost": "Check listing",
+   "tags": [
+    "ai",
+    "cyber"
+   ],
+   "kind": "Meetup",
+   "url": "https://www.meetup.com/noisebridge/events/317730138/",
+   "about": "Noisebridge Hackerspace This is a meetup for people that want to practice writing code by hand without the use of AI. It's about keeping up our skills and bring back the fun of writing code. This is not an anti AI…",
+   "source": "Noisebridge Hackerspace",
+   "status": "listed",
+   "cancelReason": null,
+   "rsvp": {
+    "going": 5,
+    "max": 0,
+    "waitlist": 0,
+    "full": false
+   },
+   "tracks": [],
+   "lat": 37.788,
+   "lng": -122.408,
+   "firstSeen": "2026-12-06T21:53-05:00",
    "seq": 0
   },
   {
@@ -6324,7 +6435,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 63,
+    "going": 64,
     "max": 0,
     "waitlist": 0,
     "full": false
@@ -6624,7 +6735,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 16,
+    "going": 17,
     "max": 0,
     "waitlist": 0,
     "full": false
@@ -6700,7 +6811,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 1,
+    "going": 2,
     "max": 0,
     "waitlist": 0,
     "full": false
@@ -7057,7 +7168,7 @@
     "max": 0,
     "waitlist": 0,
     "full": false,
-    "left": 5,
+    "left": 4,
     "near": true
    },
    "tracks": [],
@@ -7205,7 +7316,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 80,
+    "going": 81,
     "max": 90,
     "waitlist": 0,
     "full": false
@@ -7998,7 +8109,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 61,
+    "going": 62,
     "max": 0,
     "waitlist": 0,
     "full": false
@@ -8119,6 +8230,36 @@
    "lat": 37.788,
    "lng": -122.408,
    "firstSeen": "2026-12-05T21:46-05:00",
+   "seq": 0
+  },
+  {
+   "id": "a87ed7152e8e",
+   "title": "Agent Demo Night (w/ The AI Collective)",
+   "start": "2026-12-16T22:30+00:00",
+   "end": "2026-12-17T01:30+00:00",
+   "allDay": false,
+   "tz": null,
+   "venue": "Tech North Atlanta",
+   "online": false,
+   "city": "Alpharetta",
+   "country": "United States",
+   "metro": "Alpharetta",
+   "state": "GA",
+   "format": "In person",
+   "cost": "Check listing",
+   "tags": [
+    "ai"
+   ],
+   "kind": "Meetup",
+   "url": "https://luma.com/genai-collective",
+   "about": "Address: Tech North Atlanta Ste 130 Alpharetta, GA United States",
+   "source": "The AI Collective",
+   "status": "listed",
+   "cancelReason": null,
+   "tracks": [],
+   "lat": 34.076,
+   "lng": -84.295,
+   "firstSeen": "2026-12-06T21:53-05:00",
    "seq": 0
   },
   {
@@ -8381,7 +8522,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 21,
+    "going": 22,
     "max": 0,
     "waitlist": 0,
     "full": false
@@ -8419,7 +8560,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 11,
+    "going": 12,
     "max": 0,
     "waitlist": 0,
     "full": false
@@ -8612,6 +8753,42 @@
    "lat": 39.739,
    "lng": -104.985,
    "firstSeen": "2026-11-29T00:38-05:00",
+   "seq": 0
+  },
+  {
+   "id": "f461945d520e",
+   "title": "Boston Security December Meetup",
+   "start": "2026-12-17T18:30-05:00",
+   "end": "2026-12-17T20:30-05:00",
+   "allDay": false,
+   "tz": "America/New_York",
+   "venue": "Location on listing",
+   "online": false,
+   "city": "Boston",
+   "country": "United States",
+   "metro": "Boston area",
+   "state": "MA",
+   "format": "In person",
+   "cost": "Check listing",
+   "tags": [
+    "cyber"
+   ],
+   "kind": "Meetup",
+   "url": "https://www.meetup.com/the-boston-security-meetup/events/317698823/",
+   "about": "Boston Security Meetup Important Notices Registration and check-in. We use Meetup's QR code check-in, so only registered attendees get in. There is no entry without a confirmed RSVP. Bring a photo ID. Our venues give…",
+   "source": "Boston Security Meetup",
+   "status": "listed",
+   "cancelReason": null,
+   "rsvp": {
+    "going": 9,
+    "max": 136,
+    "waitlist": 0,
+    "full": false
+   },
+   "tracks": [],
+   "lat": 42.359,
+   "lng": -71.058,
+   "firstSeen": "2026-12-06T21:53-05:00",
    "seq": 0
   },
   {
@@ -9233,7 +9410,7 @@
   },
   {
    "id": "fa0eafcc9aac",
-   "title": "LOCAL 5G, AI & CYBER GROUP WORKSHOP: LoneStar Fabric invited speaker SRS and OCUDU roadmap",
+   "title": "IEEE Lone Star Section – Advanced Wireless, AI, Quantum & Cybersecurity Consortium Technical Workshop: Invited Speakers - Software Radio Systems (SRS) and OCUDU Roadmap",
    "start": "2026-12-18T18:30+00:00",
    "end": "2026-12-19T00:30+00:00",
    "allDay": false,
@@ -9330,6 +9507,45 @@
    "lat": 30.265,
    "lng": -97.747,
    "firstSeen": "2026-11-15T12:04-05:00",
+   "seq": 0
+  },
+  {
+   "id": "74529c39491f",
+   "title": "Breaking Models 🚨AI Security",
+   "start": "2026-12-19T14:30-08:00",
+   "end": "2026-12-19T16:30-08:00",
+   "allDay": false,
+   "tz": "America/Los_Angeles",
+   "venue": "Location on listing",
+   "online": false,
+   "city": "San Francisco",
+   "country": "United States",
+   "metro": "San Francisco Bay Area",
+   "state": "CA",
+   "format": "In person",
+   "cost": "Free",
+   "tags": [
+    "ai",
+    "cyber"
+   ],
+   "kind": "Meetup",
+   "url": "https://www.meetup.com/bay-area-ai-security-research/events/317729538/",
+   "about": "Breaking Models 🚨 AI Security Research Breaking Models 🚨 AI Security A free AI security meetup. Each session breaks down real attacks on AI models and agents: how they work, and what actually stops them. Many sessions…",
+   "source": "Bay Area AI Security Research",
+   "status": "listed",
+   "cancelReason": null,
+   "rsvp": {
+    "going": 1,
+    "max": 0,
+    "waitlist": 0,
+    "full": false
+   },
+   "tracks": [
+    "ai"
+   ],
+   "lat": 37.788,
+   "lng": -122.408,
+   "firstSeen": "2026-12-06T21:53-05:00",
    "seq": 0
   },
   {
@@ -9501,6 +9717,44 @@
    "lat": 40.441,
    "lng": -80.003,
    "firstSeen": "2026-11-26T18:15-05:00",
+   "seq": 0
+  },
+  {
+   "id": "6db6daa6463a",
+   "title": "Codex Community Meetup: Charlotte, NC",
+   "start": "2026-12-20T16:00+00:00",
+   "end": "2026-12-20T17:00+00:00",
+   "allDay": false,
+   "tz": null,
+   "venue": "Location on listing",
+   "online": false,
+   "city": "Charlotte",
+   "country": "United States",
+   "metro": "Charlotte",
+   "state": "NC",
+   "format": "In person",
+   "cost": "Check listing",
+   "tags": [
+    "ai"
+   ],
+   "kind": "Meetup",
+   "url": "https://luma.com/event/evt-1U4I1rKiMZMVJ7h",
+   "about": "Address: Check event page for more details.",
+   "source": "AI Collective Atlanta",
+   "status": "listed",
+   "cancelReason": null,
+   "rsvp": {
+    "going": 29,
+    "max": 0,
+    "waitlist": 0,
+    "full": false,
+    "left": 71,
+    "near": false
+   },
+   "tracks": [],
+   "lat": 35.227,
+   "lng": -80.843,
+   "firstSeen": "2026-12-06T21:53-05:00",
    "seq": 0
   },
   {
@@ -10226,6 +10480,83 @@
    "firstSeen": "2026-11-15T17:32-05:00",
    "seq": 1,
    "cancelledAt": "2026-12-05T13:47-05:00"
+  },
+  {
+   "id": "472f4569d964",
+   "title": "Breaking Models 🚨AI Security",
+   "start": "2026-12-26T14:30-08:00",
+   "end": "2026-12-26T16:30-08:00",
+   "allDay": false,
+   "tz": "America/Los_Angeles",
+   "venue": "Location on listing",
+   "online": false,
+   "city": "San Francisco",
+   "country": "United States",
+   "metro": "San Francisco Bay Area",
+   "state": "CA",
+   "format": "In person",
+   "cost": "Free",
+   "tags": [
+    "ai",
+    "cyber"
+   ],
+   "kind": "Meetup",
+   "url": "https://www.meetup.com/bay-area-ai-security-research/events/317729544/",
+   "about": "Breaking Models 🚨 AI Security Research Breaking Models 🚨 AI Security A free AI security meetup. Each session breaks down real attacks on AI models and agents: how they work, and what actually stops them. Many sessions…",
+   "source": "Bay Area AI Security Research",
+   "status": "listed",
+   "cancelReason": null,
+   "rsvp": {
+    "going": 1,
+    "max": 0,
+    "waitlist": 0,
+    "full": false
+   },
+   "tracks": [
+    "ai"
+   ],
+   "lat": 37.788,
+   "lng": -122.408,
+   "firstSeen": "2026-12-06T21:53-05:00",
+   "seq": 0
+  },
+  {
+   "id": "2b7293562c04",
+   "title": "NYC Red Team Study Group!",
+   "start": "2026-12-26T18:00-05:00",
+   "end": "2026-12-26T19:00-05:00",
+   "allDay": false,
+   "tz": "America/New_York",
+   "venue": "Location on listing",
+   "online": false,
+   "city": "New York",
+   "country": "United States",
+   "metro": "New York area",
+   "state": "NY",
+   "format": "In person",
+   "cost": "Check listing",
+   "tags": [
+    "cyber"
+   ],
+   "kind": "Meetup",
+   "url": "https://www.meetup.com/hackmanhattan/events/316229060/",
+   "about": "Hack Manhattan Hey there! We're kicking off a bi-weekly Ethical Red Team Study Group every Saturday for anyone stoked about diving into the world of cybersecurity and red teaming. This is a chill, collaborative space…",
+   "source": "Hack Manhattan",
+   "status": "listed",
+   "cancelReason": null,
+   "rsvp": {
+    "going": 4,
+    "max": 15,
+    "waitlist": 0,
+    "full": false
+   },
+   "tracks": [
+    "red"
+   ],
+   "lat": 40.713,
+   "lng": -74.006,
+   "firstSeen": "2026-12-06T21:53-05:00",
+   "seq": 0
   },
   {
    "title": "40C3: Chaos Communication Congress",
@@ -11228,6 +11559,39 @@
    "seq": 0
   },
   {
+   "id": "b5bfbe1064ba",
+   "title": "Breaking Models 🚨AI Security",
+   "start": "2027-01-02T14:30-08:00",
+   "end": "2027-01-02T16:30-08:00",
+   "allDay": false,
+   "tz": "America/Los_Angeles",
+   "venue": "Location on listing",
+   "online": false,
+   "city": "San Francisco",
+   "country": "United States",
+   "metro": "San Francisco Bay Area",
+   "state": "CA",
+   "format": "In person",
+   "cost": "Free",
+   "tags": [
+    "ai",
+    "cyber"
+   ],
+   "kind": "Meetup",
+   "url": "https://www.meetup.com/bay-area-ai-security-research/events/317729549/",
+   "about": "Breaking Models 🚨 AI Security Research Breaking Models 🚨 AI Security A free AI security meetup. Each session breaks down real attacks on AI models and agents: how they work, and what actually stops them. Many sessions…",
+   "source": "Bay Area AI Security Research",
+   "status": "listed",
+   "cancelReason": null,
+   "tracks": [
+    "ai"
+   ],
+   "lat": 37.788,
+   "lng": -122.408,
+   "firstSeen": "2026-12-06T21:53-05:00",
+   "seq": 0
+  },
+  {
    "id": "b8f581589283",
    "title": "New Year. New Papers. ft. AIC Delhi Paper Club",
    "start": "2027-01-03T05:30+00:00",
@@ -11882,6 +12246,39 @@
    "seq": 0
   },
   {
+   "id": "a0e8536b40e5",
+   "title": "Breaking Models 🚨AI Security",
+   "start": "2027-01-09T14:30-08:00",
+   "end": "2027-01-09T16:30-08:00",
+   "allDay": false,
+   "tz": "America/Los_Angeles",
+   "venue": "Location on listing",
+   "online": false,
+   "city": "San Francisco",
+   "country": "United States",
+   "metro": "San Francisco Bay Area",
+   "state": "CA",
+   "format": "In person",
+   "cost": "Free",
+   "tags": [
+    "ai",
+    "cyber"
+   ],
+   "kind": "Meetup",
+   "url": "https://www.meetup.com/bay-area-ai-security-research/events/317729553/",
+   "about": "Breaking Models 🚨 AI Security Research Breaking Models 🚨 AI Security A free AI security meetup. Each session breaks down real attacks on AI models and agents: how they work, and what actually stops them. Many sessions…",
+   "source": "Bay Area AI Security Research",
+   "status": "listed",
+   "cancelReason": null,
+   "tracks": [
+    "ai"
+   ],
+   "lat": 37.788,
+   "lng": -122.408,
+   "firstSeen": "2026-12-06T21:53-05:00",
+   "seq": 0
+  },
+  {
    "id": "19dc65cf17e2",
    "title": "First Discussion at Cafe Intermezzo (Dunwoody): The Apple FBI iPhone case",
    "start": "2027-01-10T09:30-05:00",
@@ -12096,7 +12493,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 8,
+    "going": 10,
     "max": 0,
     "waitlist": 0,
     "full": false,
@@ -13872,7 +14269,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 57,
+    "going": 59,
     "max": 0,
     "waitlist": 0,
     "full": false,
