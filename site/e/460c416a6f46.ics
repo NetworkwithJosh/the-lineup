@@ -5,13 +5,13 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:460c416a6f46@the-lineup
-DTSTAMP:20261207T025637Z
+DTSTAMP:20261207T235346Z
 SEQUENCE:0
 DTSTART:20261212T223000Z
 DTEND:20261213T003000Z
 SUMMARY:Breaking Models 🚨AI Security
 LOCATION:Location on listing\, San Francisco\, United States
-DESCRIPTION:Breaking Models 🚨 AI Security Research Breaking Models 🚨 AI Security AI security meetup. Real attacks on AI apps\, live demos\, and what actually stops them. Beginners welcome. Build the LLM gateway (hands-on) (OWASP… https://www.meetup.com/bay-area-ai-security-research/events/317727776/
+DESCRIPTION:Breaking Models 🚨 AI Security Research Breaking Models 🚨 AI Security AI security meetup. Real attacks on AI apps\, live demos\, and what actually stops them. Beginners welcome. Steal an AI model (hands-on) This year… https://www.meetup.com/bay-area-ai-security-research/events/317727776/
 STATUS:CONFIRMED
 URL:https://www.meetup.com/bay-area-ai-security-research/events/317727776/
 BEGIN:VALARM

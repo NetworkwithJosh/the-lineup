@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Lineup//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:d7cb368e63da@the-lineup
+DTSTAMP:20261207T235346Z
+SEQUENCE:0
+DTSTART:20270102T000000Z
+DTEND:20270102T020000Z
+SUMMARY:DC862 - New Year\, New Meeting (01/01/2027)
+LOCATION:Location on listing\, Clifton\, United States
+DESCRIPTION:DC862 🏴‍☠️ (DEF CON Group) ☠️ Happy New Year from DC862 ☠️ Join us virtually for our first meeting 2027! Bring in the new year with discussions about consumer privacy from our very own c$\, group discussions about… https://www.meetup.com/defcon862/events/317740274/
+STATUS:CONFIRMED
+URL:https://www.meetup.com/defcon862/events/317740274/
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Tomorrow
+END:VALARM
+END:VEVENT
+END:VCALENDAR

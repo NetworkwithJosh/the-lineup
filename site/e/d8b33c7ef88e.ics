@@ -5,15 +5,15 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:d8b33c7ef88e@the-lineup
-DTSTAMP:20261207T025637Z
+DTSTAMP:20261207T235346Z
 SEQUENCE:0
 DTSTART:20261210T150000Z
 DTEND:20261210T173000Z
-SUMMARY:Vibin' Out Mornin' | AI Collective - Stamford | w/ The AI Collective
+SUMMARY:Vibin' Out Mornin' - Stamford | w/ The AI Collective
 LOCATION:Shippan Landing\, Stamford\, United States
-DESCRIPTION:Address: Shippan Landing\, 262 Harbor Dr 1st Floor\, Stamford\, CT 06902 https://luma.com/genai-collective
+DESCRIPTION:Address: Shippan Landing\, 262 Harbor Dr 1st Floor\, Stamford\, CT 06902 https://luma.com/aic-st-12-10
 STATUS:CONFIRMED
-URL:https://luma.com/genai-collective
+URL:https://luma.com/aic-st-12-10
 BEGIN:VALARM
 TRIGGER:-P1D
 ACTION:DISPLAY

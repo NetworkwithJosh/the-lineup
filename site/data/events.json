@@ -1,13 +1,13 @@
 {
- "generatedAt": "2026-12-06T21:53-05:00",
+ "generatedAt": "2026-12-07T18:50-05:00",
  "baselineAt": "2026-11-25T12:56-05:00",
  "scraperVersion": "2.6",
  "windowDays": 180,
- "count": 599,
+ "count": 600,
  "changes": {
-  "new": 140,
-  "updated": 7,
-  "cancelled": 27
+  "new": 133,
+  "updated": 6,
+  "cancelled": 25
  },
  "sources": [
   {
@@ -712,7 +712,7 @@
   {
    "source": "Boston Hackers",
    "ok": true,
-   "events": 0
+   "events": 1
   },
   {
    "source": "Boston Cybersecurity Meetup",
@@ -814,7 +814,7 @@
   {
    "source": "DC862 (North Jersey)",
    "ok": true,
-   "events": 0
+   "events": 1
   },
   {
    "source": "NYC Cybersecurity Meetup",
@@ -1384,7 +1384,7 @@
   {
    "source": "The AI Collective",
    "ok": true,
-   "events": 15
+   "events": 14
   },
   {
    "source": "NY AI Engineers",
@@ -1399,7 +1399,7 @@
   {
    "source": "AI Builders",
    "ok": true,
-   "events": 25
+   "events": 26
   },
   {
    "source": "TechEquity AI (Silicon Valley)",
@@ -1429,7 +1429,7 @@
   {
    "source": "confs.tech: data",
    "ok": true,
-   "events": 14
+   "events": 13
   },
   {
    "source": "confs.tech: general",
@@ -1527,35 +1527,6 @@
    "seq": 0
   },
   {
-   "id": "5eca38956f5f",
-   "title": "AICD Summit",
-   "start": "2026-12-05",
-   "end": "2026-12-06",
-   "allDay": true,
-   "tz": null,
-   "venue": "Tunis",
-   "online": false,
-   "city": "Tunis",
-   "country": "Tunisia",
-   "metro": "Tunis",
-   "state": "",
-   "format": "In person",
-   "cost": "Check listing",
-   "tags": [
-    "ai"
-   ],
-   "kind": "Conference",
-   "url": "https://aicommunitydays.ai/events/aicd-summit-2026",
-   "about": "",
-   "source": "confs.tech",
-   "status": "listed",
-   "tracks": [],
-   "lat": 36.8,
-   "lng": 10.186,
-   "firstSeen": "2026-11-16T15:30-05:00",
-   "seq": 0
-  },
-  {
    "id": "28b1c5d5e557",
    "title": "PyLadiesCon 2026",
    "start": "2026-12-05T19:00-06:00",
@@ -1594,191 +1565,6 @@
     "New venue: Location on listing"
    ],
    "changedAt": "2026-12-06T13:44-05:00"
-  },
-  {
-   "id": "ef7b15ad0d41",
-   "title": "First Discussion at Cafe Intermezzo (Dunwoody): The Apple FBI iPhone case",
-   "start": "2026-12-06T09:30-05:00",
-   "end": "2026-12-06T11:15-05:00",
-   "allDay": false,
-   "tz": "America/New_York",
-   "venue": "Location on listing",
-   "online": false,
-   "city": "Dunwoody",
-   "country": "United States",
-   "metro": "Dunwoody",
-   "state": "GA",
-   "format": "In person",
-   "cost": "Check listing",
-   "tags": [
-    "cyber"
-   ],
-   "kind": "Meetup",
-   "url": "https://www.meetup.com/atlanta-white-hat-hacking-the-acropolis-guard-meetup/events/317453419/",
-   "about": "Atlanta White Hat Hacking, The Acropolis Guard Meetup Cafe Intermezzo off Ashford Dunwoody, across the street from Perimeter Mall, is accessible by MARTA (take the red-line to Dunwoody Station, walk through the mall…",
-   "source": "Atlanta White Hat Hacking, The Acropolis Guard Meetup",
-   "status": "cancelled",
-   "cancelReason": "No longer listed by the organizer",
-   "rsvp": {
-    "going": 1,
-    "max": 0,
-    "waitlist": 0,
-    "full": false
-   },
-   "tracks": [],
-   "lat": 33.946,
-   "lng": -84.334,
-   "firstSeen": "2026-11-26T18:15-05:00",
-   "seq": 1,
-   "cancelledAt": "2026-12-06T13:44-05:00"
-  },
-  {
-   "id": "3bf3fd7092bf",
-   "title": "1 Hour Hackathon + Presentations!",
-   "start": "2026-12-06T11:00-08:00",
-   "end": "2026-12-06T13:00-08:00",
-   "allDay": false,
-   "tz": "America/Los_Angeles",
-   "venue": "Online",
-   "online": true,
-   "city": "Online",
-   "country": "Online",
-   "metro": "Online",
-   "state": "",
-   "format": "Online",
-   "cost": "Check listing",
-   "tags": [
-    "cyber"
-   ],
-   "kind": "Meetup",
-   "url": "https://www.meetup.com/seattlejs/events/316724933/",
-   "about": "Seattle JS Join us every other week for a Seattle JS Hackathon session stewarded through frg.earth . These sessions are for builders, researchers, designers, and technically curious people who want focused time to make…",
-   "source": "Seattle JS",
-   "status": "cancelled",
-   "cancelReason": "No longer listed by the organizer",
-   "rsvp": {
-    "going": 1,
-    "max": 0,
-    "waitlist": 0,
-    "full": false
-   },
-   "tracks": [],
-   "firstSeen": "2026-12-06T13:44-05:00",
-   "seq": 1,
-   "cancelledAt": "2026-12-06T21:53-05:00"
-  },
-  {
-   "id": "671e250ef235",
-   "title": "Open Source System Administration Study Group",
-   "start": "2026-12-06T14:00-05:00",
-   "end": "2026-12-06T17:00-05:00",
-   "allDay": false,
-   "tz": "America/New_York",
-   "venue": "Location on listing",
-   "online": false,
-   "city": "New York",
-   "country": "United States",
-   "metro": "New York area",
-   "state": "NY",
-   "format": "In person",
-   "cost": "Check listing",
-   "tags": [
-    "cyber",
-    "it"
-   ],
-   "kind": "Meetup",
-   "url": "https://www.meetup.com/hackmanhattan/events/316952669/",
-   "about": "Hack Manhattan This group will learn about system administration topics with hands-on collaborative learning on a homelab setup of four Dell servers. A description of this session's plan in down below. We’ll deploy…",
-   "source": "Hack Manhattan",
-   "status": "cancelled",
-   "cancelReason": "No longer listed by the organizer",
-   "rsvp": {
-    "going": 12,
-    "max": 12,
-    "waitlist": 0,
-    "full": true
-   },
-   "tracks": [],
-   "lat": 40.713,
-   "lng": -74.006,
-   "firstSeen": "2026-11-26T18:15-05:00",
-   "seq": 1,
-   "cancelledAt": "2026-12-06T21:53-05:00"
-  },
-  {
-   "id": "d9c4d904c8b1",
-   "title": "Laser Cutter Safety Training",
-   "start": "2026-12-06T14:00-08:00",
-   "end": "2026-12-06T16:00-08:00",
-   "allDay": false,
-   "tz": "America/Los_Angeles",
-   "venue": "Location on listing",
-   "online": false,
-   "city": "San Francisco",
-   "country": "United States",
-   "metro": "San Francisco Bay Area",
-   "state": "CA",
-   "format": "In person",
-   "cost": "Check listing",
-   "tags": [
-    "cyber"
-   ],
-   "kind": "Meetup",
-   "url": "https://www.meetup.com/noisebridge/events/317307970/",
-   "about": "Noisebridge Hackerspace Learn how to be safe while using the laser cutter! We have a 150W, CO2 laser cutter with a 3 x 4 ft bed. This training is required to use the laser cutter because we don't want people setting our…",
-   "source": "Noisebridge Hackerspace",
-   "status": "cancelled",
-   "cancelReason": "No longer listed by the organizer",
-   "rsvp": {
-    "going": 3,
-    "max": 4,
-    "waitlist": 0,
-    "full": false
-   },
-   "tracks": [],
-   "lat": 37.788,
-   "lng": -122.408,
-   "firstSeen": "2026-11-26T18:15-05:00",
-   "seq": 1,
-   "cancelledAt": "2026-12-06T21:53-05:00"
-  },
-  {
-   "id": "8634773e867a",
-   "title": "Can an Agentic AI System Hack A Java Service? A Live AI Pentest with ARTEX",
-   "start": "2026-12-06T15:30-06:00",
-   "end": "2026-12-06T17:00-06:00",
-   "allDay": false,
-   "tz": "America/Chicago",
-   "venue": "Online",
-   "online": true,
-   "city": "Online",
-   "country": "Online",
-   "metro": "Online",
-   "state": "",
-   "format": "Online",
-   "cost": "Check listing",
-   "tags": [
-    "ai",
-    "cyber"
-   ],
-   "kind": "Meetup",
-   "url": "https://www.meetup.com/stl-cyber-meetup/events/317710402/",
-   "about": "STL CYBER Meetup Can an LLM-powered agentic AI system run a penetration test from start to finish? Join us online and watch one try, live. ​In this session I'll demo ARTEX, an open-source, LLM-driven penetration testing…",
-   "source": "STL Cyber (St. Louis)",
-   "status": "cancelled",
-   "cancelReason": "No longer listed by the organizer",
-   "rsvp": {
-    "going": 7,
-    "max": 0,
-    "waitlist": 0,
-    "full": false
-   },
-   "tracks": [
-    "red"
-   ],
-   "firstSeen": "2026-12-04T22:06-05:00",
-   "seq": 1,
-   "cancelledAt": "2026-12-06T21:53-05:00"
   },
   {
    "title": "Black Hat Europe 2026",
@@ -1950,6 +1736,40 @@
    "seq": 0
   },
   {
+   "id": "01d134b34e29",
+   "title": "Shakespeare Night Presents: Oscar Wilde's \"The Importance of Being Earnest\"",
+   "start": "2026-12-07T19:00-05:00",
+   "end": "2026-12-07T21:00-05:00",
+   "allDay": false,
+   "tz": "America/New_York",
+   "venue": "Online",
+   "online": true,
+   "city": "Online",
+   "country": "Online",
+   "metro": "Online",
+   "state": "",
+   "format": "Online",
+   "cost": "Check listing",
+   "tags": [
+    "cyber"
+   ],
+   "kind": "Meetup",
+   "url": "https://www.meetup.com/hackmanhattan/events/317731827/",
+   "about": "Hack Manhattan Per the wishes of one of our attendees, I'd like to start, this evening, on Oscar Wilde's 1895 play, \"The Importance of Being Earnest\". You can find the text, e.g., at Projcect Gutenberg: Here's a snippet…",
+   "source": "Hack Manhattan",
+   "status": "listed",
+   "cancelReason": null,
+   "rsvp": {
+    "going": 5,
+    "max": 14,
+    "waitlist": 0,
+    "full": false
+   },
+   "tracks": [],
+   "firstSeen": "2026-12-07T18:50-05:00",
+   "seq": 0
+  },
+  {
    "id": "a87c5825f613",
    "title": "DC512 December Meetup",
    "start": "2026-12-07T19:00-06:00",
@@ -1974,7 +1794,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 14,
+    "going": 18,
     "max": 0,
     "waitlist": 0,
     "full": false
@@ -2013,7 +1833,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 1,
+    "going": 3,
     "max": 0,
     "waitlist": 0,
     "full": false
@@ -2049,7 +1869,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 1,
+    "going": 3,
     "max": 0,
     "waitlist": 0,
     "full": false
@@ -2085,7 +1905,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 18,
+    "going": 16,
     "max": 0,
     "waitlist": 0,
     "full": false
@@ -2161,7 +1981,7 @@
     "max": 0,
     "waitlist": 0,
     "full": false,
-    "left": 133,
+    "left": 123,
     "near": false
    },
    "tracks": [],
@@ -2263,7 +2083,7 @@
     "max": 0,
     "waitlist": 0,
     "full": false,
-    "left": 43,
+    "left": 36,
     "near": false
    },
    "tracks": [],
@@ -2298,7 +2118,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 2,
+    "going": 3,
     "max": 0,
     "waitlist": 0,
     "full": false
@@ -2402,7 +2222,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 16,
+    "going": 17,
     "max": 0,
     "waitlist": 0,
     "full": false
@@ -2440,8 +2260,8 @@
     "max": 0,
     "waitlist": 0,
     "full": false,
-    "left": 3,
-    "near": true
+    "left": 8,
+    "near": false
    },
    "tracks": [],
    "lat": 60.167,
@@ -2552,7 +2372,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 143,
+    "going": 151,
     "max": 280,
     "waitlist": 0,
     "full": false
@@ -2591,7 +2411,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 11,
+    "going": 12,
     "max": 0,
     "waitlist": 0,
     "full": false
@@ -3021,7 +2841,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 15,
+    "going": 17,
     "max": 0,
     "waitlist": 0,
     "full": false
@@ -3246,7 +3066,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 24,
+    "going": 32,
     "max": 0,
     "waitlist": 0,
     "full": false,
@@ -3289,7 +3109,7 @@
     "max": 0,
     "waitlist": 0,
     "full": false,
-    "left": 98,
+    "left": 96,
     "near": false
    },
    "tracks": [],
@@ -3322,7 +3142,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 8,
+    "going": 9,
     "max": 0,
     "waitlist": 0,
     "full": false
@@ -3509,7 +3329,7 @@
     "max": 0,
     "waitlist": 0,
     "full": false,
-    "left": 45,
+    "left": 39,
     "near": false
    },
    "tracks": [],
@@ -3748,11 +3568,7 @@
    "lat": 42.606,
    "lng": -83.15,
    "firstSeen": "2026-11-29T00:38-05:00",
-   "seq": 1,
-   "changes": [
-    "Now Dec 9 at 2:00 PM (was Dec 9 at 4:30 PM)"
-   ],
-   "changedAt": "2026-11-30T18:26-05:00"
+   "seq": 1
   },
   {
    "id": "68493921ee06",
@@ -3854,11 +3670,11 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 3,
+    "going": 9,
     "max": 0,
     "waitlist": 0,
     "full": false,
-    "left": 17,
+    "left": 11,
     "near": false
    },
    "tracks": [],
@@ -3930,7 +3746,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 13,
+    "going": 14,
     "max": 35,
     "waitlist": 0,
     "full": false
@@ -4077,7 +3893,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 240,
+    "going": 245,
     "max": 0,
     "waitlist": 0,
     "full": false,
@@ -4115,7 +3931,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 21,
+    "going": 27,
     "max": 0,
     "waitlist": 0,
     "full": false,
@@ -4192,7 +4008,7 @@
   },
   {
    "id": "535bde72a3f5",
-   "title": "CISO Collective by CloudSEK",
+   "title": "Cyber Collective: A networking dinner",
    "start": "2026-12-10T13:00+00:00",
    "end": "2026-12-10T15:00+00:00",
    "allDay": false,
@@ -4210,7 +4026,7 @@
     "cyber"
    ],
    "kind": "Meetup",
-   "url": "https://luma.com/cisocollectivecloudsek",
+   "url": "https://luma.com/cybercollectivedel",
    "about": "Address: Aloft by Marriott New Delhi Aerocity New Delhi, India",
    "source": "CloudSEK Events",
    "status": "listed",
@@ -4220,12 +4036,10 @@
     "max": 0,
     "waitlist": 0,
     "full": false,
-    "left": 30,
+    "left": 28,
     "near": false
    },
-   "tracks": [
-    "leaders"
-   ],
+   "tracks": [],
    "lat": 28.614,
    "lng": 77.209,
    "firstSeen": "2026-11-27T14:29-05:00",
@@ -4289,7 +4103,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 26,
+    "going": 25,
     "max": 0,
     "waitlist": 0,
     "full": false
@@ -4371,7 +4185,7 @@
   },
   {
    "id": "d8b33c7ef88e",
-   "title": "Vibin' Out Mornin' | AI Collective - Stamford | w/ The AI Collective",
+   "title": "Vibin' Out Mornin' - Stamford | w/ The AI Collective",
    "start": "2026-12-10T15:00+00:00",
    "end": "2026-12-10T17:30+00:00",
    "allDay": false,
@@ -4388,11 +4202,19 @@
     "ai"
    ],
    "kind": "Meetup",
-   "url": "https://luma.com/genai-collective",
+   "url": "https://luma.com/aic-st-12-10",
    "about": "Address: Shippan Landing, 262 Harbor Dr 1st Floor, Stamford, CT 06902",
    "source": "The AI Collective",
    "status": "listed",
    "cancelReason": null,
+   "rsvp": {
+    "going": 0,
+    "max": 0,
+    "waitlist": 0,
+    "full": false,
+    "left": 55,
+    "near": false
+   },
    "tracks": [],
    "lat": 41.053,
    "lng": -73.539,
@@ -4429,7 +4251,7 @@
     "max": 0,
     "waitlist": 0,
     "full": false,
-    "left": 95,
+    "left": 85,
     "near": false
    },
    "tracks": [],
@@ -4498,7 +4320,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 75,
+    "going": 80,
     "max": 0,
     "waitlist": 0,
     "full": false
@@ -4612,7 +4434,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 23,
+    "going": 25,
     "max": 0,
     "waitlist": 0,
     "full": false
@@ -4713,7 +4535,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 14,
+    "going": 15,
     "max": 0,
     "waitlist": 0,
     "full": false
@@ -5007,7 +4829,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 2,
+    "going": 3,
     "max": 0,
     "waitlist": 0,
     "full": false
@@ -5114,7 +4936,7 @@
     "max": 0,
     "waitlist": 0,
     "full": false,
-    "left": 49,
+    "left": 46,
     "near": false
    },
    "tracks": [],
@@ -5191,7 +5013,7 @@
     "max": 0,
     "waitlist": 0,
     "full": false,
-    "left": 58,
+    "left": 51,
     "near": false
    },
    "tracks": [],
@@ -5464,13 +5286,14 @@
    "url": "https://luma.com/genai-collective",
    "about": "Address: Millennium Lakeview Hotel دبي, United Arab Emirates",
    "source": "The AI Collective",
-   "status": "listed",
-   "cancelReason": null,
+   "status": "cancelled",
+   "cancelReason": "No longer listed by the organizer",
    "tracks": [],
    "lat": 25.265,
    "lng": 55.292,
    "firstSeen": "2026-12-04T05:49-05:00",
-   "seq": 0
+   "seq": 1,
+   "cancelledAt": "2026-12-07T18:50-05:00"
   },
   {
    "id": "2d42df4820ec",
@@ -5661,7 +5484,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 25,
+    "going": 70,
     "max": 150,
     "waitlist": 0,
     "full": false
@@ -5699,7 +5522,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 13,
+    "going": 15,
     "max": 0,
     "waitlist": 0,
     "full": false
@@ -5843,7 +5666,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 63,
+    "going": 62,
     "max": 0,
     "waitlist": 0,
     "full": false
@@ -5875,7 +5698,7 @@
    ],
    "kind": "Meetup",
    "url": "https://www.meetup.com/bay-area-ai-security-research/events/317727776/",
-   "about": "Breaking Models 🚨 AI Security Research Breaking Models 🚨 AI Security AI security meetup. Real attacks on AI apps, live demos, and what actually stops them. Beginners welcome. Build the LLM gateway (hands-on) (OWASP…",
+   "about": "Breaking Models 🚨 AI Security Research Breaking Models 🚨 AI Security AI security meetup. Real attacks on AI apps, live demos, and what actually stops them. Beginners welcome. Steal an AI model (hands-on) This year…",
    "source": "Bay Area AI Security Research",
    "status": "listed",
    "cancelReason": null,
@@ -5887,7 +5710,6 @@
    },
    "tracks": [
     "beginner",
-    "appsec",
     "ai"
    ],
    "lat": 37.788,
@@ -5920,7 +5742,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 16,
+    "going": 17,
     "max": 0,
     "waitlist": 0,
     "full": false
@@ -5956,11 +5778,11 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 1,
+    "going": 2,
     "max": 0,
     "waitlist": 0,
     "full": false,
-    "left": 29,
+    "left": 28,
     "near": false
    },
    "tracks": [],
@@ -6032,7 +5854,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 8,
+    "going": 9,
     "max": 15,
     "waitlist": 0,
     "full": false
@@ -6181,7 +6003,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 5,
+    "going": 8,
     "max": 0,
     "waitlist": 0,
     "full": false
@@ -6435,7 +6257,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 64,
+    "going": 66,
     "max": 0,
     "waitlist": 0,
     "full": false
@@ -6471,7 +6293,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 3,
+    "going": 4,
     "max": 0,
     "waitlist": 0,
     "full": false
@@ -6543,7 +6365,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 18,
+    "going": 19,
     "max": 85,
     "waitlist": 0,
     "full": false
@@ -6657,7 +6479,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 8,
+    "going": 10,
     "max": 0,
     "waitlist": 0,
     "full": false
@@ -6696,7 +6518,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 6,
+    "going": 8,
     "max": 0,
     "waitlist": 0,
     "full": false
@@ -6774,7 +6596,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 3,
+    "going": 4,
     "max": 0,
     "waitlist": 0,
     "full": false
@@ -6885,7 +6707,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 2,
+    "going": 3,
     "max": 0,
     "waitlist": 0,
     "full": false
@@ -7168,8 +6990,8 @@
     "max": 0,
     "waitlist": 0,
     "full": false,
-    "left": 4,
-    "near": true
+    "left": 19,
+    "near": false
    },
    "tracks": [],
    "lat": 52.517,
@@ -7202,7 +7024,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 9,
+    "going": 8,
     "max": 0,
     "waitlist": 0,
     "full": false
@@ -7316,7 +7138,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 81,
+    "going": 82,
     "max": 90,
     "waitlist": 0,
     "full": false
@@ -7555,7 +7377,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 36,
+    "going": 37,
     "max": 0,
     "waitlist": 0,
     "full": false
@@ -7936,7 +7758,7 @@
    "rsvp": {
     "going": 50,
     "max": 50,
-    "waitlist": 2,
+    "waitlist": 4,
     "full": true
    },
    "tracks": [],
@@ -8147,7 +7969,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 6,
+    "going": 7,
     "max": 0,
     "waitlist": 0,
     "full": false
@@ -8596,7 +8418,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 1,
+    "going": 2,
     "max": 0,
     "waitlist": 0,
     "full": false
@@ -8709,7 +8531,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 4,
+    "going": 5,
     "max": 0,
     "waitlist": 0,
     "full": false
@@ -8780,7 +8602,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 9,
+    "going": 68,
     "max": 136,
     "waitlist": 0,
     "full": false
@@ -9066,7 +8888,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 2,
+    "going": 3,
     "max": 0,
     "waitlist": 0,
     "full": false
@@ -9137,7 +8959,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 82,
+    "going": 87,
     "max": 0,
     "waitlist": 0,
     "full": false,
@@ -9176,7 +8998,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 45,
+    "going": 48,
     "max": 0,
     "waitlist": 0,
     "full": false,
@@ -9319,7 +9141,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 0,
+    "going": 8,
     "max": 0,
     "waitlist": 0,
     "full": false,
@@ -9357,7 +9179,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 48,
+    "going": 51,
     "max": 0,
     "waitlist": 0,
     "full": false,
@@ -9744,11 +9566,11 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 29,
+    "going": 39,
     "max": 0,
     "waitlist": 0,
     "full": false,
-    "left": 71,
+    "left": 61,
     "near": false
    },
    "tracks": [],
@@ -9823,6 +9645,44 @@
    },
    "tracks": [],
    "firstSeen": "2026-12-03T07:38-05:00",
+   "seq": 0
+  },
+  {
+   "id": "8c6e7001e533",
+   "title": "AI Builders Muscat - Dec 21",
+   "start": "2026-12-21T14:00+00:00",
+   "end": "2026-12-21T17:00+00:00",
+   "allDay": false,
+   "tz": null,
+   "venue": "Innovation park muscat",
+   "online": false,
+   "city": "Innovation park muscat",
+   "country": "Oman",
+   "metro": "Innovation park muscat",
+   "state": "",
+   "format": "In person",
+   "cost": "Check listing",
+   "tags": [
+    "ai"
+   ],
+   "kind": "Meetup",
+   "url": "https://luma.com/mct-dec21",
+   "about": "Address: Innovation park muscat Innovation park muscat Sib, Oman",
+   "source": "AI Builders",
+   "status": "listed",
+   "cancelReason": null,
+   "rsvp": {
+    "going": 0,
+    "max": 0,
+    "waitlist": 0,
+    "full": false,
+    "left": null,
+    "near": false
+   },
+   "tracks": [],
+   "lat": 23.597,
+   "lng": 58.181,
+   "firstSeen": "2026-12-07T18:50-05:00",
    "seq": 0
   },
   {
@@ -10103,7 +9963,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 1,
+    "going": 2,
     "max": 0,
     "waitlist": 0,
     "full": false
@@ -10542,8 +10402,8 @@
    "url": "https://www.meetup.com/hackmanhattan/events/316229060/",
    "about": "Hack Manhattan Hey there! We're kicking off a bi-weekly Ethical Red Team Study Group every Saturday for anyone stoked about diving into the world of cybersecurity and red teaming. This is a chill, collaborative space…",
    "source": "Hack Manhattan",
-   "status": "listed",
-   "cancelReason": null,
+   "status": "cancelled",
+   "cancelReason": "No longer listed by the organizer",
    "rsvp": {
     "going": 4,
     "max": 15,
@@ -10556,7 +10416,8 @@
    "lat": 40.713,
    "lng": -74.006,
    "firstSeen": "2026-12-06T21:53-05:00",
-   "seq": 0
+   "seq": 1,
+   "cancelledAt": "2026-12-07T18:50-05:00"
   },
   {
    "title": "40C3: Chaos Communication Congress",
@@ -10590,6 +10451,42 @@
    "seq": 0
   },
   {
+   "id": "fc2bd8795eed",
+   "title": "First Discussion at Cafe Intermezzo (Dunwoody): The Apple FBI iPhone case",
+   "start": "2026-12-27T09:30-05:00",
+   "end": "2026-12-27T11:15-05:00",
+   "allDay": false,
+   "tz": "America/New_York",
+   "venue": "Location on listing",
+   "online": false,
+   "city": "Dunwoody",
+   "country": "United States",
+   "metro": "Dunwoody",
+   "state": "GA",
+   "format": "In person",
+   "cost": "Check listing",
+   "tags": [
+    "cyber"
+   ],
+   "kind": "Meetup",
+   "url": "https://www.meetup.com/atlanta-white-hat-hacking-the-acropolis-guard-meetup/events/317735502/",
+   "about": "Atlanta White Hat Hacking, The Acropolis Guard Meetup Cafe Intermezzo off Ashford Dunwoody, across the street from Perimeter Mall, is accessible by MARTA (take the red-line to Dunwoody Station, walk through the mall…",
+   "source": "Atlanta White Hat Hacking, The Acropolis Guard Meetup",
+   "status": "listed",
+   "cancelReason": null,
+   "rsvp": {
+    "going": 1,
+    "max": 0,
+    "waitlist": 0,
+    "full": false
+   },
+   "tracks": [],
+   "lat": 33.946,
+   "lng": -84.334,
+   "firstSeen": "2026-12-07T18:50-05:00",
+   "seq": 0
+  },
+  {
    "id": "e8b8c56626bb",
    "title": "First Discussion at Cafe Intermezzo (Dunwoody): The Apple FBI iPhone case",
    "start": "2026-12-27T09:30-05:00",
@@ -10611,8 +10508,8 @@
    "url": "https://www.meetup.com/atlanta-white-hat-hacking-the-acropolis-guard-meetup/events/mkrjslyjcqbkc/",
    "about": "Atlanta White Hat Hacking, The Acropolis Guard Meetup Cafe Intermezzo off Ashford Dunwoody, across the street from Perimeter Mall, is accessible by MARTA (take the red-line to Dunwoody Station, walk through the mall…",
    "source": "Atlanta White Hat Hacking, The Acropolis Guard Meetup",
-   "status": "listed",
-   "cancelReason": null,
+   "status": "cancelled",
+   "cancelReason": "No longer listed by the organizer",
    "rsvp": {
     "going": 1,
     "max": 0,
@@ -10623,7 +10520,8 @@
    "lat": 33.946,
    "lng": -84.334,
    "firstSeen": "2026-11-26T18:15-05:00",
-   "seq": 0
+   "seq": 1,
+   "cancelledAt": "2026-12-07T18:50-05:00"
   },
   {
    "id": "e80297f81f81",
@@ -11370,6 +11268,39 @@
    "seq": 0
   },
   {
+   "id": "d7cb368e63da",
+   "title": "DC862 - New Year, New Meeting (01/01/2027)",
+   "start": "2027-01-01T19:00-05:00",
+   "end": "2027-01-01T21:00-05:00",
+   "allDay": false,
+   "tz": "America/New_York",
+   "venue": "Location on listing",
+   "online": false,
+   "city": "Clifton",
+   "country": "United States",
+   "metro": "New York area",
+   "state": "NJ",
+   "format": "In person",
+   "cost": "Check listing",
+   "tags": [
+    "cyber"
+   ],
+   "kind": "Meetup",
+   "url": "https://www.meetup.com/defcon862/events/317740274/",
+   "about": "DC862 🏴‍☠️ (DEF CON Group) ☠️ Happy New Year from DC862 ☠️ Join us virtually for our first meeting 2027! Bring in the new year with discussions about consumer privacy from our very own c$, group discussions about…",
+   "source": "DC862 (North Jersey)",
+   "status": "listed",
+   "cancelReason": null,
+   "tracks": [
+    "grc",
+    "red"
+   ],
+   "lat": 40.858,
+   "lng": -74.164,
+   "firstSeen": "2026-12-07T18:50-05:00",
+   "seq": 0
+  },
+  {
    "id": "274994734892",
    "title": "Fort Smith 2600",
    "start": "2027-01-01T19:00-05:00",
@@ -11746,6 +11677,38 @@
    "seq": 0
   },
   {
+   "id": "a6329692236c",
+   "title": "DEF CON 610 Monthly Meetup",
+   "start": "2027-01-06T18:00-05:00",
+   "end": "2027-01-06T21:00-05:00",
+   "allDay": false,
+   "tz": "America/New_York",
+   "venue": "Location on listing",
+   "online": false,
+   "city": "Easton",
+   "country": "United States",
+   "metro": "Easton",
+   "state": "PA",
+   "format": "In person",
+   "cost": "Check listing",
+   "tags": [
+    "cyber"
+   ],
+   "kind": "Meetup",
+   "url": "https://www.meetup.com/defcon610/events/317741848/",
+   "about": "DEF CON 610 Welcome to DEF CON 610! Please join us the First Wednesday of the month at The Vault Brewing in Easton! Schedule: 6pm - 7pm Setup / Meet & Greet 7pm - Swap Starts General Stuff We Always Have: Lock picking…",
+   "source": "DC610 (Easton PA)",
+   "status": "listed",
+   "cancelReason": null,
+   "tracks": [
+    "red"
+   ],
+   "lat": 40.692,
+   "lng": -75.21,
+   "firstSeen": "2026-12-07T18:50-05:00",
+   "seq": 0
+  },
+  {
    "id": "f70e5b345e2e",
    "title": "DEF CON 610 Monthly Meetup",
    "start": "2027-01-06T18:00-05:00",
@@ -11767,15 +11730,16 @@
    "url": "https://www.meetup.com/defcon610/events/nqlpxtykccbjb/",
    "about": "DEF CON 610 Welcome to DEF CON 610! Please join us the First Wednesday of the month at The Vault Brewing in Easton! Schedule: 6pm - 7pm Setup / Meet & Greet 7pm - Swap Starts General Stuff We Always Have: Lock picking…",
    "source": "DC610 (Easton PA)",
-   "status": "listed",
-   "cancelReason": null,
+   "status": "cancelled",
+   "cancelReason": "No longer listed by the organizer",
    "tracks": [
     "red"
    ],
    "lat": 40.692,
    "lng": -75.21,
    "firstSeen": "2026-11-15T17:32-05:00",
-   "seq": 0
+   "seq": 1,
+   "cancelledAt": "2026-12-07T18:50-05:00"
   },
   {
    "id": "b498ca52898a",
@@ -12493,7 +12457,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 10,
+    "going": 17,
     "max": 0,
     "waitlist": 0,
     "full": false,
@@ -14269,7 +14233,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 59,
+    "going": 62,
     "max": 0,
     "waitlist": 0,
     "full": false,
@@ -15167,6 +15131,38 @@
    "lat": 41.564,
    "lng": -93.759,
    "firstSeen": "2026-11-16T08:15-05:00",
+   "seq": 0
+  },
+  {
+   "id": "5ace60f30edb",
+   "title": "Boston Hackers - February Meetup",
+   "start": "2027-02-04T19:00-05:00",
+   "end": "2027-02-04T21:00-05:00",
+   "allDay": false,
+   "tz": "America/New_York",
+   "venue": "**",
+   "online": false,
+   "city": "Boston",
+   "country": "United States",
+   "metro": "Boston area",
+   "state": "MA",
+   "format": "In person",
+   "cost": "Check listing",
+   "tags": [
+    "cyber"
+   ],
+   "kind": "Meetup",
+   "url": "https://www.meetup.com/boston-hackers/events/317739849/",
+   "about": "Boston Hackers Where: K logix headquarters @ 1319 Beacon St 1, Brookline, MA 02446 Learn more about us! Travel & Parking: Venue is Accessible from the T (green line) via the Coolidge Corner station. Street and garage…",
+   "source": "Boston Hackers",
+   "status": "listed",
+   "cancelReason": null,
+   "tracks": [
+    "red"
+   ],
+   "lat": 42.359,
+   "lng": -71.058,
+   "firstSeen": "2026-12-07T18:50-05:00",
    "seq": 0
   },
   {
@@ -16821,7 +16817,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 30,
+    "going": 31,
     "max": 0,
     "waitlist": 0,
     "full": false,
@@ -16946,7 +16942,7 @@
     "ai"
    ],
    "kind": "Meetup",
-   "url": "https://luma.com/ams-feb24",
+   "url": "https://luma.com/ai-builders",
    "about": "Address: StartDock Coworking Prins Hendrikkade StartDock Coworking Prins Hendrikkade Amsterdam, Netherlands",
    "source": "AI Builders",
    "status": "listed",
