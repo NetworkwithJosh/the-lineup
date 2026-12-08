@@ -5,13 +5,13 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:6eaa7195992d@the-lineup
-DTSTAMP:20261208T072105Z
+DTSTAMP:20261208T220019Z
 SEQUENCE:0
 DTSTART:20261215T033000Z
 DTEND:20261215T053000Z
-SUMMARY:Mozzi On Arduino (Circuit Hacking Mondays)
+SUMMARY:Soldering Basic [Late Hanukkah Celebration] (Circuit Hacking Mondays)
 LOCATION:Location on listing\, San Francisco\, United States
-DESCRIPTION:Noisebridge Hackerspace Mozzi is a library of audio functions that run on Arduino and ESP 32 microprocessors. Mozzi is a well documented collection of audio programs with example sketches\, detailed notes and a support… https://www.meetup.com/noisebridge/events/317172032/
+DESCRIPTION:Noisebridge Hackerspace This is a basic soldering class where we will be soldering a Star of David or Noisebridge Logo. This is a late Hanukkah Celebration class as well. We'll go over how to use the laser cutter too… https://www.meetup.com/noisebridge/events/317172032/
 STATUS:CONFIRMED
 URL:https://www.meetup.com/noisebridge/events/317172032/
 BEGIN:VALARM

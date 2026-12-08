@@ -1,13 +1,13 @@
 {
- "generatedAt": "2026-12-08T02:18-05:00",
+ "generatedAt": "2026-12-08T16:57-05:00",
  "baselineAt": "2026-11-25T12:56-05:00",
  "scraperVersion": "2.6",
  "windowDays": 180,
  "count": 599,
  "changes": {
-  "new": 138,
+  "new": 137,
   "updated": 6,
-  "cancelled": 24
+  "cancelled": 30
  },
  "sources": [
   {
@@ -219,7 +219,7 @@
   {
    "source": "AI Sec Eng SF Bay Area",
    "ok": true,
-   "events": 0
+   "events": 2
   },
   {
    "source": "Bay Area AI Security Research",
@@ -234,7 +234,7 @@
   {
    "source": "DevSecCon SF Bay Area",
    "ok": true,
-   "events": 0
+   "events": 2
   },
   {
    "source": "Women in Security Silicon Valley",
@@ -1299,7 +1299,7 @@
   {
    "source": "San Francisco Startup Pitch and Networking",
    "ok": true,
-   "events": 5
+   "events": 6
   },
   {
    "source": "Seattle 2600",
@@ -1339,7 +1339,7 @@
   {
    "source": "Tampa Cybersecurity Training",
    "ok": true,
-   "events": 2
+   "events": 1
   },
   {
    "source": "TechLife Cincinnati",
@@ -1384,7 +1384,7 @@
   {
    "source": "The AI Collective",
    "ok": true,
-   "events": 14
+   "events": 12
   },
   {
    "source": "NY AI Engineers",
@@ -1399,7 +1399,7 @@
   {
    "source": "AI Builders",
    "ok": true,
-   "events": 26
+   "events": 27
   },
   {
    "source": "TechEquity AI (Silicon Valley)",
@@ -1460,7 +1460,7 @@
    "source": "Eventbrite",
    "ok": true,
    "events": 15,
-   "note": "search failed for AK/Anchorage, AR/Little Rock, AR/Fayetteville, CA/San Francisco, CA/Los Angeles, CT/Hartford, CT/New Haven, DE/Wilmington, DE/Dover, GA/Atlanta, GA/Augusta, IA/Des Moines, IL/Chicago, KS/Wichita, KS/Kansas City, LA/New Orleans, LA/Baton Rouge, MD/Baltimore, MD/Columbia, MI/Detroit, MI/Grand Rapids, MO/St. Louis, MO/Kansas City, MT/Billings, MT/Missoula, ND/Fargo, NH/Manchester, NM/Albuquerque, NY/New York, NY/Albany, OK/Oklahoma City, OK/Tulsa, PA/Philadelphia, PA/Pittsburgh, SC/Columbia, SC/Charleston, TN/Nashville, TN/Knoxville, UT/Salt Lake City, VT/Burlington, WI/Milwaukee, WI/Madison, WY/Cheyenne"
+   "note": "search failed for AL/Huntsville, AL/Birmingham, AZ/Phoenix, AZ/Tucson, CO/Denver, CO/Colorado Springs, DC/Washington, FL/Miami, FL/Tampa, HI/Honolulu, ID/Boise, IN/Indianapolis, KY/Louisville, KY/Lexington, MA/Boston, ME/Portland, MN/Minneapolis, MS/Jackson, NC/Charlotte, NC/Raleigh, NE/Omaha, NE/Lincoln, NJ/Newark, NJ/Princeton, NV/Las Vegas, NV/Reno, OH/Columbus, OH/Cleveland, OR/Portland, RI/Providence, SD/Sioux Falls, TX/Austin, TX/Dallas, VA/Arlington, VA/Richmond, WA/Seattle, WV/Charleston"
   }
  ],
  "events": [
@@ -1778,8 +1778,8 @@
    "url": "https://luma.com/event/evt-1l7ZFrfsFo1nHBF",
    "about": "Address: Check event page for more details.",
    "source": "The AI Collective",
-   "status": "listed",
-   "cancelReason": null,
+   "status": "cancelled",
+   "cancelReason": "No longer listed by the organizer",
    "rsvp": {
     "going": 0,
     "max": 0,
@@ -1792,7 +1792,8 @@
    "lat": 3.152,
    "lng": 101.694,
    "firstSeen": "2026-12-03T07:38-05:00",
-   "seq": 0
+   "seq": 1,
+   "cancelledAt": "2026-12-08T16:57-05:00"
   },
   {
    "id": "4a8355fade1c",
@@ -1817,8 +1818,8 @@
    "url": "https://www.meetup.com/seattle-business-and-technology-meetup-group/events/317147654/",
    "about": "Seattle Business and Technology Meetup Group AI is finding its way into more areas of healthcare, from managing health data to supporting clinical workflows and improving everyday productivity. Join our live masterclass…",
    "source": "Seattle Business and Technology",
-   "status": "listed",
-   "cancelReason": null,
+   "status": "cancelled",
+   "cancelReason": "No longer listed by the organizer",
    "rsvp": {
     "going": 3,
     "max": 0,
@@ -1827,7 +1828,8 @@
    },
    "tracks": [],
    "firstSeen": "2026-11-26T13:18-05:00",
-   "seq": 1
+   "seq": 2,
+   "cancelledAt": "2026-12-08T16:57-05:00"
   },
   {
    "id": "c929ac90a9e9",
@@ -1851,8 +1853,8 @@
    "url": "https://www.meetup.com/tampa-cybersecurity-training/events/317162750/",
    "about": "Tampa Cybersecurity Training Come hang out and learn how to build real connections that actually matter in your networking game. A bigger network doesn't always create bigger opportunities. Many professionals focus on…",
    "source": "Tampa Cybersecurity Training",
-   "status": "listed",
-   "cancelReason": null,
+   "status": "cancelled",
+   "cancelReason": "No longer listed by the organizer",
    "rsvp": {
     "going": 6,
     "max": 0,
@@ -1861,7 +1863,8 @@
    },
    "tracks": [],
    "firstSeen": "2026-11-26T18:15-05:00",
-   "seq": 0
+   "seq": 1,
+   "cancelledAt": "2026-12-08T16:57-05:00"
   },
   {
    "id": "0a1ef5d3e4d6",
@@ -1886,8 +1889,8 @@
    "url": "https://www.meetup.com/new-jersey-business-and-tech-meetup/events/317147658/",
    "about": "New Jersey Business and Tech Meetup AI is finding its way into more areas of healthcare, from managing health data to supporting clinical workflows and improving everyday productivity. Join our live masterclass to…",
    "source": "NJ Business and Tech",
-   "status": "listed",
-   "cancelReason": null,
+   "status": "cancelled",
+   "cancelReason": "No longer listed by the organizer",
    "rsvp": {
     "going": 1,
     "max": 0,
@@ -1896,7 +1899,8 @@
    },
    "tracks": [],
    "firstSeen": "2026-11-16T15:30-05:00",
-   "seq": 1
+   "seq": 2,
+   "cancelledAt": "2026-12-08T16:57-05:00"
   },
   {
    "id": "f56c23eca08a",
@@ -1921,8 +1925,8 @@
    "url": "https://www.meetup.com/microsoft-reactor-new-york/events/317164505/",
    "about": "Microsoft Reactor New York Build an agentic AI experience with the GitHub Copilot SDK, integrating the agent with the .NET and Aspire backend and the M5Stack StackChan. Explore agent behaviors and tool use, then connect…",
    "source": "Microsoft Reactor New York",
-   "status": "listed",
-   "cancelReason": null,
+   "status": "cancelled",
+   "cancelReason": "No longer listed by the organizer",
    "rsvp": {
     "going": 17,
     "max": 0,
@@ -1931,7 +1935,8 @@
    },
    "tracks": [],
    "firstSeen": "2026-12-02T03:00-05:00",
-   "seq": 0
+   "seq": 1,
+   "cancelledAt": "2026-12-08T16:57-05:00"
   },
   {
    "id": "28c7558191e1",
@@ -1955,8 +1960,8 @@
    "url": "https://luma.com/aic-fi-12-8",
    "about": "Address: Maria 01 Event space, 2nd floor, Building 1 (Main building) Helsinki, Finland",
    "source": "The AI Collective",
-   "status": "listed",
-   "cancelReason": null,
+   "status": "cancelled",
+   "cancelReason": "No longer listed by the organizer",
    "rsvp": {
     "going": 0,
     "max": 0,
@@ -1969,7 +1974,8 @@
    "lat": 60.167,
    "lng": 24.944,
    "firstSeen": "2026-11-25T12:45-05:00",
-   "seq": 0
+   "seq": 1,
+   "cancelledAt": "2026-12-08T16:57-05:00"
   },
   {
    "id": "1e4beb3abcb5",
@@ -2074,7 +2080,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 154,
+    "going": 172,
     "max": 280,
     "waitlist": 0,
     "full": false
@@ -2324,7 +2330,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 7,
+    "going": 8,
     "max": 0,
     "waitlist": 0,
     "full": false
@@ -2472,7 +2478,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 15,
+    "going": 16,
     "max": 0,
     "waitlist": 0,
     "full": false
@@ -2543,7 +2549,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 17,
+    "going": 18,
     "max": 0,
     "waitlist": 0,
     "full": false
@@ -2768,7 +2774,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 32,
+    "going": 33,
     "max": 0,
     "waitlist": 0,
     "full": false,
@@ -2780,43 +2786,6 @@
    "lng": -122.408,
    "firstSeen": "2026-11-29T21:57-05:00",
    "seq": 0
-  },
-  {
-   "id": "6d400fb4fa62",
-   "title": "Middle East Threat Landscape 2027",
-   "start": "2026-12-09T07:00+00:00",
-   "end": "2026-12-09T07:30+00:00",
-   "allDay": false,
-   "tz": null,
-   "venue": "Location on listing",
-   "online": false,
-   "city": "Location on listing",
-   "country": "Unknown",
-   "metro": "",
-   "state": "",
-   "format": "In person",
-   "cost": "Check listing",
-   "tags": [
-    "ai",
-    "cyber"
-   ],
-   "kind": "Meetup",
-   "url": "https://luma.com/event/evt-cuZ0xJCCJeeu5V2",
-   "about": "",
-   "source": "CloudSEK Events",
-   "status": "listed",
-   "cancelReason": null,
-   "rsvp": {
-    "going": 0,
-    "max": 0,
-    "waitlist": 0,
-    "full": false,
-    "left": 96,
-    "near": false
-   },
-   "tracks": [],
-   "firstSeen": "2026-11-15T12:04-05:00",
-   "seq": 1
   },
   {
    "id": "a164d54e813d",
@@ -2844,7 +2813,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 10,
+    "going": 11,
     "max": 0,
     "waitlist": 0,
     "full": false
@@ -3298,7 +3267,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 18,
+    "going": 19,
     "max": 0,
     "waitlist": 0,
     "full": false
@@ -3595,7 +3564,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 252,
+    "going": 267,
     "max": 0,
     "waitlist": 0,
     "full": false,
@@ -3633,7 +3602,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 27,
+    "going": 29,
     "max": 0,
     "waitlist": 0,
     "full": false,
@@ -3738,7 +3707,7 @@
     "max": 0,
     "waitlist": 0,
     "full": false,
-    "left": 27,
+    "left": 8,
     "near": false
    },
    "tracks": [],
@@ -3800,7 +3769,7 @@
    ],
    "kind": "Meetup",
    "url": "https://www.meetup.com/the-boston-amazon-web-services-meetup-group/events/317650413/",
-   "about": "The bAWSton User Group Hello Everyone! We’re going to be participating in a multi-city AWS Jam Day from 1-4PM EST on Thursday, December 10th . AWS Jams are fun, competitive events where teams use virtual AWS accounts to…",
+   "about": "The bAWSton User Group Hello Everyone! It’s almost here! The Winter 2026 AWS Jam gives participants a chance to put their AWS skills to the test. Participants will form teams in the room (no need to form teams in…",
    "source": "AWS Boston",
    "status": "listed",
    "cancelReason": null,
@@ -3953,7 +3922,7 @@
     "max": 0,
     "waitlist": 0,
     "full": false,
-    "left": 72,
+    "left": 67,
     "near": false
    },
    "tracks": [],
@@ -4022,7 +3991,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 80,
+    "going": 83,
     "max": 0,
     "waitlist": 0,
     "full": false
@@ -4097,7 +4066,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 24,
+    "going": 25,
     "max": 0,
     "waitlist": 0,
     "full": false
@@ -4237,7 +4206,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 15,
+    "going": 18,
     "max": 0,
     "waitlist": 0,
     "full": false
@@ -4349,7 +4318,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 9,
+    "going": 10,
     "max": 0,
     "waitlist": 0,
     "full": false
@@ -4495,7 +4464,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 2,
+    "going": 3,
     "max": 0,
     "waitlist": 0,
     "full": false
@@ -4610,6 +4579,41 @@
    "seq": 1
   },
   {
+   "id": "23a5cced988f",
+   "title": "AI @Work: Community Builders in Action",
+   "start": "2026-12-10T20:00-05:00",
+   "end": "2026-12-10T21:00-05:00",
+   "allDay": false,
+   "tz": "America/New_York",
+   "venue": "Online",
+   "online": true,
+   "city": "Online",
+   "country": "Online",
+   "metro": "Online",
+   "state": "",
+   "format": "Online",
+   "cost": "Check listing",
+   "tags": [
+    "ai",
+    "it"
+   ],
+   "kind": "Meetup",
+   "url": "https://www.meetup.com/microsoft-reactor-new-york/events/317106269/",
+   "about": "Microsoft Reactor New York Data Days ends the way it started: with the community. In this last session of the series, four community builders show what they learned and built during Data Days, from first experiments to…",
+   "source": "Microsoft Reactor New York",
+   "status": "listed",
+   "cancelReason": null,
+   "rsvp": {
+    "going": 7,
+    "max": 0,
+    "waitlist": 0,
+    "full": false
+   },
+   "tracks": [],
+   "firstSeen": "2026-12-08T16:57-05:00",
+   "seq": 0
+  },
+  {
    "id": "f117399e656c",
    "title": "AI Builders Washington DC",
    "start": "2026-12-10T22:30+00:00",
@@ -4638,7 +4642,7 @@
     "max": 0,
     "waitlist": 0,
     "full": false,
-    "left": 43,
+    "left": 40,
     "near": false
    },
    "tracks": [],
@@ -4672,7 +4676,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 100,
+    "going": 102,
     "max": 0,
     "waitlist": 1,
     "full": true,
@@ -4715,7 +4719,7 @@
     "max": 0,
     "waitlist": 0,
     "full": false,
-    "left": 51,
+    "left": 49,
     "near": false
    },
    "tracks": [],
@@ -4925,7 +4929,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 23,
+    "going": 24,
     "max": 0,
     "waitlist": 0,
     "full": false
@@ -4960,6 +4964,14 @@
    "source": "The AI Collective",
    "status": "listed",
    "cancelReason": null,
+   "rsvp": {
+    "going": 0,
+    "max": 0,
+    "waitlist": 0,
+    "full": false,
+    "left": 29,
+    "near": false
+   },
    "tracks": [],
    "lat": 24.454,
    "lng": 54.377,
@@ -5023,7 +5035,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 3,
+    "going": 6,
     "max": 0,
     "waitlist": 0,
     "full": false
@@ -5186,7 +5198,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 72,
+    "going": 88,
     "max": 150,
     "waitlist": 0,
     "full": false
@@ -5368,7 +5380,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 63,
+    "going": 65,
     "max": 0,
     "waitlist": 0,
     "full": false
@@ -5705,7 +5717,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 9,
+    "going": 12,
     "max": 0,
     "waitlist": 0,
     "full": false
@@ -6067,7 +6079,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 19,
+    "going": 21,
     "max": 85,
     "waitlist": 0,
     "full": false
@@ -6105,7 +6117,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 14,
+    "going": 15,
     "max": 0,
     "waitlist": 0,
     "full": false
@@ -6386,7 +6398,7 @@
   },
   {
    "id": "6eaa7195992d",
-   "title": "Mozzi On Arduino (Circuit Hacking Mondays)",
+   "title": "Soldering Basic [Late Hanukkah Celebration] (Circuit Hacking Mondays)",
    "start": "2026-12-14T19:30-08:00",
    "end": "2026-12-14T21:30-08:00",
    "allDay": false,
@@ -6404,12 +6416,12 @@
    ],
    "kind": "Meetup",
    "url": "https://www.meetup.com/noisebridge/events/317172032/",
-   "about": "Noisebridge Hackerspace Mozzi is a library of audio functions that run on Arduino and ESP 32 microprocessors. Mozzi is a well documented collection of audio programs with example sketches, detailed notes and a support…",
+   "about": "Noisebridge Hackerspace This is a basic soldering class where we will be soldering a Star of David or Noisebridge Logo. This is a late Hanukkah Celebration class as well. We'll go over how to use the laser cutter too…",
    "source": "Noisebridge Hackerspace",
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 3,
+    "going": 5,
     "max": 0,
     "waitlist": 0,
     "full": false
@@ -6490,6 +6502,47 @@
    ],
    "firstSeen": "2026-11-26T13:18-05:00",
    "seq": 1
+  },
+  {
+   "id": "fced1f1312f7",
+   "title": "Agentic AI Hackathon 2.0 - SF",
+   "start": "2026-12-15T09:30-08:00",
+   "end": "2026-12-15T19:00-08:00",
+   "allDay": false,
+   "tz": "America/Los_Angeles",
+   "venue": "** AWS Builder Loft",
+   "online": false,
+   "city": "San Francisco",
+   "country": "United States",
+   "metro": "San Francisco Bay Area",
+   "state": "CA",
+   "format": "In person",
+   "cost": "Check listing",
+   "tags": [
+    "ai",
+    "cyber",
+    "it"
+   ],
+   "kind": "Meetup",
+   "url": "https://www.meetup.com/aiseceng-san-francisco-bay-area/events/317746292/",
+   "about": "AI Security Engineers - San Francisco, CA 🎉 Agentic AI Hackathon – 8-Hour Hackathon at AWS Builder Loft, SF 🎉 Join us for Agentic AI Hackathon in SF, an electrifying 8-hour hackathon bringing together the brightest…",
+   "source": "AI Sec Eng SF Bay Area",
+   "status": "listed",
+   "cancelReason": null,
+   "rsvp": {
+    "going": 1,
+    "max": 0,
+    "waitlist": 0,
+    "full": false
+   },
+   "tracks": [
+    "cloud",
+    "ai"
+   ],
+   "lat": 37.788,
+   "lng": -122.408,
+   "firstSeen": "2026-12-08T16:57-05:00",
+   "seq": 0
   },
   {
    "title": "Microsoft workshop: Defender for Cloud posture management",
@@ -6692,7 +6745,7 @@
     "max": 0,
     "waitlist": 0,
     "full": false,
-    "left": 19,
+    "left": 17,
     "near": false
    },
    "tracks": [],
@@ -6840,7 +6893,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 83,
+    "going": 84,
     "max": 90,
     "waitlist": 0,
     "full": false
@@ -7040,7 +7093,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 11,
+    "going": 12,
     "max": 0,
     "waitlist": 0,
     "full": false
@@ -7079,7 +7132,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 37,
+    "going": 38,
     "max": 0,
     "waitlist": 0,
     "full": false
@@ -7154,6 +7207,47 @@
    ],
    "firstSeen": "2026-11-15T12:04-05:00",
    "seq": 0
+  },
+  {
+   "id": "6d400fb4fa62",
+   "title": "Middle East Threat Landscape 2027",
+   "start": "2026-12-16T07:00+00:00",
+   "end": "2026-12-16T08:00+00:00",
+   "allDay": false,
+   "tz": null,
+   "venue": "Location on listing",
+   "online": false,
+   "city": "Location on listing",
+   "country": "Unknown",
+   "metro": "",
+   "state": "",
+   "format": "In person",
+   "cost": "Check listing",
+   "tags": [
+    "ai",
+    "cyber"
+   ],
+   "kind": "Meetup",
+   "url": "https://luma.com/event/evt-cuZ0xJCCJeeu5V2",
+   "about": "",
+   "source": "CloudSEK Events",
+   "status": "listed",
+   "cancelReason": null,
+   "rsvp": {
+    "going": 0,
+    "max": 0,
+    "waitlist": 0,
+    "full": false,
+    "left": 96,
+    "near": false
+   },
+   "tracks": [],
+   "firstSeen": "2026-11-15T12:04-05:00",
+   "seq": 2,
+   "changes": [
+    "Now Dec 16 at 7:00 AM (was Dec 9 at 7:00 AM)"
+   ],
+   "changedAt": "2026-12-08T16:57-05:00"
   },
   {
    "id": "5c955720e74f",
@@ -7529,7 +7623,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 1,
+    "going": 2,
     "max": 0,
     "waitlist": 0,
     "full": false
@@ -7633,7 +7727,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 62,
+    "going": 63,
     "max": 0,
     "waitlist": 0,
     "full": false
@@ -7949,6 +8043,47 @@
    "seq": 1
   },
   {
+   "id": "e9b4dfe6cc4b",
+   "title": "Data and AI Hackathon 2.0",
+   "start": "2026-12-17T09:30-08:00",
+   "end": "2026-12-17T19:30-08:00",
+   "allDay": false,
+   "tz": "America/Los_Angeles",
+   "venue": "AWS Builder Loft",
+   "online": false,
+   "city": "San Francisco",
+   "country": "United States",
+   "metro": "San Francisco Bay Area",
+   "state": "CA",
+   "format": "In person",
+   "cost": "Check listing",
+   "tags": [
+    "ai",
+    "cyber",
+    "it"
+   ],
+   "kind": "Meetup",
+   "url": "https://www.meetup.com/aiseceng-san-francisco-bay-area/events/317746452/",
+   "about": "AI Security Engineers - San Francisco, CA 🎉 Data and AI Hackathon 2.0: 8-Hour Hackathon at AWS Builder Loft, SF 🎉 Join us for Data and AI Hackathon 2.0, an electrifying 8-hour hackathon bringing together the brightest…",
+   "source": "AI Sec Eng SF Bay Area",
+   "status": "listed",
+   "cancelReason": null,
+   "rsvp": {
+    "going": 1,
+    "max": 0,
+    "waitlist": 0,
+    "full": false
+   },
+   "tracks": [
+    "cloud",
+    "ai"
+   ],
+   "lat": 37.788,
+   "lng": -122.408,
+   "firstSeen": "2026-12-08T16:57-05:00",
+   "seq": 0
+  },
+  {
    "id": "fa87929cd955",
    "title": "AWS Discovery Day: Engineering Modern Applications on AWS",
    "start": "2026-12-17T12:00-05:00",
@@ -8084,7 +8219,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 13,
+    "going": 14,
     "max": 0,
     "waitlist": 0,
     "full": false
@@ -8195,7 +8330,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 6,
+    "going": 7,
     "max": 0,
     "waitlist": 0,
     "full": false
@@ -8304,7 +8439,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 75,
+    "going": 81,
     "max": 136,
     "waitlist": 0,
     "full": false
@@ -8340,7 +8475,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 7,
+    "going": 8,
     "max": 60,
     "waitlist": 0,
     "full": false
@@ -8661,7 +8796,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 88,
+    "going": 91,
     "max": 0,
     "waitlist": 0,
     "full": false,
@@ -8700,7 +8835,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 48,
+    "going": 49,
     "max": 0,
     "waitlist": 0,
     "full": false,
@@ -8746,11 +8881,7 @@
    },
    "tracks": [],
    "firstSeen": "2026-11-26T13:18-05:00",
-   "seq": 3,
-   "changes": [
-    "New venue: Online"
-   ],
-   "changedAt": "2026-12-01T05:11-05:00"
+   "seq": 3
   },
   {
    "id": "8404855a0608",
@@ -8882,7 +9013,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 52,
+    "going": 55,
     "max": 0,
     "waitlist": 0,
     "full": false,
@@ -9416,11 +9547,11 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 39,
+    "going": 42,
     "max": 0,
     "waitlist": 0,
     "full": false,
-    "left": 61,
+    "left": 58,
     "near": false
    },
    "tracks": [],
@@ -9629,7 +9760,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 9,
+    "going": 11,
     "max": 0,
     "waitlist": 0,
     "full": false
@@ -9713,6 +9844,76 @@
    "lat": 40.713,
    "lng": -74.006,
    "firstSeen": "2026-12-03T07:38-05:00",
+   "seq": 0
+  },
+  {
+   "id": "058241cdaa98",
+   "title": "Microsoft Fabric IQ Masterclass: Unlock the Next Era of AI",
+   "start": "2026-12-23T09:00-08:00",
+   "end": "2026-12-23T11:00-08:00",
+   "allDay": false,
+   "tz": "America/Los_Angeles",
+   "venue": "Online",
+   "online": true,
+   "city": "Online",
+   "country": "Online",
+   "metro": "Online",
+   "state": "",
+   "format": "Online",
+   "cost": "Check listing",
+   "tags": [
+    "ai",
+    "it"
+   ],
+   "kind": "Meetup",
+   "url": "https://www.meetup.com/seattle-business-and-technology-meetup-group/events/317747266/",
+   "about": "Seattle Business and Technology Meetup Group Discover how Microsoft Fabric IQ is transforming enterprise data into intelligent, AI-powered business decisions. Explore how connected enterprise data, semantic models, and…",
+   "source": "Seattle Business and Technology",
+   "status": "listed",
+   "cancelReason": null,
+   "rsvp": {
+    "going": 2,
+    "max": 0,
+    "waitlist": 0,
+    "full": false
+   },
+   "tracks": [],
+   "firstSeen": "2026-12-08T16:57-05:00",
+   "seq": 0
+  },
+  {
+   "id": "2cd54ff0eae1",
+   "title": "Microsoft Fabric IQ Masterclass: Unlock the Next Era of AI",
+   "start": "2026-12-23T12:00-05:00",
+   "end": "2026-12-23T14:00-05:00",
+   "allDay": false,
+   "tz": "America/New_York",
+   "venue": "Online",
+   "online": true,
+   "city": "Online",
+   "country": "Online",
+   "metro": "Online",
+   "state": "",
+   "format": "Online",
+   "cost": "Check listing",
+   "tags": [
+    "ai",
+    "it"
+   ],
+   "kind": "Meetup",
+   "url": "https://www.meetup.com/new-jersey-business-and-tech-meetup/events/317747297/",
+   "about": "New Jersey Business and Tech Meetup Discover how Microsoft Fabric IQ is transforming enterprise data into intelligent, AI-powered business decisions. Explore how connected enterprise data, semantic models, and business…",
+   "source": "NJ Business and Tech",
+   "status": "listed",
+   "cancelReason": null,
+   "rsvp": {
+    "going": 1,
+    "max": 0,
+    "waitlist": 0,
+    "full": false
+   },
+   "tracks": [],
+   "firstSeen": "2026-12-08T16:57-05:00",
    "seq": 0
   },
   {
@@ -9813,7 +10014,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 2,
+    "going": 3,
     "max": 0,
     "waitlist": 0,
     "full": false
@@ -12318,7 +12519,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 18,
+    "going": 22,
     "max": 0,
     "waitlist": 0,
     "full": false,
@@ -13415,6 +13616,44 @@
    "changedAt": "2026-12-02T12:02-05:00"
   },
   {
+   "id": "5efaf1630646",
+   "title": "AI Builders Nairobi",
+   "start": "2027-01-21T11:00+00:00",
+   "end": "2027-01-21T15:00+00:00",
+   "allDay": false,
+   "tz": null,
+   "venue": "Maktaba Kuu - Kenya National Library Service",
+   "online": false,
+   "city": "Nairobi",
+   "country": "Kenya",
+   "metro": "Nairobi",
+   "state": "",
+   "format": "In person",
+   "cost": "Check listing",
+   "tags": [
+    "ai"
+   ],
+   "kind": "Meetup",
+   "url": "https://luma.com/nbo-jan21",
+   "about": "Address: Maktaba Kuu - Kenya National Library Service Maktaba Kuu - Kenya National Library Service Nairobi, Kenya",
+   "source": "AI Builders",
+   "status": "listed",
+   "cancelReason": null,
+   "rsvp": {
+    "going": 0,
+    "max": 0,
+    "waitlist": 0,
+    "full": false,
+    "left": null,
+    "near": false
+   },
+   "tracks": [],
+   "lat": -1.289,
+   "lng": 36.817,
+   "firstSeen": "2026-12-08T16:57-05:00",
+   "seq": 0
+  },
+  {
    "id": "1e19b9a80a37",
    "title": "AI Builders Dubai - Jan 21",
    "start": "2027-01-21T14:00+00:00",
@@ -14094,7 +14333,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 62,
+    "going": 63,
     "max": 0,
     "waitlist": 0,
     "full": false,
@@ -14444,11 +14683,7 @@
    "lat": 43.075,
    "lng": -89.384,
    "firstSeen": "2026-11-25T22:46-05:00",
-   "seq": 2,
-   "changes": [
-    "Back on after being cancelled"
-   ],
-   "changedAt": "2026-12-01T05:11-05:00"
+   "seq": 2
   },
   {
    "id": "378bdd13089c",
@@ -16666,7 +16901,7 @@
     "ai"
    ],
    "kind": "Meetup",
-   "url": "https://luma.com/mia-feb18",
+   "url": "https://luma.com/ai-builders",
    "about": "Address: The HUB @ Office Logic The Hub @LOGIC Miami, FL United States",
    "source": "AI Builders",
    "status": "listed",
@@ -16710,7 +16945,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 31,
+    "going": 32,
     "max": 0,
     "waitlist": 0,
     "full": false,

@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Lineup//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:fced1f1312f7@the-lineup
+DTSTAMP:20261208T220019Z
+SEQUENCE:0
+DTSTART:20261215T173000Z
+DTEND:20261216T030000Z
+SUMMARY:Agentic AI Hackathon 2.0 - SF
+LOCATION:** AWS Builder Loft\, San Francisco\, United States
+DESCRIPTION:AI Security Engineers - San Francisco\, CA 🎉 Agentic AI Hackathon – 8-Hour Hackathon at AWS Builder Loft\, SF 🎉 Join us for Agentic AI Hackathon in SF\, an electrifying 8-hour hackathon bringing together the brightest… https://www.meetup.com/aiseceng-san-francisco-bay-area/events/317746292/
+STATUS:CONFIRMED
+URL:https://www.meetup.com/aiseceng-san-francisco-bay-area/events/317746292/
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Tomorrow
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Lineup//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:5efaf1630646@the-lineup
+DTSTAMP:20261208T220019Z
+SEQUENCE:0
+DTSTART:20270121T110000Z
+DTEND:20270121T150000Z
+SUMMARY:AI Builders Nairobi
+LOCATION:Maktaba Kuu - Kenya National Library Service\, Nairobi\, Kenya
+DESCRIPTION:Address: Maktaba Kuu - Kenya National Library Service Maktaba Kuu - Kenya National Library Service Nairobi\, Kenya https://luma.com/nbo-jan21
+STATUS:CONFIRMED
+URL:https://luma.com/nbo-jan21
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Tomorrow
+END:VALARM
+END:VEVENT
+END:VCALENDAR

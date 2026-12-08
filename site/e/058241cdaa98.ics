@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Lineup//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:058241cdaa98@the-lineup
+DTSTAMP:20261208T220019Z
+SEQUENCE:0
+DTSTART:20261223T170000Z
+DTEND:20261223T190000Z
+SUMMARY:Microsoft Fabric IQ Masterclass: Unlock the Next Era of AI
+LOCATION:Online
+DESCRIPTION:Seattle Business and Technology Meetup Group Discover how Microsoft Fabric IQ is transforming enterprise data into intelligent\, AI-powered business decisions. Explore how connected enterprise data\, semantic models\, and… https://www.meetup.com/seattle-business-and-technology-meetup-group/events/317747266/
+STATUS:CONFIRMED
+URL:https://www.meetup.com/seattle-business-and-technology-meetup-group/events/317747266/
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Tomorrow
+END:VALARM
+END:VEVENT
+END:VCALENDAR

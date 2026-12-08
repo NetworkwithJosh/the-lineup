@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Lineup//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2cd54ff0eae1@the-lineup
+DTSTAMP:20261208T220019Z
+SEQUENCE:0
+DTSTART:20261223T170000Z
+DTEND:20261223T190000Z
+SUMMARY:Microsoft Fabric IQ Masterclass: Unlock the Next Era of AI
+LOCATION:Online
+DESCRIPTION:New Jersey Business and Tech Meetup Discover how Microsoft Fabric IQ is transforming enterprise data into intelligent\, AI-powered business decisions. Explore how connected enterprise data\, semantic models\, and business… https://www.meetup.com/new-jersey-business-and-tech-meetup/events/317747297/
+STATUS:CONFIRMED
+URL:https://www.meetup.com/new-jersey-business-and-tech-meetup/events/317747297/
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Tomorrow
+END:VALARM
+END:VEVENT
+END:VCALENDAR

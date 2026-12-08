@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Lineup//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:e9b4dfe6cc4b@the-lineup
+DTSTAMP:20261208T220019Z
+SEQUENCE:0
+DTSTART:20261217T173000Z
+DTEND:20261218T033000Z
+SUMMARY:Data and AI Hackathon 2.0
+LOCATION:AWS Builder Loft\, San Francisco\, United States
+DESCRIPTION:AI Security Engineers - San Francisco\, CA 🎉 Data and AI Hackathon 2.0: 8-Hour Hackathon at AWS Builder Loft\, SF 🎉 Join us for Data and AI Hackathon 2.0\, an electrifying 8-hour hackathon bringing together the brightest… https://www.meetup.com/aiseceng-san-francisco-bay-area/events/317746452/
+STATUS:CONFIRMED
+URL:https://www.meetup.com/aiseceng-san-francisco-bay-area/events/317746452/
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Tomorrow
+END:VALARM
+END:VEVENT
+END:VCALENDAR
