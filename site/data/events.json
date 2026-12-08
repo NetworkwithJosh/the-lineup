@@ -1,13 +1,13 @@
 {
- "generatedAt": "2026-12-07T18:50-05:00",
+ "generatedAt": "2026-12-07T21:43-05:00",
  "baselineAt": "2026-11-25T12:56-05:00",
  "scraperVersion": "2.6",
  "windowDays": 180,
  "count": 600,
  "changes": {
-  "new": 133,
-  "updated": 6,
-  "cancelled": 25
+  "new": 134,
+  "updated": 7,
+  "cancelled": 26
  },
  "sources": [
   {
@@ -1757,8 +1757,8 @@
    "url": "https://www.meetup.com/hackmanhattan/events/317731827/",
    "about": "Hack Manhattan Per the wishes of one of our attendees, I'd like to start, this evening, on Oscar Wilde's 1895 play, \"The Importance of Being Earnest\". You can find the text, e.g., at Projcect Gutenberg: Here's a snippet…",
    "source": "Hack Manhattan",
-   "status": "listed",
-   "cancelReason": null,
+   "status": "cancelled",
+   "cancelReason": "No longer listed by the organizer",
    "rsvp": {
     "going": 5,
     "max": 14,
@@ -1767,7 +1767,8 @@
    },
    "tracks": [],
    "firstSeen": "2026-12-07T18:50-05:00",
-   "seq": 0
+   "seq": 1,
+   "cancelledAt": "2026-12-07T21:43-05:00"
   },
   {
    "id": "a87c5825f613",
@@ -1866,8 +1867,8 @@
    "url": "https://www.meetup.com/dc608madison/events/317476623/",
    "about": "DC608 Join the event on our Discord! Attention coding enthusiasts and tech aficionados of all skill levels! Join us for a night of coding camaraderie at one of DC608's Coding Nights! Whether you're a seasoned programmer…",
    "source": "DCG Madison",
-   "status": "listed",
-   "cancelReason": null,
+   "status": "cancelled",
+   "cancelReason": "No longer listed by the organizer",
    "rsvp": {
     "going": 3,
     "max": 0,
@@ -1878,7 +1879,8 @@
     "red"
    ],
    "firstSeen": "2026-11-17T22:08-05:00",
-   "seq": 1
+   "seq": 2,
+   "cancelledAt": "2026-12-07T21:43-05:00"
   },
   {
    "id": "62537c24091a",
@@ -2372,7 +2374,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 151,
+    "going": 153,
     "max": 280,
     "waitlist": 0,
     "full": false
@@ -2622,7 +2624,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 5,
+    "going": 7,
     "max": 0,
     "waitlist": 0,
     "full": false
@@ -2770,7 +2772,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 12,
+    "going": 13,
     "max": 0,
     "waitlist": 0,
     "full": false
@@ -3893,7 +3895,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 245,
+    "going": 250,
     "max": 0,
     "waitlist": 0,
     "full": false,
@@ -4936,7 +4938,7 @@
     "max": 0,
     "waitlist": 0,
     "full": false,
-    "left": 46,
+    "left": 44,
     "near": false
    },
    "tracks": [],
@@ -6003,7 +6005,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 8,
+    "going": 9,
     "max": 0,
     "waitlist": 0,
     "full": false
@@ -8602,7 +8604,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 68,
+    "going": 73,
     "max": 136,
     "waitlist": 0,
     "full": false
@@ -8780,7 +8782,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 1,
+    "going": 2,
     "max": 0,
     "waitlist": 0,
     "full": false
@@ -10402,8 +10404,8 @@
    "url": "https://www.meetup.com/hackmanhattan/events/316229060/",
    "about": "Hack Manhattan Hey there! We're kicking off a bi-weekly Ethical Red Team Study Group every Saturday for anyone stoked about diving into the world of cybersecurity and red teaming. This is a chill, collaborative space…",
    "source": "Hack Manhattan",
-   "status": "cancelled",
-   "cancelReason": "No longer listed by the organizer",
+   "status": "listed",
+   "cancelReason": null,
    "rsvp": {
     "going": 4,
     "max": 15,
@@ -10416,8 +10418,11 @@
    "lat": 40.713,
    "lng": -74.006,
    "firstSeen": "2026-12-06T21:53-05:00",
-   "seq": 1,
-   "cancelledAt": "2026-12-07T18:50-05:00"
+   "seq": 2,
+   "changes": [
+    "Back on after being cancelled"
+   ],
+   "changedAt": "2026-12-07T21:43-05:00"
   },
   {
    "title": "40C3: Chaos Communication Congress",
@@ -10530,13 +10535,13 @@
    "end": "2026-12-28T20:30-06:00",
    "allDay": false,
    "tz": "America/Chicago",
-   "venue": "Location on listing",
-   "online": false,
-   "city": "Madison",
-   "country": "United States",
-   "metro": "Madison",
-   "state": "WI",
-   "format": "In person",
+   "venue": "Online",
+   "online": true,
+   "city": "Online",
+   "country": "Online",
+   "metro": "Online",
+   "state": "",
+   "format": "Online",
    "cost": "Check listing",
    "tags": [
     "cyber"
@@ -10547,13 +10552,21 @@
    "source": "DCG Madison",
    "status": "listed",
    "cancelReason": null,
+   "rsvp": {
+    "going": 1,
+    "max": 0,
+    "waitlist": 0,
+    "full": false
+   },
    "tracks": [
     "red"
    ],
-   "lat": 43.075,
-   "lng": -89.384,
    "firstSeen": "2026-11-15T17:32-05:00",
-   "seq": 0
+   "seq": 1,
+   "changes": [
+    "New venue: Online"
+   ],
+   "changedAt": "2026-12-07T21:43-05:00"
   },
   {
    "id": "456e7a66eb2d",
@@ -16007,6 +16020,38 @@
    "lat": 33.946,
    "lng": -84.334,
    "firstSeen": "2026-11-29T13:43-05:00",
+   "seq": 0
+  },
+  {
+   "id": "f48c0a655f2b",
+   "title": "DC608 Coding Night",
+   "start": "2027-02-08T19:30-06:00",
+   "end": "2027-02-08T20:30-06:00",
+   "allDay": false,
+   "tz": "America/Chicago",
+   "venue": "Location on listing",
+   "online": false,
+   "city": "Madison",
+   "country": "United States",
+   "metro": "Madison",
+   "state": "WI",
+   "format": "In person",
+   "cost": "Check listing",
+   "tags": [
+    "cyber"
+   ],
+   "kind": "Meetup",
+   "url": "https://www.meetup.com/dc608madison/events/hgpsttykcdblb/",
+   "about": "DC608 Join the event on our Discord! Attention coding enthusiasts and tech aficionados of all skill levels! Join us for a night of coding camaraderie at one of DC608's Coding Nights! Whether you're a seasoned programmer…",
+   "source": "DCG Madison",
+   "status": "listed",
+   "cancelReason": null,
+   "tracks": [
+    "red"
+   ],
+   "lat": 43.075,
+   "lng": -89.384,
+   "firstSeen": "2026-12-07T21:43-05:00",
    "seq": 0
   },
   {
