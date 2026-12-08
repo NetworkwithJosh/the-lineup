@@ -176,5 +176,8 @@ if __name__ == "__main__":
     made, sub = build(events, datetime.now(NY), Path("weekly-out") if dry else Path("/tmp/weekly-out"))
     for n, p, c, t in made:
         print(f"{n}: {t} meetups -> {p}")
-    if made and not dry:
+    if made and "--post" in sys.argv:      # Monday morning: post to Bluesky + Mastodon
+        import social
+        social.post_all(made, sub)
+    elif made and not dry:                # Sunday evening: email the images privately
         email(made, sub)

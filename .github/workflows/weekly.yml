@@ -3,6 +3,7 @@ name: Weekly post images
 on:
   schedule:
     - cron: "7 23 * * 0"   # Sundays ~6 PM New York: images for the coming Mon-Sun
+    - cron: "37 13 * * 1"  # Mondays ~8:37 AM New York: post to Bluesky + Mastodon
   workflow_dispatch:
 
 permissions:
@@ -19,8 +20,17 @@ jobs:
         with:
           python-version: "3.12"
       - run: pip install pillow
-      - name: Make this week's images and email them privately
+      - name: Sunday - email the images privately / Monday - post them
         env:
           RESEND_API_KEY: ${{ secrets.RESEND_API_KEY }}
           REPORT_TO: ${{ vars.REPORT_TO }}
-        run: python scraper/weekly.py
+          BSKY_HANDLE: ${{ vars.BSKY_HANDLE }}
+          BSKY_APP_PASSWORD: ${{ secrets.BSKY_APP_PASSWORD }}
+          MASTODON_URL: ${{ vars.MASTODON_URL }}
+          MASTODON_TOKEN: ${{ secrets.MASTODON_TOKEN }}
+        run: |
+          if [ "${{ github.event.schedule }}" = "37 13 * * 1" ]; then
+            python scraper/weekly.py --post
+          else
+            python scraper/weekly.py
+          fi
