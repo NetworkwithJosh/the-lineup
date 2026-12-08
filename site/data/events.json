@@ -1,13 +1,13 @@
 {
- "generatedAt": "2026-12-07T21:43-05:00",
+ "generatedAt": "2026-12-08T02:18-05:00",
  "baselineAt": "2026-11-25T12:56-05:00",
  "scraperVersion": "2.6",
  "windowDays": 180,
- "count": 600,
+ "count": 599,
  "changes": {
-  "new": 134,
-  "updated": 7,
-  "cancelled": 26
+  "new": 138,
+  "updated": 6,
+  "cancelled": 24
  },
  "sources": [
   {
@@ -479,7 +479,7 @@
   {
    "source": "DC512 (DEF CON Austin)",
    "ok": true,
-   "events": 1
+   "events": 0
   },
   {
    "source": "Dallas CyberSecurity (CSNP)",
@@ -629,7 +629,7 @@
   {
    "source": "AWS Chicago",
    "ok": true,
-   "events": 2
+   "events": 1
   },
   {
    "source": "EvolveSec LA",
@@ -1429,7 +1429,7 @@
   {
    "source": "confs.tech: data",
    "ok": true,
-   "events": 13
+   "events": 14
   },
   {
    "source": "confs.tech: general",
@@ -1444,7 +1444,7 @@
   {
    "source": "confs.tech: sre",
    "ok": true,
-   "events": 1
+   "events": 2
   },
   {
    "source": "confs.tech: networking",
@@ -1460,7 +1460,7 @@
    "source": "Eventbrite",
    "ok": true,
    "events": 15,
-   "note": "search failed for AL/Huntsville, AL/Birmingham, AZ/Phoenix, AZ/Tucson, CO/Denver, CO/Colorado Springs, DC/Washington, FL/Miami, FL/Tampa, HI/Honolulu, ID/Boise, IN/Indianapolis, KY/Louisville, KY/Lexington, MA/Boston, ME/Portland, MN/Minneapolis, MS/Jackson, NC/Charlotte, NC/Raleigh, NE/Omaha, NE/Lincoln, NJ/Newark, NJ/Princeton, NV/Las Vegas, NV/Reno, OH/Columbus, OH/Cleveland, OR/Portland, RI/Providence, SD/Sioux Falls, TX/Austin, TX/Dallas, VA/Arlington, VA/Richmond, WA/Seattle, WV/Charleston"
+   "note": "search failed for AK/Anchorage, AR/Little Rock, AR/Fayetteville, CA/San Francisco, CA/Los Angeles, CT/Hartford, CT/New Haven, DE/Wilmington, DE/Dover, GA/Atlanta, GA/Augusta, IA/Des Moines, IL/Chicago, KS/Wichita, KS/Kansas City, LA/New Orleans, LA/Baton Rouge, MD/Baltimore, MD/Columbia, MI/Detroit, MI/Grand Rapids, MO/St. Louis, MO/Kansas City, MT/Billings, MT/Missoula, ND/Fargo, NH/Manchester, NM/Albuquerque, NY/New York, NY/Albany, OK/Oklahoma City, OK/Tulsa, PA/Philadelphia, PA/Pittsburgh, SC/Columbia, SC/Charleston, TN/Nashville, TN/Knoxville, UT/Salt Lake City, VT/Burlington, WI/Milwaukee, WI/Madison, WY/Cheyenne"
   }
  ],
  "events": [
@@ -1525,46 +1525,6 @@
    ],
    "firstSeen": "2026-11-17T14:12-05:00",
    "seq": 0
-  },
-  {
-   "id": "28b1c5d5e557",
-   "title": "PyLadiesCon 2026",
-   "start": "2026-12-05T19:00-06:00",
-   "end": "2026-12-07T21:00-06:00",
-   "allDay": false,
-   "tz": "America/Chicago",
-   "venue": "Location on listing",
-   "online": false,
-   "city": "Chicago",
-   "country": "United States",
-   "metro": "Chicago",
-   "state": "IL",
-   "format": "In person",
-   "cost": "Free",
-   "tags": [
-    "it"
-   ],
-   "kind": "Meetup",
-   "url": "https://www.meetup.com/aws-chicago/events/317382465/",
-   "about": "AWS Chicago User Group Join the global online PyLadies conference! PyLadies Conference (PyLadiesCon) is the fourth PyLadies conference, an exciting online and FREE event dedicated to empowerment, learning, and diversity…",
-   "source": "AWS Chicago",
-   "status": "listed",
-   "cancelReason": null,
-   "rsvp": {
-    "going": 1,
-    "max": 0,
-    "waitlist": 0,
-    "full": false
-   },
-   "tracks": [],
-   "lat": 41.876,
-   "lng": -87.624,
-   "firstSeen": "2026-11-15T18:41-05:00",
-   "seq": 2,
-   "changes": [
-    "New venue: Location on listing"
-   ],
-   "changedAt": "2026-12-06T13:44-05:00"
   },
   {
    "title": "Black Hat Europe 2026",
@@ -1661,266 +1621,6 @@
    "seq": 0
   },
   {
-   "id": "f8c1d1706583",
-   "title": "Building a Project-Ready Public Sector Workforce for 2027",
-   "start": "2026-12-07T10:00-05:00",
-   "end": "2026-12-07T11:00-05:00",
-   "allDay": false,
-   "tz": "America/New_York",
-   "venue": "Online",
-   "online": true,
-   "city": "Online",
-   "country": "Online",
-   "metro": "Online",
-   "state": "",
-   "format": "Online",
-   "cost": "Check listing",
-   "tags": [
-    "it"
-   ],
-   "kind": "Meetup",
-   "url": "https://www.meetup.com/new-jersey-business-and-tech-meetup/events/317383426/",
-   "about": "New Jersey Business and Tech Meetup Success starts with having the right skills, capabilities, and people in place. Discover how public sector organizations can plan workforce capabilities, bridge skill gaps, and build…",
-   "source": "NJ Business and Tech",
-   "status": "cancelled",
-   "cancelReason": "No longer listed by the organizer",
-   "rsvp": {
-    "going": 2,
-    "max": 0,
-    "waitlist": 0,
-    "full": false
-   },
-   "tracks": [],
-   "firstSeen": "2026-11-15T17:32-05:00",
-   "seq": 2,
-   "changes": [
-    "New venue: Online"
-   ],
-   "changedAt": "2026-11-26T18:15-05:00",
-   "cancelledAt": "2026-12-02T03:00-05:00"
-  },
-  {
-   "id": "2d3191f2fe67",
-   "title": "Woodworking Workshop",
-   "start": "2026-12-07T18:00-08:00",
-   "end": "2026-12-07T21:00-08:00",
-   "allDay": false,
-   "tz": "America/Los_Angeles",
-   "venue": "Location on listing",
-   "online": false,
-   "city": "San Francisco",
-   "country": "United States",
-   "metro": "San Francisco Bay Area",
-   "state": "CA",
-   "format": "In person",
-   "cost": "Check listing",
-   "tags": [
-    "cyber"
-   ],
-   "kind": "Meetup",
-   "url": "https://www.meetup.com/noisebridge/events/317476580/",
-   "about": "Noisebridge Hackerspace -please read the whole updated description!- Come to work on your own projects and get some feedback from your fellow woodchucks. We have a planer, drill presses, hand tools, a table saw, and…",
-   "source": "Noisebridge Hackerspace",
-   "status": "listed",
-   "cancelReason": null,
-   "rsvp": {
-    "going": 1,
-    "max": 10,
-    "waitlist": 0,
-    "full": false
-   },
-   "tracks": [],
-   "lat": 37.788,
-   "lng": -122.408,
-   "firstSeen": "2026-11-26T18:15-05:00",
-   "seq": 0
-  },
-  {
-   "id": "01d134b34e29",
-   "title": "Shakespeare Night Presents: Oscar Wilde's \"The Importance of Being Earnest\"",
-   "start": "2026-12-07T19:00-05:00",
-   "end": "2026-12-07T21:00-05:00",
-   "allDay": false,
-   "tz": "America/New_York",
-   "venue": "Online",
-   "online": true,
-   "city": "Online",
-   "country": "Online",
-   "metro": "Online",
-   "state": "",
-   "format": "Online",
-   "cost": "Check listing",
-   "tags": [
-    "cyber"
-   ],
-   "kind": "Meetup",
-   "url": "https://www.meetup.com/hackmanhattan/events/317731827/",
-   "about": "Hack Manhattan Per the wishes of one of our attendees, I'd like to start, this evening, on Oscar Wilde's 1895 play, \"The Importance of Being Earnest\". You can find the text, e.g., at Projcect Gutenberg: Here's a snippet…",
-   "source": "Hack Manhattan",
-   "status": "cancelled",
-   "cancelReason": "No longer listed by the organizer",
-   "rsvp": {
-    "going": 5,
-    "max": 14,
-    "waitlist": 0,
-    "full": false
-   },
-   "tracks": [],
-   "firstSeen": "2026-12-07T18:50-05:00",
-   "seq": 1,
-   "cancelledAt": "2026-12-07T21:43-05:00"
-  },
-  {
-   "id": "a87c5825f613",
-   "title": "DC512 December Meetup",
-   "start": "2026-12-07T19:00-06:00",
-   "end": "2026-12-07T22:00-06:00",
-   "allDay": false,
-   "tz": "America/Chicago",
-   "venue": "Location on listing",
-   "online": false,
-   "city": "Austin",
-   "country": "United States",
-   "metro": "Austin",
-   "state": "TX",
-   "format": "In person",
-   "cost": "Check listing",
-   "tags": [
-    "cyber"
-   ],
-   "kind": "Meetup",
-   "url": "https://www.meetup.com/dc512atx/events/317598910/",
-   "about": "DC512 December meetup for DC512: Monday , December 7th, 2026 7pm-10pm @ Celis Brewery Beer Garden Meetup Details: -Attendees are welcome to present a firetalk (5-10 minutes) on a topic of their choosing. Sign-ups will…",
-   "source": "DC512 (DEF CON Austin)",
-   "status": "listed",
-   "cancelReason": null,
-   "rsvp": {
-    "going": 18,
-    "max": 0,
-    "waitlist": 0,
-    "full": false
-   },
-   "tracks": [
-    "red"
-   ],
-   "lat": 30.265,
-   "lng": -97.747,
-   "firstSeen": "2026-11-26T17:09-05:00",
-   "seq": 0
-  },
-  {
-   "id": "eabb1981283f",
-   "title": "All things software infrastructure",
-   "start": "2026-12-07T19:00-08:00",
-   "end": "2026-12-07T20:30-08:00",
-   "allDay": false,
-   "tz": "America/Los_Angeles",
-   "venue": "Location on listing",
-   "online": false,
-   "city": "San Francisco",
-   "country": "United States",
-   "metro": "San Francisco Bay Area",
-   "state": "CA",
-   "format": "In person",
-   "cost": "Check listing",
-   "tags": [
-    "cyber",
-    "it"
-   ],
-   "kind": "Meetup",
-   "url": "https://www.meetup.com/noisebridge/events/317477559/",
-   "about": "Noisebridge Hackerspace Bring a laptop if you can. Meeting format: Introductions. Background & goals/interests for the meeting. Lesson or Demo Questions & Discussion Readings & Exercises, for future meetings Find past…",
-   "source": "Noisebridge Hackerspace",
-   "status": "listed",
-   "cancelReason": null,
-   "rsvp": {
-    "going": 3,
-    "max": 0,
-    "waitlist": 0,
-    "full": false
-   },
-   "tracks": [],
-   "lat": 37.788,
-   "lng": -122.408,
-   "firstSeen": "2026-11-27T14:29-05:00",
-   "seq": 0
-  },
-  {
-   "id": "9daa1806a8f7",
-   "title": "DC608 Coding Night",
-   "start": "2026-12-07T19:30-06:00",
-   "end": "2026-12-07T20:30-06:00",
-   "allDay": false,
-   "tz": "America/Chicago",
-   "venue": "Online",
-   "online": true,
-   "city": "Online",
-   "country": "Online",
-   "metro": "Online",
-   "state": "",
-   "format": "Online",
-   "cost": "Check listing",
-   "tags": [
-    "cyber"
-   ],
-   "kind": "Meetup",
-   "url": "https://www.meetup.com/dc608madison/events/317476623/",
-   "about": "DC608 Join the event on our Discord! Attention coding enthusiasts and tech aficionados of all skill levels! Join us for a night of coding camaraderie at one of DC608's Coding Nights! Whether you're a seasoned programmer…",
-   "source": "DCG Madison",
-   "status": "cancelled",
-   "cancelReason": "No longer listed by the organizer",
-   "rsvp": {
-    "going": 3,
-    "max": 0,
-    "waitlist": 0,
-    "full": false
-   },
-   "tracks": [
-    "red"
-   ],
-   "firstSeen": "2026-11-17T22:08-05:00",
-   "seq": 2,
-   "cancelledAt": "2026-12-07T21:43-05:00"
-  },
-  {
-   "id": "62537c24091a",
-   "title": "Soldering Basics (Circuit Hacking Monday)",
-   "start": "2026-12-07T19:30-08:00",
-   "end": "2026-12-07T21:30-08:00",
-   "allDay": false,
-   "tz": "America/Los_Angeles",
-   "venue": "Location on listing",
-   "online": false,
-   "city": "San Francisco",
-   "country": "United States",
-   "metro": "San Francisco Bay Area",
-   "state": "CA",
-   "format": "In person",
-   "cost": "Free",
-   "tags": [
-    "cyber"
-   ],
-   "kind": "Meetup",
-   "url": "https://www.meetup.com/noisebridge/events/317172031/",
-   "about": "Noisebridge Hackerspace In this class we'll be soldering a basic beginner friendly kit that makes two lights blink. Everything will be provided and everyone is encouraged to come. Circuit Hacking Monday is a…",
-   "source": "Noisebridge Hackerspace",
-   "status": "listed",
-   "cancelReason": null,
-   "rsvp": {
-    "going": 16,
-    "max": 0,
-    "waitlist": 0,
-    "full": false
-   },
-   "tracks": [
-    "beginner"
-   ],
-   "lat": 37.788,
-   "lng": -122.408,
-   "firstSeen": "2026-11-29T21:57-05:00",
-   "seq": 0
-  },
-  {
    "id": "ecfc07dfc771",
    "title": "WiCyS Eastern Canada Affiliate | Operation Defend The North Toronto",
    "start": "2026-12-08",
@@ -1973,7 +1673,7 @@
     "it"
    ],
    "kind": "Meetup",
-   "url": "https://luma.com/5i8fnr3e",
+   "url": "https://luma.com/techequity-ai-community",
    "about": "Address: AWS Builder Loft San Francisco, CA United States",
    "source": "TechEquity AI (Silicon Valley)",
    "status": "listed",
@@ -2085,7 +1785,7 @@
     "max": 0,
     "waitlist": 0,
     "full": false,
-    "left": 36,
+    "left": 35,
     "near": false
    },
    "tracks": [],
@@ -2262,7 +1962,7 @@
     "max": 0,
     "waitlist": 0,
     "full": false,
-    "left": 8,
+    "left": 11,
     "near": false
    },
    "tracks": [],
@@ -2374,7 +2074,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 153,
+    "going": 154,
     "max": 280,
     "waitlist": 0,
     "full": false
@@ -2735,7 +2435,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 3,
+    "going": 4,
     "max": 0,
     "waitlist": 0,
     "full": false
@@ -2772,7 +2472,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 13,
+    "going": 15,
     "max": 0,
     "waitlist": 0,
     "full": false
@@ -3144,7 +2844,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 9,
+    "going": 10,
     "max": 0,
     "waitlist": 0,
     "full": false
@@ -3598,7 +3298,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 17,
+    "going": 18,
     "max": 0,
     "waitlist": 0,
     "full": false
@@ -3895,7 +3595,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 250,
+    "going": 252,
     "max": 0,
     "waitlist": 0,
     "full": false,
@@ -4038,7 +3738,7 @@
     "max": 0,
     "waitlist": 0,
     "full": false,
-    "left": 28,
+    "left": 27,
     "near": false
    },
    "tracks": [],
@@ -4253,7 +3953,7 @@
     "max": 0,
     "waitlist": 0,
     "full": false,
-    "left": 85,
+    "left": 72,
     "near": false
    },
    "tracks": [],
@@ -4436,7 +4136,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 25,
+    "going": 26,
     "max": 0,
     "waitlist": 0,
     "full": false
@@ -4938,7 +4638,7 @@
     "max": 0,
     "waitlist": 0,
     "full": false,
-    "left": 44,
+    "left": 43,
     "near": false
    },
    "tracks": [],
@@ -5486,7 +5186,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 70,
+    "going": 72,
     "max": 150,
     "waitlist": 0,
     "full": false
@@ -5668,7 +5368,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 62,
+    "going": 63,
     "max": 0,
     "waitlist": 0,
     "full": false
@@ -7140,7 +6840,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 82,
+    "going": 83,
     "max": 90,
     "waitlist": 0,
     "full": false
@@ -8384,7 +8084,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 12,
+    "going": 13,
     "max": 0,
     "waitlist": 0,
     "full": false
@@ -8604,7 +8304,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 73,
+    "going": 75,
     "max": 136,
     "waitlist": 0,
     "full": false
@@ -8961,7 +8661,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 87,
+    "going": 88,
     "max": 0,
     "waitlist": 0,
     "full": false,
@@ -9140,8 +8840,8 @@
    "url": "https://luma.com/cloudsek-doomsdayblr",
    "about": "Address: INOX Garuda Mall, Magrath Road Bengaluru, India",
    "source": "CloudSEK Events",
-   "status": "listed",
-   "cancelReason": null,
+   "status": "cancelled",
+   "cancelReason": "No longer listed by the organizer",
    "rsvp": {
     "going": 8,
     "max": 0,
@@ -9154,7 +8854,8 @@
    "lat": 12.977,
    "lng": 77.59,
    "firstSeen": "2026-12-02T03:00-05:00",
-   "seq": 0
+   "seq": 1,
+   "cancelledAt": "2026-12-08T02:18-05:00"
   },
   {
    "id": "59a49f99fc70",
@@ -9181,7 +8882,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 51,
+    "going": 52,
     "max": 0,
     "waitlist": 0,
     "full": false,
@@ -9302,6 +9003,81 @@
    "seq": 0
   },
   {
+   "id": "75d756c0f131",
+   "title": "Showcase Showdown",
+   "start": "2026-12-18T19:00-08:00",
+   "end": "2026-12-18T23:59-08:00",
+   "allDay": false,
+   "tz": "America/Los_Angeles",
+   "venue": "Location on listing",
+   "online": false,
+   "city": "San Francisco",
+   "country": "United States",
+   "metro": "San Francisco Bay Area",
+   "state": "CA",
+   "format": "In person",
+   "cost": "Check listing",
+   "tags": [
+    "cyber"
+   ],
+   "kind": "Meetup",
+   "url": "https://www.meetup.com/noisebridge/events/317624477/",
+   "about": "Noisebridge Hackerspace WIKI: Showcase Showdown 2nd & 4th Fridays Showcase Showdown is an indie game showcase and fighting game tourney featuring Smash Melee competition. WHEN: 2 nd and 4th Fridays at Noisebridge at…",
+   "source": "Noisebridge Hackerspace",
+   "status": "listed",
+   "cancelReason": null,
+   "rsvp": {
+    "going": 2,
+    "max": 0,
+    "waitlist": 0,
+    "full": false
+   },
+   "tracks": [],
+   "lat": 37.788,
+   "lng": -122.408,
+   "firstSeen": "2026-12-08T02:18-05:00",
+   "seq": 0
+  },
+  {
+   "id": "05937049c665",
+   "title": "Avengers Doomsday Screening- New York",
+   "start": "2026-12-18T23:00+00:00",
+   "end": "2026-12-19T03:00+00:00",
+   "allDay": false,
+   "tz": null,
+   "venue": "AMC 34th Street 14",
+   "online": false,
+   "city": "New York",
+   "country": "United States",
+   "metro": "New York area",
+   "state": "NY",
+   "format": "In person",
+   "cost": "Check listing",
+   "tags": [
+    "ai",
+    "cyber"
+   ],
+   "kind": "Meetup",
+   "url": "https://luma.com/cloudsek-doomsdaymum",
+   "about": "Address: AMC 34th Street 14 New York, NY United States",
+   "source": "CloudSEK Events",
+   "status": "listed",
+   "cancelReason": null,
+   "rsvp": {
+    "going": 0,
+    "max": 0,
+    "waitlist": 0,
+    "full": false,
+    "left": null,
+    "near": false
+   },
+   "tracks": [],
+   "lat": 40.713,
+   "lng": -74.006,
+   "firstSeen": "2026-12-08T02:18-05:00",
+   "seq": 0
+  },
+  {
    "id": "5bce2a4ab826",
    "title": "WiCyS Austin Affiliate | Monthly Social",
    "start": "2026-12-19T09:00-06:00",
@@ -9331,6 +9107,42 @@
    "lat": 30.265,
    "lng": -97.747,
    "firstSeen": "2026-11-15T12:04-05:00",
+   "seq": 0
+  },
+  {
+   "id": "719c128ffc8f",
+   "title": "Godot Gamedev Meetup",
+   "start": "2026-12-19T14:00-08:00",
+   "end": "2026-12-19T18:00-08:00",
+   "allDay": false,
+   "tz": "America/Los_Angeles",
+   "venue": "Location on listing",
+   "online": false,
+   "city": "San Francisco",
+   "country": "United States",
+   "metro": "San Francisco Bay Area",
+   "state": "CA",
+   "format": "In person",
+   "cost": "Check listing",
+   "tags": [
+    "cyber"
+   ],
+   "kind": "Meetup",
+   "url": "https://www.meetup.com/noisebridge/events/317634702/",
+   "about": "Noisebridge Hackerspace In-person Godot game development meetup at Noisebridge! For anyone who wants to learn how to create games and applications in the Godot Engine. For anyone who wants to share games they've made…",
+   "source": "Noisebridge Hackerspace",
+   "status": "listed",
+   "cancelReason": null,
+   "rsvp": {
+    "going": 1,
+    "max": 0,
+    "waitlist": 0,
+    "full": false
+   },
+   "tracks": [],
+   "lat": 37.788,
+   "lng": -122.408,
+   "firstSeen": "2026-12-08T02:18-05:00",
    "seq": 0
   },
   {
@@ -9541,6 +9353,42 @@
    "lat": 40.441,
    "lng": -80.003,
    "firstSeen": "2026-11-26T18:15-05:00",
+   "seq": 0
+  },
+  {
+   "id": "2bc1ef93d67f",
+   "title": "Laser Cutter Safety Training",
+   "start": "2026-12-20T14:00-08:00",
+   "end": "2026-12-20T16:00-08:00",
+   "allDay": false,
+   "tz": "America/Los_Angeles",
+   "venue": "Location on listing",
+   "online": false,
+   "city": "San Francisco",
+   "country": "United States",
+   "metro": "San Francisco Bay Area",
+   "state": "CA",
+   "format": "In person",
+   "cost": "Check listing",
+   "tags": [
+    "cyber"
+   ],
+   "kind": "Meetup",
+   "url": "https://www.meetup.com/noisebridge/events/317650862/",
+   "about": "Noisebridge Hackerspace Learn how to be safe while using the laser cutter! We have a 150W, CO2 laser cutter with a 3 x 4 ft bed. This training is required to use the laser cutter because we don't want people setting our…",
+   "source": "Noisebridge Hackerspace",
+   "status": "listed",
+   "cancelReason": null,
+   "rsvp": {
+    "going": 1,
+    "max": 4,
+    "waitlist": 0,
+    "full": false
+   },
+   "tracks": [],
+   "lat": 37.788,
+   "lng": -122.408,
+   "firstSeen": "2026-12-08T02:18-05:00",
    "seq": 0
   },
   {
@@ -12470,7 +12318,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 17,
+    "going": 18,
     "max": 0,
     "waitlist": 0,
     "full": false,
@@ -22529,6 +22377,35 @@
    "lat": 33.871,
    "lng": -117.929,
    "firstSeen": "2026-12-06T13:44-05:00",
+   "seq": 0
+  },
+  {
+   "id": "70c0d90a381b",
+   "title": "AI Con USA",
+   "start": "2027-06-06",
+   "end": "2027-06-11",
+   "allDay": true,
+   "tz": null,
+   "venue": "Seattle",
+   "online": false,
+   "city": "Seattle",
+   "country": "United States",
+   "metro": "Seattle",
+   "state": "WA",
+   "format": "In person + online",
+   "cost": "Check listing",
+   "tags": [
+    "ai"
+   ],
+   "kind": "Conference",
+   "url": "https://aiconusa.techwell.com",
+   "about": "",
+   "source": "confs.tech",
+   "status": "listed",
+   "tracks": [],
+   "lat": 47.604,
+   "lng": -122.33,
+   "firstSeen": "2026-12-08T02:18-05:00",
    "seq": 0
   }
  ]

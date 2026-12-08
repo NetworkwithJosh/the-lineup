@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Lineup//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:719c128ffc8f@the-lineup
+DTSTAMP:20261208T072105Z
+SEQUENCE:0
+DTSTART:20261219T220000Z
+DTEND:20261220T020000Z
+SUMMARY:Godot Gamedev Meetup
+LOCATION:Location on listing\, San Francisco\, United States
+DESCRIPTION:Noisebridge Hackerspace In-person Godot game development meetup at Noisebridge! For anyone who wants to learn how to create games and applications in the Godot Engine. For anyone who wants to share games they've made… https://www.meetup.com/noisebridge/events/317634702/
+STATUS:CONFIRMED
+URL:https://www.meetup.com/noisebridge/events/317634702/
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Tomorrow
+END:VALARM
+END:VEVENT
+END:VCALENDAR
