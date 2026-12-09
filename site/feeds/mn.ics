@@ -8,7 +8,7 @@ REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
 UID:b2c04097f8e5@the-lineup
-DTSTAMP:20261208T220019Z
+DTSTAMP:20261209T061309Z
 SEQUENCE:0
 DTSTART:20261210T000000Z
 DTEND:20261210T020000Z
@@ -20,7 +20,7 @@ URL:https://www.meetup.com/owasp-msp-meetup/events/317526764/
 END:VEVENT
 BEGIN:VEVENT
 UID:da2e5875daa8@the-lineup
-DTSTAMP:20261208T220019Z
+DTSTAMP:20261209T061309Z
 SEQUENCE:0
 DTSTART:20261212T160000Z
 DTEND:20261212T180000Z
@@ -32,7 +32,7 @@ URL:https://www.wicys.org/event/wicys-minnesota-affiliate-winter-walk-talk-como-
 END:VEVENT
 BEGIN:VEVENT
 UID:177402c945d7@the-lineup
-DTSTAMP:20261208T220019Z
+DTSTAMP:20261209T061309Z
 SEQUENCE:0
 DTSTART:20270109T160000Z
 DTEND:20270109T180000Z
@@ -41,5 +41,17 @@ LOCATION:Minneapolis Institute of Art\, Minneapolis\, United States
 DESCRIPTION:Join the WiCyS Minnesota Affiliate for Art\, conversation\, and a warm place to walk in January. Arrive by 10 am when Mia opens\, and meet in the lobby outside the museum shop. Stay as long as you like! Everyone is… https://www.wicys.org/event/wicys-minnesota-affiliate-winter-walk-talk-minneapolis-institute-of-art/
 STATUS:CONFIRMED
 URL:https://www.wicys.org/event/wicys-minnesota-affiliate-winter-walk-talk-minneapolis-institute-of-art/
+END:VEVENT
+BEGIN:VEVENT
+UID:43bf98699365@the-lineup
+DTSTAMP:20261209T061309Z
+SEQUENCE:2
+DTSTART:20270213T150000Z
+DTEND:20270213T170000Z
+SUMMARY:WiCyS Minnesota Affiliate | Winter Walk & Talk: Mall of America
+LOCATION:Mall of America West Mall Entrance\, Bloomington\, United States
+DESCRIPTION:Join the WiCyS Minnesota Affiliate for the classic Minnesota winter walk! Park and meet on Level 1 at the West Mall entrance\, between Nordstrom and Macy’s\, just outside Urban Outfitters\, and start walking shortly after… https://www.wicys.org/event/wicys-minnesota-affiliate-winter-walk-talk-mall-of-america/
+STATUS:CONFIRMED
+URL:https://www.wicys.org/event/wicys-minnesota-affiliate-winter-walk-talk-mall-of-america/
 END:VEVENT
 END:VCALENDAR

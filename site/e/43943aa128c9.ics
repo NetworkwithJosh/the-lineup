@@ -5,15 +5,15 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:43943aa128c9@the-lineup
-DTSTAMP:20261208T220019Z
+DTSTAMP:20261209T061309Z
 SEQUENCE:0
 DTSTART:20261209T020000Z
 DTEND:20261209T043000Z
 SUMMARY:AI x Biotech Happy Hour: Building Trust in Life Sciences
 LOCATION:Madarae\, San Francisco\, United States
-DESCRIPTION:Address: Madarae San Francisco\, CA United States https://luma.com/tyu1fo3q
+DESCRIPTION:Address: Madarae San Francisco\, CA United States https://luma.com/cycore-secure
 STATUS:CONFIRMED
-URL:https://luma.com/tyu1fo3q
+URL:https://luma.com/cycore-secure
 BEGIN:VALARM
 TRIGGER:-P1D
 ACTION:DISPLAY

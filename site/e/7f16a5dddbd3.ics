@@ -5,13 +5,13 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:7f16a5dddbd3@the-lineup
-DTSTAMP:20261208T220019Z
-SEQUENCE:0
+DTSTAMP:20261209T061309Z
+SEQUENCE:1
 DTSTART:20270203T023000Z
 DTEND:20270203T043000Z
 SUMMARY:CMOs | A Private Dinner
-LOCATION:Financial District\, San Francisco\, United States
-DESCRIPTION:Address: Financial District\, San Francisco\, CA https://luma.com/71ksy4ki
+LOCATION:Wayfare Tavern\, San Francisco\, United States
+DESCRIPTION:Address: Wayfare Tavern San Francisco\, CA United States https://luma.com/71ksy4ki
 STATUS:CONFIRMED
 URL:https://luma.com/71ksy4ki
 BEGIN:VALARM

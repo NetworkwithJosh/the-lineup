@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Lineup//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:7e49805e72db@the-lineup
+DTSTAMP:20261209T061309Z
+SEQUENCE:0
+DTSTART:20261211T190000Z
+DTEND:20261211T200000Z
+SUMMARY:Ep 3: Make Your AI Teammate Collaborative in Teams
+LOCATION:Online
+DESCRIPTION:Microsoft Reactor New York Your AI teammate works in a one-to-one chat. Now it's time to bring it into the team. In this session\, we'll take a working agent and extend it into a real collaboration scenario in Microsoft… https://www.meetup.com/microsoft-reactor-new-york/events/317359431/
+STATUS:CONFIRMED
+URL:https://www.meetup.com/microsoft-reactor-new-york/events/317359431/
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Tomorrow
+END:VALARM
+END:VEVENT
+END:VCALENDAR

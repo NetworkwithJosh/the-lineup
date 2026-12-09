@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Lineup//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:43bf98699365@the-lineup
+DTSTAMP:20261209T061309Z
+SEQUENCE:2
+DTSTART:20270213T150000Z
+DTEND:20270213T170000Z
+SUMMARY:WiCyS Minnesota Affiliate | Winter Walk & Talk: Mall of America
+LOCATION:Mall of America West Mall Entrance\, Bloomington\, United States
+DESCRIPTION:Join the WiCyS Minnesota Affiliate for the classic Minnesota winter walk! Park and meet on Level 1 at the West Mall entrance\, between Nordstrom and Macy’s\, just outside Urban Outfitters\, and start walking shortly after… https://www.wicys.org/event/wicys-minnesota-affiliate-winter-walk-talk-mall-of-america/
+STATUS:CONFIRMED
+URL:https://www.wicys.org/event/wicys-minnesota-affiliate-winter-walk-talk-mall-of-america/
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Tomorrow
+END:VALARM
+END:VEVENT
+END:VCALENDAR

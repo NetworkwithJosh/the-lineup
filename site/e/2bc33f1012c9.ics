@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Lineup//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2bc33f1012c9@the-lineup
+DTSTAMP:20261209T061309Z
+SEQUENCE:0
+DTSTART:20261215T133000Z
+DTEND:20261215T143000Z
+SUMMARY:Frontier Transformation: Reimagining Business with the New Microsoft 365 Copilot
+LOCATION:Online
+DESCRIPTION:Microsoft Reactor New York Move beyond AI-assisted productivity to an AI-first enterprise\, where the New Microsoft 365 Copilot with Copilot Cowork\, Code\, Autopilot and intelligent agents work alongside people to… https://www.meetup.com/microsoft-reactor-new-york/events/317394594/
+STATUS:CONFIRMED
+URL:https://www.meetup.com/microsoft-reactor-new-york/events/317394594/
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Tomorrow
+END:VALARM
+END:VEVENT
+END:VCALENDAR
