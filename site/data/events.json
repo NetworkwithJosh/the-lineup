@@ -1,13 +1,13 @@
 {
- "generatedAt": "2026-12-09T19:55-05:00",
+ "generatedAt": "2026-12-10T04:58-05:00",
  "baselineAt": "2026-11-25T12:56-05:00",
  "scraperVersion": "2.6",
  "windowDays": 180,
- "count": 588,
+ "count": 576,
  "changes": {
-  "new": 135,
+  "new": 133,
   "updated": 3,
-  "cancelled": 37
+  "cancelled": 23
  },
  "sources": [
   {
@@ -29,7 +29,7 @@
   {
    "source": "Cybersecurity conference calendar (Smart Calendars)",
    "ok": true,
-   "events": 6
+   "events": 4
   },
   {
    "source": "Major security conferences (Smart Calendars)",
@@ -109,12 +109,12 @@
   {
    "source": "AICamp NYC",
    "ok": true,
-   "events": 2
+   "events": 1
   },
   {
    "source": "NYC Big Data / AI",
    "ok": true,
-   "events": 2
+   "events": 1
   },
   {
    "source": "Microsoft Reactor New York",
@@ -284,12 +284,12 @@
   {
    "source": "OWASP Twin Cities",
    "ok": true,
-   "events": 1
+   "events": 0
   },
   {
    "source": "Space Coast Sec (FL)",
    "ok": true,
-   "events": 2
+   "events": 1
   },
   {
    "source": "DC214 (Dallas)",
@@ -1019,7 +1019,7 @@
   {
    "source": "Jersey City Tech Meetup",
    "ok": true,
-   "events": 1
+   "events": 0
   },
   {
    "source": "NJ Code & Coffee",
@@ -1364,12 +1364,12 @@
   {
    "source": "Cycore Secure",
    "ok": true,
-   "events": 4
+   "events": 2
   },
   {
    "source": "CloudSEK Events",
    "ok": true,
-   "events": 5
+   "events": 4
   },
   {
    "source": "Aikido Security",
@@ -1384,7 +1384,7 @@
   {
    "source": "The AI Collective",
    "ok": true,
-   "events": 13
+   "events": 12
   },
   {
    "source": "NY AI Engineers",
@@ -1409,7 +1409,7 @@
   {
    "source": "AI Collective Atlanta",
    "ok": true,
-   "events": 4
+   "events": 5
   },
   {
    "source": "North Jersey Tech Collective",
@@ -1454,13 +1454,13 @@
   {
    "source": "ISACA chapters",
    "ok": true,
-   "events": 31
+   "events": 30
   },
   {
    "source": "Eventbrite",
    "ok": true,
    "events": 14,
-   "note": "search failed for AL/Huntsville, AL/Birmingham, AZ/Phoenix, AZ/Tucson, CO/Denver, CO/Colorado Springs, DC/Washington, FL/Miami, FL/Tampa, HI/Honolulu, ID/Boise, IN/Indianapolis, KY/Louisville, KY/Lexington, MA/Boston, ME/Portland, MN/Minneapolis, MS/Jackson, NC/Charlotte, NC/Raleigh, NE/Omaha, NE/Lincoln, NJ/Newark, NJ/Princeton, NV/Las Vegas, NV/Reno, OH/Columbus, OH/Cleveland, OR/Portland, RI/Providence, SD/Sioux Falls, TX/Austin, TX/Dallas, VA/Arlington, VA/Richmond, WA/Seattle, WV/Charleston"
+   "note": "search failed for AK/Anchorage, AR/Little Rock, AR/Fayetteville, CA/San Francisco, CA/Los Angeles, CT/Hartford, CT/New Haven, DE/Wilmington, DE/Dover, GA/Atlanta, GA/Augusta, IA/Des Moines, IL/Chicago, KS/Wichita, KS/Kansas City, LA/New Orleans, LA/Baton Rouge, MD/Baltimore, MD/Columbia, MI/Detroit, MI/Grand Rapids, MO/St. Louis, MO/Kansas City, MT/Billings, MT/Missoula, ND/Fargo, NH/Manchester, NM/Albuquerque, NY/New York, NY/Albany, OK/Oklahoma City, OK/Tulsa, PA/Philadelphia, PA/Pittsburgh, SC/Columbia, SC/Charleston, TN/Nashville, TN/Knoxville, UT/Salt Lake City, VT/Burlington, WI/Milwaukee, WI/Madison, WY/Cheyenne"
   }
  ],
  "events": [
@@ -1559,38 +1559,6 @@
    "seq": 0
   },
   {
-   "title": "Gartner Identity & Access Management Summit",
-   "venue": "Caesars Forum",
-   "format": "In person",
-   "cost": "Paid",
-   "tags": [
-    "cyber"
-   ],
-   "kind": "Summit",
-   "url": "https://www.luminik.io/events/gartner-identity-access-management-summit-nevada/",
-   "about": "Identity governance and securing AI agent identities.",
-   "online": false,
-   "city": "Las Vegas",
-   "country": "United States",
-   "metro": "Las Vegas",
-   "state": "NV",
-   "id": "e400f843a8b8",
-   "start": "2026-12-07",
-   "end": "2026-12-09",
-   "allDay": true,
-   "tz": "America/Los_Angeles",
-   "source": "Checked by hand",
-   "status": "confirmed",
-   "tracks": [
-    "grc",
-    "ai"
-   ],
-   "lat": 36.167,
-   "lng": -115.148,
-   "firstSeen": "2026-11-15T12:04-05:00",
-   "seq": 0
-  },
-  {
    "id": "a0db0b82a05b",
    "title": "IT-Tage",
    "start": "2026-12-07",
@@ -1679,73 +1647,6 @@
    "seq": 0
   },
   {
-   "id": "36c8afc8f056",
-   "title": "WiCyS Conference 2027 | General Registration NOW Open",
-   "start": "2026-12-09",
-   "end": "2026-12-09",
-   "allDay": true,
-   "tz": null,
-   "venue": "Online",
-   "online": true,
-   "city": "Online",
-   "country": "Online",
-   "metro": "Online",
-   "state": "",
-   "format": "Online",
-   "cost": "Check listing",
-   "tags": [
-    "cyber"
-   ],
-   "kind": "Event",
-   "url": "https://www.wicys.org/event/wicys-conference-2027-general-registration-now-open/",
-   "about": "WiCyS 2027 is the go-to event for cybersecurity professionals, students, and organizations. The conference is the flagship event to recruit, retain and advance women in cybersecurity. Join the WiCyS Community in Denver…",
-   "source": "WiCyS events",
-   "status": "cancelled",
-   "cancelReason": "No longer listed by the organizer",
-   "tracks": [
-    "beginner",
-    "women"
-   ],
-   "firstSeen": "2026-11-15T12:04-05:00",
-   "seq": 1,
-   "cancelledAt": "2026-12-09T19:55-05:00"
-  },
-  {
-   "id": "d468ed8716e3",
-   "title": "WiCyS NY Metro Affiliate | Financial Services AI Security Forum",
-   "start": "2026-12-09",
-   "end": "2026-12-09",
-   "allDay": true,
-   "tz": null,
-   "venue": "New York Hilton Midtown",
-   "online": false,
-   "city": "New York",
-   "country": "United States",
-   "metro": "New York area",
-   "state": "NY",
-   "format": "In person",
-   "cost": "Check listing",
-   "tags": [
-    "ai",
-    "cyber"
-   ],
-   "kind": "Event",
-   "url": "https://www.wicys.org/event/financial-services-ai-security-forum/",
-   "about": "WiCyS NY Metro Affiliate is a Proud Partner of the Financial Services AI Security Forum, taking place on December 9 at the New York Hilton Midtown, and we are inviting you to join! Explore trust, risk, and resilience in…",
-   "source": "WiCyS events",
-   "status": "cancelled",
-   "cancelReason": "No longer listed by the organizer",
-   "tracks": [
-    "ai",
-    "women"
-   ],
-   "lat": 40.713,
-   "lng": -74.006,
-   "firstSeen": "2026-11-15T12:04-05:00",
-   "seq": 1,
-   "cancelledAt": "2026-12-09T19:55-05:00"
-  },
-  {
    "id": "963a3f49a647",
    "title": "droidcon London",
    "start": "2026-12-09",
@@ -1775,838 +1676,6 @@
    "seq": 0
   },
   {
-   "id": "43943aa128c9",
-   "title": "AI x Biotech Happy Hour: Building Trust in Life Sciences",
-   "start": "2026-12-09T02:00+00:00",
-   "end": "2026-12-09T04:30+00:00",
-   "allDay": false,
-   "tz": null,
-   "venue": "Madarae",
-   "online": false,
-   "city": "San Francisco",
-   "country": "United States",
-   "metro": "San Francisco Bay Area",
-   "state": "CA",
-   "format": "In person",
-   "cost": "Check listing",
-   "tags": [
-    "ai",
-    "cyber"
-   ],
-   "kind": "Meetup",
-   "url": "https://luma.com/cycore-secure",
-   "about": "Address: Madarae San Francisco, CA United States",
-   "source": "Cycore Secure",
-   "status": "listed",
-   "cancelReason": null,
-   "rsvp": {
-    "going": 33,
-    "max": 0,
-    "waitlist": 0,
-    "full": false,
-    "left": null,
-    "near": false
-   },
-   "tracks": [],
-   "lat": 37.788,
-   "lng": -122.408,
-   "firstSeen": "2026-11-29T21:57-05:00",
-   "seq": 0
-  },
-  {
-   "id": "a164d54e813d",
-   "title": "2026 Blast-Off with the CRA Financial Services AI Security Forum",
-   "start": "2026-12-09T08:00-05:00",
-   "end": "2026-12-09T19:00-05:00",
-   "allDay": false,
-   "tz": "America/New_York",
-   "venue": "Location on listing",
-   "online": false,
-   "city": "New York",
-   "country": "United States",
-   "metro": "New York area",
-   "state": "NY",
-   "format": "In person",
-   "cost": "Check listing",
-   "tags": [
-    "ai",
-    "cyber"
-   ],
-   "kind": "Meetup",
-   "url": "https://www.meetup.com/owasp-new-york-city-chapter/events/317668826/",
-   "about": "OWASP New York City Chapter Well its been a crazy 30 days in the world of SECURITY. Come enjoy and let's finish the year with an incredible event with OWASP NYC and our friend @ the CRA Financial Services AI Security…",
-   "source": "OWASP NYC",
-   "status": "cancelled",
-   "cancelReason": "No longer listed by the organizer",
-   "rsvp": {
-    "going": 11,
-    "max": 0,
-    "waitlist": 0,
-    "full": false
-   },
-   "tracks": [
-    "appsec",
-    "ai"
-   ],
-   "lat": 40.713,
-   "lng": -74.006,
-   "firstSeen": "2026-12-02T03:00-05:00",
-   "seq": 1,
-   "cancelledAt": "2026-12-09T19:55-05:00"
-  },
-  {
-   "id": "b5310f299210",
-   "title": "The AI-Ready Enterprise: Google Cloud Skills Your Workforce Needs for 2027",
-   "start": "2026-12-09T09:00-08:00",
-   "end": "2026-12-09T10:00-08:00",
-   "allDay": false,
-   "tz": "America/Los_Angeles",
-   "venue": "Online",
-   "online": true,
-   "city": "Online",
-   "country": "Online",
-   "metro": "Online",
-   "state": "",
-   "format": "Online",
-   "cost": "Check listing",
-   "tags": [
-    "ai",
-    "it"
-   ],
-   "kind": "Meetup",
-   "url": "https://www.meetup.com/seattle-business-and-technology-meetup-group/events/317550756/",
-   "about": "Seattle Business and Technology Meetup Group Building an AI-ready enterprise starts with building the right skills. As Gemini, Vertex AI, and AI agents reshape business operations, organizations need a workforce…",
-   "source": "Seattle Business and Technology",
-   "status": "cancelled",
-   "cancelReason": "No longer listed by the organizer",
-   "rsvp": {
-    "going": 1,
-    "max": 0,
-    "waitlist": 0,
-    "full": false
-   },
-   "tracks": [],
-   "firstSeen": "2026-11-26T13:18-05:00",
-   "seq": 2,
-   "cancelledAt": "2026-12-09T19:55-05:00"
-  },
-  {
-   "id": "isaca823062a8c",
-   "title": "Managing Resilience for Artificial Intelligence Systems",
-   "start": "2026-12-09T09:00:00-05:00",
-   "end": "2026-12-09T17:00:00-05:00",
-   "allDay": false,
-   "tz": "America/New_York",
-   "venue": "Location on listing",
-   "online": false,
-   "city": "New York",
-   "country": "United States",
-   "metro": "New York area",
-   "state": "NY",
-   "format": "In person",
-   "cost": "Check listing",
-   "tags": [
-    "cyber"
-   ],
-   "kind": "Meetup",
-   "url": "https://engage.isaca.org/newyorkmetropolitanchapter/events/eventdescription?CalendarEventKey=f4bef038-e93c-474b-a6f7-01a1e0f6dba3&CommunityKey=bf8a8e3e-101f-4880-a2db-69da2ff823cf&Home=%2fnewyorkmetropolitanchapter%2fevents%2fcalendar",
-   "about": "ISACA New York Metropolitan Chapter event. ISACA chapters are where GRC, audit and risk people meet; most offer CPEs.",
-   "source": "ISACA New York Metropolitan Chapter",
-   "status": "cancelled",
-   "cancelReason": "No longer listed by the organizer",
-   "tracks": [
-    "grc"
-   ],
-   "lat": 40.713,
-   "lng": -74.006,
-   "firstSeen": "2026-11-29T00:38-05:00",
-   "seq": 1,
-   "cancelledAt": "2026-12-09T19:55-05:00"
-  },
-  {
-   "id": "98737f561a9d",
-   "title": "OWASP AI & Agentic Security Summit - Register on Luma",
-   "start": "2026-12-09T10:00+00:00",
-   "end": "2026-12-09T19:00+00:00",
-   "allDay": false,
-   "tz": "Europe/London",
-   "venue": "Location on listing",
-   "online": false,
-   "city": "London",
-   "country": "United Kingdom",
-   "metro": "London",
-   "state": "",
-   "format": "In person",
-   "cost": "Check listing",
-   "tags": [
-    "ai",
-    "cyber"
-   ],
-   "kind": "Meetup",
-   "url": "https://www.meetup.com/owasp-london/events/317560325/",
-   "about": "OWASP London Chapter Register here: OWASP GeAI Project Agentic AI Security Summit Europe, 2026 Join OWASP GenAI Security Project leaders, researchers and security practitioners for a full day dedicated to the research…",
-   "source": "OWASP London",
-   "status": "cancelled",
-   "cancelReason": "No longer listed by the organizer",
-   "rsvp": {
-    "going": 2,
-    "max": 0,
-    "waitlist": 0,
-    "full": false
-   },
-   "tracks": [
-    "appsec",
-    "ai",
-    "leaders"
-   ],
-   "lat": 51.507,
-   "lng": -0.128,
-   "firstSeen": "2026-11-24T00:32-05:00",
-   "seq": 1,
-   "cancelledAt": "2026-12-09T19:55-05:00"
-  },
-  {
-   "id": "e0d70f79801c",
-   "title": "From API Platform to AI Gateway, Deep Dive",
-   "start": "2026-12-09T10:00-05:00",
-   "end": "2026-12-09T11:00-05:00",
-   "allDay": false,
-   "tz": "America/New_York",
-   "venue": "Online",
-   "online": true,
-   "city": "Online",
-   "country": "Online",
-   "metro": "Online",
-   "state": "",
-   "format": "Online",
-   "cost": "Check listing",
-   "tags": [
-    "ai",
-    "it"
-   ],
-   "kind": "Meetup",
-   "url": "https://www.meetup.com/microsoft-reactor-new-york/events/316484439/",
-   "about": "Microsoft Reactor New York La IA llegado no solo para cambiar como programamos nuestras APIS, si no también como las exponemos en nuestro Gateway. En esta sesion veremos como transformar nuestros catálogos para soportar…",
-   "source": "Microsoft Reactor New York",
-   "status": "cancelled",
-   "cancelReason": "No longer listed by the organizer",
-   "rsvp": {
-    "going": 9,
-    "max": 0,
-    "waitlist": 0,
-    "full": false
-   },
-   "tracks": [],
-   "firstSeen": "2026-12-02T03:00-05:00",
-   "seq": 1,
-   "cancelledAt": "2026-12-09T19:55-05:00"
-  },
-  {
-   "id": "448a299559d9",
-   "title": "India Threat Landscape 2027",
-   "start": "2026-12-09T10:30+00:00",
-   "end": "2026-12-09T11:30+00:00",
-   "allDay": false,
-   "tz": null,
-   "venue": "Location on listing",
-   "online": false,
-   "city": "Location on listing",
-   "country": "India",
-   "metro": "Location on listing",
-   "state": "",
-   "format": "In person",
-   "cost": "Check listing",
-   "tags": [
-    "ai",
-    "cyber"
-   ],
-   "kind": "Meetup",
-   "url": "https://luma.com/event/evt-TegLG74O34ftdwq",
-   "about": "",
-   "source": "CloudSEK Events",
-   "status": "listed",
-   "cancelReason": null,
-   "rsvp": {
-    "going": 0,
-    "max": 0,
-    "waitlist": 0,
-    "full": false,
-    "left": 39,
-    "near": false
-   },
-   "tracks": [],
-   "firstSeen": "2026-11-15T12:04-05:00",
-   "seq": 1
-  },
-  {
-   "id": "7df3823b602e",
-   "title": "WiCyS UKI | BlackHat(HER) MeetUp",
-   "start": "2026-12-09T10:30+00:00",
-   "end": "2026-12-09T11:30+00:00",
-   "allDay": false,
-   "tz": "UTC",
-   "venue": "ExCeL London",
-   "online": false,
-   "city": "London",
-   "country": "United Kingdom",
-   "metro": "London",
-   "state": "",
-   "format": "In person",
-   "cost": "Check listing",
-   "tags": [
-    "cyber"
-   ],
-   "kind": "Meetup",
-   "url": "https://www.wicys.org/event/wicys-uki-blackhather-meetup/",
-   "about": "An informal community gathering for women and allies across all career levels. No presentations—just authentic conversations, new connections, and community-building in a welcoming environment. Whether you’re a student…",
-   "source": "WiCyS events",
-   "status": "cancelled",
-   "cancelReason": "No longer listed by the organizer",
-   "tracks": [
-    "beginner",
-    "women"
-   ],
-   "lat": 51.507,
-   "lng": -0.128,
-   "firstSeen": "2026-11-15T12:04-05:00",
-   "seq": 1,
-   "cancelledAt": "2026-12-09T19:55-05:00"
-  },
-  {
-   "id": "66a0e04b89c5",
-   "title": "The AI-Ready Enterprise: Google Cloud Skills Your Workforce Needs for 2027",
-   "start": "2026-12-09T12:00-05:00",
-   "end": "2026-12-09T13:00-05:00",
-   "allDay": false,
-   "tz": "America/New_York",
-   "venue": "Online",
-   "online": true,
-   "city": "Online",
-   "country": "Online",
-   "metro": "Online",
-   "state": "",
-   "format": "Online",
-   "cost": "Check listing",
-   "tags": [
-    "ai",
-    "it"
-   ],
-   "kind": "Meetup",
-   "url": "https://www.meetup.com/new-jersey-business-and-tech-meetup/events/317550776/",
-   "about": "New Jersey Business and Tech Meetup Building an AI-ready enterprise starts with building the right skills. As Gemini, Vertex AI, and AI agents reshape business operations, organizations need a workforce equipped to…",
-   "source": "NJ Business and Tech",
-   "status": "cancelled",
-   "cancelReason": "No longer listed by the organizer",
-   "rsvp": {
-    "going": 1,
-    "max": 0,
-    "waitlist": 0,
-    "full": false
-   },
-   "tracks": [],
-   "firstSeen": "2026-11-23T17:03-05:00",
-   "seq": 2,
-   "cancelledAt": "2026-12-09T19:55-05:00"
-  },
-  {
-   "id": "860466f8789e",
-   "title": "3rd IEEE Summit on Applied AI for Bioinformatics and Cybersecurity (ABC)",
-   "start": "2026-12-09T13:00+00:00",
-   "end": "2026-12-09T22:00+00:00",
-   "allDay": false,
-   "tz": null,
-   "venue": "Online",
-   "online": true,
-   "city": "Online",
-   "country": "Online",
-   "metro": "Online",
-   "state": "",
-   "format": "Online",
-   "cost": "Check listing",
-   "tags": [
-    "ai",
-    "cyber"
-   ],
-   "kind": "Meetup",
-   "url": "https://events.vtools.ieee.org/m/575832",
-   "about": "",
-   "source": "Cybersecurity conference calendar (Smart Calendars)",
-   "status": "listed",
-   "cancelReason": null,
-   "tracks": [],
-   "firstSeen": "2026-11-15T12:04-05:00",
-   "seq": 0
-  },
-  {
-   "id": "a0d2755a6ee6",
-   "title": "Cybersecurity Awareness Workshop",
-   "start": "2026-12-09T13:00+00:00",
-   "end": "2026-12-09T14:30+00:00",
-   "allDay": false,
-   "tz": null,
-   "venue": "Bldg: Horizon university",
-   "online": false,
-   "city": "Sousse",
-   "country": "Tunisia",
-   "metro": "Sousse",
-   "state": "",
-   "format": "In person",
-   "cost": "Check listing",
-   "tags": [
-    "cyber"
-   ],
-   "kind": "Meetup",
-   "url": "https://events.vtools.ieee.org/m/601101",
-   "about": "",
-   "source": "Cybersecurity conference calendar (Smart Calendars)",
-   "status": "listed",
-   "cancelReason": null,
-   "tracks": [],
-   "lat": 35.829,
-   "lng": 10.641,
-   "firstSeen": "2026-12-09T01:10-05:00",
-   "seq": 0
-  },
-  {
-   "id": "f4266a86732e",
-   "title": "(CS)²AI Online™: Challenges & Pathways for Early OT Cybersecurity Careers",
-   "start": "2026-12-09T13:00-05:00",
-   "end": "2026-12-09T14:30-05:00",
-   "allDay": false,
-   "tz": "America/New_York",
-   "venue": "Online",
-   "online": true,
-   "city": "Online",
-   "country": "Online",
-   "metro": "Online",
-   "state": "",
-   "format": "Online",
-   "cost": "Check listing",
-   "tags": [
-    "cyber",
-    "it"
-   ],
-   "kind": "Meetup",
-   "url": "https://www.meetup.com/newark-cyber-security-for-control-systems/events/317687498/",
-   "about": "Newark Cyber Security for Control Systems Almost every OT security talk ends with the same question from the audience: \"How do I actually get into this field?\" It's a fair question. OT security needs people badly, yet…",
-   "source": "Newark OT/ICS Security",
-   "status": "cancelled",
-   "cancelReason": "No longer listed by the organizer",
-   "rsvp": {
-    "going": 1,
-    "max": 0,
-    "waitlist": 0,
-    "full": false
-   },
-   "tracks": [],
-   "firstSeen": "2026-12-03T16:11-05:00",
-   "seq": 1,
-   "cancelledAt": "2026-12-09T19:55-05:00"
-  },
-  {
-   "id": "8854c9a2a421",
-   "title": "AI Webinar (Diagrid and AWS) - Durable Execution for Agents",
-   "start": "2026-12-09T13:00-05:00",
-   "end": "2026-12-09T14:00-05:00",
-   "allDay": false,
-   "tz": "America/New_York",
-   "venue": "Online",
-   "online": true,
-   "city": "Online",
-   "country": "Online",
-   "metro": "Online",
-   "state": "",
-   "format": "Online",
-   "cost": "Check listing",
-   "tags": [
-    "ai",
-    "it"
-   ],
-   "kind": "Meetup",
-   "url": "https://www.meetup.com/aittg-nyc/events/317458985/",
-   "about": "NYC AI Developers Group Important : Register on the event website to receive the joining link. (rsvp on meetup will NOT receive anything). This is virtual event for our AI global community, please double-check your…",
-   "source": "AICamp NYC",
-   "status": "cancelled",
-   "cancelReason": "No longer listed by the organizer",
-   "rsvp": {
-    "going": 0,
-    "max": 0,
-    "waitlist": 0,
-    "full": false
-   },
-   "tracks": [],
-   "firstSeen": "2026-11-16T15:30-05:00",
-   "seq": 2,
-   "cancelledAt": "2026-12-09T19:55-05:00"
-  },
-  {
-   "id": "9bfabbe6721b",
-   "title": "Ep 1: Building Digital Teammates in Microsoft Teams",
-   "start": "2026-12-09T14:00-05:00",
-   "end": "2026-12-09T15:00-05:00",
-   "allDay": false,
-   "tz": "America/New_York",
-   "venue": "Online",
-   "online": true,
-   "city": "Online",
-   "country": "Online",
-   "metro": "Online",
-   "state": "",
-   "format": "Online",
-   "cost": "Check listing",
-   "tags": [
-    "ai",
-    "it"
-   ],
-   "kind": "Meetup",
-   "url": "https://www.meetup.com/microsoft-reactor-new-york/events/317359169/",
-   "about": "Microsoft Reactor New York Want to build AI agents that work alongside people in Microsoft Teams? This session covers how to design, build and run collaborative agents that fit naturally into the way teams already work.…",
-   "source": "Microsoft Reactor New York",
-   "status": "cancelled",
-   "cancelReason": "No longer listed by the organizer",
-   "rsvp": {
-    "going": 5,
-    "max": 0,
-    "waitlist": 0,
-    "full": false
-   },
-   "tracks": [],
-   "firstSeen": "2026-12-03T16:11-05:00",
-   "seq": 1,
-   "cancelledAt": "2026-12-09T19:55-05:00"
-  },
-  {
-   "id": "isaca5f9aaa6ca",
-   "title": "December 2026 Hybrid Meeting",
-   "start": "2026-12-09T14:00:00-05:00",
-   "end": "2026-12-09T19:30:00-05:00",
-   "allDay": false,
-   "tz": "America/New_York",
-   "venue": "MSU Management Education Center",
-   "online": false,
-   "city": "Troy",
-   "country": "United States",
-   "metro": "Troy",
-   "state": "MI",
-   "format": "In person",
-   "cost": "Check listing",
-   "tags": [
-    "cyber"
-   ],
-   "kind": "Meetup",
-   "url": "https://engage.isaca.org/detroitchapter/events/eventdescription?CalendarEventKey=8d274715-23f2-41a1-ade2-01a11cf98bec&CommunityKey=797e18bb-6902-4274-b01e-eb3c345a2e53&Home=%2fdetroitchapter%2fevents%2fcalendar",
-   "about": "ISACA Detroit Chapter event. ISACA chapters are where GRC, audit and risk people meet; most offer CPEs.",
-   "source": "ISACA Detroit Chapter",
-   "status": "cancelled",
-   "cancelReason": "No longer listed by the organizer",
-   "tracks": [
-    "grc"
-   ],
-   "lat": 42.606,
-   "lng": -83.15,
-   "firstSeen": "2026-11-29T00:38-05:00",
-   "seq": 2,
-   "cancelledAt": "2026-12-09T19:55-05:00"
-  },
-  {
-   "id": "68493921ee06",
-   "title": "Enterprise AI - LLM Observability",
-   "start": "2026-12-09T17:30-05:00",
-   "end": "2026-12-09T20:30-05:00",
-   "allDay": false,
-   "tz": "America/New_York",
-   "venue": "Location on listing",
-   "online": false,
-   "city": "New York",
-   "country": "United States",
-   "metro": "New York area",
-   "state": "NY",
-   "format": "In person",
-   "cost": "Check listing",
-   "tags": [
-    "ai",
-    "cyber"
-   ],
-   "kind": "Meetup",
-   "url": "https://www.meetup.com/aittg-nyc/events/317598463/",
-   "about": "NYC AI Developers Group Important: Register on the event website is required for admission. (RSVP on meetup is turned off) Welcome to the Enterprise AI Showcase in New York. We're a community for practitioners building…",
-   "source": "AICamp NYC",
-   "status": "listed",
-   "cancelReason": null,
-   "rsvp": {
-    "going": 20,
-    "max": 0,
-    "waitlist": 0,
-    "full": false
-   },
-   "tracks": [],
-   "lat": 40.713,
-   "lng": -74.006,
-   "firstSeen": "2026-11-26T15:58-05:00",
-   "seq": 0
-  },
-  {
-   "id": "f1d5b5712087",
-   "title": "Startup Fundraising 2027: What Investors Really Want",
-   "start": "2026-12-09T17:30-05:00",
-   "end": "2026-12-09T20:30-05:00",
-   "allDay": false,
-   "tz": "America/New_York",
-   "venue": "Location on listing",
-   "online": false,
-   "city": "Jersey City",
-   "country": "United States",
-   "metro": "New York area",
-   "state": "NJ",
-   "format": "In person",
-   "cost": "Check listing",
-   "tags": [
-    "ai",
-    "it"
-   ],
-   "kind": "Meetup",
-   "url": "https://www.meetup.com/jersey-city-tech-meetup/events/317163923/",
-   "about": "Jersey City Tech Meetup YOU ​MUST REGISTER ON LUMA TO ATTEND A funded founder and investor roundtable What are these investors thinking?! Our \" Inside the Startup Investor Mind \" event back in May was a hit, and…",
-   "source": "Jersey City Tech Meetup",
-   "status": "listed",
-   "cancelReason": null,
-   "rsvp": {
-    "going": 3,
-    "max": 100,
-    "waitlist": 0,
-    "full": false
-   },
-   "tracks": [],
-   "lat": 40.722,
-   "lng": -74.047,
-   "firstSeen": "2026-12-06T15:07-05:00",
-   "seq": 0
-  },
-  {
-   "id": "727654c40473",
-   "title": "Cold Brew, Hot Takes: Building Trust in AI for Life Sciences",
-   "start": "2026-12-09T18:00+00:00",
-   "end": "2026-12-09T20:00+00:00",
-   "allDay": false,
-   "tz": null,
-   "venue": "Saint Frank Coffee",
-   "online": false,
-   "city": "San Francisco",
-   "country": "United States",
-   "metro": "San Francisco Bay Area",
-   "state": "CA",
-   "format": "In person",
-   "cost": "Check listing",
-   "tags": [
-    "ai",
-    "cyber"
-   ],
-   "kind": "Meetup",
-   "url": "https://luma.com/cycore-secure",
-   "about": "Address: Saint Frank Coffee San Francisco, CA United States",
-   "source": "Cycore Secure",
-   "status": "listed",
-   "cancelReason": null,
-   "rsvp": {
-    "going": 10,
-    "max": 0,
-    "waitlist": 0,
-    "full": false,
-    "left": 10,
-    "near": false
-   },
-   "tracks": [],
-   "lat": 37.788,
-   "lng": -122.408,
-   "firstSeen": "2026-12-04T14:05-05:00",
-   "seq": 0
-  },
-  {
-   "id": "d7cb427e987b",
-   "title": "Threat Intel Tradecraft: Live with Marcelle Lee",
-   "start": "2026-12-09T18:00-05:00",
-   "end": "2026-12-09T19:30-05:00",
-   "allDay": false,
-   "tz": "America/New_York",
-   "venue": "Online",
-   "online": true,
-   "city": "Online",
-   "country": "Online",
-   "metro": "Online",
-   "state": "",
-   "format": "Online",
-   "cost": "Check listing",
-   "tags": [
-    "cyber"
-   ],
-   "kind": "Meetup",
-   "url": "https://www.meetup.com/cover6-community-atlanta/events/317487500/",
-   "about": "Cover6 Community - Atlanta Threat intel reports are everywhere. The hard part is turning one into something your SOC can actually hunt. Tyrone sits down with Marcelle Lee, founder of Fractal Security Group and Board…",
-   "source": "Cover6 Community Atlanta",
-   "status": "cancelled",
-   "cancelReason": "No longer listed by the organizer",
-   "rsvp": {
-    "going": 1,
-    "max": 0,
-    "waitlist": 0,
-    "full": false
-   },
-   "tracks": [
-    "blue",
-    "leaders"
-   ],
-   "firstSeen": "2026-11-18T21:49-05:00",
-   "seq": 4,
-   "cancelledAt": "2026-12-09T19:55-05:00"
-  },
-  {
-   "id": "b2c04097f8e5",
-   "title": "December meetup: Open Discussion",
-   "start": "2026-12-09T18:00-06:00",
-   "end": "2026-12-09T20:00-06:00",
-   "allDay": false,
-   "tz": "America/Chicago",
-   "venue": "Location on listing",
-   "online": false,
-   "city": "Minneapolis",
-   "country": "United States",
-   "metro": "Minneapolis",
-   "state": "MN",
-   "format": "In person",
-   "cost": "Check listing",
-   "tags": [
-    "ai",
-    "cyber"
-   ],
-   "kind": "Meetup",
-   "url": "https://www.meetup.com/owasp-msp-meetup/events/317526764/",
-   "about": "OWASP MSP Chapter Open discussion For December's meeting we welcome all to engage in an interactive, lively discussion of security topics. Recent events certainly give us plenty to talk about, but consider this a…",
-   "source": "OWASP Twin Cities",
-   "status": "listed",
-   "cancelReason": null,
-   "rsvp": {
-    "going": 17,
-    "max": 35,
-    "waitlist": 0,
-    "full": false
-   },
-   "tracks": [
-    "appsec"
-   ],
-   "lat": 44.977,
-   "lng": -93.265,
-   "firstSeen": "2026-11-21T12:35-05:00",
-   "seq": 0
-  },
-  {
-   "id": "isaca257f57bea",
-   "title": "ISACA Atlanta Annual General Meeting",
-   "start": "2026-12-09T18:00:00-05:00",
-   "end": "2026-12-09T21:00:00-05:00",
-   "allDay": false,
-   "tz": "America/New_York",
-   "venue": "Electric Sports Social",
-   "online": false,
-   "city": "Atlanta",
-   "country": "United States",
-   "metro": "Atlanta",
-   "state": "GA",
-   "format": "In person",
-   "cost": "Check listing",
-   "tags": [
-    "cyber"
-   ],
-   "kind": "Meetup",
-   "url": "https://engage.isaca.org/atlantachapter/events/eventdescription?CalendarEventKey=8099abbe-453a-4541-b60b-01a19cb47771&CommunityKey=b9bc8664-b4b4-4271-b4d2-cfa05384175b&Home=%2fatlantachapter%2fevents%2fcalendar",
-   "about": "ISACA Atlanta Chapter event. ISACA chapters are where GRC, audit and risk people meet; most offer CPEs.",
-   "source": "ISACA Atlanta Chapter",
-   "status": "listed",
-   "cancelReason": null,
-   "tracks": [
-    "grc"
-   ],
-   "lat": 33.754,
-   "lng": -84.39,
-   "firstSeen": "2026-11-29T00:38-05:00",
-   "seq": 0
-  },
-  {
-   "id": "a5bd4ef44e5d",
-   "title": "Cyberdeck Show & Tell",
-   "start": "2026-12-09T18:30-05:00",
-   "end": "2026-12-09T20:30-05:00",
-   "allDay": false,
-   "tz": "America/New_York",
-   "venue": "Location on listing",
-   "online": false,
-   "city": "Melbourne",
-   "country": "United States",
-   "metro": "Melbourne",
-   "state": "FL",
-   "format": "In person",
-   "cost": "Check listing",
-   "tags": [
-    "cyber"
-   ],
-   "kind": "Meetup",
-   "url": "https://www.meetup.com/spacecoastsec/events/316438270/",
-   "about": "SpaceCoastSec - Space Coast's Information Security Community 💾🕶️ JACK IN. From Neuromancer and Snow Crash to Johnny Mnemonic , Ghost in the Shell , Hackers , and decades of cyberpunk fever dreams… the cyberdeck escaped…",
-   "source": "Space Coast Sec (FL)",
-   "status": "listed",
-   "cancelReason": null,
-   "rsvp": {
-    "going": 13,
-    "max": 0,
-    "waitlist": 0,
-    "full": false
-   },
-   "tracks": [
-    "red"
-   ],
-   "lat": 28.079,
-   "lng": -80.608,
-   "firstSeen": "2026-11-15T17:32-05:00",
-   "seq": 0
-  },
-  {
-   "id": "911bc1724318",
-   "title": "Gamebridge Game Development Meetup",
-   "start": "2026-12-09T19:00-08:00",
-   "end": "2026-12-09T21:00-08:00",
-   "allDay": false,
-   "tz": "America/Los_Angeles",
-   "venue": "272 Capp St",
-   "online": false,
-   "city": "San Francisco",
-   "country": "United States",
-   "metro": "San Francisco Bay Area",
-   "state": "CA",
-   "format": "In person",
-   "cost": "Free",
-   "tags": [
-    "cyber"
-   ],
-   "kind": "Meetup",
-   "url": "https://www.meetup.com/noisebridge/events/317509583/",
-   "about": "Noisebridge Hackerspace THE MEETUP IS HAPPENING IN PERSON AND ONLINE VIA STREAMING ON OUR DISCORD SERVER. ( IN THE \"Church Classroom\" CHANNEL. Learn to make games, music and art in free beginner-friendly class meetups…",
-   "source": "Noisebridge Hackerspace",
-   "status": "listed",
-   "cancelReason": null,
-   "rsvp": {
-    "going": 2,
-    "max": 0,
-    "waitlist": 0,
-    "full": false
-   },
-   "tracks": [
-    "beginner"
-   ],
-   "lat": 37.788,
-   "lng": -122.408,
-   "firstSeen": "2026-12-01T05:11-05:00",
-   "seq": 0
-  },
-  {
    "id": "aa075655ac68",
    "title": "AI x Bio Pitch Contest",
    "start": "2026-12-10T01:30+00:00",
@@ -2629,8 +1698,8 @@
    "url": "https://luma.com/dec9thaixbiopitch",
    "about": "Address: AWS Builder Loft San Francisco, CA United States",
    "source": "The AI Collective",
-   "status": "listed",
-   "cancelReason": null,
+   "status": "cancelled",
+   "cancelReason": "No longer listed by the organizer",
    "rsvp": {
     "going": 283,
     "max": 0,
@@ -2643,7 +1712,8 @@
    "lat": 37.788,
    "lng": -122.408,
    "firstSeen": "2026-11-18T21:49-05:00",
-   "seq": 0
+   "seq": 1,
+   "cancelledAt": "2026-12-10T04:58-05:00"
   },
   {
    "id": "ef7a8a2c5dba",
@@ -2664,7 +1734,7 @@
     "ai"
    ],
    "kind": "Meetup",
-   "url": "https://luma.com/0n3nde0c",
+   "url": "https://luma.com/techequity-ai-community",
    "about": "Address: California Miramar University - San Jose San Jose, CA United States",
    "source": "TechEquity AI (Silicon Valley)",
    "status": "listed",
@@ -2990,7 +2060,7 @@
     "max": 0,
     "waitlist": 0,
     "full": false,
-    "left": 67,
+    "left": 66,
     "near": false
    },
    "tracks": [],
@@ -3059,7 +2129,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 86,
+    "going": 90,
     "max": 0,
     "waitlist": 0,
     "full": false
@@ -3097,7 +2167,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 0,
+    "going": 15,
     "max": 0,
     "waitlist": 0,
     "full": false
@@ -3173,7 +2243,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 27,
+    "going": 29,
     "max": 0,
     "waitlist": 0,
     "full": false
@@ -3313,7 +2383,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 29,
+    "going": 31,
     "max": 40,
     "waitlist": 0,
     "full": false
@@ -3533,7 +2603,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 3,
+    "going": 7,
     "max": 0,
     "waitlist": 0,
     "full": false
@@ -3788,7 +2858,7 @@
     "max": 0,
     "waitlist": 0,
     "full": false,
-    "left": 44,
+    "left": 45,
     "near": false
    },
    "tracks": [],
@@ -4302,8 +3372,8 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 97,
-    "max": 150,
+    "going": 111,
+    "max": 180,
     "waitlist": 0,
     "full": false
    },
@@ -4830,7 +3900,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 13,
+    "going": 14,
     "max": 0,
     "waitlist": 0,
     "full": false
@@ -5534,7 +4604,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 6,
+    "going": 7,
     "max": 0,
     "waitlist": 0,
     "full": false
@@ -5852,7 +4922,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 17,
+    "going": 18,
     "max": 0,
     "waitlist": 0,
     "full": false
@@ -6141,7 +5211,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 90,
+    "going": 92,
     "max": 110,
     "waitlist": 0,
     "full": false
@@ -6218,36 +5288,6 @@
    "lng": -75.976,
    "firstSeen": "2026-11-25T22:46-05:00",
    "seq": 0
-  },
-  {
-   "id": "fd99a5c64b1f",
-   "title": "Norfolk Cybersecurity Networking & Happy Hour",
-   "start": "2026-12-15T18:00-05:00",
-   "end": "2026-12-15T21:00-05:00",
-   "allDay": false,
-   "tz": "America/New_York",
-   "venue": "Location on listing",
-   "online": false,
-   "city": "Virginia Beach",
-   "country": "United States",
-   "metro": "Virginia Beach",
-   "state": "VA",
-   "format": "In person",
-   "cost": "Free",
-   "tags": [
-    "cyber"
-   ],
-   "kind": "Meetup",
-   "url": "https://www.meetup.com/issa-hampton-roads/events/qxtwvtyjcqbtb/",
-   "about": "Information Systems Security Association ISSA Hampton Roads From 6-9pm for a night of networking and fun at The OV Beach Tavern located in Ocean View, Norfolk. Happy hour is till 8pm with fantastic deals, check the 2nd…",
-   "source": "ISSA Hampton Roads",
-   "status": "cancelled",
-   "cancelReason": "No longer listed by the organizer",
-   "lat": 36.85,
-   "lng": -75.976,
-   "firstSeen": "2026-11-15T17:32-05:00",
-   "seq": 1,
-   "cancelledAt": "2026-11-25T22:46-05:00"
   },
   {
    "id": "0a1b7d8475dc",
@@ -7011,7 +6051,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 10,
+    "going": 11,
     "max": 0,
     "waitlist": 0,
     "full": false
@@ -7049,7 +6089,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 66,
+    "going": 67,
     "max": 0,
     "waitlist": 0,
     "full": false
@@ -7690,7 +6730,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 6,
+    "going": 7,
     "max": 0,
     "waitlist": 0,
     "full": false
@@ -7761,7 +6801,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 93,
+    "going": 94,
     "max": 136,
     "waitlist": 0,
     "full": false
@@ -8118,7 +7158,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 97,
+    "going": 98,
     "max": 0,
     "waitlist": 0,
     "full": false,
@@ -8587,7 +7627,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 2,
+    "going": 4,
     "max": 20,
     "waitlist": 0,
     "full": false
@@ -8866,8 +7906,8 @@
    "url": "https://www.meetup.com/noisebridge/events/317650862/",
    "about": "Noisebridge Hackerspace Learn how to be safe while using the laser cutter! We have a 150W, CO2 laser cutter with a 3 x 4 ft bed. This training is required to use the laser cutter because we don't want people setting our…",
    "source": "Noisebridge Hackerspace",
-   "status": "cancelled",
-   "cancelReason": "No longer listed by the organizer",
+   "status": "listed",
+   "cancelReason": null,
    "rsvp": {
     "going": 1,
     "max": 4,
@@ -8878,8 +7918,11 @@
    "lat": 37.788,
    "lng": -122.408,
    "firstSeen": "2026-12-08T02:18-05:00",
-   "seq": 1,
-   "cancelledAt": "2026-12-09T19:55-05:00"
+   "seq": 2,
+   "changes": [
+    "Back on after being cancelled"
+   ],
+   "changedAt": "2026-12-10T04:58-05:00"
   },
   {
    "id": "6db6daa6463a",
@@ -9119,7 +8162,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 12,
+    "going": 15,
     "max": 0,
     "waitlist": 0,
     "full": false
@@ -14847,7 +13890,7 @@
    ],
    "kind": "Meetup",
    "url": "https://www.meetup.com/aws-chicago/events/317767011/",
-   "about": "AWS Chicago User Group ChiBrrCon is a privately funded, not-for-profit, charitable organization established for information security and technology focused individuals. Building on years of hosting in-house conferences…",
+   "about": "AWS Chicago User Group Purchase tickets directly at chibrrcon2027.sched.com/registration ChiBrrCon is a privately funded, not-for-profit, charitable organization established for information security and technology…",
    "source": "AWS Chicago",
    "status": "listed",
    "cancelReason": null,
