@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Lineup//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:a0bad605337d@the-lineup
+DTSTAMP:20261210T005827Z
+SEQUENCE:0
+DTSTART:20261215T173000Z
+DTEND:20261215T200000Z
+SUMMARY:AI Collective Berlin Christmas Edition (w/ The AI Collective)
+LOCATION:Location on listing\, Berlin\, Germany
+DESCRIPTION:Address: Check event page for more details. https://luma.com/event/evt-wvbidc6durpaFOH
+STATUS:CONFIRMED
+URL:https://luma.com/event/evt-wvbidc6durpaFOH
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Tomorrow
+END:VALARM
+END:VEVENT
+END:VCALENDAR

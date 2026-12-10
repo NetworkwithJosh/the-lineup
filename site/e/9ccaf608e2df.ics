@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Lineup//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:9ccaf608e2df@the-lineup
+DTSTAMP:20261210T005827Z
+SEQUENCE:0
+DTSTART:20270113T233000Z
+DTEND:20270114T013000Z
+SUMMARY:January Meetup
+LOCATION:Location on listing\, Melbourne\, United States
+DESCRIPTION:SpaceCoastSec - Space Coast's Information Security Community Join SpaceCoastSec at 6:30PM EST for an in-person gathering of local cybersecurity professionals\, enthusiasts\, and curious learners. Each meetup features a… https://www.meetup.com/spacecoastsec/events/317762369/
+STATUS:CONFIRMED
+URL:https://www.meetup.com/spacecoastsec/events/317762369/
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Tomorrow
+END:VALARM
+END:VEVENT
+END:VCALENDAR

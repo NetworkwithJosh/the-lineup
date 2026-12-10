@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Lineup//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:4286deb019b1@the-lineup
+DTSTAMP:20261210T005827Z
+SEQUENCE:0
+DTSTART:20261215T190000Z
+DTEND:20261215T200000Z
+SUMMARY:AI-Assisted Linux Operations on Azure: Deploy\, Observe\, Troubleshoot
+LOCATION:Online
+DESCRIPTION:Microsoft Reactor New York AI on Linux is only part of the story. In this demo-led session\, Karl Abbott explores how AI can assist with operating Linux environments on Azure. Join this demo-led session exploring… https://www.meetup.com/microsoft-reactor-new-york/events/316899456/
+STATUS:CONFIRMED
+URL:https://www.meetup.com/microsoft-reactor-new-york/events/316899456/
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Tomorrow
+END:VALARM
+END:VEVENT
+END:VCALENDAR

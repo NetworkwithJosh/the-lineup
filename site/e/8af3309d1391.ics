@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Lineup//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:8af3309d1391@the-lineup
+DTSTAMP:20261210T005827Z
+SEQUENCE:0
+DTSTART:20270112T150000Z
+DTEND:20270112T160000Z
+SUMMARY:Professionalism Rebooted
+LOCATION:Location on listing\, Tampa\, United States
+DESCRIPTION:Tampa Cybersecurity Training Ready to revamp your professionalism? Join our webinar\, "Professionalism Rebooted: Reviving the Basics of Business Etiquette\," and refresh your knowledge of essential business etiquette.… https://www.meetup.com/tampa-cybersecurity-training/events/317763986/
+STATUS:CONFIRMED
+URL:https://www.meetup.com/tampa-cybersecurity-training/events/317763986/
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Tomorrow
+END:VALARM
+END:VEVENT
+END:VCALENDAR

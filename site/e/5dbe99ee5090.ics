@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Lineup//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:5dbe99ee5090@the-lineup
+DTSTAMP:20261210T005827Z
+SEQUENCE:0
+DTSTART:20261216T190000Z
+DTEND:20261216T200000Z
+SUMMARY:Durable Execution for Microsoft Agent Framework on AKS
+LOCATION:Online
+DESCRIPTION:Microsoft Reactor New York Agents are long running\, stateful and expensive. When one crashes halfway through a multi-step task\, you lose its progress\, its memory and the tokens you've already spent. This session shows… https://www.meetup.com/microsoft-reactor-new-york/events/317210888/
+STATUS:CONFIRMED
+URL:https://www.meetup.com/microsoft-reactor-new-york/events/317210888/
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Tomorrow
+END:VALARM
+END:VEVENT
+END:VCALENDAR

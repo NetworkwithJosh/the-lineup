@@ -5,15 +5,15 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:727654c40473@the-lineup
-DTSTAMP:20261209T061309Z
+DTSTAMP:20261210T005827Z
 SEQUENCE:0
 DTSTART:20261209T180000Z
 DTEND:20261209T200000Z
 SUMMARY:Cold Brew\, Hot Takes: Building Trust in AI for Life Sciences
 LOCATION:Saint Frank Coffee\, San Francisco\, United States
-DESCRIPTION:Address: Saint Frank Coffee San Francisco\, CA United States https://luma.com/gru39gju
+DESCRIPTION:Address: Saint Frank Coffee San Francisco\, CA United States https://luma.com/cycore-secure
 STATUS:CONFIRMED
-URL:https://luma.com/gru39gju
+URL:https://luma.com/cycore-secure
 BEGIN:VALARM
 TRIGGER:-P1D
 ACTION:DISPLAY

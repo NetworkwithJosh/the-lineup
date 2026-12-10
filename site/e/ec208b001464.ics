@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Lineup//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ec208b001464@the-lineup
+DTSTAMP:20261210T005827Z
+SEQUENCE:0
+DTSTART:20261215T220000Z
+DTEND:20261215T230000Z
+SUMMARY:Azure Functions en el mundo agentico
+LOCATION:Online
+DESCRIPTION:Microsoft Reactor New York Los agentes de IA han llegado para quedarse\, pero ¿sabías que con Azure Functions puedes llevarlos al siguiente nivel? Descubre cómo crear y desplegar capacidades que tus agentes pueden usar… https://www.meetup.com/microsoft-reactor-new-york/events/317287616/
+STATUS:CONFIRMED
+URL:https://www.meetup.com/microsoft-reactor-new-york/events/317287616/
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Tomorrow
+END:VALARM
+END:VEVENT
+END:VCALENDAR

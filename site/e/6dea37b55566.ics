@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Lineup//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:6dea37b55566@the-lineup
+DTSTAMP:20261210T005827Z
+SEQUENCE:0
+DTSTART:20270408T163000Z
+DTEND:20270409T033000Z
+SUMMARY:Hello AI San Francisco — Hands-On Working Conference for Operators & Builders
+LOCATION:Location on listing\, San Francisco\, United States
+DESCRIPTION:Address: Check event page for more details. https://luma.com/event/evt-oqZup9HfigJBJ1h
+STATUS:CONFIRMED
+URL:https://luma.com/event/evt-oqZup9HfigJBJ1h
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Tomorrow
+END:VALARM
+END:VEVENT
+END:VCALENDAR

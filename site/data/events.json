@@ -1,13 +1,13 @@
 {
- "generatedAt": "2026-12-09T01:10-05:00",
+ "generatedAt": "2026-12-09T19:55-05:00",
  "baselineAt": "2026-11-25T12:56-05:00",
  "scraperVersion": "2.6",
  "windowDays": 180,
- "count": 587,
+ "count": 588,
  "changes": {
-  "new": 140,
-  "updated": 5,
-  "cancelled": 22
+  "new": 135,
+  "updated": 3,
+  "cancelled": 37
  },
  "sources": [
   {
@@ -44,7 +44,7 @@
   {
    "source": "OWASP NYC",
    "ok": true,
-   "events": 1
+   "events": 0
   },
   {
    "source": "NY Enterprise Information Security",
@@ -89,7 +89,7 @@
   {
    "source": "Newark OT/ICS Security",
    "ok": true,
-   "events": 2
+   "events": 1
   },
   {
    "source": "Cybersecurity Careers",
@@ -109,7 +109,7 @@
   {
    "source": "AICamp NYC",
    "ok": true,
-   "events": 3
+   "events": 2
   },
   {
    "source": "NYC Big Data / AI",
@@ -119,7 +119,7 @@
   {
    "source": "Microsoft Reactor New York",
    "ok": true,
-   "events": 6
+   "events": 8
   },
   {
    "source": "AWS New York",
@@ -254,7 +254,7 @@
   {
    "source": "South Florida ISSA",
    "ok": true,
-   "events": 1
+   "events": 0
   },
   {
    "source": "CSA Houston",
@@ -289,7 +289,7 @@
   {
    "source": "Space Coast Sec (FL)",
    "ok": true,
-   "events": 1
+   "events": 2
   },
   {
    "source": "DC214 (Dallas)",
@@ -349,7 +349,7 @@
   {
    "source": "Toronto OT/ICS Security",
    "ok": true,
-   "events": 2
+   "events": 1
   },
   {
    "source": "North Toronto Cloud & DevOps",
@@ -374,7 +374,7 @@
   {
    "source": "OWASP London",
    "ok": true,
-   "events": 1
+   "events": 0
   },
   {
    "source": "OWASP Cambridge",
@@ -514,7 +514,7 @@
   {
    "source": "Cover6 Community Atlanta",
    "ok": true,
-   "events": 3
+   "events": 2
   },
   {
    "source": "DC404 (DEF CON Atlanta)",
@@ -629,7 +629,7 @@
   {
    "source": "AWS Chicago",
    "ok": true,
-   "events": 1
+   "events": 2
   },
   {
    "source": "EvolveSec LA",
@@ -1339,7 +1339,7 @@
   {
    "source": "Tampa Cybersecurity Training",
    "ok": true,
-   "events": 1
+   "events": 3
   },
   {
    "source": "TechLife Cincinnati",
@@ -1384,7 +1384,7 @@
   {
    "source": "The AI Collective",
    "ok": true,
-   "events": 11
+   "events": 13
   },
   {
    "source": "NY AI Engineers",
@@ -1409,7 +1409,7 @@
   {
    "source": "AI Collective Atlanta",
    "ok": true,
-   "events": 5
+   "events": 4
   },
   {
    "source": "North Jersey Tech Collective",
@@ -1439,7 +1439,7 @@
   {
    "source": "confs.tech: devops",
    "ok": true,
-   "events": 6
+   "events": 7
   },
   {
    "source": "confs.tech: sre",
@@ -1454,13 +1454,13 @@
   {
    "source": "ISACA chapters",
    "ok": true,
-   "events": 33
+   "events": 31
   },
   {
    "source": "Eventbrite",
    "ok": true,
    "events": 14,
-   "note": "search failed for AK/Anchorage, AR/Little Rock, AR/Fayetteville, CA/San Francisco, CA/Los Angeles, CT/Hartford, CT/New Haven, DE/Wilmington, DE/Dover, GA/Atlanta, GA/Augusta, IA/Des Moines, IL/Chicago, KS/Wichita, KS/Kansas City, LA/New Orleans, LA/Baton Rouge, MD/Baltimore, MD/Columbia, MI/Detroit, MI/Grand Rapids, MO/St. Louis, MO/Kansas City, MT/Billings, MT/Missoula, ND/Fargo, NH/Manchester, NM/Albuquerque, NY/New York, NY/Albany, OK/Oklahoma City, OK/Tulsa, PA/Philadelphia, PA/Pittsburgh, SC/Columbia, SC/Charleston, TN/Nashville, TN/Knoxville, UT/Salt Lake City, VT/Burlington, WI/Milwaukee, WI/Madison, WY/Cheyenne"
+   "note": "search failed for AL/Huntsville, AL/Birmingham, AZ/Phoenix, AZ/Tucson, CO/Denver, CO/Colorado Springs, DC/Washington, FL/Miami, FL/Tampa, HI/Honolulu, ID/Boise, IN/Indianapolis, KY/Louisville, KY/Lexington, MA/Boston, ME/Portland, MN/Minneapolis, MS/Jackson, NC/Charlotte, NC/Raleigh, NE/Omaha, NE/Lincoln, NJ/Newark, NJ/Princeton, NV/Las Vegas, NV/Reno, OH/Columbus, OH/Cleveland, OR/Portland, RI/Providence, SD/Sioux Falls, TX/Austin, TX/Dallas, VA/Arlington, VA/Richmond, WA/Seattle, WV/Charleston"
   }
  ],
  "events": [
@@ -1700,14 +1700,15 @@
    "url": "https://www.wicys.org/event/wicys-conference-2027-general-registration-now-open/",
    "about": "WiCyS 2027 is the go-to event for cybersecurity professionals, students, and organizations. The conference is the flagship event to recruit, retain and advance women in cybersecurity. Join the WiCyS Community in Denver…",
    "source": "WiCyS events",
-   "status": "listed",
-   "cancelReason": null,
+   "status": "cancelled",
+   "cancelReason": "No longer listed by the organizer",
    "tracks": [
     "beginner",
     "women"
    ],
    "firstSeen": "2026-11-15T12:04-05:00",
-   "seq": 0
+   "seq": 1,
+   "cancelledAt": "2026-12-09T19:55-05:00"
   },
   {
    "id": "d468ed8716e3",
@@ -1732,8 +1733,8 @@
    "url": "https://www.wicys.org/event/financial-services-ai-security-forum/",
    "about": "WiCyS NY Metro Affiliate is a Proud Partner of the Financial Services AI Security Forum, taking place on December 9 at the New York Hilton Midtown, and we are inviting you to join! Explore trust, risk, and resilience in…",
    "source": "WiCyS events",
-   "status": "listed",
-   "cancelReason": null,
+   "status": "cancelled",
+   "cancelReason": "No longer listed by the organizer",
    "tracks": [
     "ai",
     "women"
@@ -1741,7 +1742,8 @@
    "lat": 40.713,
    "lng": -74.006,
    "firstSeen": "2026-11-15T12:04-05:00",
-   "seq": 0
+   "seq": 1,
+   "cancelledAt": "2026-12-09T19:55-05:00"
   },
   {
    "id": "963a3f49a647",
@@ -1834,8 +1836,8 @@
    "url": "https://www.meetup.com/owasp-new-york-city-chapter/events/317668826/",
    "about": "OWASP New York City Chapter Well its been a crazy 30 days in the world of SECURITY. Come enjoy and let's finish the year with an incredible event with OWASP NYC and our friend @ the CRA Financial Services AI Security…",
    "source": "OWASP NYC",
-   "status": "listed",
-   "cancelReason": null,
+   "status": "cancelled",
+   "cancelReason": "No longer listed by the organizer",
    "rsvp": {
     "going": 11,
     "max": 0,
@@ -1849,7 +1851,8 @@
    "lat": 40.713,
    "lng": -74.006,
    "firstSeen": "2026-12-02T03:00-05:00",
-   "seq": 0
+   "seq": 1,
+   "cancelledAt": "2026-12-09T19:55-05:00"
   },
   {
    "id": "b5310f299210",
@@ -1874,8 +1877,8 @@
    "url": "https://www.meetup.com/seattle-business-and-technology-meetup-group/events/317550756/",
    "about": "Seattle Business and Technology Meetup Group Building an AI-ready enterprise starts with building the right skills. As Gemini, Vertex AI, and AI agents reshape business operations, organizations need a workforce…",
    "source": "Seattle Business and Technology",
-   "status": "listed",
-   "cancelReason": null,
+   "status": "cancelled",
+   "cancelReason": "No longer listed by the organizer",
    "rsvp": {
     "going": 1,
     "max": 0,
@@ -1884,7 +1887,8 @@
    },
    "tracks": [],
    "firstSeen": "2026-11-26T13:18-05:00",
-   "seq": 1
+   "seq": 2,
+   "cancelledAt": "2026-12-09T19:55-05:00"
   },
   {
    "id": "isaca823062a8c",
@@ -1908,15 +1912,16 @@
    "url": "https://engage.isaca.org/newyorkmetropolitanchapter/events/eventdescription?CalendarEventKey=f4bef038-e93c-474b-a6f7-01a1e0f6dba3&CommunityKey=bf8a8e3e-101f-4880-a2db-69da2ff823cf&Home=%2fnewyorkmetropolitanchapter%2fevents%2fcalendar",
    "about": "ISACA New York Metropolitan Chapter event. ISACA chapters are where GRC, audit and risk people meet; most offer CPEs.",
    "source": "ISACA New York Metropolitan Chapter",
-   "status": "listed",
-   "cancelReason": null,
+   "status": "cancelled",
+   "cancelReason": "No longer listed by the organizer",
    "tracks": [
     "grc"
    ],
    "lat": 40.713,
    "lng": -74.006,
    "firstSeen": "2026-11-29T00:38-05:00",
-   "seq": 0
+   "seq": 1,
+   "cancelledAt": "2026-12-09T19:55-05:00"
   },
   {
    "id": "98737f561a9d",
@@ -1941,8 +1946,8 @@
    "url": "https://www.meetup.com/owasp-london/events/317560325/",
    "about": "OWASP London Chapter Register here: OWASP GeAI Project Agentic AI Security Summit Europe, 2026 Join OWASP GenAI Security Project leaders, researchers and security practitioners for a full day dedicated to the research…",
    "source": "OWASP London",
-   "status": "listed",
-   "cancelReason": null,
+   "status": "cancelled",
+   "cancelReason": "No longer listed by the organizer",
    "rsvp": {
     "going": 2,
     "max": 0,
@@ -1957,7 +1962,8 @@
    "lat": 51.507,
    "lng": -0.128,
    "firstSeen": "2026-11-24T00:32-05:00",
-   "seq": 0
+   "seq": 1,
+   "cancelledAt": "2026-12-09T19:55-05:00"
   },
   {
    "id": "e0d70f79801c",
@@ -1982,8 +1988,8 @@
    "url": "https://www.meetup.com/microsoft-reactor-new-york/events/316484439/",
    "about": "Microsoft Reactor New York La IA llegado no solo para cambiar como programamos nuestras APIS, si no también como las exponemos en nuestro Gateway. En esta sesion veremos como transformar nuestros catálogos para soportar…",
    "source": "Microsoft Reactor New York",
-   "status": "listed",
-   "cancelReason": null,
+   "status": "cancelled",
+   "cancelReason": "No longer listed by the organizer",
    "rsvp": {
     "going": 9,
     "max": 0,
@@ -1992,7 +1998,8 @@
    },
    "tracks": [],
    "firstSeen": "2026-12-02T03:00-05:00",
-   "seq": 0
+   "seq": 1,
+   "cancelledAt": "2026-12-09T19:55-05:00"
   },
   {
    "id": "448a299559d9",
@@ -2053,8 +2060,8 @@
    "url": "https://www.wicys.org/event/wicys-uki-blackhather-meetup/",
    "about": "An informal community gathering for women and allies across all career levels. No presentations—just authentic conversations, new connections, and community-building in a welcoming environment. Whether you’re a student…",
    "source": "WiCyS events",
-   "status": "listed",
-   "cancelReason": null,
+   "status": "cancelled",
+   "cancelReason": "No longer listed by the organizer",
    "tracks": [
     "beginner",
     "women"
@@ -2062,7 +2069,8 @@
    "lat": 51.507,
    "lng": -0.128,
    "firstSeen": "2026-11-15T12:04-05:00",
-   "seq": 0
+   "seq": 1,
+   "cancelledAt": "2026-12-09T19:55-05:00"
   },
   {
    "id": "66a0e04b89c5",
@@ -2087,8 +2095,8 @@
    "url": "https://www.meetup.com/new-jersey-business-and-tech-meetup/events/317550776/",
    "about": "New Jersey Business and Tech Meetup Building an AI-ready enterprise starts with building the right skills. As Gemini, Vertex AI, and AI agents reshape business operations, organizations need a workforce equipped to…",
    "source": "NJ Business and Tech",
-   "status": "listed",
-   "cancelReason": null,
+   "status": "cancelled",
+   "cancelReason": "No longer listed by the organizer",
    "rsvp": {
     "going": 1,
     "max": 0,
@@ -2097,7 +2105,8 @@
    },
    "tracks": [],
    "firstSeen": "2026-11-23T17:03-05:00",
-   "seq": 1
+   "seq": 2,
+   "cancelledAt": "2026-12-09T19:55-05:00"
   },
   {
    "id": "860466f8789e",
@@ -2181,8 +2190,8 @@
    "url": "https://www.meetup.com/newark-cyber-security-for-control-systems/events/317687498/",
    "about": "Newark Cyber Security for Control Systems Almost every OT security talk ends with the same question from the audience: \"How do I actually get into this field?\" It's a fair question. OT security needs people badly, yet…",
    "source": "Newark OT/ICS Security",
-   "status": "listed",
-   "cancelReason": null,
+   "status": "cancelled",
+   "cancelReason": "No longer listed by the organizer",
    "rsvp": {
     "going": 1,
     "max": 0,
@@ -2191,7 +2200,8 @@
    },
    "tracks": [],
    "firstSeen": "2026-12-03T16:11-05:00",
-   "seq": 0
+   "seq": 1,
+   "cancelledAt": "2026-12-09T19:55-05:00"
   },
   {
    "id": "8854c9a2a421",
@@ -2216,8 +2226,8 @@
    "url": "https://www.meetup.com/aittg-nyc/events/317458985/",
    "about": "NYC AI Developers Group Important : Register on the event website to receive the joining link. (rsvp on meetup will NOT receive anything). This is virtual event for our AI global community, please double-check your…",
    "source": "AICamp NYC",
-   "status": "listed",
-   "cancelReason": null,
+   "status": "cancelled",
+   "cancelReason": "No longer listed by the organizer",
    "rsvp": {
     "going": 0,
     "max": 0,
@@ -2226,7 +2236,8 @@
    },
    "tracks": [],
    "firstSeen": "2026-11-16T15:30-05:00",
-   "seq": 1
+   "seq": 2,
+   "cancelledAt": "2026-12-09T19:55-05:00"
   },
   {
    "id": "9bfabbe6721b",
@@ -2251,8 +2262,8 @@
    "url": "https://www.meetup.com/microsoft-reactor-new-york/events/317359169/",
    "about": "Microsoft Reactor New York Want to build AI agents that work alongside people in Microsoft Teams? This session covers how to design, build and run collaborative agents that fit naturally into the way teams already work.…",
    "source": "Microsoft Reactor New York",
-   "status": "listed",
-   "cancelReason": null,
+   "status": "cancelled",
+   "cancelReason": "No longer listed by the organizer",
    "rsvp": {
     "going": 5,
     "max": 0,
@@ -2261,7 +2272,8 @@
    },
    "tracks": [],
    "firstSeen": "2026-12-03T16:11-05:00",
-   "seq": 0
+   "seq": 1,
+   "cancelledAt": "2026-12-09T19:55-05:00"
   },
   {
    "id": "isaca5f9aaa6ca",
@@ -2285,15 +2297,16 @@
    "url": "https://engage.isaca.org/detroitchapter/events/eventdescription?CalendarEventKey=8d274715-23f2-41a1-ade2-01a11cf98bec&CommunityKey=797e18bb-6902-4274-b01e-eb3c345a2e53&Home=%2fdetroitchapter%2fevents%2fcalendar",
    "about": "ISACA Detroit Chapter event. ISACA chapters are where GRC, audit and risk people meet; most offer CPEs.",
    "source": "ISACA Detroit Chapter",
-   "status": "listed",
-   "cancelReason": null,
+   "status": "cancelled",
+   "cancelReason": "No longer listed by the organizer",
    "tracks": [
     "grc"
    ],
    "lat": 42.606,
    "lng": -83.15,
    "firstSeen": "2026-11-29T00:38-05:00",
-   "seq": 1
+   "seq": 2,
+   "cancelledAt": "2026-12-09T19:55-05:00"
   },
   {
    "id": "68493921ee06",
@@ -2321,7 +2334,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 19,
+    "going": 20,
     "max": 0,
     "waitlist": 0,
     "full": false
@@ -2389,7 +2402,7 @@
     "cyber"
    ],
    "kind": "Meetup",
-   "url": "https://luma.com/gru39gju",
+   "url": "https://luma.com/cycore-secure",
    "about": "Address: Saint Frank Coffee San Francisco, CA United States",
    "source": "Cycore Secure",
    "status": "listed",
@@ -2430,8 +2443,8 @@
    "url": "https://www.meetup.com/cover6-community-atlanta/events/317487500/",
    "about": "Cover6 Community - Atlanta Threat intel reports are everywhere. The hard part is turning one into something your SOC can actually hunt. Tyrone sits down with Marcelle Lee, founder of Fractal Security Group and Board…",
    "source": "Cover6 Community Atlanta",
-   "status": "listed",
-   "cancelReason": null,
+   "status": "cancelled",
+   "cancelReason": "No longer listed by the organizer",
    "rsvp": {
     "going": 1,
     "max": 0,
@@ -2443,7 +2456,8 @@
     "leaders"
    ],
    "firstSeen": "2026-11-18T21:49-05:00",
-   "seq": 3
+   "seq": 4,
+   "cancelledAt": "2026-12-09T19:55-05:00"
   },
   {
    "id": "b2c04097f8e5",
@@ -2471,7 +2485,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 15,
+    "going": 17,
     "max": 35,
     "waitlist": 0,
     "full": false
@@ -2541,7 +2555,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 11,
+    "going": 13,
     "max": 0,
     "waitlist": 0,
     "full": false
@@ -2579,7 +2593,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 1,
+    "going": 2,
     "max": 0,
     "waitlist": 0,
     "full": false
@@ -2618,7 +2632,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 272,
+    "going": 283,
     "max": 0,
     "waitlist": 0,
     "full": false,
@@ -2656,7 +2670,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 31,
+    "going": 27,
     "max": 0,
     "waitlist": 0,
     "full": false,
@@ -2761,7 +2775,7 @@
     "max": 0,
     "waitlist": 0,
     "full": false,
-    "left": 8,
+    "left": 0,
     "near": false
    },
    "tracks": [],
@@ -2865,7 +2879,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 10,
+    "going": 12,
     "max": 0,
     "waitlist": 0,
     "full": false
@@ -2937,7 +2951,7 @@
     "max": 0,
     "waitlist": 0,
     "full": false,
-    "left": 55,
+    "left": 54,
     "near": false
    },
    "tracks": [],
@@ -3045,7 +3059,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 85,
+    "going": 86,
     "max": 0,
     "waitlist": 0,
     "full": false
@@ -3159,7 +3173,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 26,
+    "going": 27,
     "max": 0,
     "waitlist": 0,
     "full": false
@@ -3257,8 +3271,8 @@
    "url": "https://www.meetup.com/south-florida-issa-chapter/events/314337168/",
    "about": "South Florida ISSA Chapter Join us for our annual Holiday Party as we wrap up the year with the South Florida cybersecurity community. We’re getting together at Dave & Buster’s in Hollywood for a night of great…",
    "source": "South Florida ISSA",
-   "status": "listed",
-   "cancelReason": null,
+   "status": "cancelled",
+   "cancelReason": "No longer listed by the organizer",
    "rsvp": {
     "going": 18,
     "max": 0,
@@ -3269,7 +3283,8 @@
    "lat": 26.122,
    "lng": -80.143,
    "firstSeen": "2026-11-15T17:32-05:00",
-   "seq": 0
+   "seq": 1,
+   "cancelledAt": "2026-12-09T19:55-05:00"
   },
   {
    "id": "49839b7d8f3e",
@@ -3554,7 +3569,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 3,
+    "going": 4,
     "max": 0,
     "waitlist": 0,
     "full": false
@@ -3694,9 +3709,9 @@
    "rsvp": {
     "going": 0,
     "max": 0,
-    "waitlist": 0,
-    "full": false,
-    "left": 29,
+    "waitlist": 1,
+    "full": true,
+    "left": 0,
     "near": false
    },
    "tracks": [],
@@ -3773,7 +3788,7 @@
     "max": 0,
     "waitlist": 0,
     "full": false,
-    "left": 49,
+    "left": 44,
     "near": false
    },
    "tracks": [],
@@ -3983,7 +3998,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 24,
+    "going": 25,
     "max": 0,
     "waitlist": 0,
     "full": false
@@ -4023,7 +4038,7 @@
     "max": 0,
     "waitlist": 0,
     "full": false,
-    "left": 29,
+    "left": 26,
     "near": false
    },
    "tracks": [],
@@ -4287,7 +4302,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 91,
+    "going": 97,
     "max": 150,
     "waitlist": 0,
     "full": false
@@ -4477,7 +4492,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 67,
+    "going": 68,
     "max": 0,
     "waitlist": 0,
     "full": false
@@ -4553,7 +4568,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 17,
+    "going": 16,
     "max": 0,
     "waitlist": 0,
     "full": false
@@ -4586,8 +4601,8 @@
    "url": "https://luma.com/event/evt-uNRwEzT40bbCbea",
    "about": "Address: Check event page for more details.",
    "source": "AI Collective Atlanta",
-   "status": "listed",
-   "cancelReason": null,
+   "status": "cancelled",
+   "cancelReason": "No longer listed by the organizer",
    "rsvp": {
     "going": 2,
     "max": 0,
@@ -4600,7 +4615,8 @@
    "lat": 33.754,
    "lng": -84.39,
    "firstSeen": "2026-11-29T21:57-05:00",
-   "seq": 0
+   "seq": 1,
+   "cancelledAt": "2026-12-09T19:55-05:00"
   },
   {
    "id": "81fa77057674",
@@ -4665,7 +4681,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 9,
+    "going": 10,
     "max": 15,
     "waitlist": 0,
     "full": false
@@ -4814,7 +4830,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 12,
+    "going": 13,
     "max": 0,
     "waitlist": 0,
     "full": false
@@ -5251,7 +5267,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 2,
+    "going": 3,
     "max": 0,
     "waitlist": 0,
     "full": false
@@ -5329,7 +5345,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 8,
+    "going": 9,
     "max": 0,
     "waitlist": 0,
     "full": false
@@ -5662,7 +5678,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 1,
+    "going": 3,
     "max": 0,
     "waitlist": 0,
     "full": false
@@ -5811,6 +5827,41 @@
    "seq": 0
   },
   {
+   "id": "4286deb019b1",
+   "title": "AI-Assisted Linux Operations on Azure: Deploy, Observe, Troubleshoot",
+   "start": "2026-12-15T14:00-05:00",
+   "end": "2026-12-15T15:00-05:00",
+   "allDay": false,
+   "tz": "America/New_York",
+   "venue": "Online",
+   "online": true,
+   "city": "Online",
+   "country": "Online",
+   "metro": "Online",
+   "state": "",
+   "format": "Online",
+   "cost": "Check listing",
+   "tags": [
+    "ai",
+    "it"
+   ],
+   "kind": "Meetup",
+   "url": "https://www.meetup.com/microsoft-reactor-new-york/events/316899456/",
+   "about": "Microsoft Reactor New York AI on Linux is only part of the story. In this demo-led session, Karl Abbott explores how AI can assist with operating Linux environments on Azure. Join this demo-led session exploring…",
+   "source": "Microsoft Reactor New York",
+   "status": "listed",
+   "cancelReason": null,
+   "rsvp": {
+    "going": 17,
+    "max": 0,
+    "waitlist": 0,
+    "full": false
+   },
+   "tracks": [],
+   "firstSeen": "2026-12-09T19:55-05:00",
+   "seq": 0
+  },
+  {
    "id": "3f2afccc995b",
    "title": "AI Builders Brussels - Bring Your Own Laptop Edition - Dec 15",
    "start": "2026-12-15T17:00+00:00",
@@ -5832,8 +5883,8 @@
    "url": "https://luma.com/bru-dec15",
    "about": "Address: Commons Hub Brussels Commons Hub Brussels Bruxelles, Belgium",
    "source": "AI Builders",
-   "status": "listed",
-   "cancelReason": null,
+   "status": "cancelled",
+   "cancelReason": "No longer listed by the organizer",
    "rsvp": {
     "going": 0,
     "max": 0,
@@ -5846,7 +5897,8 @@
    "lat": 50.847,
    "lng": 4.352,
    "firstSeen": "2026-11-22T12:50-05:00",
-   "seq": 0
+   "seq": 1,
+   "cancelledAt": "2026-12-09T19:55-05:00"
   },
   {
    "id": "a0690ca3b9de",
@@ -5875,15 +5927,79 @@
    "rsvp": {
     "going": 0,
     "max": 0,
-    "waitlist": 0,
-    "full": false,
-    "left": 14,
+    "waitlist": 1,
+    "full": true,
+    "left": 0,
     "near": false
    },
    "tracks": [],
    "lat": 52.517,
    "lng": 13.395,
    "firstSeen": "2026-11-15T17:32-05:00",
+   "seq": 0
+  },
+  {
+   "id": "ec208b001464",
+   "title": "Azure Functions en el mundo agentico",
+   "start": "2026-12-15T17:00-05:00",
+   "end": "2026-12-15T18:00-05:00",
+   "allDay": false,
+   "tz": "America/New_York",
+   "venue": "Online",
+   "online": true,
+   "city": "Online",
+   "country": "Online",
+   "metro": "Online",
+   "state": "",
+   "format": "Online",
+   "cost": "Check listing",
+   "tags": [
+    "it"
+   ],
+   "kind": "Meetup",
+   "url": "https://www.meetup.com/microsoft-reactor-new-york/events/317287616/",
+   "about": "Microsoft Reactor New York Los agentes de IA han llegado para quedarse, pero ¿sabías que con Azure Functions puedes llevarlos al siguiente nivel? Descubre cómo crear y desplegar capacidades que tus agentes pueden usar…",
+   "source": "Microsoft Reactor New York",
+   "status": "listed",
+   "cancelReason": null,
+   "rsvp": {
+    "going": 7,
+    "max": 0,
+    "waitlist": 0,
+    "full": false
+   },
+   "tracks": [],
+   "firstSeen": "2026-12-09T19:55-05:00",
+   "seq": 0
+  },
+  {
+   "id": "a0bad605337d",
+   "title": "AI Collective Berlin Christmas Edition (w/ The AI Collective)",
+   "start": "2026-12-15T17:30+00:00",
+   "end": "2026-12-15T20:00+00:00",
+   "allDay": false,
+   "tz": null,
+   "venue": "Location on listing",
+   "online": false,
+   "city": "Berlin",
+   "country": "Germany",
+   "metro": "Berlin",
+   "state": "",
+   "format": "In person",
+   "cost": "Check listing",
+   "tags": [
+    "ai"
+   ],
+   "kind": "Meetup",
+   "url": "https://luma.com/event/evt-wvbidc6durpaFOH",
+   "about": "Address: Check event page for more details.",
+   "source": "The AI Collective",
+   "status": "listed",
+   "cancelReason": null,
+   "tracks": [],
+   "lat": 52.517,
+   "lng": 13.395,
+   "firstSeen": "2026-12-09T19:55-05:00",
    "seq": 0
   },
   {
@@ -5911,7 +6027,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 8,
+    "going": 9,
     "max": 0,
     "waitlist": 0,
     "full": false
@@ -6025,8 +6141,8 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 85,
-    "max": 90,
+    "going": 90,
+    "max": 110,
     "waitlist": 0,
     "full": false
    },
@@ -6225,7 +6341,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 12,
+    "going": 14,
     "max": 0,
     "waitlist": 0,
     "full": false
@@ -6264,7 +6380,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 38,
+    "going": 39,
     "max": 0,
     "waitlist": 0,
     "full": false
@@ -6388,11 +6504,11 @@
    "end": "2026-12-16T18:00+00:00",
    "allDay": false,
    "tz": null,
-   "venue": "Coimbra",
+   "venue": "Department of Informatics Engineering (DEI)",
    "online": false,
-   "city": "Coimbra",
+   "city": "Lima",
    "country": "Portugal",
-   "metro": "Coimbra",
+   "metro": "Lima",
    "state": "",
    "format": "In person",
    "cost": "Check listing",
@@ -6402,15 +6518,19 @@
    ],
    "kind": "Meetup",
    "url": "https://luma.com/genai-collective",
-   "about": "Address: Coimbra Coimbra, Portugal",
+   "about": "Address: Department of Informatics Engineering (DEI) Sala E5.1 Coimbra, Portugal",
    "source": "The AI Collective",
    "status": "listed",
    "cancelReason": null,
    "tracks": [],
-   "lat": 40.211,
-   "lng": -8.429,
+   "lat": 41.163,
+   "lng": -8.601,
    "firstSeen": "2026-12-05T13:47-05:00",
-   "seq": 0
+   "seq": 1,
+   "changes": [
+    "New venue: Department of Informatics Engineering (DEI)"
+   ],
+   "changedAt": "2026-12-09T19:55-05:00"
   },
   {
    "id": "d88cd19d43e5",
@@ -6446,6 +6566,41 @@
    "tracks": [],
    "firstSeen": "2026-11-26T13:18-05:00",
    "seq": 1
+  },
+  {
+   "id": "b51a1c7aea90",
+   "title": "Copilot Dev Camp Summit – Winter Edition 2026",
+   "start": "2026-12-16T11:00-05:00",
+   "end": "2026-12-16T15:00-05:00",
+   "allDay": false,
+   "tz": "America/New_York",
+   "venue": "Online",
+   "online": true,
+   "city": "Online",
+   "country": "Online",
+   "metro": "Online",
+   "state": "",
+   "format": "Online",
+   "cost": "Check listing",
+   "tags": [
+    "ai",
+    "it"
+   ],
+   "kind": "Meetup",
+   "url": "https://www.meetup.com/microsoft-reactor-new-york/events/316780160/",
+   "about": "Microsoft Reactor New York Copilot Dev Camp Summit – Winter Edition 2026 is a global, community-driven event designed for developers and makers to explore the latest innovations in Microsoft 365 Copilot and…",
+   "source": "Microsoft Reactor New York",
+   "status": "listed",
+   "cancelReason": null,
+   "rsvp": {
+    "going": 15,
+    "max": 0,
+    "waitlist": 0,
+    "full": false
+   },
+   "tracks": [],
+   "firstSeen": "2026-12-09T19:55-05:00",
+   "seq": 0
   },
   {
    "id": "86321fbc6c3c",
@@ -6622,6 +6777,41 @@
    "seq": 0
   },
   {
+   "id": "5dbe99ee5090",
+   "title": "Durable Execution for Microsoft Agent Framework on AKS",
+   "start": "2026-12-16T14:00-05:00",
+   "end": "2026-12-16T15:00-05:00",
+   "allDay": false,
+   "tz": "America/New_York",
+   "venue": "Online",
+   "online": true,
+   "city": "Online",
+   "country": "Online",
+   "metro": "Online",
+   "state": "",
+   "format": "Online",
+   "cost": "Check listing",
+   "tags": [
+    "ai",
+    "it"
+   ],
+   "kind": "Meetup",
+   "url": "https://www.meetup.com/microsoft-reactor-new-york/events/317210888/",
+   "about": "Microsoft Reactor New York Agents are long running, stateful and expensive. When one crashes halfway through a multi-step task, you lose its progress, its memory and the tokens you've already spent. This session shows…",
+   "source": "Microsoft Reactor New York",
+   "status": "listed",
+   "cancelReason": null,
+   "rsvp": {
+    "going": 9,
+    "max": 0,
+    "waitlist": 0,
+    "full": false
+   },
+   "tracks": [],
+   "firstSeen": "2026-12-09T19:55-05:00",
+   "seq": 0
+  },
+  {
    "id": "688a6aa2f4e6",
    "title": "AI Builders Amsterdam - Dec 16",
    "start": "2026-12-16T16:30+00:00",
@@ -6686,7 +6876,7 @@
    "rsvp": {
     "going": 50,
     "max": 50,
-    "waitlist": 4,
+    "waitlist": 5,
     "full": true
    },
    "tracks": [],
@@ -6755,7 +6945,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 2,
+    "going": 3,
     "max": 0,
     "waitlist": 0,
     "full": false
@@ -6859,7 +7049,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 63,
+    "going": 66,
     "max": 0,
     "waitlist": 0,
     "full": false
@@ -7201,7 +7391,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 1,
+    "going": 4,
     "max": 0,
     "waitlist": 0,
     "full": false
@@ -7313,7 +7503,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 22,
+    "going": 23,
     "max": 0,
     "waitlist": 0,
     "full": false
@@ -7500,7 +7690,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 5,
+    "going": 6,
     "max": 0,
     "waitlist": 0,
     "full": false
@@ -7571,7 +7761,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 83,
+    "going": 93,
     "max": 136,
     "waitlist": 0,
     "full": false
@@ -7857,7 +8047,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 3,
+    "going": 4,
     "max": 0,
     "waitlist": 0,
     "full": false
@@ -7904,7 +8094,7 @@
   },
   {
    "id": "4b29a67ae135",
-   "title": "Health Tech Flock + Cycore Meetup",
+   "title": "Miami Health Tech Meetup: Health Tech Flock + Cycore",
    "start": "2026-12-17T22:30+00:00",
    "end": "2026-12-18T00:30+00:00",
    "allDay": false,
@@ -7928,7 +8118,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 92,
+    "going": 97,
     "max": 0,
     "waitlist": 0,
     "full": false,
@@ -7967,7 +8157,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 50,
+    "going": 52,
     "max": 0,
     "waitlist": 0,
     "full": false,
@@ -8145,7 +8335,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 55,
+    "going": 63,
     "max": 0,
     "waitlist": 0,
     "full": false,
@@ -8370,6 +8560,42 @@
    "lat": 30.265,
    "lng": -97.747,
    "firstSeen": "2026-11-15T12:04-05:00",
+   "seq": 0
+  },
+  {
+   "id": "549cc22a0b76",
+   "title": "Designing Interfaces for Musical Devices!",
+   "start": "2026-12-19T13:00-08:00",
+   "end": "2026-12-19T15:00-08:00",
+   "allDay": false,
+   "tz": "America/Los_Angeles",
+   "venue": "Location on listing",
+   "online": false,
+   "city": "San Francisco",
+   "country": "United States",
+   "metro": "San Francisco Bay Area",
+   "state": "CA",
+   "format": "In person",
+   "cost": "Check listing",
+   "tags": [
+    "cyber"
+   ],
+   "kind": "Meetup",
+   "url": "https://www.meetup.com/noisebridge/events/317768487/",
+   "about": "Noisebridge Hackerspace Design and layout for musical electronic devices The topic is designing music electronics. Making your own guitar pedals, synth modules, or stand alone musical devices? Lets talk about where to…",
+   "source": "Noisebridge Hackerspace",
+   "status": "listed",
+   "cancelReason": null,
+   "rsvp": {
+    "going": 2,
+    "max": 20,
+    "waitlist": 0,
+    "full": false
+   },
+   "tracks": [],
+   "lat": 37.788,
+   "lng": -122.408,
+   "firstSeen": "2026-12-09T19:55-05:00",
    "seq": 0
   },
   {
@@ -8640,8 +8866,8 @@
    "url": "https://www.meetup.com/noisebridge/events/317650862/",
    "about": "Noisebridge Hackerspace Learn how to be safe while using the laser cutter! We have a 150W, CO2 laser cutter with a 3 x 4 ft bed. This training is required to use the laser cutter because we don't want people setting our…",
    "source": "Noisebridge Hackerspace",
-   "status": "listed",
-   "cancelReason": null,
+   "status": "cancelled",
+   "cancelReason": "No longer listed by the organizer",
    "rsvp": {
     "going": 1,
     "max": 4,
@@ -8652,7 +8878,8 @@
    "lat": 37.788,
    "lng": -122.408,
    "firstSeen": "2026-12-08T02:18-05:00",
-   "seq": 0
+   "seq": 1,
+   "cancelledAt": "2026-12-09T19:55-05:00"
   },
   {
    "id": "6db6daa6463a",
@@ -8679,11 +8906,11 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 45,
+    "going": 47,
     "max": 0,
     "waitlist": 0,
     "full": false,
-    "left": 55,
+    "left": 53,
     "near": false
    },
    "tracks": [],
@@ -8892,7 +9119,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 11,
+    "going": 12,
     "max": 0,
     "waitlist": 0,
     "full": false
@@ -11713,6 +11940,98 @@
    "seq": 0
   },
   {
+   "id": "cf61b0b22302",
+   "title": "Microsoft Autopilot: Smarter Workflows, Powered by Proactive AI",
+   "start": "2027-01-12T09:00-08:00",
+   "end": "2027-01-12T11:00-08:00",
+   "allDay": false,
+   "tz": "America/Los_Angeles",
+   "venue": "Location on listing",
+   "online": false,
+   "city": "Seattle",
+   "country": "United States",
+   "metro": "Seattle",
+   "state": "WA",
+   "format": "In person",
+   "cost": "Check listing",
+   "tags": [
+    "ai",
+    "it"
+   ],
+   "kind": "Meetup",
+   "url": "https://www.meetup.com/seattle-business-and-technology-meetup-group/events/317702003/",
+   "about": "Seattle Business and Technology Meetup Group Most AI assistants wait for someone to give them a prompt. But what if AI could track pending tasks, follow up on work, prepare for meetings, and keep things moving without…",
+   "source": "Seattle Business and Technology",
+   "status": "listed",
+   "cancelReason": null,
+   "tracks": [],
+   "lat": 47.604,
+   "lng": -122.33,
+   "firstSeen": "2026-12-09T19:55-05:00",
+   "seq": 0
+  },
+  {
+   "id": "8af3309d1391",
+   "title": "Professionalism Rebooted",
+   "start": "2027-01-12T10:00-05:00",
+   "end": "2027-01-12T11:00-05:00",
+   "allDay": false,
+   "tz": "America/New_York",
+   "venue": "Location on listing",
+   "online": false,
+   "city": "Tampa",
+   "country": "United States",
+   "metro": "Tampa",
+   "state": "FL",
+   "format": "In person",
+   "cost": "Check listing",
+   "tags": [
+    "cyber"
+   ],
+   "kind": "Meetup",
+   "url": "https://www.meetup.com/tampa-cybersecurity-training/events/317763986/",
+   "about": "Tampa Cybersecurity Training Ready to revamp your professionalism? Join our webinar, \"Professionalism Rebooted: Reviving the Basics of Business Etiquette,\" and refresh your knowledge of essential business etiquette.…",
+   "source": "Tampa Cybersecurity Training",
+   "status": "listed",
+   "cancelReason": null,
+   "tracks": [],
+   "lat": 27.945,
+   "lng": -82.458,
+   "firstSeen": "2026-12-09T19:55-05:00",
+   "seq": 0
+  },
+  {
+   "id": "8f98c4099d94",
+   "title": "Microsoft Autopilot: Smarter Workflows, Powered by Proactive AI",
+   "start": "2027-01-12T12:00-05:00",
+   "end": "2027-01-12T14:00-05:00",
+   "allDay": false,
+   "tz": "America/New_York",
+   "venue": "Location on listing",
+   "online": false,
+   "city": "Iselin",
+   "country": "United States",
+   "metro": "New York area",
+   "state": "NJ",
+   "format": "In person",
+   "cost": "Check listing",
+   "tags": [
+    "ai",
+    "it"
+   ],
+   "kind": "Meetup",
+   "url": "https://www.meetup.com/new-jersey-business-and-tech-meetup/events/317702002/",
+   "about": "New Jersey Business and Tech Meetup Most AI assistants wait for someone to give them a prompt. But what if AI could track pending tasks, follow up on work, prepare for meetings, and keep things moving without constant…",
+   "source": "NJ Business and Tech",
+   "status": "listed",
+   "cancelReason": null,
+   "tracks": [],
+   "lat": 40.572,
+   "lng": -74.316,
+   "firstSeen": "2026-12-09T19:55-05:00",
+   "seq": 0
+  },
+  {
    "id": "4b9a65e98e1f",
    "title": "Biotech & AI Coffee with Cycore",
    "start": "2027-01-12T21:30+00:00",
@@ -11738,7 +12057,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 22,
+    "going": 29,
     "max": 0,
     "waitlist": 0,
     "full": false,
@@ -11945,6 +12264,36 @@
    "lat": 39.526,
    "lng": -119.813,
    "firstSeen": "2026-12-06T13:44-05:00",
+   "seq": 0
+  },
+  {
+   "id": "9ccaf608e2df",
+   "title": "January Meetup",
+   "start": "2027-01-13T18:30-05:00",
+   "end": "2027-01-13T20:30-05:00",
+   "allDay": false,
+   "tz": "America/New_York",
+   "venue": "Location on listing",
+   "online": false,
+   "city": "Melbourne",
+   "country": "United States",
+   "metro": "Melbourne",
+   "state": "FL",
+   "format": "In person",
+   "cost": "Free",
+   "tags": [
+    "cyber"
+   ],
+   "kind": "Meetup",
+   "url": "https://www.meetup.com/spacecoastsec/events/317762369/",
+   "about": "SpaceCoastSec - Space Coast's Information Security Community Join SpaceCoastSec at 6:30PM EST for an in-person gathering of local cybersecurity professionals, enthusiasts, and curious learners. Each meetup features a…",
+   "source": "Space Coast Sec (FL)",
+   "status": "listed",
+   "cancelReason": null,
+   "tracks": [],
+   "lat": 28.079,
+   "lng": -80.608,
+   "firstSeen": "2026-12-09T19:55-05:00",
    "seq": 0
   },
   {
@@ -12404,6 +12753,39 @@
    "seq": 0
   },
   {
+   "id": "6b47907c2677",
+   "title": "Resumes In The Age Of AI",
+   "start": "2027-01-19T10:00-05:00",
+   "end": "2027-01-19T11:00-05:00",
+   "allDay": false,
+   "tz": "America/New_York",
+   "venue": "Location on listing",
+   "online": false,
+   "city": "Tampa",
+   "country": "United States",
+   "metro": "Tampa",
+   "state": "FL",
+   "format": "In person",
+   "cost": "Check listing",
+   "tags": [
+    "ai",
+    "cyber"
+   ],
+   "kind": "Meetup",
+   "url": "https://www.meetup.com/tampa-cybersecurity-training/events/317764214/",
+   "about": "Tampa Cybersecurity Training Get the scoop on crafting resumes that stand out even when AI is in the hiring mix. For years, resume advice has centered around templates, buzzwords, and fitting everything onto a single…",
+   "source": "Tampa Cybersecurity Training",
+   "status": "listed",
+   "cancelReason": null,
+   "tracks": [
+    "beginner"
+   ],
+   "lat": 27.945,
+   "lng": -82.458,
+   "firstSeen": "2026-12-09T19:55-05:00",
+   "seq": 0
+  },
+  {
    "id": "89f296b903dd",
    "title": "AI Builders Berlin",
    "start": "2027-01-19T16:30+00:00",
@@ -12668,6 +13050,44 @@
    "seq": 0
   },
   {
+   "id": "ca0fcab380b2",
+   "title": "AI Builders Brussels - Jan 20",
+   "start": "2027-01-20T17:00+00:00",
+   "end": "2027-01-20T20:00+00:00",
+   "allDay": false,
+   "tz": null,
+   "venue": "Commons Hub Brussels",
+   "online": false,
+   "city": "Brussels",
+   "country": "Belgium",
+   "metro": "Brussels",
+   "state": "",
+   "format": "In person",
+   "cost": "Check listing",
+   "tags": [
+    "ai"
+   ],
+   "kind": "Meetup",
+   "url": "https://luma.com/bru-jan20",
+   "about": "Address: Commons Hub Brussels Commons Hub Brussels Bruxelles, Belgium",
+   "source": "AI Builders",
+   "status": "listed",
+   "cancelReason": null,
+   "rsvp": {
+    "going": 0,
+    "max": 0,
+    "waitlist": 0,
+    "full": false,
+    "left": null,
+    "near": false
+   },
+   "tracks": [],
+   "lat": 50.847,
+   "lng": 4.352,
+   "firstSeen": "2026-12-09T19:55-05:00",
+   "seq": 0
+  },
+  {
    "id": "d5f51ba8d997",
    "title": "Kodi Connect Cybersecurity (CISO) Leadership: Austin | Executive Networking Exchange",
    "start": "2027-01-20T17:00+00:00",
@@ -12828,11 +13248,7 @@
     "leaders"
    ],
    "firstSeen": "2026-11-15T12:04-05:00",
-   "seq": 4,
-   "changes": [
-    "Back on after being cancelled"
-   ],
-   "changedAt": "2026-12-02T12:02-05:00"
+   "seq": 4
   },
   {
    "id": "5efaf1630646",
@@ -12941,11 +13357,7 @@
    "lat": 40.441,
    "lng": -80.003,
    "firstSeen": "2026-11-26T13:18-05:00",
-   "seq": 2,
-   "changes": [
-    "Back on after being cancelled"
-   ],
-   "changedAt": "2026-12-02T12:02-05:00"
+   "seq": 2
   },
   {
    "id": "7659a853e2b7",
@@ -13673,11 +14085,7 @@
    "lat": 33.448,
    "lng": -112.074,
    "firstSeen": "2026-11-26T15:42-05:00",
-   "seq": 2,
-   "changes": [
-    "Back on after being cancelled"
-   ],
-   "changedAt": "2026-12-02T12:02-05:00"
+   "seq": 2
   },
   {
    "id": "22f200bd9796",
@@ -13935,11 +14343,7 @@
    "lat": 33.448,
    "lng": -112.074,
    "firstSeen": "2026-12-01T05:11-05:00",
-   "seq": 2,
-   "changes": [
-    "Back on after being cancelled"
-   ],
-   "changedAt": "2026-12-02T12:02-05:00"
+   "seq": 2
   },
   {
    "id": "771a9f44dd4d",
@@ -14420,6 +14824,39 @@
    "lat": 39.101,
    "lng": -84.513,
    "firstSeen": "2026-11-26T18:15-05:00",
+   "seq": 0
+  },
+  {
+   "id": "38e72da368a7",
+   "title": "Chicago AWS at ChiBrrCon Conference",
+   "start": "2027-02-04T08:00-06:00",
+   "end": "2027-02-04T20:00-06:00",
+   "allDay": false,
+   "tz": "America/Chicago",
+   "venue": "Location on listing",
+   "online": false,
+   "city": "Chicago",
+   "country": "United States",
+   "metro": "Chicago",
+   "state": "IL",
+   "format": "In person",
+   "cost": "Check listing",
+   "tags": [
+    "cyber",
+    "it"
+   ],
+   "kind": "Meetup",
+   "url": "https://www.meetup.com/aws-chicago/events/317767011/",
+   "about": "AWS Chicago User Group ChiBrrCon is a privately funded, not-for-profit, charitable organization established for information security and technology focused individuals. Building on years of hosting in-house conferences…",
+   "source": "AWS Chicago",
+   "status": "listed",
+   "cancelReason": null,
+   "tracks": [
+    "cloud"
+   ],
+   "lat": 41.876,
+   "lng": -87.624,
+   "firstSeen": "2026-12-09T19:55-05:00",
    "seq": 0
   },
   {
@@ -15999,15 +16436,18 @@
    "url": "https://www.wicys.org/event/wicys-senior-leaders-network-2-2-2/2027-02-18/",
    "about": "The Executive Leaders Network brings together top cybersecurity leaders to share insights, solve challenges, and build a trusted community of peers. In a field that is constantly changing and where leadership can often…",
    "source": "WiCyS events",
-   "status": "cancelled",
-   "cancelReason": "No longer listed by the organizer",
+   "status": "listed",
+   "cancelReason": null,
    "tracks": [
     "women",
     "leaders"
    ],
    "firstSeen": "2026-12-04T05:49-05:00",
-   "seq": 1,
-   "cancelledAt": "2026-12-04T14:05-05:00"
+   "seq": 2,
+   "changes": [
+    "Back on after being cancelled"
+   ],
+   "changedAt": "2026-12-09T19:55-05:00"
   },
   {
    "id": "3b48206ad7ad",
@@ -16028,7 +16468,7 @@
     "ai"
    ],
    "kind": "Meetup",
-   "url": "https://luma.com/lon-feb18",
+   "url": "https://luma.com/ai-builders",
    "about": "Address: Civo Tech Junction Civo Tech Junction London, United Kingdom",
    "source": "AI Builders",
    "status": "listed",
@@ -16218,6 +16658,38 @@
    "lat": 39.953,
    "lng": -75.164,
    "firstSeen": "2026-12-04T22:06-05:00",
+   "seq": 0
+  },
+  {
+   "id": "d92d2f610a79",
+   "title": "WiCyS Austin Affiliate | Monthly Social",
+   "start": "2027-02-20T09:00-06:00",
+   "end": "2027-02-20T11:00-06:00",
+   "allDay": false,
+   "tz": "America/Chicago",
+   "venue": "Austin",
+   "online": false,
+   "city": "Austin",
+   "country": "United States",
+   "metro": "Austin",
+   "state": "TX",
+   "format": "In person",
+   "cost": "Check listing",
+   "tags": [
+    "cyber"
+   ],
+   "kind": "Meetup",
+   "url": "https://www.wicys.org/event/wicys-austin-affiliate-monthly-social-3/2027-02-20/",
+   "about": "Join the WiCyS Austin Monthly Social! It’s a relaxed, casual, and family-friendly meetup where good conversation and great connections come easy. The hosting spots vary across Austin to better accommodate different…",
+   "source": "WiCyS events",
+   "status": "listed",
+   "cancelReason": null,
+   "tracks": [
+    "women"
+   ],
+   "lat": 30.265,
+   "lng": -97.747,
+   "firstSeen": "2026-12-09T19:55-05:00",
    "seq": 0
   },
   {
@@ -16481,6 +16953,38 @@
    "seq": 0
   },
   {
+   "id": "5cf9ffa51d05",
+   "title": "WiCyS Student Chapter Leaders Only Meeting",
+   "start": "2027-02-25T19:00+00:00",
+   "end": "2027-02-25T20:00+00:00",
+   "allDay": false,
+   "tz": "UTC",
+   "venue": "Online",
+   "online": true,
+   "city": "Online",
+   "country": "Online",
+   "metro": "Online",
+   "state": "",
+   "format": "Online",
+   "cost": "Check listing",
+   "tags": [
+    "cyber"
+   ],
+   "kind": "Meetup",
+   "url": "https://www.wicys.org/event/wicys-student-chapter-leaders-only-meeting-15/2027-02-25/",
+   "about": "WiCyS Student Chapter Leaders-Only Meeting: WiCyS Student Chapters are being developed and launched rapidly around the world, and help showcase the collective strength of the Women in CyberSecurity community. Each…",
+   "source": "WiCyS events",
+   "status": "listed",
+   "cancelReason": null,
+   "tracks": [
+    "beginner",
+    "women",
+    "leaders"
+   ],
+   "firstSeen": "2026-12-09T19:55-05:00",
+   "seq": 0
+  },
+  {
    "id": "b1c7cb0fd228",
    "title": "BASTA! Spring",
    "start": "2027-03-01",
@@ -16507,6 +17011,65 @@
    "lat": 50.111,
    "lng": 8.682,
    "firstSeen": "2026-11-15T17:32-05:00",
+   "seq": 0
+  },
+  {
+   "id": "c38f27e2a11e",
+   "title": "JavaLand",
+   "start": "2027-03-01",
+   "end": "2027-03-03",
+   "allDay": true,
+   "tz": null,
+   "venue": "Rust",
+   "online": false,
+   "city": "Rust",
+   "country": "Germany",
+   "metro": "Rust",
+   "state": "",
+   "format": "In person + online",
+   "cost": "Check listing",
+   "tags": [
+    "it"
+   ],
+   "kind": "Conference",
+   "url": "https://www.javaland.eu",
+   "about": "",
+   "source": "confs.tech",
+   "status": "listed",
+   "tracks": [],
+   "lat": 48.266,
+   "lng": 7.726,
+   "firstSeen": "2026-12-09T19:55-05:00",
+   "seq": 0
+  },
+  {
+   "id": "3d0d9b2b0eda",
+   "title": "WiCyS | Target Cyber Defense Challenge",
+   "start": "2027-03-01",
+   "end": "2027-03-01",
+   "allDay": true,
+   "tz": null,
+   "venue": "Online",
+   "online": true,
+   "city": "Online",
+   "country": "Online",
+   "metro": "Online",
+   "state": "",
+   "format": "Online",
+   "cost": "Check listing",
+   "tags": [
+    "cyber"
+   ],
+   "kind": "Event",
+   "url": "https://www.wicys.org/event/wicys-target-cyber-defense-challenge/",
+   "about": "The challenge will give WiCyS members hands-on experience and a taste of what it’s like to be on a cyber defense team. From tackling intel-driven scenarios to experiencing current threats in the landscape, this…",
+   "source": "WiCyS events",
+   "status": "listed",
+   "cancelReason": null,
+   "tracks": [
+    "women"
+   ],
+   "firstSeen": "2026-12-09T19:55-05:00",
    "seq": 0
   },
   {
@@ -19356,6 +19919,36 @@
    "lat": 40.692,
    "lng": -75.21,
    "firstSeen": "2026-11-15T17:32-05:00",
+   "seq": 0
+  },
+  {
+   "id": "6dea37b55566",
+   "title": "Hello AI San Francisco — Hands-On Working Conference for Operators & Builders",
+   "start": "2027-04-08T16:30+00:00",
+   "end": "2027-04-09T03:30+00:00",
+   "allDay": false,
+   "tz": null,
+   "venue": "Location on listing",
+   "online": false,
+   "city": "San Francisco",
+   "country": "United States",
+   "metro": "San Francisco Bay Area",
+   "state": "CA",
+   "format": "In person",
+   "cost": "Check listing",
+   "tags": [
+    "ai"
+   ],
+   "kind": "Meetup",
+   "url": "https://luma.com/event/evt-oqZup9HfigJBJ1h",
+   "about": "Address: Check event page for more details.",
+   "source": "The AI Collective",
+   "status": "listed",
+   "cancelReason": null,
+   "tracks": [],
+   "lat": 37.788,
+   "lng": -122.408,
+   "firstSeen": "2026-12-09T19:55-05:00",
    "seq": 0
   },
   {

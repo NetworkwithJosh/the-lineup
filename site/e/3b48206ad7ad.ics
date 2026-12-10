@@ -5,15 +5,15 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:3b48206ad7ad@the-lineup
-DTSTAMP:20261209T061309Z
+DTSTAMP:20261210T005827Z
 SEQUENCE:0
 DTSTART:20270218T180000Z
 DTEND:20270218T210000Z
 SUMMARY:AI Builders London - AI Software Factory Edition - Feb 18
 LOCATION:Civo Tech Junction\, London\, United Kingdom
-DESCRIPTION:Address: Civo Tech Junction Civo Tech Junction London\, United Kingdom https://luma.com/lon-feb18
+DESCRIPTION:Address: Civo Tech Junction Civo Tech Junction London\, United Kingdom https://luma.com/ai-builders
 STATUS:CONFIRMED
-URL:https://luma.com/lon-feb18
+URL:https://luma.com/ai-builders
 BEGIN:VALARM
 TRIGGER:-P1D
 ACTION:DISPLAY

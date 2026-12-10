@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Lineup//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:b51a1c7aea90@the-lineup
+DTSTAMP:20261210T005827Z
+SEQUENCE:0
+DTSTART:20261216T160000Z
+DTEND:20261216T200000Z
+SUMMARY:Copilot Dev Camp Summit – Winter Edition 2026
+LOCATION:Online
+DESCRIPTION:Microsoft Reactor New York Copilot Dev Camp Summit – Winter Edition 2026 is a global\, community-driven event designed for developers and makers to explore the latest innovations in Microsoft 365 Copilot and… https://www.meetup.com/microsoft-reactor-new-york/events/316780160/
+STATUS:CONFIRMED
+URL:https://www.meetup.com/microsoft-reactor-new-york/events/316780160/
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Tomorrow
+END:VALARM
+END:VEVENT
+END:VCALENDAR

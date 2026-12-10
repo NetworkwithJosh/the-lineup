@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Lineup//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:38e72da368a7@the-lineup
+DTSTAMP:20261210T005827Z
+SEQUENCE:0
+DTSTART:20270204T140000Z
+DTEND:20270205T020000Z
+SUMMARY:Chicago AWS at ChiBrrCon Conference
+LOCATION:Location on listing\, Chicago\, United States
+DESCRIPTION:AWS Chicago User Group ChiBrrCon is a privately funded\, not-for-profit\, charitable organization established for information security and technology focused individuals. Building on years of hosting in-house conferences… https://www.meetup.com/aws-chicago/events/317767011/
+STATUS:CONFIRMED
+URL:https://www.meetup.com/aws-chicago/events/317767011/
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Tomorrow
+END:VALARM
+END:VEVENT
+END:VCALENDAR

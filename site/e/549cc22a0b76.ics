@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Lineup//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:549cc22a0b76@the-lineup
+DTSTAMP:20261210T005827Z
+SEQUENCE:0
+DTSTART:20261219T210000Z
+DTEND:20261219T230000Z
+SUMMARY:Designing Interfaces for Musical Devices!
+LOCATION:Location on listing\, San Francisco\, United States
+DESCRIPTION:Noisebridge Hackerspace Design and layout for musical electronic devices The topic is designing music electronics. Making your own guitar pedals\, synth modules\, or stand alone musical devices? Lets talk about where to… https://www.meetup.com/noisebridge/events/317768487/
+STATUS:CONFIRMED
+URL:https://www.meetup.com/noisebridge/events/317768487/
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Tomorrow
+END:VALARM
+END:VEVENT
+END:VCALENDAR

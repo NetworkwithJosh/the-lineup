@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Lineup//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:cf61b0b22302@the-lineup
+DTSTAMP:20261210T005827Z
+SEQUENCE:0
+DTSTART:20270112T170000Z
+DTEND:20270112T190000Z
+SUMMARY:Microsoft Autopilot: Smarter Workflows\, Powered by Proactive AI
+LOCATION:Location on listing\, Seattle\, United States
+DESCRIPTION:Seattle Business and Technology Meetup Group Most AI assistants wait for someone to give them a prompt. But what if AI could track pending tasks\, follow up on work\, prepare for meetings\, and keep things moving without… https://www.meetup.com/seattle-business-and-technology-meetup-group/events/317702003/
+STATUS:CONFIRMED
+URL:https://www.meetup.com/seattle-business-and-technology-meetup-group/events/317702003/
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Tomorrow
+END:VALARM
+END:VEVENT
+END:VCALENDAR
