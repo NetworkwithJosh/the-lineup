@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Lineup//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:7f4f6b8842eb@the-lineup
+DTSTAMP:20261211T111331Z
+SEQUENCE:0
+DTSTART:20270122T000000Z
+DTEND:20270122T030000Z
+SUMMARY:BurbSec West - Sponsors Wanted!
+LOCATION:Location on listing\, Chicago\, United States
+DESCRIPTION:BurbSec Chicago: The Midwest's Favorite Cybersecurity Events 🚀🔐 Unlock the Excitement at Burbsec West! 🍻🎉 Are you ready for a night of geeking out\, making new friends\, and expanding your network in the world of infosec?… https://www.meetup.com/burbsec/events/dqqqxtykccbcc/
+STATUS:CONFIRMED
+URL:https://www.meetup.com/burbsec/events/dqqqxtykccbcc/
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Tomorrow
+END:VALARM
+END:VEVENT
+END:VCALENDAR
