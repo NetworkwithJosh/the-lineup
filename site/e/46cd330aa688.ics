@@ -5,13 +5,13 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:46cd330aa688@the-lineup
-DTSTAMP:20261210T100117Z
-SEQUENCE:0
-DTSTART:20261216T180000Z
-DTEND:20261216T213000Z
+DTSTAMP:20261211T033401Z
+SEQUENCE:1
+DTSTART:20261217T180000Z
+DTEND:20261217T223000Z
 SUMMARY:(CS)²AI Symposium: AI in OT Cybersecurity: Governing\, Defending\, & Skills
 LOCATION:Online
-DESCRIPTION:Toronto Cyber Security for Control Systems Join the (CS)²AI Online™ Symposium to explore AI governance\, defensive strategies\, and essential workforce skills for operational technology cybersecurity. Click the link below… https://www.meetup.com/toronto-cyber-security-for-control-systems/events/317707222/
+DESCRIPTION:Toronto Cyber Security for Control Systems Join the (CS)²AI Online™ Symposium to explore AI governance\, defensive strategies\, and essential workforce skills for operational technology cybersecurity. Event Agenda ( All… https://www.meetup.com/toronto-cyber-security-for-control-systems/events/317707222/
 STATUS:CONFIRMED
 URL:https://www.meetup.com/toronto-cyber-security-for-control-systems/events/317707222/
 BEGIN:VALARM

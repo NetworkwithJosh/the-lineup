@@ -5,15 +5,15 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:5c955720e74f@the-lineup
-DTSTAMP:20261210T100117Z
+DTSTAMP:20261211T033401Z
 SEQUENCE:1
 DTSTART:20261216T093000Z
 DTEND:20261216T180000Z
 SUMMARY:Build & Pitch: No-Code Hackathon
 LOCATION:Department of Informatics Engineering (DEI)\, Lima\, Portugal
-DESCRIPTION:Address: Department of Informatics Engineering (DEI) Sala E5.1 Coimbra\, Portugal https://luma.com/genai-collective
+DESCRIPTION:Address: Department of Informatics Engineering (DEI) Sala A5.4 Coimbra\, Portugal https://luma.com/build-pitch
 STATUS:CONFIRMED
-URL:https://luma.com/genai-collective
+URL:https://luma.com/build-pitch
 BEGIN:VALARM
 TRIGGER:-P1D
 ACTION:DISPLAY

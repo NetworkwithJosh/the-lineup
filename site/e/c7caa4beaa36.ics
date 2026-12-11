@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Lineup//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:c7caa4beaa36@the-lineup
+DTSTAMP:20261211T033401Z
+SEQUENCE:0
+DTSTART:20270126T150000Z
+DTEND:20270126T160000Z
+SUMMARY:Career Clarity
+LOCATION:Location on listing\, Tampa\, United States
+DESCRIPTION:Tampa Cybersecurity Training Sometimes the hardest part of a career decision isn't knowing what you don't want. It's figuring out what you actually want next. Maybe you're considering a career change. Maybe you've built… https://www.meetup.com/tampa-cybersecurity-training/events/317778436/
+STATUS:CONFIRMED
+URL:https://www.meetup.com/tampa-cybersecurity-training/events/317778436/
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Tomorrow
+END:VALARM
+END:VEVENT
+END:VCALENDAR

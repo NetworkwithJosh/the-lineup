@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Lineup//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:0bdc2e3eb768@the-lineup
+DTSTAMP:20261211T033401Z
+SEQUENCE:0
+DTSTART:20261216T230000Z
+DTEND:20261217T020000Z
+SUMMARY:ISC2 Joint Holiday Party and Fall Meeting sponsored by Cloudflare
+LOCATION:Location on listing\, Pittsburgh\, United States
+DESCRIPTION:Hackers Guild Join ISC2 for its annual Holiday Party at Hacker’s Guild. The party is sponsored by Cloudflare. https://www.meetup.com/hackersguild/events/317778717/
+STATUS:CONFIRMED
+URL:https://www.meetup.com/hackersguild/events/317778717/
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Tomorrow
+END:VALARM
+END:VEVENT
+END:VCALENDAR

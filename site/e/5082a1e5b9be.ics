@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Lineup//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:5082a1e5b9be@the-lineup
+DTSTAMP:20261211T033401Z
+SEQUENCE:0
+DTSTART:20270115T000000Z
+DTEND:20270115T055900Z
+SUMMARY:BurbSec Pilsen - Sponsors Wanted!
+LOCATION:Location on listing\, Chicago\, United States
+DESCRIPTION:BurbSec Chicago: The Midwest's Favorite Cybersecurity Events 🚀🔐 Unlock the Excitement at Burbsec! 🍻🎉 Are you ready for a night of geeking out\, making new friends\, and expanding your network in the world of infosec? Look… https://www.meetup.com/burbsec/events/316727062/
+STATUS:CONFIRMED
+URL:https://www.meetup.com/burbsec/events/316727062/
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Tomorrow
+END:VALARM
+END:VEVENT
+END:VCALENDAR

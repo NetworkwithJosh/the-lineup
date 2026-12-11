@@ -7,20 +7,8 @@ X-WR-CALNAME:The Lineup: cyber, AI + IT meetups
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
-UID:022df97364f4@the-lineup
-DTSTAMP:20261210T100117Z
-SEQUENCE:0
-DTSTART:20261210T180000Z
-DTEND:20261210T210000Z
-SUMMARY:AWS AI Jam: December Tour
-LOCATION:Location on listing\, Boston\, United States
-DESCRIPTION:The bAWSton User Group Hello Everyone! It’s almost here! The Winter 2026 AWS Jam gives participants a chance to put their AWS skills to the test. Participants will form teams in the room (no need to form teams in… https://www.meetup.com/the-boston-amazon-web-services-meetup-group/events/317650413/
-STATUS:CONFIRMED
-URL:https://www.meetup.com/the-boston-amazon-web-services-meetup-group/events/317650413/
-END:VEVENT
-BEGIN:VEVENT
 UID:f461945d520e@the-lineup
-DTSTAMP:20261210T100117Z
+DTSTAMP:20261211T033401Z
 SEQUENCE:0
 DTSTART:20261217T233000Z
 DTEND:20261218T013000Z
@@ -32,7 +20,7 @@ URL:https://www.meetup.com/the-boston-security-meetup/events/317698823/
 END:VEVENT
 BEGIN:VEVENT
 UID:ebd30d3bc837@the-lineup
-DTSTAMP:20261210T100117Z
+DTSTAMP:20261211T033401Z
 SEQUENCE:0
 DTSTART:20270116T020000Z
 DTEND:20270116T070000Z
@@ -44,7 +32,7 @@ URL:https://www.eventbrite.com/e/noctis-presents-cyber-goth-night-at-powersurge-
 END:VEVENT
 BEGIN:VEVENT
 UID:5ace60f30edb@the-lineup
-DTSTAMP:20261210T100117Z
+DTSTAMP:20261211T033401Z
 SEQUENCE:0
 DTSTART:20270205T000000Z
 DTEND:20270205T020000Z

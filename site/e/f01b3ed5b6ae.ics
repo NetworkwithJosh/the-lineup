@@ -5,15 +5,15 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:f01b3ed5b6ae@the-lineup
-DTSTAMP:20261210T100117Z
+DTSTAMP:20261211T033401Z
 SEQUENCE:0
 DTSTART:20261215T123000Z
 DTEND:20261215T140000Z
 SUMMARY:Grounds for Discussion
 LOCATION:Hendershot's\, Athens\, United States
-DESCRIPTION:Address: Hendershot's Athens\, GA United States https://luma.com/genai-collective
+DESCRIPTION:Address: Hendershot's Athens\, GA United States https://luma.com/aic-at-12-15
 STATUS:CONFIRMED
-URL:https://luma.com/genai-collective
+URL:https://luma.com/aic-at-12-15
 BEGIN:VALARM
 TRIGGER:-P1D
 ACTION:DISPLAY

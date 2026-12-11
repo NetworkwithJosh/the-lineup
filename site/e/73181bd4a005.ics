@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Lineup//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:73181bd4a005@the-lineup
+DTSTAMP:20261211T033401Z
+SEQUENCE:0
+DTSTART:20270113T160000Z
+DTEND:20270113T170000Z
+SUMMARY:De MCP a agentes A2A en Microsoft Fabric: Qué vamos a construir
+LOCATION:Location on listing\, New York\, United States
+DESCRIPTION:Microsoft Reactor New York En esta primera sesión presentaremos la visión completa de la serie y explicaremos cómo pasaremos de servidores MCP aislados a una arquitectura de agentes colaborativos sobre Microsoft Fabric.… https://www.meetup.com/microsoft-reactor-new-york/events/317458699/
+STATUS:CONFIRMED
+URL:https://www.meetup.com/microsoft-reactor-new-york/events/317458699/
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Tomorrow
+END:VALARM
+END:VEVENT
+END:VCALENDAR

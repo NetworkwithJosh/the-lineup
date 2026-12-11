@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Lineup//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:6d4ab12f7d17@the-lineup
+DTSTAMP:20261211T033401Z
+SEQUENCE:0
+DTSTART:20270406T180000Z
+DTEND:20270406T210000Z
+SUMMARY:WiCyS @ RSAC Meet-Up 2027
+LOCATION:Location on listing\, Location on listing
+DESCRIPTION:We are pleased to announce that Women in CyberSecurity (WiCyS) will be at RSAC and is hosting a meetup on Tuesday\, April 6th\, at 6:30 p.m. This meetup is an opportunity to kick back and network while enjoying some… https://www.wicys.org/event/wicys-rsac-meet-up-2027/
+STATUS:CONFIRMED
+URL:https://www.wicys.org/event/wicys-rsac-meet-up-2027/
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Tomorrow
+END:VALARM
+END:VEVENT
+END:VCALENDAR
