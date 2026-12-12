@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Lineup//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:e95c56124a91@the-lineup
+DTSTAMP:20261212T032643Z
+SEQUENCE:0
+DTSTART:20270113T000000Z
+DTEND:20270113T020000Z
+SUMMARY:2027 Kickoff!
+LOCATION:Location on listing\, Philadelphia\, United States
+DESCRIPTION:OWASP Philadelphia Chapter After a little hiatus. we're coming back for 2027. Our first meeting will be Tuesday\, January 12\, 2027 at Reclaimer's Hall. We'll talk a bit about OWASP as a foundation\, do some introductions… https://www.meetup.com/owasp-philadelphia-chapter/events/317787824/
+STATUS:CONFIRMED
+URL:https://www.meetup.com/owasp-philadelphia-chapter/events/317787824/
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Tomorrow
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -5,15 +5,15 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:a87ed7152e8e@the-lineup
-DTSTAMP:20261211T111331Z
+DTSTAMP:20261212T032643Z
 SEQUENCE:0
 DTSTART:20261216T223000Z
 DTEND:20261217T013000Z
 SUMMARY:Agent Demo Night (w/ The AI Collective)
 LOCATION:Tech North Atlanta\, Alpharetta\, United States
-DESCRIPTION:Address: Tech North Atlanta Ste 130 Alpharetta\, GA United States https://luma.com/genai-collective
+DESCRIPTION:Address: Tech North Atlanta Ste 130 Alpharetta\, GA United States https://luma.com/aic-at-12-16
 STATUS:CONFIRMED
-URL:https://luma.com/genai-collective
+URL:https://luma.com/aic-at-12-16
 BEGIN:VALARM
 TRIGGER:-P1D
 ACTION:DISPLAY

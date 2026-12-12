@@ -5,11 +5,11 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:aec78d0137ef@the-lineup
-DTSTAMP:20261211T111331Z
+DTSTAMP:20261212T032643Z
 SEQUENCE:0
 DTSTART:20270218T233000Z
 DTEND:20270219T043000Z
-SUMMARY:Monthly Ai Forum: Talks + AI Agent Workshops
+SUMMARY:Monthly Ai Forum: Data | Talks + AI Agent Workshops
 LOCATION:135 Constitution Dr\, Menlo Park\, United States
 DESCRIPTION:Address: 135 Constitution Dr 8th Floor. Download the arrival guide here at bit.ly/SVAI-Arrival-Guide Menlo Park\, CA United States https://luma.com/equitech-forum-27-0209
 STATUS:CONFIRMED

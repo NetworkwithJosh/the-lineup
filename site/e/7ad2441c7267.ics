@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Lineup//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:7ad2441c7267@the-lineup
+DTSTAMP:20261212T032643Z
+SEQUENCE:0
+DTSTART:20261218T180000Z
+DTEND:20261218T210000Z
+SUMMARY:AI Storm Readiness Workshop @ BSidesRDU Conference
+LOCATION:Location on listing\, Raleigh\, United States
+DESCRIPTION:Cloud Security Alliance Triangle Chapter AI is reshaping cybersecurity on several fronts at once. Most organizations are feeling all of them at the same time: • Attackers are using AI to find vulnerabilities\, build… https://www.meetup.com/cloud-security-alliance-triangle-chapter/events/317793586/
+STATUS:CONFIRMED
+URL:https://www.meetup.com/cloud-security-alliance-triangle-chapter/events/317793586/
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Tomorrow
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Lineup//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:886e13329c8d@the-lineup
+DTSTAMP:20261212T032643Z
+SEQUENCE:0
+DTSTART:20261215T160000Z
+DTEND:20261215T190000Z
+SUMMARY:GitHub Copilot Day
+LOCATION:Online
+DESCRIPTION:Microsoft Reactor New York Join us live to see how GitHub Copilot keeps your work moving from idea to merge\, using Copilot Fusion to choose the right models for each task and automations to run the work that repeats\, so… https://www.meetup.com/microsoft-reactor-new-york/events/317792372/
+STATUS:CONFIRMED
+URL:https://www.meetup.com/microsoft-reactor-new-york/events/317792372/
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Tomorrow
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Lineup//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:fe5d2ac53958@the-lineup
+DTSTAMP:20261212T032643Z
+SEQUENCE:0
+DTSTART:20261216T230000Z
+DTEND:20261217T013000Z
+SUMMARY:Building with AI - Show & Tell December 16 (w/ The AI Collective)
+LOCATION:Serendipity Labs - Stamford\, Stamford\, United States
+DESCRIPTION:Address: Serendipity Labs - Stamford Stamford\, CT United States https://luma.com/aic-st-12-16
+STATUS:CONFIRMED
+URL:https://luma.com/aic-st-12-16
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Tomorrow
+END:VALARM
+END:VEVENT
+END:VCALENDAR

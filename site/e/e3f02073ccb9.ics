@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Lineup//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:e3f02073ccb9@the-lineup
+DTSTAMP:20261212T032643Z
+SEQUENCE:0
+DTSTART:20270305T230000Z
+DTEND:20270306T020000Z
+SUMMARY:Open House
+LOCATION:Location on listing\, Philadelphia\, United States
+DESCRIPTION:DC215 Join us at Ex Machina Parlor and Reclaimers Hall as we celebrate the hacker spirit! Show off your latest toy or project. Whether it's your war driving rig or your shiny new Flipper Zero we want to see what you're… https://www.meetup.com/dc_215/events/316815984/
+STATUS:CONFIRMED
+URL:https://www.meetup.com/dc_215/events/316815984/
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Tomorrow
+END:VALARM
+END:VEVENT
+END:VCALENDAR

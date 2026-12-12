@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Lineup//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:bc4c61365e5a@the-lineup
+DTSTAMP:20261212T032643Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270405
+DTEND;VALUE=DATE:20270409
+SUMMARY:WiCyS Members | Save on RSA Conference 2027
+LOCATION:Moscone Center\, San Francisco\, United States
+DESCRIPTION:Join more than 43\,000 of your peers at RSA Conference™ 2027 in San Francisco\, April 5–8\, where a shared challenge could become a collaboration. As a valued WiCys member\, you’ll receive $150 off a Core Pass when you… https://www.wicys.org/event/wicys-members-save-on-rsa-conference-2027/
+STATUS:CONFIRMED
+URL:https://www.wicys.org/event/wicys-members-save-on-rsa-conference-2027/
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Tomorrow
+END:VALARM
+END:VEVENT
+END:VCALENDAR
