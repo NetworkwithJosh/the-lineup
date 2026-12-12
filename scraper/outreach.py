@@ -24,6 +24,8 @@ SITE = "https://thelineup.dev"
 
 
 def message(c):
+    if c.get("subject") and c.get("body"):     # hand-written email for this contact
+        return c["subject"], c["body"]
     name = c["name"]
     if c["kind"] == "school":
         subject = "Free resource for your cyber students: local meetups in one place"
@@ -63,10 +65,8 @@ def message(c):
 
 
 def send(to, subject, body):
-    html = "".join(f"<p style=\"margin:0 0 14px\">{mailer.E(p).replace(chr(10), '<br>')}</p>" for p in body.split("\n\n"))
-    msg = {"from": mailer.FROM, "to": [to], "reply_to": REPLY_TO,
-           "subject": subject, "text": body,
-           "html": f'<div style="font:15px/1.55 -apple-system,Segoe UI,Arial,sans-serif;color:#1d2329;max-width:560px">{html}</div>'}
+    # Plain text only: it reads like a person wrote it, and formatted mail reads like marketing.
+    msg = {"from": mailer.FROM, "to": [to], "reply_to": REPLY_TO, "subject": subject, "text": body}
     return mailer.http("https://api.resend.com/emails", msg, {"Authorization": f"Bearer {mailer.env('RESEND_API_KEY')}"})
 
 
@@ -90,9 +90,9 @@ def main():
             data["test_sent"] = datetime.now(ZoneInfo("America/New_York")).date().isoformat()
             QUEUE.write_text(json.dumps(data, indent=2) + "\n")
         return
-    if datetime.now(ZoneInfo("America/New_York")).weekday() >= 5 and "--force" not in sys.argv:
+    if datetime.now(ZoneInfo("America/New_York")).weekday() >= 5 and "--force" not in sys.argv and not data.get("send_weekend"):
         print("weekend, skipping"); return
-    todo = [c for c in data["contacts"] if c.get("status") == "pending"][:PER_RUN]
+    todo = [c for c in data["contacts"] if c.get("status") == "pending"][:data.get("batch_size", PER_RUN)]
     for c in todo:
         s, b = message(c)
         if "--dry" in sys.argv:
