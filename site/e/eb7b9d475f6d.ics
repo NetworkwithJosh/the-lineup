@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Lineup//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:eb7b9d475f6d@the-lineup
+DTSTAMP:20261212T201222Z
+SEQUENCE:0
+DTSTART:20270128T003000Z
+DTEND:20270128T030000Z
+SUMMARY:Cyber Workz Meet Up
+LOCATION:Kinected Co-Working\, San Antonio\, United States
+DESCRIPTION:Join us in San Antonio for Cyber Workz Community Meet Up\, Reboot Hope’s monthly career path development initiative. https://www.eventbrite.com/e/cyber-workz-meet-up-tickets-2004903199440
+STATUS:CONFIRMED
+URL:https://www.eventbrite.com/e/cyber-workz-meet-up-tickets-2004903199440
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Tomorrow
+END:VALARM
+END:VEVENT
+END:VCALENDAR

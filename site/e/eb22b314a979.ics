@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Lineup//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:eb22b314a979@the-lineup
+DTSTAMP:20261212T201222Z
+SEQUENCE:0
+DTSTART:20261219T000000Z
+DTEND:20261219T020000Z
+SUMMARY:Cyber\, AI & Robotics SIG Special Holiday Event
+LOCATION:622 Dolorosa St\, San Antonio\, United States
+DESCRIPTION:This is a special end-of-year holiday celebration with a key note speaker in the robotics industry. https://www.eventbrite.com/e/cyber-ai-robotics-sig-special-holiday-event-tickets-2003119389015
+STATUS:CONFIRMED
+URL:https://www.eventbrite.com/e/cyber-ai-robotics-sig-special-holiday-event-tickets-2003119389015
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Tomorrow
+END:VALARM
+END:VEVENT
+END:VCALENDAR

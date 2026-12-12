@@ -8,7 +8,7 @@ REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
 UID:f461945d520e@the-lineup
-DTSTAMP:20261212T195947Z
+DTSTAMP:20261212T201222Z
 SEQUENCE:0
 DTSTART:20261217T233000Z
 DTEND:20261218T013000Z
@@ -19,20 +19,8 @@ STATUS:CONFIRMED
 URL:https://www.meetup.com/the-boston-security-meetup/events/317698823/
 END:VEVENT
 BEGIN:VEVENT
-UID:ebd30d3bc837@the-lineup
-DTSTAMP:20261212T195947Z
-SEQUENCE:0
-DTSTART:20270116T020000Z
-DTEND:20270116T070000Z
-SUMMARY:Noctis Presents: Cyber Goth Night at PowerSurge Bar Arcade
-LOCATION:PowerSurge Bar Arcade\, Fitchburg\, United States
-DESCRIPTION:Our first ever goth night hosted at PowerSurge Bar Arcade in Fitchburg MA for our central Mass creatures of the night. https://www.eventbrite.com/e/noctis-presents-cyber-goth-night-at-powersurge-bar-arcade-tickets-2005429676146
-STATUS:CONFIRMED
-URL:https://www.eventbrite.com/e/noctis-presents-cyber-goth-night-at-powersurge-bar-arcade-tickets-2005429676146
-END:VEVENT
-BEGIN:VEVENT
 UID:5ace60f30edb@the-lineup
-DTSTAMP:20261212T195947Z
+DTSTAMP:20261212T201222Z
 SEQUENCE:0
 DTSTART:20270205T000000Z
 DTEND:20270205T020000Z

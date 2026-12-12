@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Lineup//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:eb19439aefb9@the-lineup
+DTSTAMP:20261212T201222Z
+SEQUENCE:0
+DTSTART:20270216T150000Z
+DTEND:20270217T000000Z
+SUMMARY:SEL NW Cyber Security Town Hall (Boise)
+LOCATION:Schweitzer Engineering Laboratories\, Boise\, United States
+DESCRIPTION:Join us for a one-day cybersecurity seminar focused on the challenges facing today’s operational technology environments. Lunch is provided. https://www.eventbrite.com/e/sel-nw-cyber-security-town-hall-boise-tickets-2005729240150
+STATUS:CONFIRMED
+URL:https://www.eventbrite.com/e/sel-nw-cyber-security-town-hall-boise-tickets-2005729240150
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Tomorrow
+END:VALARM
+END:VEVENT
+END:VCALENDAR

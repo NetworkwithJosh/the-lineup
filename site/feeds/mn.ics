@@ -7,8 +7,32 @@ X-WR-CALNAME:The Lineup: cyber, AI + IT meetups
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
+UID:ebb50435fffe@the-lineup
+DTSTAMP:20261212T201222Z
+SEQUENCE:0
+DTSTART:20261216T220000Z
+DTEND:20261217T010000Z
+SUMMARY:Holiday Cybersecurity Networking Meetup
+LOCATION:Punch Bowl Social\, Minneapolis\, United States
+DESCRIPTION:A social event for those in the Cybersecurity and Technology industry. Come join us for cocktails\, appetizers\, and networking with peers! https://www.eventbrite.com/e/holiday-cybersecurity-networking-meetup-tickets-2003458812239
+STATUS:CONFIRMED
+URL:https://www.eventbrite.com/e/holiday-cybersecurity-networking-meetup-tickets-2003458812239
+END:VEVENT
+BEGIN:VEVENT
+UID:ebab3f1e550f@the-lineup
+DTSTAMP:20261212T201222Z
+SEQUENCE:0
+DTSTART:20270107T220000Z
+DTEND:20270108T040000Z
+SUMMARY:BurbSec Mpls InfoSec Meetup
+LOCATION:Nine Mile Brewing\, Bloomington\, United States
+DESCRIPTION:BurbSec Minneapolis brings the fun and networking of our signature meetup format to the Twin Cities https://www.eventbrite.com/e/burbsec-mpls-infosec-meetup-tickets-2003778248682
+STATUS:CONFIRMED
+URL:https://www.eventbrite.com/e/burbsec-mpls-infosec-meetup-tickets-2003778248682
+END:VEVENT
+BEGIN:VEVENT
 UID:177402c945d7@the-lineup
-DTSTAMP:20261212T195947Z
+DTSTAMP:20261212T201222Z
 SEQUENCE:0
 DTSTART:20270109T160000Z
 DTEND:20270109T180000Z
@@ -20,7 +44,7 @@ URL:https://www.wicys.org/event/wicys-minnesota-affiliate-winter-walk-talk-minne
 END:VEVENT
 BEGIN:VEVENT
 UID:43bf98699365@the-lineup
-DTSTAMP:20261212T195947Z
+DTSTAMP:20261212T201222Z
 SEQUENCE:2
 DTSTART:20270213T150000Z
 DTEND:20270213T170000Z

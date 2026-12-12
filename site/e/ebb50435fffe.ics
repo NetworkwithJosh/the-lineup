@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Lineup//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ebb50435fffe@the-lineup
+DTSTAMP:20261212T201222Z
+SEQUENCE:0
+DTSTART:20261216T220000Z
+DTEND:20261217T010000Z
+SUMMARY:Holiday Cybersecurity Networking Meetup
+LOCATION:Punch Bowl Social\, Minneapolis\, United States
+DESCRIPTION:A social event for those in the Cybersecurity and Technology industry. Come join us for cocktails\, appetizers\, and networking with peers! https://www.eventbrite.com/e/holiday-cybersecurity-networking-meetup-tickets-2003458812239
+STATUS:CONFIRMED
+URL:https://www.eventbrite.com/e/holiday-cybersecurity-networking-meetup-tickets-2003458812239
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Tomorrow
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Lineup//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ebb0a67429b3@the-lineup
+DTSTAMP:20261212T201222Z
+SEQUENCE:0
+DTSTART:20270108T163000Z
+DTEND:20270108T180000Z
+SUMMARY:ISSA Kentuckiana - January 2027
+LOCATION:Farm Credit Mid-America\, Lakefront Place\, Jeffersontown\, KY\, USA\, Jeffersontown\, United States
+DESCRIPTION:ISSA Kentuckiana Monthly Meeting https://www.eventbrite.com/e/issa-kentuckiana-january-2027-tickets-2003666211576
+STATUS:CONFIRMED
+URL:https://www.eventbrite.com/e/issa-kentuckiana-january-2027-tickets-2003666211576
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Tomorrow
+END:VALARM
+END:VEVENT
+END:VCALENDAR

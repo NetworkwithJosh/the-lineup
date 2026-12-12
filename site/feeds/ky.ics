@@ -8,7 +8,7 @@ REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
 UID:bc023232490e@the-lineup
-DTSTAMP:20261212T195947Z
+DTSTAMP:20261212T201222Z
 SEQUENCE:0
 DTSTART:20261217T224500Z
 DTEND:20261218T010000Z
@@ -17,5 +17,41 @@ LOCATION:Location on listing\, Louisville\, United States
 DESCRIPTION:H4cK3Яs ❤️ Computer Social Club + DefCon 502 Louisville ❤️ Computer? Terminally online? Is ur favorite language DOS? Come make some new IRL friends over low-stakes 🍸 and 🍢! Welcoming all programmers\, hax0rs\, creative… https://www.meetup.com/h4ck3%D1%8Fs-%EF%B8%8F-computer-social-club-defcon-502-louisville/events/317715259/
 STATUS:CONFIRMED
 URL:https://www.meetup.com/h4ck3%D1%8Fs-%EF%B8%8F-computer-social-club-defcon-502-louisville/events/317715259/
+END:VEVENT
+BEGIN:VEVENT
+UID:ebdcbb976248@the-lineup
+DTSTAMP:20261212T201222Z
+SEQUENCE:0
+DTSTART:20261218T163000Z
+DTEND:20261218T180000Z
+SUMMARY:ISACA Kentuckiana Chapter - 2026 December
+LOCATION:435 N Whittington Pkwy suite 400\, Louisville\, United States
+DESCRIPTION:ISACA Kentuckiana Chapter Monthly Meeting https://www.eventbrite.com/e/isaca-kentuckiana-chapter-2026-december-tickets-2005796755089
+STATUS:CONFIRMED
+URL:https://www.eventbrite.com/e/isaca-kentuckiana-chapter-2026-december-tickets-2005796755089
+END:VEVENT
+BEGIN:VEVENT
+UID:ebb0a67429b3@the-lineup
+DTSTAMP:20261212T201222Z
+SEQUENCE:0
+DTSTART:20270108T163000Z
+DTEND:20270108T180000Z
+SUMMARY:ISSA Kentuckiana - January 2027
+LOCATION:Farm Credit Mid-America\, Lakefront Place\, Jeffersontown\, KY\, USA\, Jeffersontown\, United States
+DESCRIPTION:ISSA Kentuckiana Monthly Meeting https://www.eventbrite.com/e/issa-kentuckiana-january-2027-tickets-2003666211576
+STATUS:CONFIRMED
+URL:https://www.eventbrite.com/e/issa-kentuckiana-january-2027-tickets-2003666211576
+END:VEVENT
+BEGIN:VEVENT
+UID:eb673301e5f2@the-lineup
+DTSTAMP:20261212T201222Z
+SEQUENCE:0
+DTSTART:20270212T163000Z
+DTEND:20270212T180000Z
+SUMMARY:ISSA Kentuckiana - February 2027
+LOCATION:Farm Credit Mid-America\, Lakefront Place\, Jeffersontown\, KY\, USA\, Jeffersontown\, United States
+DESCRIPTION:ISSA Kentuckiana Monthly Meeting https://www.eventbrite.com/e/issa-kentuckiana-february-2027-tickets-2003667068138
+STATUS:CONFIRMED
+URL:https://www.eventbrite.com/e/issa-kentuckiana-february-2027-tickets-2003667068138
 END:VEVENT
 END:VCALENDAR

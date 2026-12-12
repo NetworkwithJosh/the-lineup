@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Lineup//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ebab3f1e550f@the-lineup
+DTSTAMP:20261212T201222Z
+SEQUENCE:0
+DTSTART:20270107T220000Z
+DTEND:20270108T040000Z
+SUMMARY:BurbSec Mpls InfoSec Meetup
+LOCATION:Nine Mile Brewing\, Bloomington\, United States
+DESCRIPTION:BurbSec Minneapolis brings the fun and networking of our signature meetup format to the Twin Cities https://www.eventbrite.com/e/burbsec-mpls-infosec-meetup-tickets-2003778248682
+STATUS:CONFIRMED
+URL:https://www.eventbrite.com/e/burbsec-mpls-infosec-meetup-tickets-2003778248682
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Tomorrow
+END:VALARM
+END:VEVENT
+END:VCALENDAR

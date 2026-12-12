@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Lineup//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ebef5a739627@the-lineup
+DTSTAMP:20261212T201222Z
+SEQUENCE:0
+DTSTART:20270226T130000Z
+DTEND:20270227T000000Z
+SUMMARY:6th Annual North Carolina Cybersecurity Symposium
+LOCATION:McKimmon Center\, Raleigh\, United States
+DESCRIPTION:Join us to connect\, collaborate\, and develop solutions to Securing North Carolina’s Critical Infrastructure! https://www.eventbrite.com/e/6th-annual-north-carolina-cybersecurity-symposium-tickets-2005604937357
+STATUS:CONFIRMED
+URL:https://www.eventbrite.com/e/6th-annual-north-carolina-cybersecurity-symposium-tickets-2005604937357
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Tomorrow
+END:VALARM
+END:VEVENT
+END:VCALENDAR
