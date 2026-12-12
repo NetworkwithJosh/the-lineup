@@ -1,13 +1,13 @@
 {
- "generatedAt": "2026-12-12T15:07-05:00",
+ "generatedAt": "2026-12-12T16:09-05:00",
  "baselineAt": "2026-11-25T12:56-05:00",
  "scraperVersion": "2.6",
  "windowDays": 180,
- "count": 571,
+ "count": 570,
  "changes": {
-  "new": 135,
+  "new": 134,
   "updated": 11,
-  "cancelled": 27
+  "cancelled": 28
  },
  "sources": [
   {
@@ -1024,7 +1024,7 @@
   {
    "source": "NJ Code & Coffee",
    "ok": true,
-   "events": 2
+   "events": 1
   },
   {
    "source": "NJ Tech Meetup",
@@ -1460,7 +1460,7 @@
    "source": "Eventbrite",
    "ok": true,
    "events": 24,
-   "note": "search failed for VA/Richmond, WA/Seattle, WV/Charleston"
+   "note": "search failed for AL/Huntsville, AL/Birmingham, AZ/Phoenix, AZ/Tucson, CO/Denver, CO/Colorado Springs, DC/Washington, FL/Miami, FL/Tampa, HI/Honolulu, ID/Boise, IN/Indianapolis, KY/Louisville, KY/Lexington, MA/Boston, ME/Portland, MN/Minneapolis, MS/Jackson, NC/Charlotte, NC/Raleigh, NE/Omaha, NE/Lincoln, NJ/Newark, NJ/Princeton, NV/Las Vegas, NV/Reno, OH/Columbus, OH/Cleveland, OR/Portland, RI/Providence, SD/Sioux Falls, TX/Austin, TX/Dallas, VA/Arlington, VA/Richmond, WA/Seattle, WV/Charleston"
   }
  ],
  "events": [
@@ -1948,8 +1948,8 @@
    "url": "https://www.meetup.com/nj-code-coffee/events/317213249/",
    "about": "NJ Code & Coffee Is your React app slow, and you're not sure why? Join us for a hands-on talk on React performance — no theory-only slides, every claim gets proven live. Charles Inwald walks through the real culprits…",
    "source": "NJ Code & Coffee",
-   "status": "listed",
-   "cancelReason": null,
+   "status": "cancelled",
+   "cancelReason": "No longer listed by the organizer",
    "rsvp": {
     "going": 18,
     "max": 0,
@@ -1960,7 +1960,8 @@
    "lat": 40.736,
    "lng": -74.172,
    "firstSeen": "2026-12-06T15:07-05:00",
-   "seq": 0
+   "seq": 1,
+   "cancelledAt": "2026-12-12T16:09-05:00"
   },
   {
    "id": "df7a7b338e86",
@@ -5300,7 +5301,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 103,
+    "going": 104,
     "max": 136,
     "waitlist": 0,
     "full": false
@@ -5585,7 +5586,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 108,
+    "going": 109,
     "max": 0,
     "waitlist": 0,
     "full": false,
@@ -6226,7 +6227,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 5,
+    "going": 6,
     "max": 20,
     "waitlist": 0,
     "full": false
@@ -6338,15 +6339,15 @@
    "status": "listed",
    "cancelReason": null,
    "tracks": [],
-   "lat": 38.779,
-   "lng": -77.186,
-   "firstSeen": "2026-11-26T18:39-05:00",
-   "seq": 1,
    "changes": [
     "Now Dec 19 at 5:00 PM (was Dec 19 at 5:30 PM)",
     "New venue: Hotel Belvoir Springfield"
    ],
-   "changedAt": "2026-12-12T15:07-05:00"
+   "changedAt": "2026-12-12T15:07-05:00",
+   "lat": 38.779,
+   "lng": -77.186,
+   "firstSeen": "2026-11-26T18:39-05:00",
+   "seq": 1
   },
   {
    "id": "5e54c576e6ba",
@@ -7466,7 +7467,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 5,
+    "going": 6,
     "max": 15,
     "waitlist": 0,
     "full": false
@@ -10032,7 +10033,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 3,
+    "going": 4,
     "max": 0,
     "waitlist": 0,
     "full": false,
