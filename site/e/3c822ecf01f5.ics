@@ -5,13 +5,13 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:3c822ecf01f5@the-lineup
-DTSTAMP:20261212T181644Z
+DTSTAMP:20261212T195947Z
 SEQUENCE:0
 DTSTART:20261217T003000Z
 DTEND:20261217T023000Z
 SUMMARY:NashSec
 LOCATION:Location on listing\, Nashville\, United States
-DESCRIPTION:NashSec 📍 Meetup Location: TBD We’re currently moving the meetup around Nashville and trying out some new venues. There are a lot of fun spots around town\, so we want to switch things up and check them out! We’ll update… https://www.meetup.com/nashsec/events/317489553/
+DESCRIPTION:NashSec Tech\, Tinkering & Good Company Interested in technology\, cybersecurity\, hacking\, or just figuring out how things work? Come hang out with us! We're a casual group of hackers\, security folks\, tech enthusiasts… https://www.meetup.com/nashsec/events/317489553/
 STATUS:CONFIRMED
 URL:https://www.meetup.com/nashsec/events/317489553/
 BEGIN:VALARM

@@ -1,13 +1,13 @@
 {
- "generatedAt": "2026-12-12T13:13-05:00",
+ "generatedAt": "2026-12-12T14:57-05:00",
  "baselineAt": "2026-11-25T12:56-05:00",
  "scraperVersion": "2.6",
  "windowDays": 180,
  "count": 559,
  "changes": {
-  "new": 125,
-  "updated": 9,
-  "cancelled": 24
+  "new": 121,
+  "updated": 10,
+  "cancelled": 25
  },
  "sources": [
   {
@@ -1716,8 +1716,8 @@
    "url": "https://www.meetup.com/dc_215/events/317262610/",
    "about": "DC215 Join DC215 for a hands-on Soldering Village Workshop at Reclaimers Hall! Whether you’re a complete beginner or looking to sharpen your skills, this event is perfect for anyone interested in learning the art of…",
    "source": "DC215 (DEF CON Philly)",
-   "status": "listed",
-   "cancelReason": null,
+   "status": "cancelled",
+   "cancelReason": "No longer listed by the organizer",
    "rsvp": {
     "going": 15,
     "max": 0,
@@ -1731,7 +1731,8 @@
    "lat": 39.953,
    "lng": -75.164,
    "firstSeen": "2026-11-15T17:32-05:00",
-   "seq": 0
+   "seq": 1,
+   "cancelledAt": "2026-12-12T14:57-05:00"
   },
   {
    "id": "9d34e7e0986e",
@@ -3536,7 +3537,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 100,
+    "going": 101,
     "max": 110,
     "waitlist": 0,
     "full": false
@@ -4388,7 +4389,7 @@
    ],
    "kind": "Meetup",
    "url": "https://www.meetup.com/nashsec/events/317489553/",
-   "about": "NashSec 📍 Meetup Location: TBD We’re currently moving the meetup around Nashville and trying out some new venues. There are a lot of fun spots around town, so we want to switch things up and check them out! We’ll update…",
+   "about": "NashSec Tech, Tinkering & Good Company Interested in technology, cybersecurity, hacking, or just figuring out how things work? Come hang out with us! We're a casual group of hackers, security folks, tech enthusiasts…",
    "source": "NashSec (Nashville)",
    "status": "listed",
    "cancelReason": null,
@@ -4398,7 +4399,9 @@
     "waitlist": 0,
     "full": false
    },
-   "tracks": [],
+   "tracks": [
+    "red"
+   ],
    "lat": 36.162,
    "lng": -86.774,
    "firstSeen": "2026-11-18T21:49-05:00",
@@ -4940,7 +4943,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 6,
+    "going": 7,
     "max": 0,
     "waitlist": 0,
     "full": false
@@ -5741,7 +5744,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 6,
+    "going": 7,
     "max": 0,
     "waitlist": 0,
     "full": false
@@ -11099,11 +11102,13 @@
    ],
    "kind": "Meetup",
    "url": "https://www.meetup.com/nashsec/events/317691405/",
-   "about": "NashSec 📍 Meetup Location: TBD We’re currently moving the meetup around Nashville and trying out some new venues. There are a lot of fun spots around town, so we want to switch things up and check them out! We’ll update…",
+   "about": "NashSec Tech, Tinkering & Good Company Interested in technology, cybersecurity, hacking, or just figuring out how things work? Come hang out with us! We're a casual group of hackers, security folks, tech enthusiasts…",
    "source": "NashSec (Nashville)",
    "status": "listed",
    "cancelReason": null,
-   "tracks": [],
+   "tracks": [
+    "red"
+   ],
    "lat": 36.162,
    "lng": -86.774,
    "firstSeen": "2026-12-03T16:11-05:00",
@@ -14548,6 +14553,38 @@
    "seq": 0
   },
   {
+   "id": "9287b6b51650",
+   "title": "NashSec",
+   "start": "2027-02-17T18:30-06:00",
+   "end": "2027-02-17T20:30-06:00",
+   "allDay": false,
+   "tz": "America/Chicago",
+   "venue": "Location on listing",
+   "online": false,
+   "city": "Nashville",
+   "country": "United States",
+   "metro": "Nashville",
+   "state": "TN",
+   "format": "In person",
+   "cost": "Check listing",
+   "tags": [
+    "cyber"
+   ],
+   "kind": "Meetup",
+   "url": "https://www.meetup.com/nashsec/events/lzrjcvykcdbwb/",
+   "about": "NashSec Tech, Tinkering & Good Company Interested in technology, cybersecurity, hacking, or just figuring out how things work? Come hang out with us! We're a casual group of hackers, security folks, tech enthusiasts…",
+   "source": "NashSec (Nashville)",
+   "status": "listed",
+   "cancelReason": null,
+   "tracks": [
+    "red"
+   ],
+   "lat": 36.162,
+   "lng": -86.774,
+   "firstSeen": "2026-12-12T14:57-05:00",
+   "seq": 0
+  },
+  {
    "id": "f6ee438112c5",
    "title": "NashSec",
    "start": "2027-02-17T18:30-06:00",
@@ -14569,13 +14606,14 @@
    "url": "https://www.meetup.com/nashsec/events/gtbdbvykcdbwb/",
    "about": "NashSec 📍 Meetup Location: TBD We’re currently moving the meetup around Nashville and trying out some new venues. There are a lot of fun spots around town, so we want to switch things up and check them out! We’ll update…",
    "source": "NashSec (Nashville)",
-   "status": "listed",
-   "cancelReason": null,
+   "status": "cancelled",
+   "cancelReason": "No longer listed by the organizer",
    "tracks": [],
    "lat": 36.162,
    "lng": -86.774,
    "firstSeen": "2026-11-15T18:41-05:00",
-   "seq": 0
+   "seq": 1,
+   "cancelledAt": "2026-12-12T14:57-05:00"
   },
   {
    "id": "1b4111aa626f",
@@ -17772,6 +17810,38 @@
    "lat": 35.473,
    "lng": -97.517,
    "firstSeen": "2026-11-26T13:24-05:00",
+   "seq": 0
+  },
+  {
+   "id": "2a525155152a",
+   "title": "Open House",
+   "start": "2027-04-02T18:00-04:00",
+   "end": "2027-04-02T21:00-04:00",
+   "allDay": false,
+   "tz": "America/New_York",
+   "venue": "Location on listing",
+   "online": false,
+   "city": "Philadelphia",
+   "country": "United States",
+   "metro": "Philadelphia area",
+   "state": "PA",
+   "format": "In person",
+   "cost": "Check listing",
+   "tags": [
+    "cyber"
+   ],
+   "kind": "Meetup",
+   "url": "https://www.meetup.com/dc_215/events/316815986/",
+   "about": "DC215 Join us at Ex Machina Parlor and Reclaimers Hall as we celebrate the hacker spirit! Show off your latest toy or project. Whether it's your war driving rig or your shiny new Flipper Zero we want to see what you're…",
+   "source": "DC215 (DEF CON Philly)",
+   "status": "listed",
+   "cancelReason": null,
+   "tracks": [
+    "red"
+   ],
+   "lat": 39.953,
+   "lng": -75.164,
+   "firstSeen": "2026-12-12T14:57-05:00",
    "seq": 0
   },
   {
