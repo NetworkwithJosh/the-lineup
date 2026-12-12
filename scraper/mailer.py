@@ -194,10 +194,39 @@ def digest():
     print(f"digest: sent {sent}")
 
 
+# ---------------- Squads: tell the owner about new sign-ups, purge old ones ----------------
+AREA = {"grc": "GRC/audit", "soc": "SOC/IR", "red": "Pentest/red team", "cloud": "Cloud/appsec", "it": "IT/eng", "ai": "AI/ML", "other": "Other"}
+
+
+def squads():
+    to = env("REPORT_TO")
+    if not DRY:
+        n = rpc("squad_purge")
+        if n:
+            print("squads: purged", n)
+    if not to:
+        print("squads: REPORT_TO not set"); return
+    rows = [] if DRY else (rpc("squad_new") or [])
+    if not rows:
+        print("squads: no new sign-ups"); return
+    lines = [f"{r['first_name']} · {r['stage']} yrs · {AREA.get(r['area'], r['area'])} · wants {', '.join(r['goals'])}"
+             f" · {r['energy']} · arrives {r['arrival']}" + (f" · {r['company']}" if r['company'] else "")
+             + f"\n   {r['linkedin']}" for r in rows]
+    subj = f"Squads: {len(rows)} new sign-up{'s' if len(rows) != 1 else ''}"
+    inner = (f'<p style="color:#9aa7b4;margin:0 0 14px">New sign-ups for the {E(rows[0]["event_date"])} Squad. '
+             'Check each LinkedIn before matching. The full list is on your admin page.</p>'
+             + "".join(f'<p style="margin:0 0 10px"><b>{E(r["first_name"])}</b> · {E(r["stage"])} yrs · {E(AREA.get(r["area"], r["area"]))}'
+                       f'<br><span style="color:#9aa7b4">wants {E(", ".join(r["goals"]))} · {E(r["energy"])} · arrives {E(r["arrival"])}</span>'
+                       f'<br><a style="color:#ffb547" href="{E(r["linkedin"])}">LinkedIn</a></p>' for r in rows)
+             + button(f"{SITE}/admin/#squads", "Open the Squads list"))
+    send(to, subj, shell(subj, inner, f"{SITE}/admin/", "Private: only sent to you."), "\n\n".join(lines), f"{SITE}/admin/")
+    print("squads: alerted", len(rows))
+
+
 if __name__ == "__main__":
     if not (env("SUPABASE_URL") and env("SUPABASE_SERVICE_KEY") and (env("RESEND_API_KEY") or DRY)):
         print("mailer: not configured, skipping"); sys.exit(0)
     try:
-        {"notices": notices, "digest": digest}[sys.argv[1]]()
+        {"notices": notices, "digest": digest, "squads": squads}[sys.argv[1]]()
     except Exception as exc:
         print("mailer failed:", exc, file=sys.stderr); sys.exit(1)

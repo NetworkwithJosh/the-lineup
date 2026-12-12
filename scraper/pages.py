@@ -52,6 +52,12 @@ f.onsubmit=function(ev){ev.preventDefault();var em=f.email.value.trim();btn.disa
 m.textContent=err?err:'Check your inbox for a link from The Lineup (peek in spam). Tap it and you\\u2019re in.';});})();};})();</script>"""
 
 
+SQUAD_EVENT = "b45b9a756717"   # Squads pilot: NYSEC, Jan 19 2027
+SQUAD_BOX = ('<div class="join" style="margin:0 0 20px"><b>Don\u2019t walk in alone</b>'
+             '<p>Join a Squad: we group 3 or 4 people to meet outside and walk in together. Free, two minutes.</p>'
+             '<a class="btn btn--solid" href="/squads/">Join a Squad</a></div>')
+
+
 def join_box(st: str, name: str, n: int) -> str:
     return (f'<div class="join" id="join" data-st="{html.escape(st)}" hidden><b>Get {html.escape(name)}’s meetups every Monday</b>'
             f'<p>{n} upcoming right now. One short email a week with what’s new near you. Free.</p>'
@@ -169,6 +175,7 @@ def build_events(events: list[dict], state_names: dict, now: datetime, site: Pat
                     if x["rsvp"].get("left") is not None and x["rsvp"]["left"] <= 15 else '<p class="lede" style="color:#ffb547">Almost full.</p>'
                     if x["rsvp"].get("near") else f'<p class="lede" style="color:#ffb547">Almost full: {x["rsvp"]["going"]} of {x["rsvp"]["max"]} spots taken.</p>'
                     if x["rsvp"]["max"] and x["rsvp"]["going"] / x["rsvp"]["max"] >= 0.8 else "") if x.get("rsvp") else "")
+                + (SQUAD_BOX if x["id"].startswith(SQUAD_EVENT) else "")
                 + '<div class="cta">'
                 + (f'<a class="btn btn--solid" href="{esc(x["url"])}" rel="noopener">Details and RSVP</a>' if x.get("url") else "")
                 + f'<a class="btn" href="/e/{x["id"]}.ics">Add to calendar</a>{back}<a class="btn" href="/">All events</a></div>'

@@ -885,7 +885,7 @@ def main() -> int:
     import pages  # per-state pages and feeds
     state_urls = pages.build(events, STATE_NAMES, write_ics, datetime.now(UTC), ROOT / "site")
     event_urls = pages.build_events(events, STATE_NAMES, datetime.now(UTC), ROOT / "site")
-    urls = ["https://thelineup.dev/", "https://thelineup.dev/submit/", "https://thelineup.dev/organizers/"] + state_urls + event_urls
+    urls = ["https://thelineup.dev/", "https://thelineup.dev/submit/", "https://thelineup.dev/organizers/", "https://thelineup.dev/squads/"] + state_urls + event_urls
     (ROOT / "site" / "sitemap.xml").write_text(
         '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
         + "".join(f"  <url><loc>{u}</loc><lastmod>{now.date().isoformat()}</lastmod><changefreq>daily</changefreq></url>\n" for u in urls)

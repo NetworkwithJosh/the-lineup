@@ -30,3 +30,10 @@ jobs:
           RESEND_API_KEY: ${{ secrets.RESEND_API_KEY }}
           MAIL_ADDRESS: ${{ vars.MAIL_ADDRESS }}
         run: python scraper/mailer.py notices
+      - name: Squads - alert the owner about new sign-ups
+        env:
+          SUPABASE_URL: ${{ vars.SUPABASE_URL }}
+          SUPABASE_SERVICE_KEY: ${{ secrets.SUPABASE_SERVICE_KEY }}
+          RESEND_API_KEY: ${{ secrets.RESEND_API_KEY }}
+          REPORT_TO: ${{ vars.REPORT_TO }}
+        run: python scraper/mailer.py squads

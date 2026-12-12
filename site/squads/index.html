@@ -1,0 +1,148 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Squads: don't walk into NYSEC alone | The Lineup</title>
+<meta name="description" content="Sign up and we'll put you in a group of 3 or 4 people to walk into NYSEC together. Free, takes two minutes.">
+<link rel="canonical" href="https://thelineup.dev/squads/">
+<meta property="og:title" content="Squads: don't walk into NYSEC alone"><meta property="og:description" content="Get grouped with 3 or 4 cyber people and walk in together. Free, two minutes."><meta property="og:url" content="https://thelineup.dev/squads/">
+<meta property="og:image" content="https://thelineup.dev/og.png"><meta name="twitter:card" content="summary_large_image"><meta name="theme-color" content="#0b0d10">
+<link rel="manifest" href="/manifest.webmanifest"><link rel="apple-touch-icon" href="/icons/apple-touch-icon.png">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='6' fill='%230b0d10'/><rect x='7' y='9' width='18' height='3' rx='1.5' fill='%23ffb547'/><rect x='7' y='15' width='12' height='3' rx='1.5' fill='%23e9edf1'/><rect x='7' y='21' width='15' height='3' rx='1.5' fill='%238b98a6'/></svg>">
+<link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600&family=Geist+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#0b0d10;--card:#12161b;--line:#232a32;--ink:#e9edf1;--soft:#9aa7b4;--dim:#7d8996;--acc:#ffb547;--bad:#ff7a6b}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Geist,system-ui,sans-serif}
+a{color:var(--ink)}a:hover{color:var(--acc)}
+.wrap{max-width:680px;margin:0 auto;padding:28px 20px 64px}
+.top{display:flex;align-items:center;gap:10px;font-weight:600;text-decoration:none;margin-bottom:28px}
+.top i{width:12px;height:12px;border-radius:3px;background:var(--acc);display:inline-block}
+.kick{font:500 .75rem/1 "Geist Mono",monospace;letter-spacing:.08em;text-transform:uppercase;color:var(--acc);margin:0 0 10px}
+h1{font-size:clamp(1.8rem,5vw,2.5rem);line-height:1.12;margin:0 0 12px;letter-spacing:-.02em}
+.lede{color:var(--soft);margin:0 0 18px}
+.ev{border:1px solid var(--line);background:var(--card);border-radius:12px;padding:14px 16px;margin:0 0 22px}
+.ev b{display:block}.ev span{color:var(--soft);font-size:.92rem}
+.how{list-style:none;padding:0;margin:0 0 26px;display:grid;gap:10px}
+.how li{display:grid;grid-template-columns:28px 1fr;gap:8px;color:var(--soft)}.how li b{color:var(--ink)}
+.how li i{font:500 .8rem/28px "Geist Mono",monospace;font-style:normal;color:var(--acc)}
+h2{font:500 .78rem/1 "Geist Mono",ui-monospace,monospace;letter-spacing:.08em;text-transform:uppercase;color:var(--dim);margin:30px 0 14px;padding-bottom:8px;border-bottom:1px solid var(--line)}
+form{display:grid;gap:20px}
+label.q{display:block;font-weight:500;margin:0 0 6px}label.q small{color:var(--dim);font-weight:400}
+input[type=text],input[type=url],input[type=email]{width:100%;min-height:44px;padding:.6rem .8rem;border-radius:8px;border:1px solid var(--line);background:var(--card);color:var(--ink);font:inherit}
+input:focus{outline:2px solid var(--acc);outline-offset:1px}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chips label{position:relative}
+.chips input{position:absolute;opacity:0;inset:0;margin:0;cursor:pointer}
+.chips span{display:inline-block;padding:.5rem .8rem;border:1px solid var(--line);border-radius:999px;background:var(--card);font-size:.92rem;cursor:pointer}
+.chips input:checked+span{border-color:var(--acc);background:#2a2110;color:var(--acc)}
+.chips input:focus-visible+span{outline:2px solid var(--acc);outline-offset:2px}
+.ok{display:flex;gap:10px;align-items:flex-start;color:var(--soft);font-size:.92rem}.ok input{margin-top:4px;width:18px;height:18px;flex:none}
+.btn{min-height:48px;padding:.6rem 1.2rem;border-radius:10px;border:1px solid var(--acc);background:var(--acc);color:#17120a;font:600 1rem Geist,system-ui,sans-serif;cursor:pointer}
+.btn[disabled]{opacity:.6;cursor:wait}
+.msg{min-height:1.4em;font-size:.95rem}.msg.err{color:var(--bad)}
+.done{border:1px solid var(--acc);border-radius:12px;padding:18px;background:var(--card)}
+.done h3{margin:0 0 6px}.done p{margin:0;color:var(--soft)}
+.rules{color:var(--soft);font-size:.9rem;padding-left:18px}.rules li{margin:4px 0}
+.foot{color:var(--dim);font-size:.85rem;margin-top:36px}
+.count{color:var(--acc);font-weight:600}
+</style><script src="/a.js" defer></script></head>
+<body><div class="wrap">
+<a class="top" href="/"><i></i>The Lineup</a>
+<p class="kick">Squads · pilot</p>
+<h1>Don't walk into NYSEC alone.</h1>
+<p class="lede">Sign up and we'll put you in a small group of 3 or 4 cyber people. You meet outside, walk in together, and already know someone in the room.</p>
+<div class="ev"><b>NYSEC · Tuesday, January 19</b><span>6 to 9 PM · d.b.a., 41 1st Ave, Manhattan · Free</span><br><span>Sign up by <b style="display:inline">Thursday, January 15</b>. <span id="cnt"></span></span></div>
+<ul class="how">
+<li><i>01</i><div><b>Two-minute signup.</b> A few questions so each squad has a good mix of experience and something in common.</div></li>
+<li><i>02</i><div><b>Meet your squad.</b> A few days before, you get a group chat with first names and one icebreaker.</div></li>
+<li><i>03</i><div><b>Walk in together.</b> Squads meet outside at 5:45 PM, 15 minutes before doors.</div></li>
+<li><i>04</i><div><b>Keep the good ones.</b> Next day, say who you'd hang out with again. Only mutual yeses get shared.</div></li>
+</ul>
+
+<div id="formwrap">
+<h2>Sign up</h2>
+<form id="f" novalidate>
+<div><label class="q" for="fn">First name and last initial</label><input type="text" id="fn" name="fn" maxlength="40" autocomplete="given-name" required placeholder="Alex R."></div>
+<div><label class="q" for="ct">Phone or email <small>(only for your squad's group chat)</small></label><input type="text" id="ct" name="ct" maxlength="120" autocomplete="email" required></div>
+<div><label class="q" for="li">LinkedIn profile <small>(so we know everyone is real)</small></label><input type="url" id="li" name="li" maxlength="200" required placeholder="https://www.linkedin.com/in/…"></div>
+<div><label class="q">Where are you in cyber?</label><div class="chips" data-name="stage" data-max="1">
+<label><input type="radio" name="stage" value="student"><span>Student or switching in</span></label>
+<label><input type="radio" name="stage" value="0-2"><span>0 to 2 years</span></label>
+<label><input type="radio" name="stage" value="3-7"><span>3 to 7 years</span></label>
+<label><input type="radio" name="stage" value="8+"><span>8+ years</span></label></div></div>
+<div><label class="q">Your area</label><div class="chips">
+<label><input type="radio" name="area" value="grc"><span>GRC and audit</span></label>
+<label><input type="radio" name="area" value="soc"><span>SOC and incident response</span></label>
+<label><input type="radio" name="area" value="red"><span>Pentest and red team</span></label>
+<label><input type="radio" name="area" value="cloud"><span>Cloud and appsec</span></label>
+<label><input type="radio" name="area" value="it"><span>IT and engineering</span></label>
+<label><input type="radio" name="area" value="ai"><span>AI and ML</span></label>
+<label><input type="radio" name="area" value="other"><span>Other</span></label></div></div>
+<div><label class="q">What do you want out of the night? <small>(up to 2)</small></label><div class="chips" data-max="2">
+<label><input type="checkbox" name="goals" value="job"><span>Find a job</span></label>
+<label><input type="checkbox" name="goals" value="peers"><span>Meet peers</span></label>
+<label><input type="checkbox" name="goals" value="mentor"><span>Mentor someone</span></label>
+<label><input type="checkbox" name="goals" value="learn"><span>Learn something</span></label>
+<label><input type="checkbox" name="goals" value="friends"><span>Make friends</span></label></div></div>
+<div><label class="q">Outside of work, you're into <small>(up to 3)</small></label><div class="chips" data-max="3">
+<label><input type="checkbox" name="ints" value="gaming"><span>Gaming</span></label>
+<label><input type="checkbox" name="ints" value="fitness"><span>Fitness</span></label>
+<label><input type="checkbox" name="ints" value="sports"><span>Sports</span></label>
+<label><input type="checkbox" name="ints" value="music"><span>Music</span></label>
+<label><input type="checkbox" name="ints" value="reading"><span>Reading</span></label>
+<label><input type="checkbox" name="ints" value="cooking"><span>Cooking</span></label>
+<label><input type="checkbox" name="ints" value="travel"><span>Travel</span></label>
+<label><input type="checkbox" name="ints" value="building"><span>Building things</span></label>
+<label><input type="checkbox" name="ints" value="other"><span>Other</span></label></div></div>
+<div><label class="q">In a new group, you're usually</label><div class="chips">
+<label><input type="radio" name="energy" value="starter"><span>The one who starts talking</span></label>
+<label><input type="radio" name="energy" value="warm"><span>Quiet at first, then warm up</span></label>
+<label><input type="radio" name="energy" value="listener"><span>Happy to listen</span></label></div></div>
+<div><label class="q">When can you get there?</label><div class="chips">
+<label><input type="radio" name="arrival" value="6"><span>6 PM</span></label>
+<label><input type="radio" name="arrival" value="7"><span>Around 7</span></label>
+<label><input type="radio" name="arrival" value="730"><span>After 7:30</span></label></div></div>
+<div><label class="q" for="co">Company <small>(optional, only so we never group coworkers)</small></label><input type="text" id="co" name="co" maxlength="80" autocomplete="organization"></div>
+<div><h2 style="margin-top:6px">House rules</h2>
+<ul class="rules"><li>Be respectful. No selling, and no recruiting pitches unless someone asks.</li>
+<li>Your squad sees your first name, area and LinkedIn. Nobody else sees your answers.</li>
+<li>Problems? Email <a href="mailto:hello@thelineup.dev">hello@thelineup.dev</a>. Anyone reported is removed from future squads.</li>
+<li>Can't make it? Say so in your group chat. Two no-shows without a heads-up and you sit out the next round.</li>
+<li>Everything you enter is deleted 30 days after the night.</li></ul>
+<label class="ok"><input type="checkbox" id="agree"><span>I'm 18+, I agree to the house rules, and I'm OK sharing my first name, area and LinkedIn with my squad.</span></label></div>
+<div><button class="btn" id="go" type="submit">Put me in a squad</button><p class="msg" id="msg" role="status" aria-live="polite"></p></div>
+</form>
+</div>
+<p class="foot">Squads is a small pilot by The Lineup. We don't run NYSEC; we just help people walk in together. <a href="/privacy/">Privacy</a> · <a href="/">All meetups</a></p>
+</div>
+<script>
+(function(){
+  var U="https://pwthxugduzlcceedxqwk.supabase.co/rest/v1/rpc/", K="sb_publishable_Xx5NcuHzeKpRc_D9l8eSOQ_t_sGck7r";
+  var EV="b45b9a756717", EV_DATE="2027-01-19";
+  function rpc(fn, body){ return fetch(U+fn,{method:"POST",headers:{apikey:K,Authorization:"Bearer "+K,"Content-Type":"application/json"},body:JSON.stringify(body)})
+    .then(function(r){ return r.json().then(function(j){ if(!r.ok) throw new Error(j.message||"Something went wrong"); return j; }); }); }
+  rpc("squad_count",{ev:EV}).then(function(n){ if(n>=3) document.getElementById("cnt").innerHTML='<span class="count">'+n+' signed up so far.</span>'; }).catch(function(){});
+  // cap multi-select chips
+  document.querySelectorAll(".chips[data-max]").forEach(function(g){ var max=+g.dataset.max; g.addEventListener("change",function(e){
+    var on=g.querySelectorAll("input:checked"); if(e.target.type==="checkbox" && on.length>max) e.target.checked=false; }); });
+  var f=document.getElementById("f"), msg=document.getElementById("msg"), go=document.getElementById("go");
+  function val(n){ var x=f.querySelector('input[name="'+n+'"]:checked'); return x?x.value:""; }
+  function vals(n){ return [].map.call(f.querySelectorAll('input[name="'+n+'"]:checked'),function(x){return x.value;}); }
+  function err(t){ msg.className="msg err"; msg.textContent=t; }
+  f.addEventListener("submit",function(e){
+    e.preventDefault();
+    var fn=f.fn.value.trim(), ct=f.ct.value.trim(), li=f.li.value.trim(), co=f.co.value.trim();
+    if(!fn) return err("Add your first name.");
+    if(ct.length<5) return err("Add a phone number or email for the group chat.");
+    if(!/^https?:\/\/([a-z]+\.)?linkedin\.com\//i.test(li)) return err("Add your LinkedIn link (it starts with https://www.linkedin.com/).");
+    if(!val("stage")||!val("area")||!vals("goals").length||!val("energy")||!val("arrival")) return err("Answer the multiple-choice questions (outside interests are optional).");
+    if(!document.getElementById("agree").checked) return err("Check the box to agree to the house rules.");
+    go.disabled=true; go.textContent="Signing you up…"; msg.className="msg"; msg.textContent="";
+    rpc("squad_signup",{ev:EV,ev_date:EV_DATE,fname:fn,contact_info:ct,li:li,stg:val("stage"),ar:val("area"),gl:vals("goals"),ints:vals("ints"),en:val("energy"),arr:val("arrival"),co:co,ok:true})
+      .then(function(){
+        document.getElementById("formwrap").innerHTML='<div class="done"><h3>You\'re in.</h3><p>We\'ll match squads after signups close on January 15, then add you to your group chat a few days before NYSEC. Know someone who hates walking in alone? Send them this page.</p></div>';
+        window.scrollTo({top:document.querySelector(".done").offsetTop-20,behavior:"smooth"});
+      })
+      .catch(function(x){ go.disabled=false; go.textContent="Put me in a squad"; err(x.message||"Something went wrong. Try again."); });
+  });
+})();
+</script>
+</body></html>

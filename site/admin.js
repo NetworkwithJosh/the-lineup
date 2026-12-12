@@ -34,6 +34,78 @@
         '<div><h2>Members by role</h2>' + table(d.roles, ["role", "n"]) + '</div></div>' +
         '<p class="muted">Counts are anonymous: page + referring site only. For countries and devices, see Cloudflare Web Analytics.</p>';
       root.querySelectorAll("[data-d]").forEach(function (b) { b.onclick = function () { days = +b.dataset.d; render(sb); }; });
+      squads(sb);
+    });
+  }
+
+  // ---------- Squads pilot: sign-ups, suggested squads, CSV ----------
+  var AREA = { grc: "GRC", soc: "SOC/IR", red: "Red team", cloud: "Cloud/appsec", it: "IT/eng", ai: "AI/ML", other: "Other" };
+  var EXP = { "student": 0, "0-2": 1, "3-7": 2, "8+": 3 };
+  function score(g) {   // lower is better; follows the plan's matching rules in order of weight
+    var s = 0, cos = {}, areas = {}, goals = {}, ints = {}, arr = {};
+    g.forEach(function (p) {
+      var c = (p.company || "").trim().toLowerCase(); if (c) { if (cos[c]) s += 1000; cos[c] = 1; }
+      areas[p.area] = (areas[p.area] || 0) + 1;
+      p.goals.forEach(function (x) { goals[x] = (goals[x] || 0) + 1; });
+      (p.interests || []).forEach(function (x) { ints[x] = (ints[x] || 0) + 1; });
+      arr[p.arrival] = (arr[p.arrival] || 0) + 1;
+    });
+    var senior = g.filter(function (p) { return p.stage === "8+"; }).length, mid = g.filter(function (p) { return EXP[p.stage] >= 2; }).length;
+    if (senior > 1) s += 300 * (senior - 1);
+    if (!mid) s += 120;
+    Object.keys(areas).forEach(function (a) { if (areas[a] > 2) s += 100 * (areas[a] - 2); });
+    if (!Object.keys(goals).some(function (k) { return goals[k] > 1; })) s += 60;
+    if (!Object.keys(ints).some(function (k) { return ints[k] > 1; })) s += 30;
+    if (!g.some(function (p) { return p.energy === "starter"; })) s += 40;
+    if (g.every(function (p) { return p.energy === "listener"; })) s += 40;
+    s += 10 * (Object.keys(arr).length - 1);
+    return s;
+  }
+  function suggest(people) {
+    var n = people.length; if (n < 3) return [people];
+    var k = Math.max(1, Math.round(n / 4)), groups = [];
+    for (var i = 0; i < k; i++) groups.push([]);
+    people.slice().sort(function (a, b) { return EXP[b.stage] - EXP[a.stage]; }).forEach(function (p, i) {
+      var r = Math.floor(i / k) % 2 ? k - 1 - (i % k) : i % k; groups[r].push(p);   // snake deal by experience
+    });
+    for (var pass = 0; pass < 200; pass++) {      // swap pairs while it lowers the total score
+      var improved = false;
+      for (var a = 0; a < k; a++) for (var b = a + 1; b < k; b++) for (var x = 0; x < groups[a].length; x++) for (var y = 0; y < groups[b].length; y++) {
+        var before = score(groups[a]) + score(groups[b]), t = groups[a][x]; groups[a][x] = groups[b][y]; groups[b][y] = t;
+        if (score(groups[a]) + score(groups[b]) < before) improved = true; else { t = groups[a][x]; groups[a][x] = groups[b][y]; groups[b][y] = t; }
+      }
+      if (!improved) break;
+    }
+    return groups;
+  }
+  function csv(rows) {
+    var cols = ["squad", "first_name", "contact", "linkedin", "stage", "area", "goals", "interests", "energy", "arrival", "company", "status", "created_at"];
+    var q = function (v) { v = Array.isArray(v) ? v.join("; ") : (v == null ? "" : String(v)); return '"' + v.replace(/"/g, '""') + '"'; };
+    return cols.join(",") + "\n" + rows.map(function (r) { return cols.map(function (c) { return q(r[c]); }).join(","); }).join("\n");
+  }
+  function squads(sb) {
+    sb.rpc("squad_list", {}).then(function (r) {
+      if (r.error || !r.data) return;
+      var all = r.data, live = all.filter(function (p) { return ["skipped", "dropped"].indexOf(p.status) < 0; });
+      var box = document.createElement("section"); box.id = "squads";
+      if (!all.length) { box.innerHTML = '<h2>Squads</h2><p class="muted">No sign-ups yet. Share thelineup.dev/squads/.</p>'; root.appendChild(box); return; }
+      var groups = suggest(live);
+      groups.forEach(function (g, i) { g.forEach(function (p) { p.squad = p.squad || (i + 1); }); });
+      box.innerHTML = '<h2>Squads · ' + live.length + ' signed up</h2>' +
+        '<p class="muted">Suggested squads follow the plan\'s rules (no coworkers, mixed experience and roles, a shared goal, a starter in each). Check every LinkedIn first; swap people by hand if something looks off.</p>' +
+        groups.map(function (g, i) {
+          return '<h3 style="margin:18px 0 6px">Squad ' + (i + 1) + (score(g) >= 100 ? ' <small style="color:#ff7a6b">check this one</small>' : '') + '</h3><table>' + g.map(function (p) {
+            return '<tr><td><a href="' + esc(p.linkedin) + '" target="_blank" rel="noopener">' + esc(p.first_name) + '</a></td><td>' + esc(p.stage) + ' yrs · ' + esc(AREA[p.area] || p.area) +
+              '</td><td>' + esc(p.goals.join(", ")) + '</td><td>' + esc(p.energy) + ' · ' + esc(p.arrival) + '</td><td>' + esc(p.contact) + '</td></tr>';
+          }).join("") + '</table>';
+        }).join("") +
+        '<p><a class="btn" id="sqcsv" href="#">Download as spreadsheet (CSV)</a></p>';
+      root.appendChild(box);
+      document.getElementById("sqcsv").onclick = function (e) {
+        e.preventDefault();
+        var a = document.createElement("a"); a.href = URL.createObjectURL(new Blob([csv(all)], { type: "text/csv" })); a.download = "squads.csv"; a.click();
+      };
+      if (location.hash === "#squads") box.scrollIntoView();
     });
   }
   var s = document.createElement("script");
