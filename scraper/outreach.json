@@ -1,0 +1,68 @@
+{
+  "_note": "Outreach queue. outreach.py sends a few 'pending' entries per weekday and marks them 'sent'. Only publicly listed contact addresses go here. Set status to 'skip' to drop one.",
+  "contacts": [
+    {
+      "to": "cybersecurity@kean.edu",
+      "name": "Kean University Center for Cybersecurity",
+      "kind": "school",
+      "status": "pending"
+    },
+    {
+      "to": "admin@dc862.org",
+      "name": "DC862",
+      "kind": "group",
+      "listed": true,
+      "status": "pending"
+    },
+    {
+      "to": "info@hackmanhattan.com",
+      "name": "Hack Manhattan",
+      "kind": "group",
+      "listed": true,
+      "status": "pending"
+    },
+    {
+      "to": "securitystudies@njcu.edu",
+      "name": "NJCU Cybersecurity Club",
+      "kind": "school",
+      "status": "pending"
+    },
+    {
+      "to": "President@isc2chapternj.org",
+      "name": "ISC2 New Jersey Chapter",
+      "kind": "group",
+      "status": "pending"
+    },
+    {
+      "to": "membership@isacany.org",
+      "name": "ISACA New York Metropolitan Chapter",
+      "kind": "group",
+      "listed": true,
+      "status": "pending"
+    },
+    {
+      "to": "info@csanymetro.org",
+      "name": "Cloud Security Alliance NY Metro",
+      "kind": "group",
+      "status": "pending"
+    },
+    {
+      "to": "VolunteerCommittee@njisaca.org",
+      "name": "ISACA New Jersey Chapter",
+      "kind": "group",
+      "status": "pending"
+    },
+    {
+      "to": "swetzel@stevens.edu",
+      "name": "Stevens CASSIA cybersecurity programs",
+      "kind": "school",
+      "status": "pending"
+    },
+    {
+      "to": "njccic@cyber.nj.gov",
+      "name": "NJCCIC",
+      "kind": "agency",
+      "status": "pending"
+    }
+  ]
+}
