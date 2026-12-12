@@ -1,13 +1,13 @@
 {
- "generatedAt": "2026-12-12T06:30-05:00",
+ "generatedAt": "2026-12-12T13:13-05:00",
  "baselineAt": "2026-11-25T12:56-05:00",
  "scraperVersion": "2.6",
  "windowDays": 180,
- "count": 558,
+ "count": 559,
  "changes": {
-  "new": 122,
-  "updated": 8,
-  "cancelled": 22
+  "new": 125,
+  "updated": 9,
+  "cancelled": 24
  },
  "sources": [
   {
@@ -1144,7 +1144,7 @@
   {
    "source": "Denver Startups Networking and Pitching Group",
    "ok": true,
-   "events": 2
+   "events": 3
   },
   {
    "source": "Elastic Chicago User Group",
@@ -1460,7 +1460,7 @@
    "source": "Eventbrite",
    "ok": true,
    "events": 12,
-   "note": "search failed for AK/Anchorage, AR/Little Rock, AR/Fayetteville, CA/San Francisco, CA/Los Angeles, CT/Hartford, CT/New Haven, DE/Wilmington, DE/Dover, GA/Atlanta, GA/Augusta, IA/Des Moines, IL/Chicago, KS/Wichita, KS/Kansas City, LA/New Orleans, LA/Baton Rouge, MD/Baltimore, MD/Columbia, MI/Detroit, MI/Grand Rapids, MO/St. Louis, MO/Kansas City, MT/Billings, MT/Missoula, ND/Fargo, NH/Manchester, NM/Albuquerque, NY/New York, NY/Albany, OK/Oklahoma City, OK/Tulsa, PA/Philadelphia, PA/Pittsburgh, SC/Columbia, SC/Charleston, TN/Nashville, TN/Knoxville, UT/Salt Lake City, VT/Burlington, WI/Milwaukee, WI/Madison, WY/Cheyenne"
+   "note": "search failed for AL/Huntsville, AL/Birmingham, AZ/Phoenix, AZ/Tucson, CO/Denver, CO/Colorado Springs, DC/Washington, FL/Miami, FL/Tampa, HI/Honolulu, ID/Boise, IN/Indianapolis, KY/Louisville, KY/Lexington, MA/Boston, ME/Portland, MN/Minneapolis, MS/Jackson, NC/Charlotte, NC/Raleigh, NE/Omaha, NE/Lincoln, NJ/Newark, NJ/Princeton, NV/Las Vegas, NV/Reno, OH/Columbus, OH/Cleveland, OR/Portland, RI/Providence, SD/Sioux Falls, TX/Austin, TX/Dallas, VA/Arlington, VA/Richmond, WA/Seattle, WV/Charleston"
   }
  ],
  "events": [
@@ -1613,15 +1613,16 @@
    "url": "https://www.wicys.org/event/wicys-minnesota-affiliate-winter-walk-talk-como-zoo-conservatory/",
    "about": "Kick off WiCyS Minnesota affiliate’s first-ever Winter Walk & Talks at the Holiday Flower Show! Join them to stroll the Conservatory and Sunken Garden, plus the zoo, for anyone who wants to bundle up for the outdoor…",
    "source": "WiCyS events",
-   "status": "listed",
-   "cancelReason": null,
+   "status": "cancelled",
+   "cancelReason": "No longer listed by the organizer",
    "tracks": [
     "women"
    ],
    "lat": 44.95,
    "lng": -93.093,
    "firstSeen": "2026-11-23T17:03-05:00",
-   "seq": 0
+   "seq": 1,
+   "cancelledAt": "2026-12-12T13:13-05:00"
   },
   {
    "id": "ebb406587cbf",
@@ -1718,7 +1719,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 14,
+    "going": 15,
     "max": 0,
     "waitlist": 0,
     "full": false
@@ -1754,8 +1755,8 @@
    "url": "https://www.meetup.com/dc_215/events/317539431/",
    "about": "DC215 Time to get together and work on or just discuss the CTF.",
    "source": "DC215 (DEF CON Philly)",
-   "status": "listed",
-   "cancelReason": null,
+   "status": "cancelled",
+   "cancelReason": "No longer listed by the organizer",
    "rsvp": {
     "going": 2,
     "max": 0,
@@ -1768,7 +1769,8 @@
    "lat": 39.953,
    "lng": -75.164,
    "firstSeen": "2026-11-22T12:50-05:00",
-   "seq": 0
+   "seq": 1,
+   "cancelledAt": "2026-12-12T13:13-05:00"
   },
   {
    "id": "4833605cf02b",
@@ -1872,7 +1874,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 71,
+    "going": 72,
     "max": 0,
     "waitlist": 0,
     "full": false
@@ -1948,7 +1950,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 17,
+    "going": 18,
     "max": 0,
     "waitlist": 0,
     "full": false
@@ -2064,7 +2066,7 @@
    "rsvp": {
     "going": 15,
     "max": 15,
-    "waitlist": 1,
+    "waitlist": 0,
     "full": true
    },
    "tracks": [
@@ -2573,7 +2575,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 23,
+    "going": 24,
     "max": 85,
     "waitlist": 0,
     "full": false
@@ -2620,45 +2622,6 @@
    "lat": 1.29,
    "lng": 103.852,
    "firstSeen": "2026-11-18T21:49-05:00",
-   "seq": 0
-  },
-  {
-   "id": "7e483dac3ec2",
-   "title": "Women in Tech, Fintech, AI, Startups, Networking & Elevator Pitch",
-   "start": "2026-12-14T19:00-05:00",
-   "end": "2026-12-14T22:00-05:00",
-   "allDay": false,
-   "tz": "America/New_York",
-   "venue": "Location on listing",
-   "online": false,
-   "city": "Miami",
-   "country": "United States",
-   "metro": "Miami",
-   "state": "FL",
-   "format": "In person",
-   "cost": "Check listing",
-   "tags": [
-    "ai",
-    "cyber"
-   ],
-   "kind": "Meetup",
-   "url": "https://www.meetup.com/miami-startup-pitch-and-networking-group/events/317311548/",
-   "about": "Miami Startup Pitch and Networking Group ✨ To join this event, please make sure to book your ticket here 👉 Spaces are limited, and only registered guests with a ticket will be able to attend. Don’t miss out! Join us for…",
-   "source": "Miami Startup Pitch and Networking Group",
-   "status": "listed",
-   "cancelReason": null,
-   "rsvp": {
-    "going": 2,
-    "max": 0,
-    "waitlist": 0,
-    "full": false
-   },
-   "tracks": [
-    "women"
-   ],
-   "lat": 25.774,
-   "lng": -80.194,
-   "firstSeen": "2026-11-29T13:43-05:00",
    "seq": 0
   },
   {
@@ -3099,7 +3062,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 11,
+    "going": 14,
     "max": 0,
     "waitlist": 0,
     "full": false
@@ -3573,7 +3536,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 96,
+    "going": 100,
     "max": 110,
     "waitlist": 0,
     "full": false
@@ -3920,7 +3883,7 @@
    ],
    "kind": "Meetup",
    "url": "https://luma.com/build-pitch",
-   "about": "Address: Department of Informatics Engineering (DEI) Sala A5.4 Coimbra, Portugal",
+   "about": "Address: Department of Informatics Engineering (DEI) Sala E5.1 Coimbra, Portugal",
    "source": "The AI Collective",
    "status": "listed",
    "cancelReason": null,
@@ -4392,7 +4355,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 73,
+    "going": 74,
     "max": 0,
     "waitlist": 0,
     "full": false
@@ -4430,7 +4393,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 8,
+    "going": 9,
     "max": 0,
     "waitlist": 0,
     "full": false
@@ -4540,11 +4503,11 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 207,
+    "going": 208,
     "max": 0,
     "waitlist": 0,
     "full": false,
-    "left": 43,
+    "left": 42,
     "near": false
    },
    "tracks": [],
@@ -4582,7 +4545,7 @@
     "max": 0,
     "waitlist": 0,
     "full": false,
-    "left": 9,
+    "left": 8,
     "near": false
    },
    "tracks": [],
@@ -4620,7 +4583,7 @@
     "max": 0,
     "waitlist": 0,
     "full": false,
-    "left": 41,
+    "left": 39,
     "near": false
    },
    "tracks": [],
@@ -5128,7 +5091,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 9,
+    "going": 10,
     "max": 0,
     "waitlist": 0,
     "full": false
@@ -5310,7 +5273,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 8,
+    "going": 9,
     "max": 60,
     "waitlist": 0,
     "full": false
@@ -5559,7 +5522,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 106,
+    "going": 108,
     "max": 0,
     "waitlist": 0,
     "full": false,
@@ -5598,7 +5561,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 62,
+    "going": 63,
     "max": 0,
     "waitlist": 0,
     "full": false,
@@ -5817,7 +5780,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 4,
+    "going": 5,
     "max": 0,
     "waitlist": 0,
     "full": false
@@ -5889,7 +5852,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 5,
+    "going": 7,
     "max": 0,
     "waitlist": 0,
     "full": false
@@ -6103,7 +6066,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 4,
+    "going": 5,
     "max": 20,
     "waitlist": 0,
     "full": false
@@ -6425,11 +6388,11 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 54,
+    "going": 56,
     "max": 0,
     "waitlist": 0,
     "full": false,
-    "left": 46,
+    "left": 44,
     "near": false
    },
    "tracks": [],
@@ -9924,7 +9887,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 9,
+    "going": 10,
     "max": 0,
     "waitlist": 0,
     "full": false,
@@ -12553,6 +12516,37 @@
    "seq": 0
   },
   {
+   "id": "246958c26de6",
+   "title": "AI & Tech Startups, Investors, Innovators Networking Mixer",
+   "start": "2027-02-01T19:00-07:00",
+   "end": "2027-02-01T21:00-07:00",
+   "allDay": false,
+   "tz": "America/Denver",
+   "venue": "Location on listing",
+   "online": false,
+   "city": "Denver",
+   "country": "United States",
+   "metro": "Denver",
+   "state": "CO",
+   "format": "In person",
+   "cost": "Check listing",
+   "tags": [
+    "ai",
+    "cyber"
+   ],
+   "kind": "Meetup",
+   "url": "https://www.meetup.com/denver-startups-networking-and-pitching-group/events/317800117/",
+   "about": "Denver Startups Networking and Pitching Group ✨ To join this event, please make sure to book your ticket here 👉 Spaces are limited, and only registered guests with a ticket will be able to attend. Don’t miss out!…",
+   "source": "Denver Startups Networking and Pitching Group",
+   "status": "listed",
+   "cancelReason": null,
+   "tracks": [],
+   "lat": 39.739,
+   "lng": -104.985,
+   "firstSeen": "2026-12-12T13:13-05:00",
+   "seq": 0
+  },
+  {
    "id": "4a09e48c522b",
    "title": "DC608 Coding Night",
    "start": "2027-02-01T19:30-06:00",
@@ -12645,6 +12639,49 @@
    "lng": -84.39,
    "firstSeen": "2026-11-15T18:41-05:00",
    "seq": 0
+  },
+  {
+   "id": "7e483dac3ec2",
+   "title": "Women in Tech, Fintech, AI, Startups, Networking & Elevator Pitch",
+   "start": "2027-02-02T19:00-05:00",
+   "end": "2027-02-02T22:00-05:00",
+   "allDay": false,
+   "tz": "America/New_York",
+   "venue": "Location on listing",
+   "online": false,
+   "city": "Miami",
+   "country": "United States",
+   "metro": "Miami",
+   "state": "FL",
+   "format": "In person",
+   "cost": "Check listing",
+   "tags": [
+    "ai",
+    "cyber"
+   ],
+   "kind": "Meetup",
+   "url": "https://www.meetup.com/miami-startup-pitch-and-networking-group/events/317311548/",
+   "about": "Miami Startup Pitch and Networking Group ✨ To join this event, please make sure to book your ticket here 👉 Spaces are limited, and only registered guests with a ticket will be able to attend. Don’t miss out! Join us for…",
+   "source": "Miami Startup Pitch and Networking Group",
+   "status": "listed",
+   "cancelReason": null,
+   "rsvp": {
+    "going": 2,
+    "max": 0,
+    "waitlist": 0,
+    "full": false
+   },
+   "tracks": [
+    "women"
+   ],
+   "lat": 25.774,
+   "lng": -80.194,
+   "firstSeen": "2026-11-29T13:43-05:00",
+   "seq": 1,
+   "changes": [
+    "Now Feb 2 at 7:00 PM (was Dec 14 at 7:00 PM)"
+   ],
+   "changedAt": "2026-12-12T13:13-05:00"
   },
   {
    "id": "b025929dd1df",
@@ -16728,6 +16765,38 @@
    "seq": 0
   },
   {
+   "id": "7d2e57ee9108",
+   "title": "Third Friday Lockpicking Workshop",
+   "start": "2027-03-19T18:00-04:00",
+   "end": "2027-03-19T21:00-04:00",
+   "allDay": false,
+   "tz": "America/New_York",
+   "venue": "Location on listing",
+   "online": false,
+   "city": "Philadelphia",
+   "country": "United States",
+   "metro": "Philadelphia area",
+   "state": "PA",
+   "format": "In person",
+   "cost": "Check listing",
+   "tags": [
+    "cyber"
+   ],
+   "kind": "Meetup",
+   "url": "https://www.meetup.com/dc_215/events/tgsrztykcfbzb/",
+   "about": "DC215 Come join us for our monthly Third Friday Lockpicking Workshop at Wooden Shoe Books! Whether you're a novice who just stumbled upon LockpickingLawyer, a seasoned safecracker, or somewhere in between, come join us…",
+   "source": "DC215 (DEF CON Philly)",
+   "status": "listed",
+   "cancelReason": null,
+   "tracks": [
+    "red"
+   ],
+   "lat": 39.953,
+   "lng": -75.164,
+   "firstSeen": "2026-12-12T13:13-05:00",
+   "seq": 0
+  },
+  {
    "id": "940813b50752",
    "title": "International Conference on Artificial Intelligence and Machine Learning",
    "start": "2027-03-20",
@@ -18482,6 +18551,38 @@
    "lat": 32.716,
    "lng": -117.164,
    "firstSeen": "2026-11-26T18:15-05:00",
+   "seq": 0
+  },
+  {
+   "id": "4d7d6adc43a2",
+   "title": "WiCyS Austin Affiliate | Monthly Social",
+   "start": "2027-04-17T09:00-05:00",
+   "end": "2027-04-17T11:00-05:00",
+   "allDay": false,
+   "tz": "America/Chicago",
+   "venue": "Austin",
+   "online": false,
+   "city": "Austin",
+   "country": "United States",
+   "metro": "Austin",
+   "state": "TX",
+   "format": "In person",
+   "cost": "Check listing",
+   "tags": [
+    "cyber"
+   ],
+   "kind": "Meetup",
+   "url": "https://www.wicys.org/event/wicys-austin-affiliate-monthly-social-3/2027-04-17/",
+   "about": "Join the WiCyS Austin Monthly Social! It’s a relaxed, casual, and family-friendly meetup where good conversation and great connections come easy. The hosting spots vary across Austin to better accommodate different…",
+   "source": "WiCyS events",
+   "status": "listed",
+   "cancelReason": null,
+   "tracks": [
+    "women"
+   ],
+   "lat": 30.265,
+   "lng": -97.747,
+   "firstSeen": "2026-12-12T13:13-05:00",
    "seq": 0
   },
   {
