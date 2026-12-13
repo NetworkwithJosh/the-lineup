@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Lineup//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:eba35d9d11d6@the-lineup
+DTSTAMP:20261213T092325Z
+SEQUENCE:0
+DTSTART:20261220T010000Z
+DTEND:20261220T090000Z
+SUMMARY:Cyber Christmas | STL Vintage Nightfest
+LOCATION:7147 Manchester Ave\, St. Louis\, United States
+DESCRIPTION:Get ready to mix retro vibes with holiday cheer at the coolest vintage nightfest this Christmas season! https://www.eventbrite.com/e/cyber-christmas-stl-vintage-nightfest-tickets-2006235196479
+STATUS:CONFIRMED
+URL:https://www.eventbrite.com/e/cyber-christmas-stl-vintage-nightfest-tickets-2006235196479
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Tomorrow
+END:VALARM
+END:VEVENT
+END:VCALENDAR

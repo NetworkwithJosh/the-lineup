@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Lineup//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:eb3cdc081ada@the-lineup
+DTSTAMP:20261213T092325Z
+SEQUENCE:0
+DTSTART:20270111T194500Z
+DTEND:20270111T195500Z
+SUMMARY:Healthcare Cybersecurity Lunch | JPM Week 2027
+LOCATION:W San Francisco\, San Francisco\, United States
+DESCRIPTION:Private JPM Week lunch for healthcare security leaders. Request an invitation and receive approval through Luma. https://www.eventbrite.com/e/healthcare-cybersecurity-lunch-jpm-week-2027-tickets-2005965689376
+STATUS:CONFIRMED
+URL:https://www.eventbrite.com/e/healthcare-cybersecurity-lunch-jpm-week-2027-tickets-2005965689376
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Tomorrow
+END:VALARM
+END:VEVENT
+END:VCALENDAR

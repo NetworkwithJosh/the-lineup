@@ -1,13 +1,13 @@
 {
- "generatedAt": "2026-12-12T21:01-05:00",
+ "generatedAt": "2026-12-13T04:17-05:00",
  "baselineAt": "2026-11-25T12:56-05:00",
  "scraperVersion": "2.6",
  "windowDays": 180,
- "count": 567,
+ "count": 571,
  "changes": {
-  "new": 135,
-  "updated": 11,
-  "cancelled": 34
+  "new": 139,
+  "updated": 12,
+  "cancelled": 19
  },
  "sources": [
   {
@@ -29,7 +29,7 @@
   {
    "source": "Cybersecurity conference calendar (Smart Calendars)",
    "ok": true,
-   "events": 4
+   "events": 3
   },
   {
    "source": "Major security conferences (Smart Calendars)",
@@ -629,7 +629,7 @@
   {
    "source": "AWS Chicago",
    "ok": true,
-   "events": 2
+   "events": 3
   },
   {
    "source": "EvolveSec LA",
@@ -1024,7 +1024,7 @@
   {
    "source": "NJ Code & Coffee",
    "ok": true,
-   "events": 0
+   "events": 1
   },
   {
    "source": "NJ Tech Meetup",
@@ -1459,8 +1459,8 @@
   {
    "source": "Eventbrite",
    "ok": true,
-   "events": 24,
-   "note": "search failed for AL/Huntsville, AL/Birmingham, AZ/Phoenix, AZ/Tucson, CO/Denver, CO/Colorado Springs, DC/Washington, FL/Miami, FL/Tampa, HI/Honolulu, ID/Boise, IN/Indianapolis, KY/Louisville, KY/Lexington, MA/Boston, ME/Portland, MN/Minneapolis, MS/Jackson, NC/Charlotte, NC/Raleigh, NE/Omaha, NE/Lincoln, NJ/Newark, NJ/Princeton, NV/Las Vegas, NV/Reno, OH/Columbus, OH/Cleveland, OR/Portland, RI/Providence, SD/Sioux Falls, TX/Austin, TX/Dallas, VA/Arlington, VA/Richmond, WA/Seattle, WV/Charleston"
+   "events": 27,
+   "note": "search failed for UT/Salt Lake City, VT/Burlington, WI/Milwaukee, WI/Madison, WY/Cheyenne"
   }
  ],
  "events": [
@@ -1525,601 +1525,6 @@
    ],
    "firstSeen": "2026-12-11T22:23-05:00",
    "seq": 0
-  },
-  {
-   "id": "b4975fdc19ca",
-   "title": "IEEE Vehicular Technology Society Student & Young Professionals Congress 2026",
-   "start": "2026-12-11T03:30+00:00",
-   "end": "2026-12-12T11:30+00:00",
-   "allDay": false,
-   "tz": null,
-   "venue": "Symbiosis Institute of Technology Hyderabad",
-   "online": false,
-   "city": "Hyderabad",
-   "country": "India",
-   "metro": "Hyderabad",
-   "state": "",
-   "format": "In person",
-   "cost": "Check listing",
-   "tags": [
-    "cyber"
-   ],
-   "kind": "Meetup",
-   "url": "https://events.vtools.ieee.org/m/576147",
-   "about": "",
-   "source": "Cybersecurity conference calendar (Smart Calendars)",
-   "status": "listed",
-   "cancelReason": null,
-   "tracks": [
-    "beginner"
-   ],
-   "lat": 17.361,
-   "lng": 78.474,
-   "firstSeen": "2026-11-15T12:04-05:00",
-   "seq": 0
-  },
-  {
-   "id": "0fae44d2af28",
-   "title": "WiCyS LA Affiliate | Walk & Give on the Esplanade",
-   "start": "2026-12-12T09:30+00:00",
-   "end": "2026-12-12T11:00+00:00",
-   "allDay": false,
-   "tz": "UTC",
-   "venue": "Redondo Beach",
-   "online": false,
-   "city": "Redondo Beach",
-   "country": "United States",
-   "metro": "Redondo Beach",
-   "state": "CA",
-   "format": "In person",
-   "cost": "Check listing",
-   "tags": [
-    "cyber"
-   ],
-   "kind": "Meetup",
-   "url": "https://www.wicys.org/event/wicys-la-affiliate-walk-give-on-the-esplanade/",
-   "about": "Time to log off and step out! Close out the year with your WiCyS LA Affiliate community on a relaxed walk-and-talk along the Esplanade, Redondo Beach’s bluff-top walkway, while giving back to our local community. Think…",
-   "source": "WiCyS events",
-   "status": "cancelled",
-   "cancelReason": "No longer listed by the organizer",
-   "tracks": [
-    "women"
-   ],
-   "lat": 33.84,
-   "lng": -118.385,
-   "firstSeen": "2026-12-04T14:05-05:00",
-   "seq": 1,
-   "cancelledAt": "2026-12-12T06:30-05:00"
-  },
-  {
-   "id": "da2e5875daa8",
-   "title": "WiCyS Minnesota Affiliate | Winter Walk & Talk: Como Zoo & Conservatory",
-   "start": "2026-12-12T10:00-06:00",
-   "end": "2026-12-12T12:00-06:00",
-   "allDay": false,
-   "tz": "America/Chicago",
-   "venue": "Como Park Zoo & Conservatory",
-   "online": false,
-   "city": "Saint Paul",
-   "country": "United States",
-   "metro": "Saint Paul",
-   "state": "MN",
-   "format": "In person",
-   "cost": "Free",
-   "tags": [
-    "cyber"
-   ],
-   "kind": "Meetup",
-   "url": "https://www.wicys.org/event/wicys-minnesota-affiliate-winter-walk-talk-como-zoo-conservatory/",
-   "about": "Kick off WiCyS Minnesota affiliate’s first-ever Winter Walk & Talks at the Holiday Flower Show! Join them to stroll the Conservatory and Sunken Garden, plus the zoo, for anyone who wants to bundle up for the outdoor…",
-   "source": "WiCyS events",
-   "status": "cancelled",
-   "cancelReason": "No longer listed by the organizer",
-   "tracks": [
-    "women"
-   ],
-   "lat": 44.95,
-   "lng": -93.093,
-   "firstSeen": "2026-11-23T17:03-05:00",
-   "seq": 1,
-   "cancelledAt": "2026-12-12T13:13-05:00"
-  },
-  {
-   "id": "ebb406587cbf",
-   "title": "Cyber Creationz Tech Toy Giveaway",
-   "start": "2026-12-12T10:00:00-06:00",
-   "end": "2026-12-12T12:00:00-06:00",
-   "allDay": false,
-   "tz": "America/Chicago",
-   "venue": "Linwood YMCA/James B. Nutter, Sr. Community Center",
-   "online": false,
-   "city": "Kansas City",
-   "country": "United States",
-   "metro": "Kansas City",
-   "state": "MO",
-   "format": "In person",
-   "cost": "Check listing",
-   "tags": [
-    "cyber"
-   ],
-   "kind": "Event",
-   "url": "https://www.eventbrite.com/e/cyber-creationz-tech-toy-giveaway-tickets-2004940501010",
-   "about": "We’re bringing tech and holiday cheer together! Bring the kids out to pick 2 FREE toys, enjoy warm hot cocoa, and have plenty fun!",
-   "source": "Eventbrite",
-   "status": "listed",
-   "cancelReason": null,
-   "tracks": [],
-   "lat": 39.1,
-   "lng": -94.578,
-   "firstSeen": "2026-11-29T00:51-05:00",
-   "seq": 0
-  },
-  {
-   "id": "2f777079a0f6",
-   "title": "Hack The Box Meetup: #21",
-   "start": "2026-12-12T10:30+05:30",
-   "end": "2026-12-12T14:30+05:30",
-   "allDay": false,
-   "tz": "Asia/Kolkata",
-   "venue": "Location on listing",
-   "online": false,
-   "city": "Mumbai",
-   "country": "India",
-   "metro": "Mumbai",
-   "state": "",
-   "format": "In person",
-   "cost": "Check listing",
-   "tags": [
-    "cyber",
-    "it"
-   ],
-   "kind": "Meetup",
-   "url": "https://www.meetup.com/hack-the-box-meetup-mumbai-in/events/317723445/",
-   "about": "Hack The Box Meetup: Mumbai, IN Join us at Hack The Box's Mumbai Meetup! Suitable for any background or skill level, come and join us for hands-on cybersecurity challenges, talks, networking and fun. Whether you're a…",
-   "source": "Hack The Box Mumbai",
-   "status": "cancelled",
-   "cancelReason": "No longer listed by the organizer",
-   "rsvp": {
-    "going": 161,
-    "max": 180,
-    "waitlist": 0,
-    "full": false
-   },
-   "tracks": [
-    "red"
-   ],
-   "lat": 19.055,
-   "lng": 72.869,
-   "firstSeen": "2026-12-06T13:44-05:00",
-   "seq": 1,
-   "cancelledAt": "2026-12-12T06:30-05:00"
-  },
-  {
-   "id": "141bc522a663",
-   "title": "Soldering Village Workshop",
-   "start": "2026-12-12T11:00-05:00",
-   "end": "2026-12-12T14:00-05:00",
-   "allDay": false,
-   "tz": "America/New_York",
-   "venue": "Location on listing",
-   "online": false,
-   "city": "Philadelphia",
-   "country": "United States",
-   "metro": "Philadelphia area",
-   "state": "PA",
-   "format": "In person",
-   "cost": "$5",
-   "tags": [
-    "cyber"
-   ],
-   "kind": "Meetup",
-   "url": "https://www.meetup.com/dc_215/events/317262610/",
-   "about": "DC215 Join DC215 for a hands-on Soldering Village Workshop at Reclaimers Hall! Whether you’re a complete beginner or looking to sharpen your skills, this event is perfect for anyone interested in learning the art of…",
-   "source": "DC215 (DEF CON Philly)",
-   "status": "cancelled",
-   "cancelReason": "No longer listed by the organizer",
-   "rsvp": {
-    "going": 15,
-    "max": 0,
-    "waitlist": 0,
-    "full": false
-   },
-   "tracks": [
-    "beginner",
-    "red"
-   ],
-   "lat": 39.953,
-   "lng": -75.164,
-   "firstSeen": "2026-11-15T17:32-05:00",
-   "seq": 1,
-   "cancelledAt": "2026-12-12T14:57-05:00"
-  },
-  {
-   "id": "9d34e7e0986e",
-   "title": "Study Hall / Work on CTFs",
-   "start": "2026-12-12T11:00-05:00",
-   "end": "2026-12-12T13:00-05:00",
-   "allDay": false,
-   "tz": "America/New_York",
-   "venue": "Location on listing",
-   "online": false,
-   "city": "Philadelphia",
-   "country": "United States",
-   "metro": "Philadelphia area",
-   "state": "PA",
-   "format": "In person",
-   "cost": "Check listing",
-   "tags": [
-    "cyber"
-   ],
-   "kind": "Meetup",
-   "url": "https://www.meetup.com/dc_215/events/317539431/",
-   "about": "DC215 Time to get together and work on or just discuss the CTF.",
-   "source": "DC215 (DEF CON Philly)",
-   "status": "cancelled",
-   "cancelReason": "No longer listed by the organizer",
-   "rsvp": {
-    "going": 2,
-    "max": 0,
-    "waitlist": 0,
-    "full": false
-   },
-   "tracks": [
-    "red"
-   ],
-   "lat": 39.953,
-   "lng": -75.164,
-   "firstSeen": "2026-11-22T12:50-05:00",
-   "seq": 1,
-   "cancelledAt": "2026-12-12T13:13-05:00"
-  },
-  {
-   "id": "4833605cf02b",
-   "title": "Built in Lagos · AI Builders' Mixer (w/ The AI Collective)",
-   "start": "2026-12-12T12:00+00:00",
-   "end": "2026-12-13T16:00+00:00",
-   "allDay": false,
-   "tz": null,
-   "venue": "Location on listing",
-   "online": false,
-   "city": "Lagos",
-   "country": "Nigeria",
-   "metro": "Lagos",
-   "state": "",
-   "format": "In person",
-   "cost": "Check listing",
-   "tags": [
-    "ai"
-   ],
-   "kind": "Meetup",
-   "url": "https://luma.com/event/evt-Bak238jChKyfI0M",
-   "about": "Address: Check event page for more details.",
-   "source": "The AI Collective",
-   "status": "cancelled",
-   "cancelReason": "No longer listed by the organizer",
-   "rsvp": {
-    "going": 0,
-    "max": 0,
-    "waitlist": 0,
-    "full": false,
-    "left": 45,
-    "near": false
-   },
-   "tracks": [],
-   "lat": 6.455,
-   "lng": 3.394,
-   "firstSeen": "2026-11-28T13:15-05:00",
-   "seq": 1,
-   "cancelledAt": "2026-12-11T06:10-05:00"
-  },
-  {
-   "id": "19b8698b7568",
-   "title": "SHELLGym",
-   "start": "2026-12-12T14:00+08:00",
-   "end": "2026-12-12T18:00+08:00",
-   "allDay": false,
-   "tz": "Asia/Singapore",
-   "venue": "Location on listing",
-   "online": false,
-   "city": "Singapore",
-   "country": "Singapore",
-   "metro": "Singapore",
-   "state": "",
-   "format": "In person",
-   "cost": "Check listing",
-   "tags": [
-    "cyber",
-    "it"
-   ],
-   "kind": "Meetup",
-   "url": "https://www.meetup.com/div0_sg/events/317576846/",
-   "about": "Division Zero (Div0) – Singapore Cybersecurity Community Please register via LUMA. — ABSTRACT SHELLGym is the regular cybersecurity workout you have been looking for! Whether you're just starting out and need some…",
-   "source": "Div0 Singapore",
-   "status": "cancelled",
-   "cancelReason": "No longer listed by the organizer",
-   "rsvp": {
-    "going": 4,
-    "max": 0,
-    "waitlist": 0,
-    "full": false
-   },
-   "tracks": [],
-   "lat": 1.29,
-   "lng": 103.852,
-   "firstSeen": "2026-11-25T12:45-05:00",
-   "seq": 1,
-   "cancelledAt": "2026-12-12T06:30-05:00"
-  },
-  {
-   "id": "217d2920904d",
-   "title": "NJ Code & Coffee - December meetup",
-   "start": "2026-12-12T14:00-05:00",
-   "end": "2026-12-12T17:00-05:00",
-   "allDay": false,
-   "tz": "America/New_York",
-   "venue": "Location on listing",
-   "online": false,
-   "city": "Newark",
-   "country": "United States",
-   "metro": "New York area",
-   "state": "NJ",
-   "format": "In person",
-   "cost": "Check listing",
-   "tags": [
-    "it"
-   ],
-   "kind": "Meetup",
-   "url": "https://www.meetup.com/nj-code-coffee/events/316133469/",
-   "about": "NJ Code & Coffee Calling all New Jersey techies to the monthly NJ Code and Coffee tech community meetup at the EqualSpace ES550 Tech & Innovation campus! Code and Coffee is an inclusive, informal networking/co-working…",
-   "source": "NJ Code & Coffee",
-   "status": "cancelled",
-   "cancelReason": "No longer listed by the organizer",
-   "rsvp": {
-    "going": 72,
-    "max": 0,
-    "waitlist": 0,
-    "full": false
-   },
-   "tracks": [],
-   "lat": 40.736,
-   "lng": -74.172,
-   "firstSeen": "2026-12-06T15:07-05:00",
-   "seq": 1,
-   "cancelledAt": "2026-12-12T21:01-05:00"
-  },
-  {
-   "id": "460c416a6f46",
-   "title": "Breaking Models 🚨AI Security",
-   "start": "2026-12-12T14:30-08:00",
-   "end": "2026-12-12T16:30-08:00",
-   "allDay": false,
-   "tz": "America/Los_Angeles",
-   "venue": "Location on listing",
-   "online": false,
-   "city": "San Francisco",
-   "country": "United States",
-   "metro": "San Francisco Bay Area",
-   "state": "CA",
-   "format": "In person",
-   "cost": "Check listing",
-   "tags": [
-    "ai",
-    "cyber"
-   ],
-   "kind": "Meetup",
-   "url": "https://www.meetup.com/bay-area-ai-security-research/events/317727776/",
-   "about": "Breaking Models 🚨 AI Security Research Breaking Models 🚨 AI Security AI security meetup. Real attacks on AI apps, live demos, and what actually stops them. Beginners welcome. Steal an AI model (hands-on) This year…",
-   "source": "Bay Area AI Security Research",
-   "status": "cancelled",
-   "cancelReason": "No longer listed by the organizer",
-   "rsvp": {
-    "going": 1,
-    "max": 0,
-    "waitlist": 0,
-    "full": false
-   },
-   "tracks": [
-    "beginner",
-    "ai"
-   ],
-   "lat": 37.788,
-   "lng": -122.408,
-   "firstSeen": "2026-12-06T21:53-05:00",
-   "seq": 1,
-   "cancelledAt": "2026-12-12T21:01-05:00"
-  },
-  {
-   "id": "8528af0798a9",
-   "title": "Optimizing React Apps",
-   "start": "2026-12-12T15:00-05:00",
-   "end": "2026-12-12T16:00-05:00",
-   "allDay": false,
-   "tz": "America/New_York",
-   "venue": "Location on listing",
-   "online": false,
-   "city": "Newark",
-   "country": "United States",
-   "metro": "New York area",
-   "state": "NJ",
-   "format": "In person",
-   "cost": "Check listing",
-   "tags": [
-    "it"
-   ],
-   "kind": "Meetup",
-   "url": "https://www.meetup.com/nj-code-coffee/events/317213249/",
-   "about": "NJ Code & Coffee Is your React app slow, and you're not sure why? Join us for a hands-on talk on React performance — no theory-only slides, every claim gets proven live. Charles Inwald walks through the real culprits…",
-   "source": "NJ Code & Coffee",
-   "status": "cancelled",
-   "cancelReason": "No longer listed by the organizer",
-   "rsvp": {
-    "going": 18,
-    "max": 0,
-    "waitlist": 0,
-    "full": false
-   },
-   "tracks": [],
-   "lat": 40.736,
-   "lng": -74.172,
-   "firstSeen": "2026-12-06T15:07-05:00",
-   "seq": 1,
-   "cancelledAt": "2026-12-12T16:09-05:00"
-  },
-  {
-   "id": "df7a7b338e86",
-   "title": "HUMAN AGENCY IN THE AGE OF AI (In Person - Atlanta)",
-   "start": "2026-12-12T18:00+00:00",
-   "end": "2026-12-12T20:30+00:00",
-   "allDay": false,
-   "tz": null,
-   "venue": "Location on listing",
-   "online": false,
-   "city": "Atlanta",
-   "country": "United States",
-   "metro": "Atlanta",
-   "state": "GA",
-   "format": "In person",
-   "cost": "Check listing",
-   "tags": [
-    "ai"
-   ],
-   "kind": "Meetup",
-   "url": "https://luma.com/event/evt-uNRwEzT40bbCbea",
-   "about": "Address: Check event page for more details.",
-   "source": "AI Collective Atlanta",
-   "status": "cancelled",
-   "cancelReason": "No longer listed by the organizer",
-   "rsvp": {
-    "going": 2,
-    "max": 0,
-    "waitlist": 0,
-    "full": false,
-    "left": 28,
-    "near": false
-   },
-   "tracks": [],
-   "lat": 33.754,
-   "lng": -84.39,
-   "firstSeen": "2026-11-29T21:57-05:00",
-   "seq": 1,
-   "cancelledAt": "2026-12-09T19:55-05:00"
-  },
-  {
-   "id": "81fa77057674",
-   "title": "The $100 Grok Bot Challenge",
-   "start": "2026-12-12T18:00+00:00",
-   "end": "2026-12-13T03:00+00:00",
-   "allDay": false,
-   "tz": null,
-   "venue": "San Francisco",
-   "online": false,
-   "city": "San Francisco",
-   "country": "United States",
-   "metro": "San Francisco Bay Area",
-   "state": "CA",
-   "format": "In person",
-   "cost": "$100",
-   "tags": [
-    "ai"
-   ],
-   "kind": "Meetup",
-   "url": "https://luma.com/3rk5p3p0",
-   "about": "Address: San Francisco San Francisco, CA United States",
-   "source": "TechEquity AI (Silicon Valley)",
-   "status": "cancelled",
-   "cancelReason": "No longer listed by the organizer",
-   "rsvp": {
-    "going": 0,
-    "max": 0,
-    "waitlist": 0,
-    "full": false,
-    "left": null,
-    "near": false
-   },
-   "tracks": [],
-   "lat": 37.788,
-   "lng": -122.408,
-   "firstSeen": "2026-12-05T13:47-05:00",
-   "seq": 1,
-   "cancelledAt": "2026-12-11T22:23-05:00"
-  },
-  {
-   "id": "5ec063fe4ea0",
-   "title": "NYC Red Team Study Group!",
-   "start": "2026-12-12T18:00-05:00",
-   "end": "2026-12-12T19:00-05:00",
-   "allDay": false,
-   "tz": "America/New_York",
-   "venue": "Location on listing",
-   "online": false,
-   "city": "New York",
-   "country": "United States",
-   "metro": "New York area",
-   "state": "NY",
-   "format": "In person",
-   "cost": "Check listing",
-   "tags": [
-    "cyber"
-   ],
-   "kind": "Meetup",
-   "url": "https://www.meetup.com/hackmanhattan/events/316229055/",
-   "about": "Hack Manhattan Hey there! We're kicking off a bi-weekly Ethical Red Team Study Group every Saturday for anyone stoked about diving into the world of cybersecurity and red teaming. This is a chill, collaborative space…",
-   "source": "Hack Manhattan",
-   "status": "cancelled",
-   "cancelReason": "No longer listed by the organizer",
-   "rsvp": {
-    "going": 15,
-    "max": 15,
-    "waitlist": 0,
-    "full": true
-   },
-   "tracks": [
-    "red"
-   ],
-   "lat": 40.713,
-   "lng": -74.006,
-   "firstSeen": "2026-11-26T22:47-05:00",
-   "seq": 1,
-   "cancelledAt": "2026-12-12T21:01-05:00"
-  },
-  {
-   "id": "dc6fa3d1c3dd",
-   "title": "IndyAWS @ Indy Hackers Holiday Social - 2026",
-   "start": "2026-12-12T19:00-05:00",
-   "end": "2026-12-12T21:00-05:00",
-   "allDay": false,
-   "tz": "America/New_York",
-   "venue": "Location on listing",
-   "online": false,
-   "city": "Indianapolis",
-   "country": "United States",
-   "metro": "Indianapolis",
-   "state": "IN",
-   "format": "In person",
-   "cost": "Free",
-   "tags": [
-    "cyber"
-   ],
-   "kind": "Meetup",
-   "url": "https://www.meetup.com/indyaws/events/314436825/",
-   "about": "IndyAWS Join IndyAWS @ Indy Hackers as we celebrate the holidays with other user groups from the Indy area! Register here: Overview Indy Hacker's largest event of the year brings everyone together for a night of…",
-   "source": "IndyAWS",
-   "status": "cancelled",
-   "cancelReason": "No longer listed by the organizer",
-   "rsvp": {
-    "going": 10,
-    "max": 0,
-    "waitlist": 0,
-    "full": false
-   },
-   "tracks": [
-    "red"
-   ],
-   "lat": 39.768,
-   "lng": -86.158,
-   "firstSeen": "2026-11-26T18:15-05:00",
-   "seq": 1,
-   "cancelledAt": "2026-12-12T21:01-05:00"
   },
   {
    "id": "f21d38320678",
@@ -2581,7 +1986,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 24,
+    "going": 25,
     "max": 85,
     "waitlist": 0,
     "full": false
@@ -2690,7 +2095,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 13,
+    "going": 16,
     "max": 0,
     "waitlist": 0,
     "full": false
@@ -2918,7 +2323,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 10,
+    "going": 11,
     "max": 0,
     "waitlist": 0,
     "full": false
@@ -3023,7 +2428,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 3,
+    "going": 5,
     "max": 0,
     "waitlist": 0,
     "full": false
@@ -3102,7 +2507,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 14,
+    "going": 15,
     "max": 0,
     "waitlist": 0,
     "full": false
@@ -3576,7 +2981,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 101,
+    "going": 103,
     "max": 110,
     "waitlist": 0,
     "full": false
@@ -3714,6 +3119,13 @@
    "source": "Eventbrite",
    "status": "listed",
    "cancelReason": null,
+   "rsvp": {
+    "going": 0,
+    "max": 0,
+    "waitlist": 0,
+    "full": false,
+    "near": true
+   },
    "tracks": [],
    "lat": 33.769,
    "lng": -118.192,
@@ -3821,7 +3233,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 2,
+    "going": 3,
     "max": 0,
     "waitlist": 0,
     "full": false
@@ -4425,7 +3837,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 74,
+    "going": 77,
     "max": 0,
     "waitlist": 0,
     "full": false
@@ -4575,12 +3987,12 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 212,
+    "going": 215,
     "max": 0,
     "waitlist": 0,
     "full": false,
-    "left": 38,
-    "near": false
+    "left": 65,
+    "near": true
    },
    "tracks": [],
    "lat": 37.788,
@@ -4617,8 +4029,8 @@
     "max": 0,
     "waitlist": 0,
     "full": false,
-    "left": 6,
-    "near": false
+    "left": 3,
+    "near": true
    },
    "tracks": [],
    "lat": 34.076,
@@ -6296,7 +5708,7 @@
    ],
    "kind": "Meetup",
    "url": "https://www.meetup.com/noisebridge/events/317634702/",
-   "about": "Noisebridge Hackerspace In-person Godot game development meetup at Noisebridge! For anyone who wants to learn how to create games and applications in the Godot Engine. For anyone who wants to share games they've made…",
+   "about": "Noisebridge Hackerspace We host TWO meetups every March: our regular meetup on the 3rd Saturday of the month, and an additional Saturday meetup for the annual Game Developer's Conference (GDC)! This year's extra meetup…",
    "source": "Noisebridge Hackerspace",
    "status": "listed",
    "cancelReason": null,
@@ -6377,15 +5789,45 @@
    "status": "listed",
    "cancelReason": null,
    "tracks": [],
+   "lat": 38.779,
+   "lng": -77.186,
+   "firstSeen": "2026-11-26T18:39-05:00",
+   "seq": 1,
    "changes": [
     "Now Dec 19 at 5:00 PM (was Dec 19 at 5:30 PM)",
     "New venue: Hotel Belvoir Springfield"
    ],
-   "changedAt": "2026-12-12T15:07-05:00",
-   "lat": 38.779,
-   "lng": -77.186,
-   "firstSeen": "2026-11-26T18:39-05:00",
-   "seq": 1
+   "changedAt": "2026-12-12T15:07-05:00"
+  },
+  {
+   "id": "eba35d9d11d6",
+   "title": "Cyber Christmas | STL Vintage Nightfest",
+   "start": "2026-12-19T19:00:00-06:00",
+   "end": "2026-12-20T03:00:00-06:00",
+   "allDay": false,
+   "tz": "America/Chicago",
+   "venue": "7147 Manchester Ave",
+   "online": false,
+   "city": "St. Louis",
+   "country": "United States",
+   "metro": "St. Louis",
+   "state": "MO",
+   "format": "In person",
+   "cost": "Check listing",
+   "tags": [
+    "cyber"
+   ],
+   "kind": "Conference",
+   "url": "https://www.eventbrite.com/e/cyber-christmas-stl-vintage-nightfest-tickets-2006235196479",
+   "about": "Get ready to mix retro vibes with holiday cheer at the coolest vintage nightfest this Christmas season!",
+   "source": "Eventbrite",
+   "status": "listed",
+   "cancelReason": null,
+   "tracks": [],
+   "lat": 38.625,
+   "lng": -90.19,
+   "firstSeen": "2026-12-13T04:17-05:00",
+   "seq": 0
   },
   {
    "id": "5e54c576e6ba",
@@ -6592,11 +6034,11 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 57,
+    "going": 58,
     "max": 0,
     "waitlist": 0,
     "full": false,
-    "left": 43,
+    "left": 42,
     "near": false
    },
    "tracks": [],
@@ -7467,7 +6909,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 1,
+    "going": 2,
     "max": 0,
     "waitlist": 0,
     "full": false
@@ -7825,7 +7267,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 7,
+    "going": 8,
     "max": 0,
     "waitlist": 0,
     "full": false
@@ -9287,6 +8729,38 @@
    "seq": 0
   },
   {
+   "id": "ebc4bd12e7c4",
+   "title": "Society of Hackers x Oakland",
+   "start": "2027-01-06T18:00:00-05:00",
+   "end": "2027-01-06T20:00:00-05:00",
+   "allDay": false,
+   "tz": "America/New_York",
+   "venue": "460 Melwood Ave",
+   "online": false,
+   "city": "Pittsburgh",
+   "country": "United States",
+   "metro": "Pittsburgh",
+   "state": "PA",
+   "format": "In person",
+   "cost": "Check listing",
+   "tags": [
+    "cyber"
+   ],
+   "kind": "Event",
+   "url": "https://www.eventbrite.com/e/society-of-hackers-x-oakland-tickets-1990836995044",
+   "about": "Society of Hackers is a free monthly series of technical cybersecurity talks open to active and aspiring industry practitioners.",
+   "source": "Eventbrite",
+   "status": "listed",
+   "cancelReason": null,
+   "tracks": [
+    "red"
+   ],
+   "lat": 40.441,
+   "lng": -80.003,
+   "firstSeen": "2026-12-13T04:17-05:00",
+   "seq": 0
+  },
+  {
    "id": "9d0dfbb1cf21",
    "title": "CINPA Monthly Meeting",
    "start": "2027-01-06T18:30-05:00",
@@ -9872,6 +9346,38 @@
    "seq": 0
   },
   {
+   "id": "eb3cdc081ada",
+   "title": "Healthcare Cybersecurity Lunch | JPM Week 2027",
+   "start": "2027-01-11T11:45:00-08:00",
+   "end": "2027-01-11T11:55:00-08:00",
+   "allDay": false,
+   "tz": "America/Los_Angeles",
+   "venue": "W San Francisco",
+   "online": false,
+   "city": "San Francisco",
+   "country": "United States",
+   "metro": "San Francisco Bay Area",
+   "state": "CA",
+   "format": "In person",
+   "cost": "Check listing",
+   "tags": [
+    "cyber"
+   ],
+   "kind": "Event",
+   "url": "https://www.eventbrite.com/e/healthcare-cybersecurity-lunch-jpm-week-2027-tickets-2005965689376",
+   "about": "Private JPM Week lunch for healthcare security leaders. Request an invitation and receive approval through Luma.",
+   "source": "Eventbrite",
+   "status": "listed",
+   "cancelReason": null,
+   "tracks": [
+    "leaders"
+   ],
+   "lat": 37.788,
+   "lng": -122.408,
+   "firstSeen": "2026-12-13T04:17-05:00",
+   "seq": 0
+  },
+  {
    "id": "c07c7b7b98ed",
    "title": "BioTech and Pharma Startups, Investors & Professionals NetworkingEvent",
    "start": "2027-01-11T19:00-06:00",
@@ -10265,7 +9771,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 12,
+    "going": 14,
     "max": 0,
     "waitlist": 0,
     "full": false,
@@ -10916,14 +10422,17 @@
    "url": "https://www.eventbrite.com/e/noctis-presents-cyber-goth-night-at-powersurge-bar-arcade-tickets-2005429676146",
    "about": "Our first ever goth night hosted at PowerSurge Bar Arcade in Fitchburg MA for our central Mass creatures of the night.",
    "source": "Eventbrite",
-   "status": "cancelled",
-   "cancelReason": "No longer listed by the organizer",
+   "status": "listed",
+   "cancelReason": null,
    "tracks": [],
    "lat": 42.584,
    "lng": -71.804,
    "firstSeen": "2026-11-29T00:51-05:00",
-   "seq": 1,
-   "cancelledAt": "2026-12-12T15:07-05:00"
+   "seq": 2,
+   "changes": [
+    "Back on after being cancelled"
+   ],
+   "changedAt": "2026-12-13T04:17-05:00"
   },
   {
    "id": "4a68f8b9f50f",
@@ -10955,6 +10464,36 @@
    "lat": 30.265,
    "lng": -97.747,
    "firstSeen": "2026-11-15T12:04-05:00",
+   "seq": 0
+  },
+  {
+   "id": "36e6cbc7fc09",
+   "title": "NJ Code & Coffee - January meetup",
+   "start": "2027-01-16T14:00-05:00",
+   "end": "2027-01-16T17:00-05:00",
+   "allDay": false,
+   "tz": "America/New_York",
+   "venue": "Location on listing",
+   "online": false,
+   "city": "Newark",
+   "country": "United States",
+   "metro": "New York area",
+   "state": "NJ",
+   "format": "In person",
+   "cost": "Check listing",
+   "tags": [
+    "it"
+   ],
+   "kind": "Meetup",
+   "url": "https://www.meetup.com/nj-code-coffee/events/317806025/",
+   "about": "NJ Code & Coffee Calling all New Jersey techies to the monthly NJ Code and Coffee tech community meetup at the EqualSpace ES550 Tech & Innovation campus! Code and Coffee is an inclusive, informal networking/co-working…",
+   "source": "NJ Code & Coffee",
+   "status": "listed",
+   "cancelReason": null,
+   "tracks": [],
+   "lat": 40.736,
+   "lng": -74.172,
+   "firstSeen": "2026-12-13T04:17-05:00",
    "seq": 0
   },
   {
@@ -14771,37 +14310,6 @@
    "lng": -116.201,
    "firstSeen": "2026-12-12T15:07-05:00",
    "seq": 0
-  },
-  {
-   "id": "eb1a66970b1c",
-   "title": "CyberForge | National Entreprenuership Week | Cybersecurity",
-   "start": "2027-02-16T10:00:00-05:00",
-   "end": "2027-02-16T12:00:00-05:00",
-   "allDay": false,
-   "tz": "America/New_York",
-   "venue": "3020 Market St suite 415",
-   "online": false,
-   "city": "Philadelphia",
-   "country": "United States",
-   "metro": "Philadelphia area",
-   "state": "PA",
-   "format": "In person",
-   "cost": "Check listing",
-   "tags": [
-    "cyber"
-   ],
-   "kind": "Event",
-   "url": "https://www.eventbrite.com/e/cyberforge-national-entreprenuership-week-cybersecurity-tickets-2004116585657",
-   "about": "Join us in person for National Entrepreneurship Week to explore cybersecurity, spark ideas, and forge what’s next.",
-   "source": "Eventbrite",
-   "status": "cancelled",
-   "cancelReason": "No longer listed by the organizer",
-   "tracks": [],
-   "lat": 39.953,
-   "lng": -75.164,
-   "firstSeen": "2026-11-26T18:39-05:00",
-   "seq": 1,
-   "cancelledAt": "2026-11-29T00:51-05:00"
   },
   {
    "id": "da4a7df500ff",
@@ -21746,6 +21254,38 @@
    "lat": 54.974,
    "lng": -1.613,
    "firstSeen": "2026-12-12T06:30-05:00",
+   "seq": 0
+  },
+  {
+   "id": "8565404a6ec9",
+   "title": "PG DATA CONFERENCE 2027",
+   "start": "2027-06-11T08:00-05:00",
+   "end": "2027-06-12T16:00-05:00",
+   "allDay": false,
+   "tz": "America/Chicago",
+   "venue": "Location on listing",
+   "online": false,
+   "city": "Chicago",
+   "country": "United States",
+   "metro": "Chicago",
+   "state": "IL",
+   "format": "In person",
+   "cost": "Check listing",
+   "tags": [
+    "it"
+   ],
+   "kind": "Meetup",
+   "url": "https://www.meetup.com/aws-chicago/events/317382378/",
+   "about": "AWS Chicago User Group Join the Prairie Postgres group at UIC Student Center East for a community-driven PostgreSQL and data conference featuring practical talks, expert insights, and networking opportunities for…",
+   "source": "AWS Chicago",
+   "status": "listed",
+   "cancelReason": null,
+   "tracks": [
+    "beginner"
+   ],
+   "lat": 41.876,
+   "lng": -87.624,
+   "firstSeen": "2026-12-13T04:17-05:00",
    "seq": 0
   }
  ]

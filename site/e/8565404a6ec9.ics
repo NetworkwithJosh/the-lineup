@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Lineup//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:8565404a6ec9@the-lineup
+DTSTAMP:20261213T092325Z
+SEQUENCE:0
+DTSTART:20270611T130000Z
+DTEND:20270612T210000Z
+SUMMARY:PG DATA CONFERENCE 2027
+LOCATION:Location on listing\, Chicago\, United States
+DESCRIPTION:AWS Chicago User Group Join the Prairie Postgres group at UIC Student Center East for a community-driven PostgreSQL and data conference featuring practical talks\, expert insights\, and networking opportunities for… https://www.meetup.com/aws-chicago/events/317382378/
+STATUS:CONFIRMED
+URL:https://www.meetup.com/aws-chicago/events/317382378/
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Tomorrow
+END:VALARM
+END:VEVENT
+END:VCALENDAR
