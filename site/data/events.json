@@ -1,13 +1,13 @@
 {
- "generatedAt": "2026-12-12T16:09-05:00",
+ "generatedAt": "2026-12-12T21:01-05:00",
  "baselineAt": "2026-11-25T12:56-05:00",
  "scraperVersion": "2.6",
  "windowDays": 180,
- "count": 570,
+ "count": 567,
  "changes": {
-  "new": 134,
+  "new": 135,
   "updated": 11,
-  "cancelled": 28
+  "cancelled": 34
  },
  "sources": [
   {
@@ -224,7 +224,7 @@
   {
    "source": "Bay Area AI Security Research",
    "ok": true,
-   "events": 5
+   "events": 4
   },
   {
    "source": "AI Security Community",
@@ -1024,7 +1024,7 @@
   {
    "source": "NJ Code & Coffee",
    "ok": true,
-   "events": 1
+   "events": 0
   },
   {
    "source": "NJ Tech Meetup",
@@ -1189,7 +1189,7 @@
   {
    "source": "IndyAWS",
    "ok": true,
-   "events": 1
+   "events": 0
   },
   {
    "source": "ISC2 Pittsburgh Chapter",
@@ -1872,8 +1872,8 @@
    "url": "https://www.meetup.com/nj-code-coffee/events/316133469/",
    "about": "NJ Code & Coffee Calling all New Jersey techies to the monthly NJ Code and Coffee tech community meetup at the EqualSpace ES550 Tech & Innovation campus! Code and Coffee is an inclusive, informal networking/co-working…",
    "source": "NJ Code & Coffee",
-   "status": "listed",
-   "cancelReason": null,
+   "status": "cancelled",
+   "cancelReason": "No longer listed by the organizer",
    "rsvp": {
     "going": 72,
     "max": 0,
@@ -1884,7 +1884,8 @@
    "lat": 40.736,
    "lng": -74.172,
    "firstSeen": "2026-12-06T15:07-05:00",
-   "seq": 0
+   "seq": 1,
+   "cancelledAt": "2026-12-12T21:01-05:00"
   },
   {
    "id": "460c416a6f46",
@@ -1909,8 +1910,8 @@
    "url": "https://www.meetup.com/bay-area-ai-security-research/events/317727776/",
    "about": "Breaking Models 🚨 AI Security Research Breaking Models 🚨 AI Security AI security meetup. Real attacks on AI apps, live demos, and what actually stops them. Beginners welcome. Steal an AI model (hands-on) This year…",
    "source": "Bay Area AI Security Research",
-   "status": "listed",
-   "cancelReason": null,
+   "status": "cancelled",
+   "cancelReason": "No longer listed by the organizer",
    "rsvp": {
     "going": 1,
     "max": 0,
@@ -1924,7 +1925,8 @@
    "lat": 37.788,
    "lng": -122.408,
    "firstSeen": "2026-12-06T21:53-05:00",
-   "seq": 0
+   "seq": 1,
+   "cancelledAt": "2026-12-12T21:01-05:00"
   },
   {
    "id": "8528af0798a9",
@@ -2063,8 +2065,8 @@
    "url": "https://www.meetup.com/hackmanhattan/events/316229055/",
    "about": "Hack Manhattan Hey there! We're kicking off a bi-weekly Ethical Red Team Study Group every Saturday for anyone stoked about diving into the world of cybersecurity and red teaming. This is a chill, collaborative space…",
    "source": "Hack Manhattan",
-   "status": "listed",
-   "cancelReason": null,
+   "status": "cancelled",
+   "cancelReason": "No longer listed by the organizer",
    "rsvp": {
     "going": 15,
     "max": 15,
@@ -2077,7 +2079,8 @@
    "lat": 40.713,
    "lng": -74.006,
    "firstSeen": "2026-11-26T22:47-05:00",
-   "seq": 0
+   "seq": 1,
+   "cancelledAt": "2026-12-12T21:01-05:00"
   },
   {
    "id": "dc6fa3d1c3dd",
@@ -2101,8 +2104,8 @@
    "url": "https://www.meetup.com/indyaws/events/314436825/",
    "about": "IndyAWS Join IndyAWS @ Indy Hackers as we celebrate the holidays with other user groups from the Indy area! Register here: Overview Indy Hacker's largest event of the year brings everyone together for a night of…",
    "source": "IndyAWS",
-   "status": "listed",
-   "cancelReason": null,
+   "status": "cancelled",
+   "cancelReason": "No longer listed by the organizer",
    "rsvp": {
     "going": 10,
     "max": 0,
@@ -2115,7 +2118,8 @@
    "lat": 39.768,
    "lng": -86.158,
    "firstSeen": "2026-11-26T18:15-05:00",
-   "seq": 0
+   "seq": 1,
+   "cancelledAt": "2026-12-12T21:01-05:00"
   },
   {
    "id": "f21d38320678",
@@ -2624,6 +2628,40 @@
    "lat": 1.29,
    "lng": 103.852,
    "firstSeen": "2026-11-18T21:49-05:00",
+   "seq": 0
+  },
+  {
+   "id": "26542d687093",
+   "title": "Shakespeare Night Continues With: \"Three Men in a Boat\"",
+   "start": "2026-12-14T19:00-05:00",
+   "end": "2026-12-14T21:00-05:00",
+   "allDay": false,
+   "tz": "America/New_York",
+   "venue": "Online",
+   "online": true,
+   "city": "Online",
+   "country": "Online",
+   "metro": "Online",
+   "state": "",
+   "format": "Online",
+   "cost": "Check listing",
+   "tags": [
+    "cyber"
+   ],
+   "kind": "Meetup",
+   "url": "https://www.meetup.com/hackmanhattan/events/317804401/",
+   "about": "Hack Manhattan THIS READING On Monday, October 26, 2026, we will continue reading Three Men In A Boat (not to mention the dog) , by Jerome K, Jerome. It is a comic novel first published in 1889. It has never been out of…",
+   "source": "Hack Manhattan",
+   "status": "listed",
+   "cancelReason": null,
+   "rsvp": {
+    "going": 3,
+    "max": 14,
+    "waitlist": 0,
+    "full": false
+   },
+   "tracks": [],
+   "firstSeen": "2026-12-12T21:01-05:00",
    "seq": 0
   },
   {
@@ -4463,7 +4501,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 2,
+    "going": 3,
     "max": 0,
     "waitlist": 0,
     "full": false
@@ -4537,11 +4575,11 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 208,
+    "going": 212,
     "max": 0,
     "waitlist": 0,
     "full": false,
-    "left": 42,
+    "left": 38,
     "near": false
    },
    "tracks": [],
@@ -4579,7 +4617,7 @@
     "max": 0,
     "waitlist": 0,
     "full": false,
-    "left": 8,
+    "left": 6,
     "near": false
    },
    "tracks": [],
@@ -5051,7 +5089,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 17,
+    "going": 18,
     "max": 0,
     "waitlist": 0,
     "full": false
@@ -5301,7 +5339,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 104,
+    "going": 105,
     "max": 136,
     "waitlist": 0,
     "full": false
@@ -5586,7 +5624,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 109,
+    "going": 110,
     "max": 0,
     "waitlist": 0,
     "full": false,
@@ -5625,7 +5663,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 63,
+    "going": 64,
     "max": 0,
     "waitlist": 0,
     "full": false,
@@ -5838,7 +5876,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 7,
+    "going": 9,
     "max": 0,
     "waitlist": 0,
     "full": false
@@ -6227,7 +6265,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 6,
+    "going": 7,
     "max": 20,
     "waitlist": 0,
     "full": false
@@ -6554,11 +6592,11 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 56,
+    "going": 57,
     "max": 0,
     "waitlist": 0,
     "full": false,
-    "left": 44,
+    "left": 43,
     "near": false
    },
    "tracks": [],
@@ -8562,6 +8600,44 @@
    "seq": 0
   },
   {
+   "id": "e7387b966bbe",
+   "title": "#2600 Meetup",
+   "start": "2027-01-01T18:00-07:00",
+   "end": "2027-01-01T21:00-07:00",
+   "allDay": false,
+   "tz": "America/Denver",
+   "venue": "Location on listing",
+   "online": false,
+   "city": "Salt Lake City",
+   "country": "United States",
+   "metro": "Salt Lake City",
+   "state": "UT",
+   "format": "In person",
+   "cost": "Check listing",
+   "tags": [
+    "cyber"
+   ],
+   "kind": "Meetup",
+   "url": "https://www.meetup.com/801labs/events/317805625/",
+   "about": "801 LABS 2600 is an old-school hacker 'zine that is released quarterly and has awesome in-depth content for the enthusiast among us. is the site, and you can find 2600 rooms in many places online. 2600 is one of the…",
+   "source": "801 LABS",
+   "status": "listed",
+   "cancelReason": null,
+   "rsvp": {
+    "going": 1,
+    "max": 0,
+    "waitlist": 0,
+    "full": false
+   },
+   "tracks": [
+    "red"
+   ],
+   "lat": 40.76,
+   "lng": -111.887,
+   "firstSeen": "2026-12-12T21:01-05:00",
+   "seq": 0
+  },
+  {
    "id": "44825b9742cd",
    "title": "#2600 Meetup",
    "start": "2027-01-01T18:00-07:00",
@@ -8583,8 +8659,8 @@
    "url": "https://www.meetup.com/801labs/events/mphzbvykccbcb/",
    "about": "801 LABS 2600 is an old-school hacker 'zine that is released quarterly and has awesome in-depth content for the enthusiast among us. is the site, and you can find 2600 rooms in many places online. 2600 is one of the…",
    "source": "801 LABS",
-   "status": "listed",
-   "cancelReason": null,
+   "status": "cancelled",
+   "cancelReason": "No longer listed by the organizer",
    "rsvp": {
     "going": 1,
     "max": 0,
@@ -8597,7 +8673,8 @@
    "lat": 40.76,
    "lng": -111.887,
    "firstSeen": "2026-11-26T18:15-05:00",
-   "seq": 0
+   "seq": 1,
+   "cancelledAt": "2026-12-12T21:01-05:00"
   },
   {
    "id": "d7cb368e63da",
@@ -8772,6 +8849,44 @@
    "seq": 0
   },
   {
+   "id": "b44ddb5740cf",
+   "title": "dc414 - Public Hacker Meetup",
+   "start": "2027-01-01T19:00-06:00",
+   "end": "2027-01-01T22:00-06:00",
+   "allDay": false,
+   "tz": "America/Chicago",
+   "venue": "Location on listing",
+   "online": false,
+   "city": "West Allis",
+   "country": "United States",
+   "metro": "West Allis",
+   "state": "WI",
+   "format": "In person",
+   "cost": "Check listing",
+   "tags": [
+    "cyber"
+   ],
+   "kind": "Meetup",
+   "url": "https://www.meetup.com/dc414group/events/317805608/",
+   "about": "dc414 Come join us and connect with your fellow hackers at our monthly dc414 meeting. Food and drink available at the bar, and is welcome in the meeting. For more details visit dc414.org ( or email info@dc414.org \\-\\…",
+   "source": "dc414",
+   "status": "listed",
+   "cancelReason": null,
+   "rsvp": {
+    "going": 1,
+    "max": 0,
+    "waitlist": 0,
+    "full": false
+   },
+   "tracks": [
+    "red"
+   ],
+   "lat": 43.017,
+   "lng": -88.007,
+   "firstSeen": "2026-12-12T21:01-05:00",
+   "seq": 0
+  },
+  {
    "id": "5f3fa5587eba",
    "title": "dc414 - Public Hacker Meetup",
    "start": "2027-01-01T19:00-06:00",
@@ -8793,8 +8908,8 @@
    "url": "https://www.meetup.com/dc414group/events/cpdkbvykccbcb/",
    "about": "dc414 Come join us and connect with your fellow hackers at our monthly dc414 meeting. Food and drink available at the bar, and is welcome in the meeting. For more details visit dc414.org ( or email info@dc414.org \\-\\…",
    "source": "dc414",
-   "status": "listed",
-   "cancelReason": null,
+   "status": "cancelled",
+   "cancelReason": "No longer listed by the organizer",
    "rsvp": {
     "going": 1,
     "max": 0,
@@ -8807,7 +8922,8 @@
    "lat": 43.017,
    "lng": -88.007,
    "firstSeen": "2026-11-26T18:15-05:00",
-   "seq": 0
+   "seq": 1,
+   "cancelledAt": "2026-12-12T21:01-05:00"
   },
   {
    "id": "3c0469a3e529",
@@ -8872,6 +8988,12 @@
    "source": "Bay Area AI Security Research",
    "status": "listed",
    "cancelReason": null,
+   "rsvp": {
+    "going": 1,
+    "max": 0,
+    "waitlist": 0,
+    "full": false
+   },
    "tracks": [
     "ai"
    ],
@@ -10143,7 +10265,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 10,
+    "going": 12,
     "max": 0,
     "waitlist": 0,
     "full": false,
