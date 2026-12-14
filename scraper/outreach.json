@@ -1,5 +1,5 @@
 {
-  "_note": "Outreach queue. outreach.py sends a few 'pending' entries per weekday and marks them 'sent'. Only publicly listed contact addresses go here. Set status to 'skip' to drop one.",
+  "_note": "Outreach queue. outreach.py sends a few 'pending' entries per weekday and marks them 'sent'. Only publicly listed contact addresses go here. Set status to 'skip' to drop one. 'draft' entries are never sent; the owner approves and flips them to 'pending'. Entries with an empty 'to' are for another channel (see 'channel') and must be sent by hand.",
   "contacts": [
     {
       "to": "cybersecurity@kean.edu",
@@ -171,6 +171,86 @@
       "subject": "quick follow up",
       "body": "Hey,\n\nI forgot to include a little bit about the website and what I'm trying to achieve with it. The Lineup (thelineup.dev) is a free website mainly for students and people trying to break into cybersecurity. The goal is to give them more exposure by showing them the meetups happening locally in their area, so they can connect with others in the field. I'm not selling anything, it's just a free resource to help people break in.\n\nI figured it could be a good resource for your cyber students. If you think it would help, feel free to pass it along to them. And if you have any events coming up that are open to the public, let me know and I'll be happy to add them.\n\nThanks,\nThe Lineup",
       "sent": "2026-12-12"
+    },
+    {
+      "to": "dan@defcon908.org",
+      "name": "DC908 (DEF CON Westfield NJ)",
+      "kind": "group",
+      "channel": "email (organizer listed on defcon908.org/community)",
+      "subject": "added DC908 to a NJ meetup list",
+      "body": "Hey Dan,\n\nI just wanted to let you guys know that I'm running a website called The Lineup (thelineup.dev) that gives exposure to cybersecurity meetups that are local to people's areas. I added DC908 to it this week, so your Meetup events will show up there. Noticed you had a talk on The Com and the cybercrime ecosystem last month, that's a great topic for a local group.\n\nIf there's anything coming up that isn't on your Meetup page, let me know and I'll be happy to add it. Just trying to get more cybersecurity people in NJ out to groups like yours where they can connect with others.\n\nThanks,\nThe Lineup",
+      "status": "draft",
+      "found": "2026-12-13"
+    },
+    {
+      "to": "info@fubarlabs.org",
+      "name": "FUBAR Labs (North Brunswick hackerspace)",
+      "kind": "group",
+      "channel": "email (listed on fubarlabs.org)",
+      "subject": "added your Open Hack Nights to a NJ meetup list",
+      "body": "Hey,\n\nI just wanted to let you guys know that I'm running a website called The Lineup (thelineup.dev) that gives exposure to cybersecurity and tech meetups locally in people's areas. I added FUBAR Labs' Open Hack Nights to it this week, since a lot of people getting into security don't know there's a hackerspace in North Brunswick they can just show up to.\n\nIf you have any security-related workshops or talks coming up, let me know and I'll be happy to add them. Just trying to get more people out to places where they can learn and connect with others.\n\nThanks,\nThe Lineup",
+      "status": "draft",
+      "found": "2026-12-13"
+    },
+    {
+      "to": "outreach@osiris.cyber.nyu.edu",
+      "name": "NYU OSIRIS Lab",
+      "kind": "school",
+      "channel": "email (listed on osiris.cyber.nyu.edu)",
+      "subject": "free list of NYC cyber meetups",
+      "body": "Hey,\n\nI just wanted to let you guys know that I'm running a free website called The Lineup (thelineup.dev) that lists cybersecurity meetups locally in people's areas, mostly NYC and NJ right now. I know OSIRIS runs CSAW and Hack Night, and those are exactly the kind of things students outside NYU would want to know about.\n\nIf any of your Hack Nights or other events are open to the public, please let me know and I'll be happy to add them. And if it's useful for your members, feel free to pass the site along. Just trying to help people find places where they can connect with others in the field.\n\nThanks,\nThe Lineup",
+      "status": "draft",
+      "found": "2026-12-13"
+    },
+    {
+      "to": "bsides@bsidesnyc.org",
+      "name": "BSides NYC",
+      "kind": "group",
+      "channel": "email (listed on bsidesnyc.org)",
+      "subject": "BSidesNYC 2027 date",
+      "body": "Hey,\n\nI just wanted to let you guys know that I'm running a website called The Lineup (thelineup.dev) that gives exposure to cybersecurity meetups and events locally in people's areas, mostly around NYC and NJ. Saw BSidesNYC ran back in October, and I'd like to have the next one listed as soon as the date is out.\n\nIf you have a date for 2027 or any smaller events before then, please let me know and I'll be happy to add them. Just trying to get more cybersecurity people out to events where they can connect with others.\n\nThanks,\nThe Lineup",
+      "status": "draft",
+      "found": "2026-12-13"
+    },
+    {
+      "to": "",
+      "name": "RUSEC (Rutgers Cybersecurity Club)",
+      "kind": "school",
+      "channel": "Instagram DM @rutgerscyber (linked from rusec.club/contact)",
+      "subject": "",
+      "body": "Hey, I just wanted to let you guys know I'm running a free website called The Lineup (thelineup.dev) that lists cybersecurity meetups locally in NJ and NYC. Saw you run workshops on everything from hardware security to social engineering. If any of your events are open to people outside Rutgers, let me know and I'll be happy to add them. It also might be useful for your members looking for meetups off campus.\n\nThe Lineup",
+      "status": "draft",
+      "found": "2026-12-13"
+    },
+    {
+      "to": "",
+      "name": "New Jersey Linux User Group",
+      "kind": "group",
+      "channel": "Meetup message to organizers (meetup.com/njlinux)",
+      "subject": "",
+      "body": "Hey, I just wanted to let you know I'm running a free website called The Lineup (thelineup.dev) that lists cybersecurity, AI and IT meetups locally in people's areas. I added the NJ Linux User Group's monthly meetings in Wall this week so they show up for people at the Shore. If anything is coming up that isn't on Meetup, let me know and I'll be happy to add it. Just trying to help people find groups where they can connect with others.\n\nThe Lineup",
+      "status": "draft",
+      "found": "2026-12-13"
+    },
+    {
+      "to": "",
+      "name": "NJ SQL Data Platform User Group",
+      "kind": "group",
+      "channel": "Meetup message to organizers (meetup.com/new-jersey-sql-data-platform-user-group)",
+      "subject": "",
+      "body": "Hey, I just wanted to let you know I'm running a free website called The Lineup (thelineup.dev) that lists cybersecurity, AI and IT meetups locally in people's areas. Saw your December 15 talk on AI agent security by design in Woodbridge, so I added your group this week. If there's anything else coming up, let me know and I'll be happy to add it. Just trying to get more people out to local groups where they can connect with others.\n\nThe Lineup",
+      "status": "draft",
+      "found": "2026-12-13"
+    },
+    {
+      "to": "",
+      "name": "Central NJ Data Science & AI Meetup",
+      "kind": "group",
+      "channel": "Meetup message to organizers (meetup.com/central-nj-data-science-meetup)",
+      "subject": "",
+      "body": "Hey, I just wanted to let you know I'm running a free website called The Lineup (thelineup.dev) that lists cybersecurity, AI and IT meetups locally in people's areas. Saw your December 19 session on governing AI engineering, so I added your group this week. If there's anything coming up that isn't on Meetup, let me know and I'll be happy to add it. Just trying to help people find local groups where they can connect with others.\n\nThe Lineup",
+      "status": "draft",
+      "found": "2026-12-13"
     }
   ],
   "test_sent": "2026-12-12",

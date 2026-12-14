@@ -1675,6 +1675,55 @@
         "ai"
       ],
       "home": "Plainsboro, NJ"
+    },
+    {
+      "slug": "defcon908",
+      "name": "DC908 (DEF CON Westfield NJ)",
+      "tags": [
+        "cyber"
+      ],
+      "home": "Westfield, NJ"
+    },
+    {
+      "slug": "fubarlabs",
+      "name": "FUBAR Labs (NJ hackerspace)",
+      "tags": [
+        "cyber"
+      ],
+      "home": "North Brunswick, NJ",
+      "skip_titles": "laser|solder|music|ham radio|3d print|sew|wood|craft|board game|vintage"
+    },
+    {
+      "slug": "njlinux",
+      "name": "New Jersey Linux User Group",
+      "tags": [
+        "it"
+      ],
+      "home": "Wall, NJ"
+    },
+    {
+      "slug": "central-nj-data-science-meetup",
+      "name": "Central NJ Data Science & AI",
+      "tags": [
+        "ai"
+      ],
+      "home": "East Brunswick, NJ"
+    },
+    {
+      "slug": "new-jersey-sql-data-platform-user-group",
+      "name": "NJ SQL Data Platform User Group",
+      "tags": [
+        "it"
+      ],
+      "home": "Woodbridge, NJ"
+    },
+    {
+      "slug": "new-york-site-reliability-engineering-tech-talks",
+      "name": "NY SRE Tech Talks (Google)",
+      "tags": [
+        "it"
+      ],
+      "home": "New York, NY"
     }
   ],
   "luma_calendars": [
