@@ -175,6 +175,10 @@
 33.946,
 -84.334
 ],
+"East Brunswick|NJ|United States": [
+40.428,
+-74.416
+],
 "Easton|PA|United States": [
 40.692,
 -75.21
@@ -428,6 +432,10 @@
 54.974,
 -1.613
 ],
+"North Brunswick|NJ|United States": [
+40.454,
+-74.477
+],
 "Oklahoma City|OK|United States": [
 35.473,
 -97.517
@@ -653,6 +661,10 @@
 36.85,
 -75.976
 ],
+"Wall|NJ|United States": [
+40.174,
+-74.09
+],
 "Warsaw||Poland": [
 52.232,
 21.007
@@ -673,8 +685,16 @@
 41.564,
 -93.759
 ],
+"Westfield|NJ|United States": [
+40.652,
+-74.348
+],
 "Williston|VT|United States": [
 44.439,
 -73.073
+],
+"Woodbridge|NJ|United States": [
+40.554,
+-74.282
 ]
 }

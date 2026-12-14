@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Lineup//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:191a5d546fdc@the-lineup
+DTSTAMP:20261214T003959Z
+SEQUENCE:0
+DTSTART:20270101T003000Z
+DTEND:20270101T020000Z
+SUMMARY:Open Hack Night
+LOCATION:Location on listing\, North Brunswick\, United States
+DESCRIPTION:FUBAR Labs - Hackerspace in North Brunswick\, NJ We are now in our new space at 1510 Jersey Ave. Drop by to see the new space\, help out or just to say hi. The first open hack of the month is our monthly member meeting.… https://www.meetup.com/fubarlabs/events/317795486/
+STATUS:CONFIRMED
+URL:https://www.meetup.com/fubarlabs/events/317795486/
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Tomorrow
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Lineup//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:fbbcb2628cf4@the-lineup
+DTSTAMP:20261214T003959Z
+SEQUENCE:0
+DTSTART:20270416T133000Z
+DTEND:20270418T213000Z
+SUMMARY:Vintage Computer Festival 2o16
+LOCATION:Location on listing\, Wall\, United States
+DESCRIPTION:New Jersey Linux User Group Vintage Computer Festival East is a hands-on\, family-friendly celebration of computer history. It offers a book sale\, classes\, consignment sale\, exhibit hall\, food\, lectures\, museum tours… https://www.meetup.com/njlinux/events/vjfpglykcgbvb/
+STATUS:CONFIRMED
+URL:https://www.meetup.com/njlinux/events/vjfpglykcgbvb/
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Tomorrow
+END:VALARM
+END:VEVENT
+END:VCALENDAR

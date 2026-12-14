@@ -1,13 +1,13 @@
 {
- "generatedAt": "2026-12-13T04:17-05:00",
+ "generatedAt": "2026-12-13T19:36-05:00",
  "baselineAt": "2026-11-25T12:56-05:00",
  "scraperVersion": "2.6",
  "windowDays": 180,
- "count": 571,
+ "count": 589,
  "changes": {
-  "new": 139,
+  "new": 132,
   "updated": 12,
-  "cancelled": 19
+  "cancelled": 15
  },
  "sources": [
   {
@@ -1047,6 +1047,36 @@
    "events": 0
   },
   {
+   "source": "DC908 (DEF CON Westfield NJ)",
+   "ok": true,
+   "events": 1
+  },
+  {
+   "source": "FUBAR Labs (NJ hackerspace)",
+   "ok": true,
+   "events": 6
+  },
+  {
+   "source": "New Jersey Linux User Group",
+   "ok": true,
+   "events": 8
+  },
+  {
+   "source": "Central NJ Data Science & AI",
+   "ok": true,
+   "events": 1
+  },
+  {
+   "source": "NJ SQL Data Platform User Group",
+   "ok": true,
+   "events": 1
+  },
+  {
+   "source": "NY SRE Tech Talks (Google)",
+   "ok": true,
+   "events": 1
+  },
+  {
    "source": "801 LABS",
    "ok": true,
    "events": 6
@@ -1409,7 +1439,7 @@
   {
    "source": "AI Collective Atlanta",
    "ok": true,
-   "events": 4
+   "events": 5
   },
   {
    "source": "North Jersey Tech Collective",
@@ -1460,7 +1490,7 @@
    "source": "Eventbrite",
    "ok": true,
    "events": 27,
-   "note": "search failed for UT/Salt Lake City, VT/Burlington, WI/Milwaukee, WI/Madison, WY/Cheyenne"
+   "note": "search failed for AL/Huntsville, AL/Birmingham, AZ/Phoenix, AZ/Tucson, CO/Denver, CO/Colorado Springs, DC/Washington, FL/Miami, FL/Tampa, HI/Honolulu, ID/Boise, IN/Indianapolis, KY/Louisville, KY/Lexington, MA/Boston, ME/Portland, MN/Minneapolis, MS/Jackson, NC/Charlotte, NC/Raleigh, NE/Omaha, NE/Lincoln, NJ/Newark, NJ/Princeton, NV/Las Vegas, NV/Reno, OH/Columbus, OH/Cleveland, OR/Portland, RI/Providence, SD/Sioux Falls, TX/Austin, TX/Dallas, VA/Arlington, VA/Richmond, WA/Seattle, WV/Charleston"
   }
  ],
  "events": [
@@ -1548,8 +1578,8 @@
    "url": "https://www.meetup.com/atlanta-white-hat-hacking-the-acropolis-guard-meetup/events/317551090/",
    "about": "Atlanta White Hat Hacking, The Acropolis Guard Meetup Cafe Intermezzo off Ashford Dunwoody, across the street from Perimeter Mall, is accessible by MARTA (take the red-line to Dunwoody Station, walk through the mall…",
    "source": "Atlanta White Hat Hacking, The Acropolis Guard Meetup",
-   "status": "listed",
-   "cancelReason": null,
+   "status": "cancelled",
+   "cancelReason": "No longer listed by the organizer",
    "rsvp": {
     "going": 1,
     "max": 0,
@@ -1560,7 +1590,8 @@
    "lat": 33.946,
    "lng": -84.334,
    "firstSeen": "2026-11-26T18:15-05:00",
-   "seq": 0
+   "seq": 1,
+   "cancelledAt": "2026-12-13T19:36-05:00"
   },
   {
    "id": "def30afb14cf",
@@ -1584,8 +1615,8 @@
    "url": "https://www.meetup.com/noisebridge/events/317558029/",
    "about": "Noisebridge Hackerspace Learn how to be safe while using the laser cutter! We have a 150W, CO2 laser cutter with a 3 x 4 ft bed. This training is required to use the laser cutter because we don't want people setting our…",
    "source": "Noisebridge Hackerspace",
-   "status": "listed",
-   "cancelReason": null,
+   "status": "cancelled",
+   "cancelReason": "No longer listed by the organizer",
    "rsvp": {
     "going": 4,
     "max": 4,
@@ -1596,7 +1627,8 @@
    "lat": 37.788,
    "lng": -122.408,
    "firstSeen": "2026-12-01T05:11-05:00",
-   "seq": 0
+   "seq": 1,
+   "cancelledAt": "2026-12-13T19:36-05:00"
   },
   {
    "id": "a4a8b8d808af",
@@ -1660,7 +1692,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 3,
+    "going": 4,
     "max": 9,
     "waitlist": 0,
     "full": false
@@ -1699,7 +1731,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 3,
+    "going": 4,
     "max": 0,
     "waitlist": 0,
     "full": false
@@ -1841,7 +1873,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 14,
+    "going": 15,
     "max": 0,
     "waitlist": 0,
     "full": false
@@ -1878,7 +1910,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 66,
+    "going": 65,
     "max": 0,
     "waitlist": 0,
     "full": false
@@ -1986,7 +2018,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 25,
+    "going": 27,
     "max": 85,
     "waitlist": 0,
     "full": false
@@ -2212,7 +2244,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 4,
+    "going": 5,
     "max": 0,
     "waitlist": 0,
     "full": false
@@ -2287,7 +2319,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 3,
+    "going": 4,
     "max": 0,
     "waitlist": 0,
     "full": false
@@ -2392,7 +2424,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 11,
+    "going": 12,
     "max": 0,
     "waitlist": 0,
     "full": false
@@ -2981,7 +3013,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 103,
+    "going": 104,
     "max": 110,
     "waitlist": 0,
     "full": false
@@ -2992,6 +3024,82 @@
    "lat": 36.167,
    "lng": -115.148,
    "firstSeen": "2026-11-15T17:32-05:00",
+   "seq": 0
+  },
+  {
+   "id": "299882387353",
+   "title": "AI Agent Security by Design: Securing Autonomous Intelligence in the Enterprise",
+   "start": "2026-12-15T18:00-05:00",
+   "end": "2026-12-15T20:00-05:00",
+   "allDay": false,
+   "tz": "America/New_York",
+   "venue": "Location on listing",
+   "online": false,
+   "city": "Woodbridge",
+   "country": "United States",
+   "metro": "New York area",
+   "state": "NJ",
+   "format": "In person",
+   "cost": "Check listing",
+   "tags": [
+    "ai",
+    "cyber",
+    "it"
+   ],
+   "kind": "Meetup",
+   "url": "https://www.meetup.com/new-jersey-sql-data-platform-user-group/events/317793329/",
+   "about": "New Jersey SQL Data Platform User Group This session explores the emerging discipline of AI agent security, examining critical challenges such as agent identity, delegated authority, prompt injection, data leakage…",
+   "source": "NJ SQL Data Platform User Group",
+   "status": "listed",
+   "cancelReason": null,
+   "rsvp": {
+    "going": 2,
+    "max": 0,
+    "waitlist": 0,
+    "full": false
+   },
+   "tracks": [
+    "ai"
+   ],
+   "lat": 40.554,
+   "lng": -74.282,
+   "firstSeen": "2026-12-13T19:36-05:00",
+   "seq": 0
+  },
+  {
+   "id": "e142fd835000",
+   "title": "Google NY Site Reliability Engineering (SRE) Tech Talks, 15 Dec 2026",
+   "start": "2026-12-15T18:00-05:00",
+   "end": "2026-12-15T20:30-05:00",
+   "allDay": false,
+   "tz": "America/New_York",
+   "venue": "75 9th Ave",
+   "online": false,
+   "city": "New York",
+   "country": "United States",
+   "metro": "New York area",
+   "state": "NY",
+   "format": "In person",
+   "cost": "Check listing",
+   "tags": [
+    "it"
+   ],
+   "kind": "Meetup",
+   "url": "https://www.meetup.com/new-york-site-reliability-engineering-tech-talks/events/317690873/",
+   "about": "New York Site Reliability Engineering Tech Talks Google SRE NYC proudly announces our fourth and final Google SRE NYC Tech Talk for 2026. This event is co-sponsored by StackGen. Thank you StackGen for your partnership…",
+   "source": "NY SRE Tech Talks (Google)",
+   "status": "listed",
+   "cancelReason": null,
+   "rsvp": {
+    "going": 200,
+    "max": 200,
+    "waitlist": 20,
+    "full": true
+   },
+   "tracks": [],
+   "lat": 40.713,
+   "lng": -74.006,
+   "firstSeen": "2026-12-13T19:36-05:00",
    "seq": 0
   },
   {
@@ -3344,7 +3452,7 @@
     "max": 0,
     "waitlist": 0,
     "full": false,
-    "left": 69,
+    "left": 68,
     "near": false
    },
    "tracks": [],
@@ -3492,6 +3600,92 @@
    ],
    "firstSeen": "2026-11-23T17:03-05:00",
    "seq": 0
+  },
+  {
+   "id": "0ad76e2630d7",
+   "title": "(CS)²AI Symposium: AI in OT Cybersecurity: Governing, Defending, & Skills",
+   "start": "2026-12-16T13:00-05:00",
+   "end": "2026-12-16T16:30-05:00",
+   "allDay": false,
+   "tz": "America/New_York",
+   "venue": "Online",
+   "online": true,
+   "city": "Online",
+   "country": "Online",
+   "metro": "Online",
+   "state": "",
+   "format": "Online",
+   "cost": "Check listing",
+   "tags": [
+    "ai",
+    "cyber",
+    "it"
+   ],
+   "kind": "Meetup",
+   "url": "https://www.meetup.com/newark-cyber-security-for-control-systems/events/317707214/",
+   "about": "Newark Cyber Security for Control Systems Join the (CS)²AI Online™ Symposium to explore AI governance, defensive strategies, and essential workforce skills for operational technology cybersecurity. Event Agenda ( All…",
+   "source": "Newark OT/ICS Security",
+   "status": "listed",
+   "cancelReason": null,
+   "rsvp": {
+    "going": 3,
+    "max": 0,
+    "waitlist": 0,
+    "full": false
+   },
+   "tracks": [
+    "grc",
+    "ai"
+   ],
+   "firstSeen": "2026-12-04T22:06-05:00",
+   "seq": 2,
+   "changes": [
+    "Now Dec 16 at 1:00 PM (was Dec 17 at 1:00 PM)"
+   ],
+   "changedAt": "2026-12-13T19:36-05:00"
+  },
+  {
+   "id": "46cd330aa688",
+   "title": "(CS)²AI Symposium: AI in OT Cybersecurity: Governing, Defending, & Skills",
+   "start": "2026-12-16T13:00-05:00",
+   "end": "2026-12-16T16:30-05:00",
+   "allDay": false,
+   "tz": "America/Toronto",
+   "venue": "Online",
+   "online": true,
+   "city": "Online",
+   "country": "Online",
+   "metro": "Online",
+   "state": "",
+   "format": "Online",
+   "cost": "Check listing",
+   "tags": [
+    "ai",
+    "cyber",
+    "it"
+   ],
+   "kind": "Meetup",
+   "url": "https://www.meetup.com/toronto-cyber-security-for-control-systems/events/317707222/",
+   "about": "Toronto Cyber Security for Control Systems Join the (CS)²AI Online™ Symposium to explore AI governance, defensive strategies, and essential workforce skills for operational technology cybersecurity. Event Agenda ( All…",
+   "source": "Toronto OT/ICS Security",
+   "status": "listed",
+   "cancelReason": null,
+   "rsvp": {
+    "going": 1,
+    "max": 0,
+    "waitlist": 0,
+    "full": false
+   },
+   "tracks": [
+    "grc",
+    "ai"
+   ],
+   "firstSeen": "2026-12-04T22:06-05:00",
+   "seq": 2,
+   "changes": [
+    "Now Dec 16 at 1:00 PM (was Dec 17 at 1:00 PM)"
+   ],
+   "changedAt": "2026-12-13T19:36-05:00"
   },
   {
    "id": "isaca063a1d465",
@@ -3724,7 +3918,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 3,
+    "going": 4,
     "max": 0,
     "waitlist": 0,
     "full": false
@@ -3837,7 +4031,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 77,
+    "going": 78,
     "max": 0,
     "waitlist": 0,
     "full": false
@@ -3987,12 +4181,12 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 215,
+    "going": 223,
     "max": 0,
     "waitlist": 0,
     "full": false,
-    "left": 65,
-    "near": true
+    "left": null,
+    "near": false
    },
    "tracks": [],
    "lat": 37.788,
@@ -4027,10 +4221,10 @@
    "rsvp": {
     "going": 0,
     "max": 0,
-    "waitlist": 0,
-    "full": false,
-    "left": 3,
-    "near": true
+    "waitlist": 1,
+    "full": true,
+    "left": 0,
+    "near": false
    },
    "tracks": [],
    "lat": 34.076,
@@ -4314,92 +4508,6 @@
    "seq": 1
   },
   {
-   "id": "0ad76e2630d7",
-   "title": "(CS)²AI Symposium: AI in OT Cybersecurity: Governing, Defending, & Skills",
-   "start": "2026-12-17T13:00-05:00",
-   "end": "2026-12-17T17:30-05:00",
-   "allDay": false,
-   "tz": "America/New_York",
-   "venue": "Online",
-   "online": true,
-   "city": "Online",
-   "country": "Online",
-   "metro": "Online",
-   "state": "",
-   "format": "Online",
-   "cost": "Check listing",
-   "tags": [
-    "ai",
-    "cyber",
-    "it"
-   ],
-   "kind": "Meetup",
-   "url": "https://www.meetup.com/newark-cyber-security-for-control-systems/events/317707214/",
-   "about": "Newark Cyber Security for Control Systems Join the (CS)²AI Online™ Symposium to explore AI governance, defensive strategies, and essential workforce skills for operational technology cybersecurity. Event Agenda ( All…",
-   "source": "Newark OT/ICS Security",
-   "status": "listed",
-   "cancelReason": null,
-   "rsvp": {
-    "going": 3,
-    "max": 0,
-    "waitlist": 0,
-    "full": false
-   },
-   "tracks": [
-    "grc",
-    "ai"
-   ],
-   "firstSeen": "2026-12-04T22:06-05:00",
-   "seq": 1,
-   "changes": [
-    "Now Dec 17 at 1:00 PM (was Dec 16 at 1:00 PM)"
-   ],
-   "changedAt": "2026-12-10T22:31-05:00"
-  },
-  {
-   "id": "46cd330aa688",
-   "title": "(CS)²AI Symposium: AI in OT Cybersecurity: Governing, Defending, & Skills",
-   "start": "2026-12-17T13:00-05:00",
-   "end": "2026-12-17T17:30-05:00",
-   "allDay": false,
-   "tz": "America/Toronto",
-   "venue": "Online",
-   "online": true,
-   "city": "Online",
-   "country": "Online",
-   "metro": "Online",
-   "state": "",
-   "format": "Online",
-   "cost": "Check listing",
-   "tags": [
-    "ai",
-    "cyber",
-    "it"
-   ],
-   "kind": "Meetup",
-   "url": "https://www.meetup.com/toronto-cyber-security-for-control-systems/events/317707222/",
-   "about": "Toronto Cyber Security for Control Systems Join the (CS)²AI Online™ Symposium to explore AI governance, defensive strategies, and essential workforce skills for operational technology cybersecurity. Event Agenda ( All…",
-   "source": "Toronto OT/ICS Security",
-   "status": "listed",
-   "cancelReason": null,
-   "rsvp": {
-    "going": 1,
-    "max": 0,
-    "waitlist": 0,
-    "full": false
-   },
-   "tracks": [
-    "grc",
-    "ai"
-   ],
-   "firstSeen": "2026-12-04T22:06-05:00",
-   "seq": 1,
-   "changes": [
-    "Now Dec 17 at 1:00 PM (was Dec 16 at 1:00 PM)"
-   ],
-   "changedAt": "2026-12-10T22:31-05:00"
-  },
-  {
    "id": "119f4c3c0404",
    "title": "RVAsec Monthly Meeting - December",
    "start": "2026-12-17T17:00-05:00",
@@ -4501,7 +4609,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 18,
+    "going": 19,
     "max": 0,
     "waitlist": 0,
     "full": false
@@ -4751,7 +4859,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 105,
+    "going": 108,
     "max": 136,
     "waitlist": 0,
     "full": false
@@ -4869,6 +4977,44 @@
    "seq": 0
   },
   {
+   "id": "e0c79b296694",
+   "title": "DC908 Middlemist Social Event",
+   "start": "2026-12-17T19:00-05:00",
+   "end": "2026-12-17T22:00-05:00",
+   "allDay": false,
+   "tz": "America/New_York",
+   "venue": "Location on listing",
+   "online": false,
+   "city": "Westfield",
+   "country": "United States",
+   "metro": "New York area",
+   "state": "NJ",
+   "format": "In person",
+   "cost": "Check listing",
+   "tags": [
+    "cyber"
+   ],
+   "kind": "Meetup",
+   "url": "https://www.meetup.com/defcon908/events/317739951/",
+   "about": "Westfield Cybersecurity Meetup DEF CON 908 Got questions about InfoSec? Want to hang with other hackers, coders, and security folks without it being a heavy “lecture night”? This one’s for you. For our last event for…",
+   "source": "DC908 (DEF CON Westfield NJ)",
+   "status": "listed",
+   "cancelReason": null,
+   "rsvp": {
+    "going": 15,
+    "max": 0,
+    "waitlist": 0,
+    "full": false
+   },
+   "tracks": [
+    "red"
+   ],
+   "lat": 40.652,
+   "lng": -74.348,
+   "firstSeen": "2026-12-13T19:36-05:00",
+   "seq": 0
+  },
+  {
    "id": "118304ea7d77",
    "title": "Hack Manhattan Open House",
    "start": "2026-12-17T19:00-05:00",
@@ -4929,7 +5075,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 1,
+    "going": 2,
     "max": 0,
     "waitlist": 0,
     "full": false
@@ -4965,7 +5111,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 4,
+    "going": 5,
     "max": 0,
     "waitlist": 0,
     "full": false
@@ -5011,6 +5157,42 @@
    "seq": 0
   },
   {
+   "id": "3085bcfc9798",
+   "title": "Open Hack Night",
+   "start": "2026-12-17T19:30-05:00",
+   "end": "2026-12-17T21:00-05:00",
+   "allDay": false,
+   "tz": "America/New_York",
+   "venue": "Location on listing",
+   "online": false,
+   "city": "North Brunswick",
+   "country": "United States",
+   "metro": "North Brunswick",
+   "state": "NJ",
+   "format": "In person",
+   "cost": "Check listing",
+   "tags": [
+    "cyber"
+   ],
+   "kind": "Meetup",
+   "url": "https://www.meetup.com/fubarlabs/events/317612751/",
+   "about": "FUBAR Labs - Hackerspace in North Brunswick, NJ We are now in our new space at 1510 Jersey Ave. Drop by to see the new space, help out or just to say hi. The first open hack of the month is our monthly member meeting.…",
+   "source": "FUBAR Labs (NJ hackerspace)",
+   "status": "listed",
+   "cancelReason": null,
+   "rsvp": {
+    "going": 2,
+    "max": 0,
+    "waitlist": 0,
+    "full": false
+   },
+   "tracks": [],
+   "lat": 40.454,
+   "lng": -74.477,
+   "firstSeen": "2026-12-13T19:36-05:00",
+   "seq": 0
+  },
+  {
    "id": "4b29a67ae135",
    "title": "Miami Health Tech Meetup: Health Tech Flock + Cycore",
    "start": "2026-12-17T22:30+00:00",
@@ -5036,7 +5218,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 110,
+    "going": 112,
     "max": 0,
     "waitlist": 0,
     "full": false,
@@ -5075,7 +5257,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 64,
+    "going": 67,
     "max": 0,
     "waitlist": 0,
     "full": false,
@@ -5361,7 +5543,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 72,
+    "going": 73,
     "max": 0,
     "waitlist": 0,
     "full": false,
@@ -5725,6 +5907,43 @@
    "seq": 0
   },
   {
+   "id": "f96b5a127bd7",
+   "title": "Governing AI Engineering: Identity, Control, and Auditability",
+   "start": "2026-12-19T14:30-05:00",
+   "end": "2026-12-19T16:30-05:00",
+   "allDay": false,
+   "tz": "America/New_York",
+   "venue": "Location on listing",
+   "online": false,
+   "city": "East Brunswick",
+   "country": "United States",
+   "metro": "East Brunswick",
+   "state": "NJ",
+   "format": "In person",
+   "cost": "Check listing",
+   "tags": [
+    "ai",
+    "cyber"
+   ],
+   "kind": "Meetup",
+   "url": "https://www.meetup.com/central-nj-data-science-meetup/events/317695716/",
+   "about": "Central NJ Data Science & AI Meetup Hi everyone, This is a quick reminder for our upcoming Central NJ Data Science & AI Meetup session on Saturday, December 9th at 2:30 PM at the East Brunswick Public Library! Featured…",
+   "source": "Central NJ Data Science & AI",
+   "status": "listed",
+   "cancelReason": null,
+   "rsvp": {
+    "going": 28,
+    "max": 60,
+    "waitlist": 0,
+    "full": false
+   },
+   "tracks": [],
+   "lat": 40.428,
+   "lng": -74.416,
+   "firstSeen": "2026-12-13T19:36-05:00",
+   "seq": 0
+  },
+  {
    "id": "74529c39491f",
    "title": "Breaking Models 🚨AI Security",
    "start": "2026-12-19T14:30-08:00",
@@ -5789,15 +6008,15 @@
    "status": "listed",
    "cancelReason": null,
    "tracks": [],
-   "lat": 38.779,
-   "lng": -77.186,
-   "firstSeen": "2026-11-26T18:39-05:00",
-   "seq": 1,
    "changes": [
     "Now Dec 19 at 5:00 PM (was Dec 19 at 5:30 PM)",
     "New venue: Hotel Belvoir Springfield"
    ],
-   "changedAt": "2026-12-12T15:07-05:00"
+   "changedAt": "2026-12-12T15:07-05:00",
+   "lat": 38.779,
+   "lng": -77.186,
+   "firstSeen": "2026-11-26T18:39-05:00",
+   "seq": 1
   },
   {
    "id": "eba35d9d11d6",
@@ -5970,6 +6189,46 @@
    "seq": 0
   },
   {
+   "id": "855935161f90",
+   "title": "Open Hack Night",
+   "start": "2026-12-20T13:30-05:00",
+   "end": "2026-12-20T15:30-05:00",
+   "allDay": false,
+   "tz": "America/New_York",
+   "venue": "Location on listing",
+   "online": false,
+   "city": "North Brunswick",
+   "country": "United States",
+   "metro": "North Brunswick",
+   "state": "NJ",
+   "format": "In person",
+   "cost": "Check listing",
+   "tags": [
+    "ai",
+    "cyber"
+   ],
+   "kind": "Meetup",
+   "url": "https://www.meetup.com/fubarlabs/events/317648500/",
+   "about": "FUBAR Labs - Hackerspace in North Brunswick, NJ Curious tinkerers, code-slingers, hardware hackers, and first-timers are all welcome at our weekly Sunday Open Hack ! Swing by our space with areas for community, 3D…",
+   "source": "FUBAR Labs (NJ hackerspace)",
+   "status": "listed",
+   "cancelReason": null,
+   "rsvp": {
+    "going": 2,
+    "max": 0,
+    "waitlist": 0,
+    "full": false
+   },
+   "tracks": [
+    "beginner",
+    "red"
+   ],
+   "lat": 40.454,
+   "lng": -74.477,
+   "firstSeen": "2026-12-13T19:36-05:00",
+   "seq": 0
+  },
+  {
    "id": "2bc1ef93d67f",
    "title": "Laser Cutter Safety Training",
    "start": "2026-12-20T14:00-08:00",
@@ -6034,11 +6293,11 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 58,
+    "going": 61,
     "max": 0,
     "waitlist": 0,
     "full": false,
-    "left": 42,
+    "left": 39,
     "near": false
    },
    "tracks": [],
@@ -6156,6 +6415,42 @@
     "Now Dec 21 at 12:00 PM (was Dec 21 at 2:00 PM)"
    ],
    "changedAt": "2026-12-10T22:31-05:00"
+  },
+  {
+   "id": "6fda82aef13a",
+   "title": "Woodworking Workshop",
+   "start": "2026-12-21T18:00-08:00",
+   "end": "2026-12-21T21:00-08:00",
+   "allDay": false,
+   "tz": "America/Los_Angeles",
+   "venue": "Location on listing",
+   "online": false,
+   "city": "San Francisco",
+   "country": "United States",
+   "metro": "San Francisco Bay Area",
+   "state": "CA",
+   "format": "In person",
+   "cost": "Check listing",
+   "tags": [
+    "cyber"
+   ],
+   "kind": "Meetup",
+   "url": "https://www.meetup.com/noisebridge/events/317666640/",
+   "about": "Noisebridge Hackerspace -please read the whole updated description!- Come to work on your own projects and get some feedback from your fellow woodchucks. We have a planer, drill presses, hand tools, a table saw, and…",
+   "source": "Noisebridge Hackerspace",
+   "status": "listed",
+   "cancelReason": null,
+   "rsvp": {
+    "going": 1,
+    "max": 10,
+    "waitlist": 0,
+    "full": false
+   },
+   "tracks": [],
+   "lat": 37.788,
+   "lng": -122.408,
+   "firstSeen": "2026-12-13T19:36-05:00",
+   "seq": 0
   },
   {
    "id": "42f0a38dc69d",
@@ -6517,6 +6812,42 @@
    "seq": 0
   },
   {
+   "id": "2965db945c03",
+   "title": "Our monthly Linux User Group Meeting....",
+   "start": "2026-12-23T19:30-05:00",
+   "end": "2026-12-23T21:30-05:00",
+   "allDay": false,
+   "tz": "America/New_York",
+   "venue": "Location on listing",
+   "online": false,
+   "city": "Wall",
+   "country": "United States",
+   "metro": "Wall",
+   "state": "NJ",
+   "format": "In person",
+   "cost": "Check listing",
+   "tags": [
+    "it"
+   ],
+   "kind": "Meetup",
+   "url": "https://www.meetup.com/njlinux/events/317530677/",
+   "about": "New Jersey Linux User Group Please join us the last Wednesday of each month for our evening online meeting where our members help one another improve their enterprise, projects, computers etc..... Our agenda: 7:30 …",
+   "source": "New Jersey Linux User Group",
+   "status": "listed",
+   "cancelReason": null,
+   "rsvp": {
+    "going": 3,
+    "max": 46,
+    "waitlist": 0,
+    "full": false
+   },
+   "tracks": [],
+   "lat": 40.174,
+   "lng": -74.09,
+   "firstSeen": "2026-12-13T19:36-05:00",
+   "seq": 0
+  },
+  {
    "id": "617dd6487d2c",
    "title": "Burbsec Northwest - Sponsors Welcome!",
    "start": "2026-12-24T18:00-06:00",
@@ -6813,6 +7144,42 @@
    "cancelledAt": "2026-12-04T22:06-05:00"
   },
   {
+   "id": "8a88a055b7cf",
+   "title": "Open Hack Night",
+   "start": "2026-12-24T19:30-05:00",
+   "end": "2026-12-24T21:00-05:00",
+   "allDay": false,
+   "tz": "America/New_York",
+   "venue": "Location on listing",
+   "online": false,
+   "city": "North Brunswick",
+   "country": "United States",
+   "metro": "North Brunswick",
+   "state": "NJ",
+   "format": "In person",
+   "cost": "Check listing",
+   "tags": [
+    "cyber"
+   ],
+   "kind": "Meetup",
+   "url": "https://www.meetup.com/fubarlabs/events/317709220/",
+   "about": "FUBAR Labs - Hackerspace in North Brunswick, NJ We are now in our new space at 1510 Jersey Ave. Drop by to see the new space, help out or just to say hi. The first open hack of the month is our monthly member meeting.…",
+   "source": "FUBAR Labs (NJ hackerspace)",
+   "status": "listed",
+   "cancelReason": null,
+   "rsvp": {
+    "going": 2,
+    "max": 0,
+    "waitlist": 0,
+    "full": false
+   },
+   "tracks": [],
+   "lat": 40.454,
+   "lng": -74.477,
+   "firstSeen": "2026-12-13T19:36-05:00",
+   "seq": 0
+  },
+  {
    "id": "ce66e22ff3d7",
    "title": "Study Hall / Work on CTFs",
    "start": "2026-12-26T11:00-05:00",
@@ -7097,6 +7464,46 @@
    "firstSeen": "2026-11-26T18:15-05:00",
    "seq": 1,
    "cancelledAt": "2026-12-07T18:50-05:00"
+  },
+  {
+   "id": "5beeefa2b210",
+   "title": "Open Hack Night",
+   "start": "2026-12-27T13:30-05:00",
+   "end": "2026-12-27T15:30-05:00",
+   "allDay": false,
+   "tz": "America/New_York",
+   "venue": "Location on listing",
+   "online": false,
+   "city": "North Brunswick",
+   "country": "United States",
+   "metro": "North Brunswick",
+   "state": "NJ",
+   "format": "In person",
+   "cost": "Check listing",
+   "tags": [
+    "ai",
+    "cyber"
+   ],
+   "kind": "Meetup",
+   "url": "https://www.meetup.com/fubarlabs/events/317739485/",
+   "about": "FUBAR Labs - Hackerspace in North Brunswick, NJ Curious tinkerers, code-slingers, hardware hackers, and first-timers are all welcome at our weekly Sunday Open Hack ! Swing by our space with areas for community, 3D…",
+   "source": "FUBAR Labs (NJ hackerspace)",
+   "status": "listed",
+   "cancelReason": null,
+   "rsvp": {
+    "going": 2,
+    "max": 0,
+    "waitlist": 0,
+    "full": false
+   },
+   "tracks": [
+    "beginner",
+    "red"
+   ],
+   "lat": 40.454,
+   "lng": -74.477,
+   "firstSeen": "2026-12-13T19:36-05:00",
+   "seq": 0
   },
   {
    "id": "0529212c8e1f",
@@ -7530,6 +7937,42 @@
    "firstSeen": "2026-11-26T22:47-05:00",
    "seq": 1,
    "cancelledAt": "2026-12-11T22:23-05:00"
+  },
+  {
+   "id": "191a5d546fdc",
+   "title": "Open Hack Night",
+   "start": "2026-12-31T19:30-05:00",
+   "end": "2026-12-31T21:00-05:00",
+   "allDay": false,
+   "tz": "America/New_York",
+   "venue": "Location on listing",
+   "online": false,
+   "city": "North Brunswick",
+   "country": "United States",
+   "metro": "North Brunswick",
+   "state": "NJ",
+   "format": "In person",
+   "cost": "Check listing",
+   "tags": [
+    "cyber"
+   ],
+   "kind": "Meetup",
+   "url": "https://www.meetup.com/fubarlabs/events/317795486/",
+   "about": "FUBAR Labs - Hackerspace in North Brunswick, NJ We are now in our new space at 1510 Jersey Ave. Drop by to see the new space, help out or just to say hi. The first open hack of the month is our monthly member meeting.…",
+   "source": "FUBAR Labs (NJ hackerspace)",
+   "status": "listed",
+   "cancelReason": null,
+   "rsvp": {
+    "going": 2,
+    "max": 0,
+    "waitlist": 0,
+    "full": false
+   },
+   "tracks": [],
+   "lat": 40.454,
+   "lng": -74.477,
+   "firstSeen": "2026-12-13T19:36-05:00",
+   "seq": 0
   },
   {
    "id": "80c0dd8e3835",
@@ -8498,10 +8941,56 @@
    "source": "Atlanta White Hat Hacking, The Acropolis Guard Meetup",
    "status": "listed",
    "cancelReason": null,
+   "rsvp": {
+    "going": 1,
+    "max": 0,
+    "waitlist": 0,
+    "full": false
+   },
    "tracks": [],
    "lat": 33.946,
    "lng": -84.334,
    "firstSeen": "2026-11-26T18:15-05:00",
+   "seq": 0
+  },
+  {
+   "id": "f26293c73641",
+   "title": "Open Hack Night",
+   "start": "2027-01-03T13:30-05:00",
+   "end": "2027-01-03T15:30-05:00",
+   "allDay": false,
+   "tz": "America/New_York",
+   "venue": "Location on listing",
+   "online": false,
+   "city": "North Brunswick",
+   "country": "United States",
+   "metro": "North Brunswick",
+   "state": "NJ",
+   "format": "In person",
+   "cost": "Check listing",
+   "tags": [
+    "ai",
+    "cyber"
+   ],
+   "kind": "Meetup",
+   "url": "https://www.meetup.com/fubarlabs/events/tpgzztykccbfb/",
+   "about": "FUBAR Labs - Hackerspace in North Brunswick, NJ Curious tinkerers, code-slingers, hardware hackers, and first-timers are all welcome at our weekly Sunday Open Hack ! Swing by our space with areas for community, 3D…",
+   "source": "FUBAR Labs (NJ hackerspace)",
+   "status": "listed",
+   "cancelReason": null,
+   "rsvp": {
+    "going": 2,
+    "max": 0,
+    "waitlist": 0,
+    "full": false
+   },
+   "tracks": [
+    "beginner",
+    "red"
+   ],
+   "lat": 40.454,
+   "lng": -74.477,
+   "firstSeen": "2026-12-13T19:36-05:00",
    "seq": 0
   },
   {
@@ -9527,7 +10016,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 6,
+    "going": 7,
     "max": 0,
     "waitlist": 0,
     "full": false,
@@ -10425,14 +10914,14 @@
    "status": "listed",
    "cancelReason": null,
    "tracks": [],
-   "lat": 42.584,
-   "lng": -71.804,
-   "firstSeen": "2026-11-29T00:51-05:00",
-   "seq": 2,
    "changes": [
     "Back on after being cancelled"
    ],
-   "changedAt": "2026-12-13T04:17-05:00"
+   "changedAt": "2026-12-13T04:17-05:00",
+   "lat": 42.584,
+   "lng": -71.804,
+   "firstSeen": "2026-11-29T00:51-05:00",
+   "seq": 2
   },
   {
    "id": "4a68f8b9f50f",
@@ -10527,6 +11016,39 @@
    "seq": 0
   },
   {
+   "id": "28629b45a6f4",
+   "title": "Intro to 3D Printing",
+   "start": "2027-01-17T13:00-05:00",
+   "end": "2027-01-17T15:30-05:00",
+   "allDay": false,
+   "tz": "America/New_York",
+   "venue": "2247 Babcock Blvd",
+   "online": false,
+   "city": "Pittsburgh",
+   "country": "United States",
+   "metro": "Pittsburgh",
+   "state": "PA",
+   "format": "In person",
+   "cost": "Check listing",
+   "tags": [
+    "cyber"
+   ],
+   "kind": "Meetup",
+   "url": "https://www.meetup.com/hackersguild/events/317811467/",
+   "about": "Hackers Guild New to 3D printing? This session walks through how the Guild's printers work, how a digital model becomes a physical object (slicing, materials, settings), and what to know before your first print.…",
+   "source": "Hackers Guild",
+   "status": "listed",
+   "cancelReason": null,
+   "tracks": [
+    "beginner",
+    "red"
+   ],
+   "lat": 40.441,
+   "lng": -80.003,
+   "firstSeen": "2026-12-13T19:36-05:00",
+   "seq": 0
+  },
+  {
    "id": "8ba612eb3137",
    "title": "Intro to 3D Printing",
    "start": "2027-01-17T13:00-05:00",
@@ -10548,8 +11070,8 @@
    "url": "https://www.meetup.com/hackersguild/events/jrtrbvykccbwb/",
    "about": "Hackers Guild New to 3D printing? This session walks through how the Guild's printers work, how a digital model becomes a physical object (slicing, materials, settings), and what to know before your first print.…",
    "source": "Hackers Guild",
-   "status": "listed",
-   "cancelReason": null,
+   "status": "cancelled",
+   "cancelReason": "No longer listed by the organizer",
    "tracks": [
     "beginner",
     "red"
@@ -10557,7 +11079,8 @@
    "lat": 40.441,
    "lng": -80.003,
    "firstSeen": "2026-11-26T18:15-05:00",
-   "seq": 0
+   "seq": 1,
+   "cancelledAt": "2026-12-13T19:36-05:00"
   },
   {
    "id": "4ec284774b5e",
@@ -11900,7 +12423,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 69,
+    "going": 72,
     "max": 0,
     "waitlist": 0,
     "full": false,
@@ -11938,7 +12461,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 3,
+    "going": 10,
     "max": 0,
     "waitlist": 0,
     "full": false,
@@ -12277,6 +12800,36 @@
    "lng": -89.384,
    "firstSeen": "2026-11-25T22:46-05:00",
    "seq": 2
+  },
+  {
+   "id": "1d5e3bd91479",
+   "title": "Our monthly Linux User Group Meeting....",
+   "start": "2027-01-27T19:30-05:00",
+   "end": "2027-01-27T21:30-05:00",
+   "allDay": false,
+   "tz": "America/New_York",
+   "venue": "Location on listing",
+   "online": false,
+   "city": "Wall",
+   "country": "United States",
+   "metro": "Wall",
+   "state": "NJ",
+   "format": "In person",
+   "cost": "Check listing",
+   "tags": [
+    "it"
+   ],
+   "kind": "Meetup",
+   "url": "https://www.meetup.com/njlinux/events/gbchrtykccbkc/",
+   "about": "New Jersey Linux User Group Please join us the last Wednesday of each month for our evening online meeting where our members help one another improve their enterprise, projects, computers etc..... Our agenda: 7:30 …",
+   "source": "New Jersey Linux User Group",
+   "status": "listed",
+   "cancelReason": null,
+   "tracks": [],
+   "lat": 40.174,
+   "lng": -74.09,
+   "firstSeen": "2026-12-13T19:36-05:00",
+   "seq": 0
   },
   {
    "id": "378bdd13089c",
@@ -14900,6 +15453,36 @@
    "seq": 0
   },
   {
+   "id": "44f70b940711",
+   "title": "First Discussion at Cafe Intermezzo (Dunwoody): The Apple FBI iPhone case",
+   "start": "2027-02-21T09:30-05:00",
+   "end": "2027-02-21T11:15-05:00",
+   "allDay": false,
+   "tz": "America/New_York",
+   "venue": "Location on listing",
+   "online": false,
+   "city": "Dunwoody",
+   "country": "United States",
+   "metro": "Dunwoody",
+   "state": "GA",
+   "format": "In person",
+   "cost": "Check listing",
+   "tags": [
+    "cyber"
+   ],
+   "kind": "Meetup",
+   "url": "https://www.meetup.com/atlanta-white-hat-hacking-the-acropolis-guard-meetup/events/mkrjslykcdbcc/",
+   "about": "Atlanta White Hat Hacking, The Acropolis Guard Meetup Cafe Intermezzo off Ashford Dunwoody, across the street from Perimeter Mall, is accessible by MARTA (take the red-line to Dunwoody Station, walk through the mall…",
+   "source": "Atlanta White Hat Hacking, The Acropolis Guard Meetup",
+   "status": "listed",
+   "cancelReason": null,
+   "tracks": [],
+   "lat": 33.946,
+   "lng": -84.334,
+   "firstSeen": "2026-12-13T19:36-05:00",
+   "seq": 0
+  },
+  {
    "title": "The Official Cybersecurity Summit: New York (spring)",
    "venue": "Sheraton New York Times Square",
    "format": "In person",
@@ -15126,6 +15709,36 @@
    "lat": 29.425,
    "lng": -98.495,
    "firstSeen": "2026-12-06T13:44-05:00",
+   "seq": 0
+  },
+  {
+   "id": "23a228faf350",
+   "title": "Our monthly Linux User Group Meeting....",
+   "start": "2027-02-24T19:30-05:00",
+   "end": "2027-02-24T21:30-05:00",
+   "allDay": false,
+   "tz": "America/New_York",
+   "venue": "Location on listing",
+   "online": false,
+   "city": "Wall",
+   "country": "United States",
+   "metro": "Wall",
+   "state": "NJ",
+   "format": "In person",
+   "cost": "Check listing",
+   "tags": [
+    "it"
+   ],
+   "kind": "Meetup",
+   "url": "https://www.meetup.com/njlinux/events/gbchrtykcdbgc/",
+   "about": "New Jersey Linux User Group Please join us the last Wednesday of each month for our evening online meeting where our members help one another improve their enterprise, projects, computers etc..... Our agenda: 7:30 …",
+   "source": "New Jersey Linux User Group",
+   "status": "listed",
+   "cancelReason": null,
+   "tracks": [],
+   "lat": 40.174,
+   "lng": -74.09,
+   "firstSeen": "2026-12-13T19:36-05:00",
    "seq": 0
   },
   {
@@ -17205,6 +17818,36 @@
    "seq": 0
   },
   {
+   "id": "d8eacca80e06",
+   "title": "Our monthly Linux User Group Meeting....",
+   "start": "2027-03-24T19:30-04:00",
+   "end": "2027-03-24T21:30-04:00",
+   "allDay": false,
+   "tz": "America/New_York",
+   "venue": "Location on listing",
+   "online": false,
+   "city": "Wall",
+   "country": "United States",
+   "metro": "Wall",
+   "state": "NJ",
+   "format": "In person",
+   "cost": "Check listing",
+   "tags": [
+    "it"
+   ],
+   "kind": "Meetup",
+   "url": "https://www.meetup.com/njlinux/events/gbchrtykcfbgc/",
+   "about": "New Jersey Linux User Group Please join us the last Wednesday of each month for our evening online meeting where our members help one another improve their enterprise, projects, computers etc..... Our agenda: 7:30 …",
+   "source": "New Jersey Linux User Group",
+   "status": "listed",
+   "cancelReason": null,
+   "tracks": [],
+   "lat": 40.174,
+   "lng": -74.09,
+   "firstSeen": "2026-12-13T19:36-05:00",
+   "seq": 0
+  },
+  {
    "id": "89559fa95a16",
    "title": "AI Builders Dubai - Mar 25",
    "start": "2027-03-25T14:00+00:00",
@@ -18690,6 +19333,36 @@
    "seq": 0
   },
   {
+   "id": "fbbcb2628cf4",
+   "title": "Vintage Computer Festival 2o16",
+   "start": "2027-04-16T09:30-04:00",
+   "end": "2027-04-18T17:30-04:00",
+   "allDay": false,
+   "tz": "America/New_York",
+   "venue": "Location on listing",
+   "online": false,
+   "city": "Wall",
+   "country": "United States",
+   "metro": "Wall",
+   "state": "NJ",
+   "format": "In person",
+   "cost": "Free",
+   "tags": [
+    "it"
+   ],
+   "kind": "Meetup",
+   "url": "https://www.meetup.com/njlinux/events/vjfpglykcgbvb/",
+   "about": "New Jersey Linux User Group Vintage Computer Festival East is a hands-on, family-friendly celebration of computer history. It offers a book sale, classes, consignment sale, exhibit hall, food, lectures, museum tours…",
+   "source": "New Jersey Linux User Group",
+   "status": "listed",
+   "cancelReason": null,
+   "tracks": [],
+   "lat": 40.174,
+   "lng": -74.09,
+   "firstSeen": "2026-12-13T19:36-05:00",
+   "seq": 0
+  },
+  {
    "id": "4d7d6adc43a2",
    "title": "WiCyS Austin Affiliate | Monthly Social",
    "start": "2027-04-17T09:00-05:00",
@@ -19089,6 +19762,36 @@
    "lat": 29.425,
    "lng": -98.495,
    "firstSeen": "2026-12-06T13:44-05:00",
+   "seq": 0
+  },
+  {
+   "id": "53b1c48e7356",
+   "title": "Our monthly Linux User Group Meeting....",
+   "start": "2027-04-28T19:30-04:00",
+   "end": "2027-04-28T21:30-04:00",
+   "allDay": false,
+   "tz": "America/New_York",
+   "venue": "Location on listing",
+   "online": false,
+   "city": "Wall",
+   "country": "United States",
+   "metro": "Wall",
+   "state": "NJ",
+   "format": "In person",
+   "cost": "Check listing",
+   "tags": [
+    "it"
+   ],
+   "kind": "Meetup",
+   "url": "https://www.meetup.com/njlinux/events/gbchrtykcgblc/",
+   "about": "New Jersey Linux User Group Please join us the last Wednesday of each month for our evening online meeting where our members help one another improve their enterprise, projects, computers etc..... Our agenda: 7:30 …",
+   "source": "New Jersey Linux User Group",
+   "status": "listed",
+   "cancelReason": null,
+   "tracks": [],
+   "lat": 40.174,
+   "lng": -74.09,
+   "firstSeen": "2026-12-13T19:36-05:00",
    "seq": 0
   },
   {
@@ -20183,6 +20886,36 @@
    "seq": 0
   },
   {
+   "id": "5f672d181fb7",
+   "title": "Vintage Computer Festival",
+   "start": "2027-05-21T09:00-04:00",
+   "end": "2027-05-21T12:00-04:00",
+   "allDay": false,
+   "tz": "America/New_York",
+   "venue": "Location on listing",
+   "online": false,
+   "city": "Wall",
+   "country": "United States",
+   "metro": "Wall",
+   "state": "NJ",
+   "format": "In person",
+   "cost": "Free",
+   "tags": [
+    "it"
+   ],
+   "kind": "Meetup",
+   "url": "https://www.meetup.com/njlinux/events/cfgjqpykchbcc/",
+   "about": "New Jersey Linux User Group Vintage Computer Festival East is a hands-on, family-friendly celebration of computer history. It offers a book sale, classes, consignment sale, exhibit hall, food, lectures, museum tours…",
+   "source": "New Jersey Linux User Group",
+   "status": "listed",
+   "cancelReason": null,
+   "tracks": [],
+   "lat": 40.174,
+   "lng": -74.09,
+   "firstSeen": "2026-12-13T19:36-05:00",
+   "seq": 0
+  },
+  {
    "id": "02fc02acbccd",
    "title": "DevOpsCon San Diego",
    "start": "2027-05-24",
@@ -20328,6 +21061,36 @@
    "lat": 29.425,
    "lng": -98.495,
    "firstSeen": "2026-12-06T13:44-05:00",
+   "seq": 0
+  },
+  {
+   "id": "6e05d056d597",
+   "title": "Our monthly Linux User Group Meeting....",
+   "start": "2027-05-26T19:30-04:00",
+   "end": "2027-05-26T21:30-04:00",
+   "allDay": false,
+   "tz": "America/New_York",
+   "venue": "Location on listing",
+   "online": false,
+   "city": "Wall",
+   "country": "United States",
+   "metro": "Wall",
+   "state": "NJ",
+   "format": "In person",
+   "cost": "Check listing",
+   "tags": [
+    "it"
+   ],
+   "kind": "Meetup",
+   "url": "https://www.meetup.com/njlinux/events/gbchrtykchbjc/",
+   "about": "New Jersey Linux User Group Please join us the last Wednesday of each month for our evening online meeting where our members help one another improve their enterprise, projects, computers etc..... Our agenda: 7:30 …",
+   "source": "New Jersey Linux User Group",
+   "status": "listed",
+   "cancelReason": null,
+   "tracks": [],
+   "lat": 40.174,
+   "lng": -74.09,
+   "firstSeen": "2026-12-13T19:36-05:00",
    "seq": 0
   },
   {

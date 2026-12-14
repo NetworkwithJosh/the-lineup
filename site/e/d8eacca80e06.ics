@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Lineup//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:d8eacca80e06@the-lineup
+DTSTAMP:20261214T003959Z
+SEQUENCE:0
+DTSTART:20270324T233000Z
+DTEND:20270325T013000Z
+SUMMARY:Our monthly Linux User Group Meeting....
+LOCATION:Location on listing\, Wall\, United States
+DESCRIPTION:New Jersey Linux User Group Please join us the last Wednesday of each month for our evening online meeting where our members help one another improve their enterprise\, projects\, computers etc..... Our agenda: 7:30 … https://www.meetup.com/njlinux/events/gbchrtykcfbgc/
+STATUS:CONFIRMED
+URL:https://www.meetup.com/njlinux/events/gbchrtykcfbgc/
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Tomorrow
+END:VALARM
+END:VEVENT
+END:VCALENDAR
