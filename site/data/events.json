@@ -1,13 +1,13 @@
 {
- "generatedAt": "2026-12-14T04:42-05:00",
+ "generatedAt": "2026-12-14T10:44-05:00",
  "baselineAt": "2026-11-25T12:56-05:00",
  "scraperVersion": "2.6",
  "windowDays": 180,
- "count": 598,
+ "count": 601,
  "changes": {
-  "new": 134,
+  "new": 139,
   "updated": 13,
-  "cancelled": 14
+  "cancelled": 15
  },
  "sources": [
   {
@@ -52,11 +52,6 @@
    "events": 0
   },
   {
-   "source": "DC212 (DEF CON NYC)",
-   "ok": false,
-   "error": "HTTP Error 403: Forbidden"
-  },
-  {
    "source": "New York AI Forum",
    "ok": true,
    "events": 0
@@ -67,22 +62,7 @@
    "events": 0
   },
   {
-   "source": "Cybersecurity & AI Pros",
-   "ok": false,
-   "error": "HTTP Error 403: Forbidden"
-  },
-  {
    "source": "Cybersecurity and AI Usergroup",
-   "ok": true,
-   "events": 0
-  },
-  {
-   "source": "CyberMorris (NJ)",
-   "ok": false,
-   "error": "HTTP Error 403: Forbidden"
-  },
-  {
-   "source": "Jersey Shore Cyber Collective",
    "ok": true,
    "events": 0
   },
@@ -93,11 +73,6 @@
   },
   {
    "source": "Cybersecurity Careers",
-   "ok": true,
-   "events": 0
-  },
-  {
-   "source": "Women's Society of Cyberjutsu NY",
    "ok": true,
    "events": 0
   },
@@ -127,17 +102,7 @@
    "events": 0
   },
   {
-   "source": "Azure NYC",
-   "ok": true,
-   "events": 0
-  },
-  {
    "source": "NYC DevOps",
-   "ok": true,
-   "events": 0
-  },
-  {
-   "source": "NJ IT Support Professionals",
    "ok": true,
    "events": 0
   },
@@ -145,21 +110,6 @@
    "source": "NJ Business and Tech",
    "ok": true,
    "events": 10
-  },
-  {
-   "source": "New Jersey Red Hat Users",
-   "ok": false,
-   "error": "HTTP Error 403: Forbidden"
-  },
-  {
-   "source": "DevOps and Automation NJ",
-   "ok": true,
-   "events": 0
-  },
-  {
-   "source": "NJ Azure User Group",
-   "ok": true,
-   "events": 0
   },
   {
    "source": "DC215 (DEF CON Philly)",
@@ -190,11 +140,6 @@
    "source": "Boston Security Meetup",
    "ok": true,
    "events": 1
-  },
-  {
-   "source": "Boston Security Group",
-   "ok": true,
-   "events": 0
   },
   {
    "source": "OWASP Boston",
@@ -235,11 +180,6 @@
    "source": "DevSecCon SF Bay Area",
    "ok": true,
    "events": 2
-  },
-  {
-   "source": "Women in Security Silicon Valley",
-   "ok": true,
-   "events": 0
   },
   {
    "source": "ISSA Los Angeles",
@@ -307,26 +247,6 @@
    "events": 0
   },
   {
-   "source": "Women's Society of Cyberjutsu",
-   "ok": true,
-   "events": 0
-  },
-  {
-   "source": "Women in Cybersecurity Houston",
-   "ok": true,
-   "events": 0
-  },
-  {
-   "source": "AI Security Collective",
-   "ok": true,
-   "events": 0
-  },
-  {
-   "source": "Free Cyber Security Training",
-   "ok": true,
-   "events": 0
-  },
-  {
    "source": "Code Her Rising",
    "ok": true,
    "events": 0
@@ -335,11 +255,6 @@
    "source": "MeetCyber Women",
    "ok": true,
    "events": 0
-  },
-  {
-   "source": "Leading Cyber Ladies Toronto",
-   "ok": false,
-   "error": "HTTP Error 403: Forbidden"
   },
   {
    "source": "TAICO Toronto AI + Cyber",
@@ -353,16 +268,6 @@
   },
   {
    "source": "North Toronto Cloud & DevOps",
-   "ok": true,
-   "events": 0
-  },
-  {
-   "source": "SecTalks London",
-   "ok": true,
-   "events": 0
-  },
-  {
-   "source": "Cloud Security London",
    "ok": true,
    "events": 0
   },
@@ -397,19 +302,9 @@
    "events": 0
   },
   {
-   "source": "CSA Luxembourg",
-   "ok": false,
-   "error": "HTTP Error 403: Forbidden"
-  },
-  {
-   "source": "ISSA Brussels",
-   "ok": true,
-   "events": 0
-  },
-  {
    "source": "Div0 Singapore",
    "ok": true,
-   "events": 2
+   "events": 1
   },
   {
    "source": "OWASP New Zealand",
@@ -427,32 +322,7 @@
    "events": 0
   },
   {
-   "source": "Cyber Consulting Room Sydney",
-   "ok": true,
-   "events": 0
-  },
-  {
    "source": "Cyber Risk in Sydney",
-   "ok": true,
-   "events": 0
-  },
-  {
-   "source": "Sydney DevSecOps",
-   "ok": true,
-   "events": 0
-  },
-  {
-   "source": "Houston CyberSecurity (CSNP)",
-   "ok": true,
-   "events": 0
-  },
-  {
-   "source": "Austin Cybersecurity Professionals",
-   "ok": true,
-   "events": 0
-  },
-  {
-   "source": "San Antonio Cybersecurity (CSNP)",
    "ok": true,
    "events": 0
   },
@@ -462,27 +332,7 @@
    "events": 0
   },
   {
-   "source": "Dallas Cloud Security",
-   "ok": true,
-   "events": 0
-  },
-  {
-   "source": "Austin DFIR",
-   "ok": true,
-   "events": 0
-  },
-  {
-   "source": "Austin CyberSecurity (CSNP)",
-   "ok": true,
-   "events": 0
-  },
-  {
    "source": "DC512 (DEF CON Austin)",
-   "ok": true,
-   "events": 0
-  },
-  {
-   "source": "Dallas CyberSecurity (CSNP)",
    "ok": true,
    "events": 0
   },
@@ -503,11 +353,6 @@
   },
   {
    "source": "Atlanta IT Security Networking",
-   "ok": true,
-   "events": 0
-  },
-  {
-   "source": "Atlanta CyberSecurity (CSNP)",
    "ok": true,
    "events": 0
   },
@@ -537,11 +382,6 @@
    "events": 0
   },
   {
-   "source": "Charlotte CyberSecurity (CSNP)",
-   "ok": true,
-   "events": 0
-  },
-  {
    "source": "CyberUnity Charlotte",
    "ok": true,
    "events": 0
@@ -552,27 +392,12 @@
    "events": 3
   },
   {
-   "source": "Seattle CyberSecurity (CSNP)",
-   "ok": true,
-   "events": 0
-  },
-  {
-   "source": "Denver CyberSecurity (CSNP)",
-   "ok": true,
-   "events": 0
-  },
-  {
    "source": "CSA Denver",
    "ok": true,
    "events": 0
   },
   {
    "source": "STL Cyber (St. Louis)",
-   "ok": true,
-   "events": 0
-  },
-  {
-   "source": "OWASP Cleveland",
    "ok": true,
    "events": 0
   },
@@ -587,11 +412,6 @@
    "events": 0
   },
   {
-   "source": "Orlando CyberSecurity (CSNP)",
-   "ok": true,
-   "events": 0
-  },
-  {
    "source": "Tampa Splunk Security",
    "ok": true,
    "events": 0
@@ -602,27 +422,12 @@
    "events": 0
   },
   {
-   "source": "DC MD VA CISSP Group",
-   "ok": false,
-   "error": "HTTP Error 403: Forbidden"
-  },
-  {
    "source": "We Protect PHX",
    "ok": true,
    "events": 1
   },
   {
-   "source": "DC617 (Boston)",
-   "ok": false,
-   "error": "HTTP Error 403: Forbidden"
-  },
-  {
    "source": "AWS Boston",
-   "ok": true,
-   "events": 0
-  },
-  {
-   "source": "Chicago CyberSecurity (CSNP)",
    "ok": true,
    "events": 0
   },
@@ -648,22 +453,12 @@
    "events": 0
   },
   {
-   "source": "Indianapolis 2600",
-   "ok": false,
-   "error": "HTTP Error 403: Forbidden"
-  },
-  {
    "source": "Indianapolis Technology & Society",
    "ok": true,
    "events": 0
   },
   {
    "source": "Wasatch AppSec (OWASP Salt Lake City)",
-   "ok": true,
-   "events": 0
-  },
-  {
-   "source": "OKC InfoSec",
    "ok": true,
    "events": 0
   },
@@ -700,11 +495,6 @@
    "events": 1
   },
   {
-   "source": "TriCy Triangle Cyber",
-   "ok": true,
-   "events": 0
-  },
-  {
    "source": "Iowa InfoSec / SecDSM",
    "ok": true,
    "events": 3
@@ -721,11 +511,6 @@
   },
   {
    "source": "CSA Boston",
-   "ok": true,
-   "events": 0
-  },
-  {
-   "source": "Boston CyberSecurity (CSNP)",
    "ok": true,
    "events": 0
   },
@@ -846,11 +631,6 @@
    "note": "no upcoming events posted"
   },
   {
-   "source": "MUC:SEC (Munich)",
-   "ok": true,
-   "events": 0
-  },
-  {
    "source": "Security Ninjas Germany",
    "ok": true,
    "events": 0
@@ -887,29 +667,9 @@
    "events": 0
   },
   {
-   "source": "InfoSec Dublin",
-   "ok": true,
-   "events": 0
-  },
-  {
    "source": "Dub|Sec",
    "ok": true,
    "events": 1
-  },
-  {
-   "source": "OWASP Dublin",
-   "ok": true,
-   "events": 0
-  },
-  {
-   "source": "Barcelona Cybersecurity",
-   "ok": true,
-   "events": 0
-  },
-  {
-   "source": "Helsinki Security",
-   "ok": true,
-   "events": 0
   },
   {
    "source": "OWASP Singapore",
@@ -1025,11 +785,6 @@
    "source": "NJ Code & Coffee",
    "ok": true,
    "events": 1
-  },
-  {
-   "source": "NJ Tech Meetup",
-   "ok": true,
-   "events": 0
   },
   {
    "source": "Princeton Tech Meetup",
@@ -1534,8 +1289,8 @@
   {
    "source": "Eventbrite",
    "ok": true,
-   "events": 27,
-   "note": "search failed for TN/Nashville, TN/Knoxville, UT/Salt Lake City, VT/Burlington, WI/Milwaukee, WI/Madison, WY/Cheyenne"
+   "events": 31,
+   "note": "search failed for WI/Madison, WY/Cheyenne"
   }
  ],
  "events": [
@@ -1949,8 +1704,8 @@
    "url": "https://www.meetup.com/div0_sg/events/317492475/",
    "about": "Division Zero (Div0) – Singapore Cybersecurity Community All attendees must be pre-registered via LUMA ( by 5 December 2026, 2359 (SGT). — Another year down! Join us for a relaxed evening to close out 2026 with the…",
    "source": "Div0 Singapore",
-   "status": "listed",
-   "cancelReason": null,
+   "status": "cancelled",
+   "cancelReason": "No longer listed by the organizer",
    "rsvp": {
     "going": 16,
     "max": 0,
@@ -1961,7 +1716,8 @@
    "lat": 1.29,
    "lng": 103.852,
    "firstSeen": "2026-11-18T21:49-05:00",
-   "seq": 0
+   "seq": 1,
+   "cancelledAt": "2026-12-14T10:44-05:00"
   },
   {
    "id": "26542d687093",
@@ -2062,7 +1818,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 8,
+    "going": 9,
     "max": 0,
     "waitlist": 0,
     "full": false
@@ -2101,7 +1857,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 15,
+    "going": 14,
     "max": 0,
     "waitlist": 0,
     "full": false
@@ -2398,7 +2154,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 12,
+    "going": 13,
     "max": 0,
     "waitlist": 0,
     "full": false
@@ -3027,7 +2783,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 2,
+    "going": 3,
     "max": 0,
     "waitlist": 0,
     "full": false
@@ -3426,7 +3182,7 @@
     "max": 0,
     "waitlist": 0,
     "full": false,
-    "left": 68,
+    "left": 67,
     "near": false
    },
    "tracks": [],
@@ -4043,7 +3799,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 9,
+    "going": 10,
     "max": 0,
     "waitlist": 0,
     "full": false
@@ -4122,7 +3878,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 3,
+    "going": 4,
     "max": 0,
     "waitlist": 0,
     "full": false
@@ -4196,7 +3952,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 227,
+    "going": 230,
     "max": 0,
     "waitlist": 0,
     "full": false,
@@ -4404,7 +4160,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 3,
+    "going": 4,
     "max": 0,
     "waitlist": 0,
     "full": false
@@ -4586,7 +4342,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 23,
+    "going": 24,
     "max": 0,
     "waitlist": 0,
     "full": false
@@ -4912,7 +4668,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 109,
+    "going": 110,
     "max": 136,
     "waitlist": 0,
     "full": false
@@ -5561,7 +5317,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 10,
+    "going": 11,
     "max": 0,
     "waitlist": 0,
     "full": false
@@ -5882,8 +5638,8 @@
    "url": "https://www.eventbrite.com/e/nyc-cybersecurity-infosec-social-mixer-every-friday-7pm-tickets-1507681508979",
    "about": "Calling all cybersecurity professionals, ethical hackers, SOC analysts",
    "source": "Eventbrite",
-   "status": "cancelled",
-   "cancelReason": "No longer listed by the organizer",
+   "status": "listed",
+   "cancelReason": null,
    "tracks": [
     "blue",
     "red"
@@ -5891,8 +5647,11 @@
    "lat": 40.713,
    "lng": -74.006,
    "firstSeen": "2026-12-12T15:07-05:00",
-   "seq": 1,
-   "cancelledAt": "2026-12-14T04:42-05:00"
+   "seq": 2,
+   "changes": [
+    "Back on after being cancelled"
+   ],
+   "changedAt": "2026-12-14T10:44-05:00"
   },
   {
    "id": "05937049c665",
@@ -6424,11 +6183,11 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 61,
+    "going": 62,
     "max": 0,
     "waitlist": 0,
     "full": false,
-    "left": 39,
+    "left": 38,
     "near": false
    },
    "tracks": [],
@@ -6895,7 +6654,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 2,
+    "going": 3,
     "max": 0,
     "waitlist": 0,
     "full": false
@@ -9122,6 +8881,42 @@
    "seq": 0
   },
   {
+   "id": "75924fa356f0",
+   "title": "First Discussion at Cafe Intermezzo (Dunwoody): The Apple FBI iPhone case",
+   "start": "2027-01-03T09:30-05:00",
+   "end": "2027-01-03T11:15-05:00",
+   "allDay": false,
+   "tz": "America/New_York",
+   "venue": "Location on listing",
+   "online": false,
+   "city": "Dunwoody",
+   "country": "United States",
+   "metro": "Dunwoody",
+   "state": "GA",
+   "format": "In person",
+   "cost": "Check listing",
+   "tags": [
+    "cyber"
+   ],
+   "kind": "Meetup",
+   "url": "https://www.meetup.com/atlanta-white-hat-hacking-the-acropolis-guard-meetup/events/317822755/",
+   "about": "Atlanta White Hat Hacking, The Acropolis Guard Meetup Cafe Intermezzo off Ashford Dunwoody, across the street from Perimeter Mall, is accessible by MARTA (take the red-line to Dunwoody Station, walk through the mall…",
+   "source": "Atlanta White Hat Hacking, The Acropolis Guard Meetup",
+   "status": "listed",
+   "cancelReason": null,
+   "rsvp": {
+    "going": 1,
+    "max": 0,
+    "waitlist": 0,
+    "full": false
+   },
+   "tracks": [],
+   "lat": 33.946,
+   "lng": -84.334,
+   "firstSeen": "2026-12-14T10:44-05:00",
+   "seq": 0
+  },
+  {
    "id": "4a4c1806c935",
    "title": "First Discussion at Cafe Intermezzo (Dunwoody): The Apple FBI iPhone case",
    "start": "2027-01-03T09:30-05:00",
@@ -9143,8 +8938,8 @@
    "url": "https://www.meetup.com/atlanta-white-hat-hacking-the-acropolis-guard-meetup/events/mkrjslykccbfb/",
    "about": "Atlanta White Hat Hacking, The Acropolis Guard Meetup Cafe Intermezzo off Ashford Dunwoody, across the street from Perimeter Mall, is accessible by MARTA (take the red-line to Dunwoody Station, walk through the mall…",
    "source": "Atlanta White Hat Hacking, The Acropolis Guard Meetup",
-   "status": "listed",
-   "cancelReason": null,
+   "status": "cancelled",
+   "cancelReason": "No longer listed by the organizer",
    "rsvp": {
     "going": 1,
     "max": 0,
@@ -9155,7 +8950,8 @@
    "lat": 33.946,
    "lng": -84.334,
    "firstSeen": "2026-11-26T18:15-05:00",
-   "seq": 0
+   "seq": 1,
+   "cancelledAt": "2026-12-14T10:44-05:00"
   },
   {
    "id": "f26293c73641",
@@ -10416,7 +10212,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 8,
+    "going": 9,
     "max": 0,
     "waitlist": 0,
     "full": false,
@@ -10427,6 +10223,36 @@
    "lat": 37.452,
    "lng": -122.178,
    "firstSeen": "2026-12-10T22:31-05:00",
+   "seq": 0
+  },
+  {
+   "id": "ebda7cf16f88",
+   "title": "FREE Party Trivia Night to Support Cyber Bytes  Foundation",
+   "start": "2027-01-12T18:00:00-05:00",
+   "end": "2027-01-12T20:00:00-05:00",
+   "allDay": false,
+   "tz": "America/New_York",
+   "venue": "Buffalo Mo's Tap & Grill",
+   "online": false,
+   "city": "Stafford",
+   "country": "United States",
+   "metro": "Stafford",
+   "state": "VA",
+   "format": "In person",
+   "cost": "Check listing",
+   "tags": [
+    "cyber"
+   ],
+   "kind": "Event",
+   "url": "https://www.eventbrite.com/e/free-party-trivia-night-to-support-cyber-bytes-foundation-tickets-2006265503127",
+   "about": "Join Go Local FXBG for trivia to help support Cyber Bytes  Foundation",
+   "source": "Eventbrite",
+   "status": "listed",
+   "cancelReason": null,
+   "tracks": [],
+   "lat": 38.422,
+   "lng": -77.408,
+   "firstSeen": "2026-12-14T10:44-05:00",
    "seq": 0
   },
   {
@@ -10487,7 +10313,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 36,
+    "going": 37,
     "max": 0,
     "waitlist": 0,
     "full": false,
@@ -10526,7 +10352,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 20,
+    "going": 21,
     "max": 0,
     "waitlist": 0,
     "full": false,
@@ -14764,6 +14590,37 @@
    "seq": 0
   },
   {
+   "id": "eb1f604b195e",
+   "title": "Global IT Innovations Summit 2027: Emerging Tech, AI, and Cybersecurity",
+   "start": "2027-02-10T08:00:00-06:00",
+   "end": "2027-02-12T16:00:00-06:00",
+   "allDay": false,
+   "tz": "America/Chicago",
+   "venue": "Schaumburg Corporate Center",
+   "online": false,
+   "city": "Schaumburg",
+   "country": "United States",
+   "metro": "Schaumburg",
+   "state": "IL",
+   "format": "In person",
+   "cost": "Check listing",
+   "tags": [
+    "cyber",
+    "ai"
+   ],
+   "kind": "Conference",
+   "url": "https://www.eventbrite.com/e/global-it-innovations-summit-2027-emerging-tech-ai-and-cybersecurity-tickets-1993721308102",
+   "about": "Dive into the latest IT trends, AI breakthroughs, and cyber defense at the Global IT Innovations Summit 2027—live and in person!",
+   "source": "Eventbrite",
+   "status": "listed",
+   "cancelReason": null,
+   "tracks": [],
+   "lat": 42.033,
+   "lng": -88.083,
+   "firstSeen": "2026-12-14T10:44-05:00",
+   "seq": 0
+  },
+  {
    "title": "Munich Cyber Security Conference 2027",
    "venue": "Chamber of Commerce (IHK)",
    "format": "In person",
@@ -15841,6 +15698,36 @@
    "lat": 45.52,
    "lng": -122.674,
    "firstSeen": "2026-11-26T18:15-05:00",
+   "seq": 0
+  },
+  {
+   "id": "eb1a42250709",
+   "title": "Apres-Cyber Slopes Summit 2027",
+   "start": "2027-02-24T08:00:00-07:00",
+   "end": "2027-02-26T17:00:00-07:00",
+   "allDay": false,
+   "tz": "America/Denver",
+   "venue": "Blair Education Center",
+   "online": false,
+   "city": "Park City",
+   "country": "United States",
+   "metro": "Park City",
+   "state": "UT",
+   "format": "In person",
+   "cost": "Check listing",
+   "tags": [
+    "cyber"
+   ],
+   "kind": "Conference",
+   "url": "https://www.eventbrite.com/e/apres-cyber-slopes-summit-2027-tickets-1993357419702",
+   "about": "Networking, Open Panel Discussions, Trainings, Briefings, AI Specialist, & More!",
+   "source": "Eventbrite",
+   "status": "listed",
+   "cancelReason": null,
+   "tracks": [],
+   "lat": 40.646,
+   "lng": -111.498,
+   "firstSeen": "2026-12-14T10:44-05:00",
    "seq": 0
   },
   {
