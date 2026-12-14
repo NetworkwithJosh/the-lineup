@@ -1,13 +1,13 @@
 {
- "generatedAt": "2026-12-13T20:56-05:00",
+ "generatedAt": "2026-12-14T04:42-05:00",
  "baselineAt": "2026-11-25T12:56-05:00",
  "scraperVersion": "2.6",
  "windowDays": 180,
  "count": 598,
  "changes": {
-  "new": 141,
-  "updated": 12,
-  "cancelled": 15
+  "new": 134,
+  "updated": 13,
+  "cancelled": 14
  },
  "sources": [
   {
@@ -1535,7 +1535,7 @@
    "source": "Eventbrite",
    "ok": true,
    "events": 27,
-   "note": "search failed for AL/Huntsville, AL/Birmingham, AZ/Phoenix, AZ/Tucson, CO/Denver, CO/Colorado Springs, DC/Washington, FL/Miami, FL/Tampa, HI/Honolulu, ID/Boise, IN/Indianapolis, KY/Louisville, KY/Lexington, MA/Boston, ME/Portland, MN/Minneapolis, MS/Jackson, NC/Charlotte, NC/Raleigh, NE/Omaha, NE/Lincoln, NJ/Newark, NJ/Princeton, NV/Las Vegas, NV/Reno, OH/Columbus, OH/Cleveland, OR/Portland, RI/Providence, SD/Sioux Falls, TX/Austin, TX/Dallas, VA/Arlington, VA/Richmond, WA/Seattle, WV/Charleston"
+   "note": "search failed for TN/Nashville, TN/Knoxville, UT/Salt Lake City, VT/Burlington, WI/Milwaukee, WI/Madison, WY/Cheyenne"
   }
  ],
  "events": [
@@ -1602,155 +1602,6 @@
    "seq": 0
   },
   {
-   "id": "f21d38320678",
-   "title": "First Discussion at Cafe Intermezzo (Dunwoody): The Apple FBI iPhone case",
-   "start": "2026-12-13T09:30-05:00",
-   "end": "2026-12-13T11:15-05:00",
-   "allDay": false,
-   "tz": "America/New_York",
-   "venue": "Location on listing",
-   "online": false,
-   "city": "Dunwoody",
-   "country": "United States",
-   "metro": "Dunwoody",
-   "state": "GA",
-   "format": "In person",
-   "cost": "Check listing",
-   "tags": [
-    "cyber"
-   ],
-   "kind": "Meetup",
-   "url": "https://www.meetup.com/atlanta-white-hat-hacking-the-acropolis-guard-meetup/events/317551090/",
-   "about": "Atlanta White Hat Hacking, The Acropolis Guard Meetup Cafe Intermezzo off Ashford Dunwoody, across the street from Perimeter Mall, is accessible by MARTA (take the red-line to Dunwoody Station, walk through the mall…",
-   "source": "Atlanta White Hat Hacking, The Acropolis Guard Meetup",
-   "status": "cancelled",
-   "cancelReason": "No longer listed by the organizer",
-   "rsvp": {
-    "going": 1,
-    "max": 0,
-    "waitlist": 0,
-    "full": false
-   },
-   "tracks": [],
-   "lat": 33.946,
-   "lng": -84.334,
-   "firstSeen": "2026-11-26T18:15-05:00",
-   "seq": 1,
-   "cancelledAt": "2026-12-13T19:36-05:00"
-  },
-  {
-   "id": "def30afb14cf",
-   "title": "Laser Cutter Safety Training",
-   "start": "2026-12-13T14:00-08:00",
-   "end": "2026-12-13T16:00-08:00",
-   "allDay": false,
-   "tz": "America/Los_Angeles",
-   "venue": "Location on listing",
-   "online": false,
-   "city": "San Francisco",
-   "country": "United States",
-   "metro": "San Francisco Bay Area",
-   "state": "CA",
-   "format": "In person",
-   "cost": "Check listing",
-   "tags": [
-    "cyber"
-   ],
-   "kind": "Meetup",
-   "url": "https://www.meetup.com/noisebridge/events/317558029/",
-   "about": "Noisebridge Hackerspace Learn how to be safe while using the laser cutter! We have a 150W, CO2 laser cutter with a 3 x 4 ft bed. This training is required to use the laser cutter because we don't want people setting our…",
-   "source": "Noisebridge Hackerspace",
-   "status": "cancelled",
-   "cancelReason": "No longer listed by the organizer",
-   "rsvp": {
-    "going": 4,
-    "max": 4,
-    "waitlist": 1,
-    "full": true
-   },
-   "tracks": [],
-   "lat": 37.788,
-   "lng": -122.408,
-   "firstSeen": "2026-12-01T05:11-05:00",
-   "seq": 1,
-   "cancelledAt": "2026-12-13T19:36-05:00"
-  },
-  {
-   "id": "a4a8b8d808af",
-   "title": "Coding without AI",
-   "start": "2026-12-13T16:00-08:00",
-   "end": "2026-12-13T18:00-08:00",
-   "allDay": false,
-   "tz": "America/Los_Angeles",
-   "venue": "Location on listing",
-   "online": false,
-   "city": "San Francisco",
-   "country": "United States",
-   "metro": "San Francisco Bay Area",
-   "state": "CA",
-   "format": "In person",
-   "cost": "Check listing",
-   "tags": [
-    "ai",
-    "cyber"
-   ],
-   "kind": "Meetup",
-   "url": "https://www.meetup.com/noisebridge/events/317730138/",
-   "about": "Noisebridge Hackerspace This is a meetup for people that want to practice writing code by hand without the use of AI. It's about keeping up our skills and bring back the fun of writing code. This is not an anti AI…",
-   "source": "Noisebridge Hackerspace",
-   "status": "listed",
-   "cancelReason": null,
-   "rsvp": {
-    "going": 17,
-    "max": 0,
-    "waitlist": 0,
-    "full": false
-   },
-   "tracks": [],
-   "lat": 37.788,
-   "lng": -122.408,
-   "firstSeen": "2026-12-06T21:53-05:00",
-   "seq": 0
-  },
-  {
-   "id": "e963dceb9e4b",
-   "title": "Locksport Workshop",
-   "start": "2026-12-13T19:00-05:00",
-   "end": "2026-12-13T21:00-05:00",
-   "allDay": false,
-   "tz": "America/New_York",
-   "venue": "Location on listing",
-   "online": false,
-   "city": "New York",
-   "country": "United States",
-   "metro": "New York area",
-   "state": "NY",
-   "format": "In person",
-   "cost": "Check listing",
-   "tags": [
-    "cyber"
-   ],
-   "kind": "Meetup",
-   "url": "https://www.meetup.com/hackmanhattan/events/317546312/",
-   "about": "Hack Manhattan A lockpicking workshop with tools provided from The Open Organisation Of Lockpickers, or TOOOL. Taught by a member at Hack Manhattan.",
-   "source": "Hack Manhattan",
-   "status": "listed",
-   "cancelReason": null,
-   "rsvp": {
-    "going": 4,
-    "max": 9,
-    "waitlist": 0,
-    "full": false
-   },
-   "tracks": [
-    "red"
-   ],
-   "lat": 40.713,
-   "lng": -74.006,
-   "firstSeen": "2026-11-28T21:38-05:00",
-   "seq": 0
-  },
-  {
    "id": "28e420369a23",
    "title": "Doing More with Limited Resources: Prioritizing Public Sector AI Projects",
    "start": "2026-12-14T09:00-08:00",
@@ -1776,7 +1627,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 4,
+    "going": 5,
     "max": 0,
     "waitlist": 0,
     "full": false
@@ -2172,7 +2023,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 17,
+    "going": 20,
     "max": 0,
     "waitlist": 0,
     "full": false
@@ -2289,7 +2140,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 10,
+    "going": 11,
     "max": 0,
     "waitlist": 0,
     "full": false
@@ -2367,7 +2218,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 5,
+    "going": 6,
     "max": 0,
     "waitlist": 0,
     "full": false
@@ -2478,7 +2329,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 10,
+    "going": 12,
     "max": 0,
     "waitlist": 0,
     "full": false
@@ -2622,7 +2473,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 5,
+    "going": 6,
     "max": 0,
     "waitlist": 0,
     "full": false
@@ -2839,7 +2690,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 18,
+    "going": 19,
     "max": 0,
     "waitlist": 0,
     "full": false
@@ -3136,7 +2987,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 104,
+    "going": 107,
     "max": 110,
     "waitlist": 0,
     "full": false
@@ -3216,7 +3067,7 @@
    "rsvp": {
     "going": 200,
     "max": 200,
-    "waitlist": 20,
+    "waitlist": 21,
     "full": true
    },
    "tracks": [],
@@ -4345,7 +4196,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 225,
+    "going": 227,
     "max": 0,
     "waitlist": 0,
     "full": false,
@@ -4773,7 +4624,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 19,
+    "going": 20,
     "max": 0,
     "waitlist": 0,
     "full": false
@@ -5061,7 +4912,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 108,
+    "going": 109,
     "max": 136,
     "waitlist": 0,
     "full": false
@@ -5420,7 +5271,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 112,
+    "going": 113,
     "max": 0,
     "waitlist": 0,
     "full": false,
@@ -5459,7 +5310,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 67,
+    "going": 69,
     "max": 0,
     "waitlist": 0,
     "full": false,
@@ -5630,7 +5481,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 12,
+    "going": 14,
     "max": 0,
     "waitlist": 0,
     "full": false
@@ -5783,7 +5634,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 73,
+    "going": 74,
     "max": 0,
     "waitlist": 0,
     "full": false,
@@ -6031,8 +5882,8 @@
    "url": "https://www.eventbrite.com/e/nyc-cybersecurity-infosec-social-mixer-every-friday-7pm-tickets-1507681508979",
    "about": "Calling all cybersecurity professionals, ethical hackers, SOC analysts",
    "source": "Eventbrite",
-   "status": "listed",
-   "cancelReason": null,
+   "status": "cancelled",
+   "cancelReason": "No longer listed by the organizer",
    "tracks": [
     "blue",
     "red"
@@ -6040,7 +5891,8 @@
    "lat": 40.713,
    "lng": -74.006,
    "firstSeen": "2026-12-12T15:07-05:00",
-   "seq": 0
+   "seq": 1,
+   "cancelledAt": "2026-12-14T04:42-05:00"
   },
   {
    "id": "05937049c665",
@@ -6068,7 +5920,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 0,
+    "going": 4,
     "max": 0,
     "waitlist": 0,
     "full": false,
@@ -6287,15 +6139,15 @@
    "status": "listed",
    "cancelReason": null,
    "tracks": [],
+   "lat": 38.779,
+   "lng": -77.186,
+   "firstSeen": "2026-11-26T18:39-05:00",
+   "seq": 1,
    "changes": [
     "Now Dec 19 at 5:00 PM (was Dec 19 at 5:30 PM)",
     "New venue: Hotel Belvoir Springfield"
    ],
-   "changedAt": "2026-12-12T15:07-05:00",
-   "lat": 38.779,
-   "lng": -77.186,
-   "firstSeen": "2026-11-26T18:39-05:00",
-   "seq": 1
+   "changedAt": "2026-12-12T15:07-05:00"
   },
   {
    "id": "eba35d9d11d6",
@@ -6732,6 +6584,43 @@
    "seq": 0
   },
   {
+   "id": "d551afdc01ef",
+   "title": "All things software infrastructure",
+   "start": "2026-12-21T19:00-08:00",
+   "end": "2026-12-21T20:30-08:00",
+   "allDay": false,
+   "tz": "America/Los_Angeles",
+   "venue": "Location on listing",
+   "online": false,
+   "city": "San Francisco",
+   "country": "United States",
+   "metro": "San Francisco Bay Area",
+   "state": "CA",
+   "format": "In person",
+   "cost": "Check listing",
+   "tags": [
+    "cyber",
+    "it"
+   ],
+   "kind": "Meetup",
+   "url": "https://www.meetup.com/noisebridge/events/317667210/",
+   "about": "Noisebridge Hackerspace Bring a laptop if you can. Meeting format: Introductions. Background & goals/interests for the meeting. Lesson or Demo Questions & Discussion Readings & Exercises, for future meetings Find past…",
+   "source": "Noisebridge Hackerspace",
+   "status": "listed",
+   "cancelReason": null,
+   "rsvp": {
+    "going": 2,
+    "max": 0,
+    "waitlist": 0,
+    "full": false
+   },
+   "tracks": [],
+   "lat": 37.788,
+   "lng": -122.408,
+   "firstSeen": "2026-12-14T04:42-05:00",
+   "seq": 0
+  },
+  {
    "id": "42f0a38dc69d",
    "title": "DC608 Coding Night",
    "start": "2026-12-21T19:30-06:00",
@@ -7115,7 +7004,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 3,
+    "going": 4,
     "max": 46,
     "waitlist": 0,
     "full": false
@@ -8143,6 +8032,42 @@
    "firstSeen": "2026-11-26T18:15-05:00",
    "seq": 1,
    "cancelledAt": "2026-12-11T22:23-05:00"
+  },
+  {
+   "id": "0db978467a40",
+   "title": "Hack Manhattan Open House",
+   "start": "2026-12-31T19:00-05:00",
+   "end": "2026-12-31T22:00-05:00",
+   "allDay": false,
+   "tz": "America/New_York",
+   "venue": "Location on listing",
+   "online": false,
+   "city": "New York",
+   "country": "United States",
+   "metro": "New York area",
+   "state": "NY",
+   "format": "In person",
+   "cost": "Check listing",
+   "tags": [
+    "cyber"
+   ],
+   "kind": "Meetup",
+   "url": "https://www.meetup.com/hackmanhattan/events/317794850/",
+   "about": "Hack Manhattan Bring your latest project and connect with local makers, creators, artists and more and learn about starting your own maker journey! Whether it's woodworking or electronics, programming or craftwork, Hack…",
+   "source": "Hack Manhattan",
+   "status": "listed",
+   "cancelReason": null,
+   "rsvp": {
+    "going": 1,
+    "max": 0,
+    "waitlist": 0,
+    "full": false
+   },
+   "tracks": [],
+   "lat": 40.713,
+   "lng": -74.006,
+   "firstSeen": "2026-12-14T04:42-05:00",
+   "seq": 0
   },
   {
    "id": "99462e140e53",
@@ -10491,7 +10416,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 4,
+    "going": 8,
     "max": 0,
     "waitlist": 0,
     "full": false,
@@ -10601,7 +10526,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 15,
+    "going": 20,
     "max": 0,
     "waitlist": 0,
     "full": false,
@@ -12798,7 +12723,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 73,
+    "going": 75,
     "max": 0,
     "waitlist": 0,
     "full": false,
@@ -18339,6 +18264,36 @@
    "lat": 45.52,
    "lng": -122.674,
    "firstSeen": "2026-11-26T18:15-05:00",
+   "seq": 0
+  },
+  {
+   "id": "eb0a813abd1e",
+   "title": "InfraGard's State of Cyber 2027",
+   "start": "2027-03-31T07:30:00-05:00",
+   "end": "2027-03-31T16:00:00-05:00",
+   "allDay": false,
+   "tz": "America/Chicago",
+   "venue": "Purser Center at Logan University",
+   "online": false,
+   "city": "Chesterfield",
+   "country": "United States",
+   "metro": "Chesterfield",
+   "state": "MO",
+   "format": "In person",
+   "cost": "Check listing",
+   "tags": [
+    "cyber"
+   ],
+   "kind": "Event",
+   "url": "https://www.eventbrite.com/e/infragards-state-of-cyber-2027-tickets-2006438682110",
+   "about": "Join St. Louis InfraGard for its annual cybersecurity conference at the Purser Center at Logan University.",
+   "source": "Eventbrite",
+   "status": "listed",
+   "cancelReason": null,
+   "tracks": [],
+   "lat": 38.658,
+   "lng": -90.568,
+   "firstSeen": "2026-12-14T04:42-05:00",
    "seq": 0
   },
   {
