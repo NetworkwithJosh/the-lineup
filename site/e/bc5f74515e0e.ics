@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Lineup//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:bc5f74515e0e@the-lineup
+DTSTAMP:20261214T015901Z
+SEQUENCE:0
+DTSTART:20270106T230000Z
+DTEND:20270107T020000Z
+SUMMARY:Great Deal or Costly Mistake? Deal Analysis & House Hacking
+LOCATION:Location on listing\, Charlotte\, United States
+DESCRIPTION:The Cash-Flow Breakfast Club – Charlotte NC REI Great deal or costly mistake? Learn to spot the difference before you buy. Kick off 2027 with Cashflow Breakfast Club Charlotte for an evening of real estate education… https://www.meetup.com/the-cash-flow-breakfast-club-charlotte-nc-rei/events/317677351/
+STATUS:CONFIRMED
+URL:https://www.meetup.com/the-cash-flow-breakfast-club-charlotte-nc-rei/events/317677351/
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Tomorrow
+END:VALARM
+END:VEVENT
+END:VCALENDAR

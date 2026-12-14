@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Lineup//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:398ccb824cbd@the-lineup
+DTSTAMP:20261214T015901Z
+SEQUENCE:0
+DTSTART:20270114T233000Z
+DTEND:20270115T010000Z
+SUMMARY:AI & Cybersecurity: New Threats\, New Defenses\, New Questions
+LOCATION:Location on listing\, Wichita\, United States
+DESCRIPTION:Wichita AI Club AI is reshaping cybersecurity\, creating new threats\, new defenses\, and important decisions for business leaders. Is your organization prepared? Joshua Saxe\, former AI security leader at Meta and… https://www.meetup.com/wichita-ai-club/events/317741343/
+STATUS:CONFIRMED
+URL:https://www.meetup.com/wichita-ai-club/events/317741343/
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Tomorrow
+END:VALARM
+END:VEVENT
+END:VCALENDAR

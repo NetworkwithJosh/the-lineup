@@ -1,11 +1,11 @@
 {
- "generatedAt": "2026-12-13T19:36-05:00",
+ "generatedAt": "2026-12-13T20:56-05:00",
  "baselineAt": "2026-11-25T12:56-05:00",
  "scraperVersion": "2.6",
  "windowDays": 180,
- "count": 589,
+ "count": 598,
  "changes": {
-  "new": 132,
+  "new": 141,
   "updated": 12,
   "cancelled": 15
  },
@@ -1082,6 +1082,11 @@
    "events": 6
   },
   {
+   "source": "AI for All Connecticut",
+   "ok": true,
+   "events": 1
+  },
+  {
    "source": "AI Security Engineers - Miami, FL",
    "ok": true,
    "events": 1
@@ -1100,6 +1105,11 @@
    "source": "Albany 2600",
    "ok": true,
    "events": 0
+  },
+  {
+   "source": "Atlanta Startup Networking & Pitch Group",
+   "ok": true,
+   "events": 1
   },
   {
    "source": "Atlanta White Hat Hacking, The Acropolis Guard Meetup",
@@ -1132,9 +1142,19 @@
    "events": 0
   },
   {
+   "source": "Chicago Startup Pitch & Networking Group",
+   "ok": true,
+   "events": 2
+  },
+  {
    "source": "Cloud Security Alliance- San Diego",
    "ok": true,
    "events": 0
+  },
+  {
+   "source": "Cloud Security Meetup New York",
+   "ok": true,
+   "events": 1
   },
   {
    "source": "Colorado Quantum",
@@ -1252,6 +1272,11 @@
    "events": 1
   },
   {
+   "source": "Milwaukee Information Security Group #milsec",
+   "ok": true,
+   "events": 1
+  },
+  {
    "source": "Noisebridge Hackerspace",
    "ok": true,
    "events": 10
@@ -1288,6 +1313,11 @@
   },
   {
    "source": "OWASP Phoenix Chapter",
+   "ok": true,
+   "events": 1
+  },
+  {
+   "source": "Pacific Hackers Meetup",
    "ok": true,
    "events": 1
   },
@@ -1377,7 +1407,22 @@
    "events": 4
   },
   {
+   "source": "The Cash-Flow Breakfast Club – Charlotte NC REI",
+   "ok": true,
+   "events": 1
+  },
+  {
    "source": "Unallocated Space",
+   "ok": true,
+   "events": 1
+  },
+  {
+   "source": "Wichita AI Club",
+   "ok": true,
+   "events": 1
+  },
+  {
+   "source": "Data Professionals of Wichita",
    "ok": true,
    "events": 1
   },
@@ -2127,7 +2172,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 16,
+    "going": 17,
     "max": 0,
     "waitlist": 0,
     "full": false
@@ -2138,6 +2183,84 @@
    "lat": 40.713,
    "lng": -74.006,
    "firstSeen": "2026-11-29T13:43-05:00",
+   "seq": 0
+  },
+  {
+   "id": "50c1cb240591",
+   "title": "Women in Tech: Founders & Professionals Networking Night",
+   "start": "2026-12-14T19:00-05:00",
+   "end": "2026-12-14T21:00-05:00",
+   "allDay": false,
+   "tz": "America/New_York",
+   "venue": "Location on listing",
+   "online": false,
+   "city": "Atlanta",
+   "country": "United States",
+   "metro": "Atlanta",
+   "state": "GA",
+   "format": "In person",
+   "cost": "Check listing",
+   "tags": [
+    "ai",
+    "cyber"
+   ],
+   "kind": "Meetup",
+   "url": "https://www.meetup.com/atlanta-startup-networking-pitch-group/events/317311541/",
+   "about": "Atlanta Startup Networking & Pitch Group ✨ To join this event, please make sure to book your ticket here 👉 Spaces are limited, and only registered guests with a ticket will be able to attend. Don’t miss out! Connect…",
+   "source": "Atlanta Startup Networking & Pitch Group",
+   "status": "listed",
+   "cancelReason": null,
+   "rsvp": {
+    "going": 8,
+    "max": 0,
+    "waitlist": 0,
+    "full": false
+   },
+   "tracks": [
+    "women"
+   ],
+   "lat": 33.754,
+   "lng": -84.39,
+   "firstSeen": "2026-12-13T20:56-05:00",
+   "seq": 0
+  },
+  {
+   "id": "736994a76d5b",
+   "title": "Women in Tech, Fintech, AI, Startups, Networking & Elevator Pitch",
+   "start": "2026-12-14T19:00-06:00",
+   "end": "2026-12-14T22:00-06:00",
+   "allDay": false,
+   "tz": "America/Chicago",
+   "venue": "Location on listing",
+   "online": false,
+   "city": "Chicago",
+   "country": "United States",
+   "metro": "Chicago",
+   "state": "IL",
+   "format": "In person",
+   "cost": "Check listing",
+   "tags": [
+    "ai",
+    "cyber"
+   ],
+   "kind": "Meetup",
+   "url": "https://www.meetup.com/chicago-startup-pitch-networking-group/events/317046378/",
+   "about": "Chicago Startup Pitch & Networking Group 🔔 Please Note: RSVP on Meetup does not guarantee entry . To attend, you must register through the official ticket link here: Join us for an empowering and insightful networking…",
+   "source": "Chicago Startup Pitch & Networking Group",
+   "status": "listed",
+   "cancelReason": null,
+   "rsvp": {
+    "going": 15,
+    "max": 0,
+    "waitlist": 0,
+    "full": false
+   },
+   "tracks": [
+    "women"
+   ],
+   "lat": 41.876,
+   "lng": -87.624,
+   "firstSeen": "2026-12-13T20:56-05:00",
    "seq": 0
   },
   {
@@ -2355,7 +2478,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 11,
+    "going": 10,
     "max": 0,
     "waitlist": 0,
     "full": false
@@ -4083,6 +4206,47 @@
    "seq": 0
   },
   {
+   "id": "b2c284e2cdac",
+   "title": "AI Security Features - Speaker: Prasad",
+   "start": "2026-12-16T19:00-05:00",
+   "end": "2026-12-16T20:00-05:00",
+   "allDay": false,
+   "tz": "America/New_York",
+   "venue": "Location on listing",
+   "online": false,
+   "city": "Stratford",
+   "country": "United States",
+   "metro": "Stratford",
+   "state": "CT",
+   "format": "In person",
+   "cost": "Free",
+   "tags": [
+    "ai",
+    "cyber"
+   ],
+   "kind": "Meetup",
+   "url": "https://www.meetup.com/ai-for-all-connecticut/events/317719300/",
+   "about": "AI for All Connecticut Who Should Attend AI developers, researchers, and data scientists Tech entrepreneurs and startup founders Business leaders exploring AI adoption Students and hobbyists interested in AI Why Join AI…",
+   "source": "AI for All Connecticut",
+   "status": "listed",
+   "cancelReason": null,
+   "rsvp": {
+    "going": 4,
+    "max": 10,
+    "waitlist": 0,
+    "full": false
+   },
+   "tracks": [
+    "beginner",
+    "ai",
+    "leaders"
+   ],
+   "lat": 41.192,
+   "lng": -73.13,
+   "firstSeen": "2026-12-13T20:56-05:00",
+   "seq": 0
+  },
+  {
    "id": "c9538f07309a",
    "title": "Fixer's Collective Manhattan Fixing Session",
    "start": "2026-12-16T19:00-05:00",
@@ -4181,7 +4345,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 223,
+    "going": 225,
     "max": 0,
     "waitlist": 0,
     "full": false,
@@ -4692,6 +4856,44 @@
    "lat": 41.876,
    "lng": -87.624,
    "firstSeen": "2026-11-17T14:12-05:00",
+   "seq": 0
+  },
+  {
+   "id": "4b82301ddf92",
+   "title": "MilSec Meetup: Holiday Capture the Flag",
+   "start": "2026-12-17T18:00-06:00",
+   "end": "2026-12-17T20:00-06:00",
+   "allDay": false,
+   "tz": "America/Chicago",
+   "venue": "Location on listing",
+   "online": false,
+   "city": "New Berlin",
+   "country": "United States",
+   "metro": "New Berlin",
+   "state": "WI",
+   "format": "In person",
+   "cost": "Check listing",
+   "tags": [
+    "cyber"
+   ],
+   "kind": "Meetup",
+   "url": "https://www.meetup.com/milsec/events/317774813/",
+   "about": "Milwaukee Information Security Group milsec Please join us this month for our last event of the year: the MilSec Meetup - Holiday Capture the Flag! We will be running a capture the flag event that will have challenges…",
+   "source": "Milwaukee Information Security Group #milsec",
+   "status": "listed",
+   "cancelReason": null,
+   "rsvp": {
+    "going": 8,
+    "max": 0,
+    "waitlist": 0,
+    "full": false
+   },
+   "tracks": [
+    "red"
+   ],
+   "lat": 42.976,
+   "lng": -88.108,
+   "firstSeen": "2026-12-13T20:56-05:00",
    "seq": 0
   },
   {
@@ -5404,6 +5606,44 @@
    "seq": 0
   },
   {
+   "id": "fb8934b5c374",
+   "title": "WinterHackingFest 2026",
+   "start": "2026-12-18T12:00-08:00",
+   "end": "2026-12-18T18:00-08:00",
+   "allDay": false,
+   "tz": "America/Los_Angeles",
+   "venue": "Location on listing",
+   "online": false,
+   "city": "San Francisco",
+   "country": "United States",
+   "metro": "San Francisco Bay Area",
+   "state": "CA",
+   "format": "In person",
+   "cost": "Check listing",
+   "tags": [
+    "cyber"
+   ],
+   "kind": "Meetup",
+   "url": "https://www.meetup.com/pacifichackers/events/317745041/",
+   "about": "Pacific Hackers Meetup Join Pacific Hackers for our last meetup of 2026! Note : The sponsor requires advance registration per their security team. It's time to wind down the year and celebrate the holiday season with…",
+   "source": "Pacific Hackers Meetup",
+   "status": "listed",
+   "cancelReason": null,
+   "rsvp": {
+    "going": 12,
+    "max": 0,
+    "waitlist": 0,
+    "full": false
+   },
+   "tracks": [
+    "red"
+   ],
+   "lat": 37.788,
+   "lng": -122.408,
+   "firstSeen": "2026-12-13T20:56-05:00",
+   "seq": 0
+  },
+  {
    "id": "80bbe7ecf33f",
    "title": "Avengers Doomsday Screening",
    "start": "2026-12-18T12:30+00:00",
@@ -5470,7 +5710,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 9,
+    "going": 10,
     "max": 0,
     "waitlist": 0,
     "full": false
@@ -5554,6 +5794,45 @@
    "lat": 33.97,
    "lng": -84.222,
    "firstSeen": "2026-12-03T07:38-05:00",
+   "seq": 0
+  },
+  {
+   "id": "8ebbaf021af9",
+   "title": "Leap Trace Consulting Happy Hour: Spotlight on DataHowz",
+   "start": "2026-12-18T18:00-05:00",
+   "end": "2026-12-18T19:00-05:00",
+   "allDay": false,
+   "tz": "America/New_York",
+   "venue": "Location on listing",
+   "online": false,
+   "city": "New York",
+   "country": "United States",
+   "metro": "New York area",
+   "state": "NY",
+   "format": "In person",
+   "cost": "Check listing",
+   "tags": [
+    "cyber",
+    "it"
+   ],
+   "kind": "Meetup",
+   "url": "https://www.meetup.com/cloud-security-meetup-new-york/events/317792785/",
+   "about": "Cloud Security Meetup New York ​🍸 NYC Tech \\ Cyber \\ Founder Crew: Let’s wrap up 2026 over drinks\\! 🚀 ​Stop by for an end-of-year Happy Hour at Porchlight (271 11th Ave, Chelsea) on Friday, Dec 18 from 6:00–7:00 PM.…",
+   "source": "Cloud Security Meetup New York",
+   "status": "listed",
+   "cancelReason": null,
+   "rsvp": {
+    "going": 1,
+    "max": 0,
+    "waitlist": 0,
+    "full": false
+   },
+   "tracks": [
+    "cloud"
+   ],
+   "lat": 40.713,
+   "lng": -74.006,
+   "firstSeen": "2026-12-13T20:56-05:00",
    "seq": 0
   },
   {
@@ -9185,6 +9464,37 @@
    "cancelledAt": "2026-12-07T18:50-05:00"
   },
   {
+   "id": "bc5f74515e0e",
+   "title": "Great Deal or Costly Mistake? Deal Analysis & House Hacking",
+   "start": "2027-01-06T18:00-05:00",
+   "end": "2027-01-06T21:00-05:00",
+   "allDay": false,
+   "tz": "America/New_York",
+   "venue": "Location on listing",
+   "online": false,
+   "city": "Charlotte",
+   "country": "United States",
+   "metro": "Charlotte",
+   "state": "NC",
+   "format": "In person",
+   "cost": "Check listing",
+   "tags": [
+    "ai",
+    "cyber"
+   ],
+   "kind": "Meetup",
+   "url": "https://www.meetup.com/the-cash-flow-breakfast-club-charlotte-nc-rei/events/317677351/",
+   "about": "The Cash-Flow Breakfast Club – Charlotte NC REI Great deal or costly mistake? Learn to spot the difference before you buy. Kick off 2027 with Cashflow Breakfast Club Charlotte for an evening of real estate education…",
+   "source": "The Cash-Flow Breakfast Club – Charlotte NC REI",
+   "status": "listed",
+   "cancelReason": null,
+   "tracks": [],
+   "lat": 35.227,
+   "lng": -80.843,
+   "firstSeen": "2026-12-13T20:56-05:00",
+   "seq": 0
+  },
+  {
    "id": "b498ca52898a",
    "title": "Hi, this is Gabe from help desk, can you download this malware?",
    "start": "2027-01-06T18:00-05:00",
@@ -9867,6 +10177,37 @@
    "seq": 0
   },
   {
+   "id": "61ed57c1171f",
+   "title": "BioTech and Pharma Startups, Investors & Professionals Networking Event",
+   "start": "2027-01-11T19:00-06:00",
+   "end": "2027-01-11T22:00-06:00",
+   "allDay": false,
+   "tz": "America/Chicago",
+   "venue": "Location on listing",
+   "online": false,
+   "city": "Chicago",
+   "country": "United States",
+   "metro": "Chicago",
+   "state": "IL",
+   "format": "In person",
+   "cost": "Check listing",
+   "tags": [
+    "ai",
+    "cyber"
+   ],
+   "kind": "Meetup",
+   "url": "https://www.meetup.com/chicago-startup-pitch-networking-group/events/317775438/",
+   "about": "Chicago Startup Pitch & Networking Group 🔔 Please Note: RSVP on Meetup does not guarantee entry . To attend, you must register through the official ticket link here: Come meet Biotech startups, investors, and…",
+   "source": "Chicago Startup Pitch & Networking Group",
+   "status": "listed",
+   "cancelReason": null,
+   "tracks": [],
+   "lat": 41.876,
+   "lng": -87.624,
+   "firstSeen": "2026-12-13T20:56-05:00",
+   "seq": 0
+  },
+  {
    "id": "c07c7b7b98ed",
    "title": "BioTech and Pharma Startups, Investors & Professionals NetworkingEvent",
    "start": "2027-01-11T19:00-06:00",
@@ -10260,7 +10601,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 14,
+    "going": 15,
     "max": 0,
     "waitlist": 0,
     "full": false,
@@ -10691,6 +11032,40 @@
    "lat": 41.876,
    "lng": -87.624,
    "firstSeen": "2026-12-04T05:49-05:00",
+   "seq": 0
+  },
+  {
+   "id": "398ccb824cbd",
+   "title": "AI & Cybersecurity: New Threats, New Defenses, New Questions",
+   "start": "2027-01-14T17:30-06:00",
+   "end": "2027-01-14T19:00-06:00",
+   "allDay": false,
+   "tz": "America/Chicago",
+   "venue": "Location on listing",
+   "online": false,
+   "city": "Wichita",
+   "country": "United States",
+   "metro": "Wichita",
+   "state": "KS",
+   "format": "In person",
+   "cost": "Check listing",
+   "tags": [
+    "ai",
+    "cyber"
+   ],
+   "kind": "Meetup",
+   "url": "https://www.meetup.com/wichita-ai-club/events/317741343/",
+   "about": "Wichita AI Club AI is reshaping cybersecurity, creating new threats, new defenses, and important decisions for business leaders. Is your organization prepared? Joshua Saxe, former AI security leader at Meta and…",
+   "source": "Wichita AI Club",
+   "status": "listed",
+   "cancelReason": null,
+   "tracks": [
+    "ai",
+    "leaders"
+   ],
+   "lat": 37.692,
+   "lng": -97.338,
+   "firstSeen": "2026-12-13T20:56-05:00",
    "seq": 0
   },
   {
@@ -12423,7 +12798,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 72,
+    "going": 73,
     "max": 0,
     "waitlist": 0,
     "full": false,
