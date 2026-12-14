@@ -25,6 +25,16 @@
       "found": "2026-11-26"
     },
     {
+      "slug": "ai-for-all-connecticut",
+      "name": "AI for All Connecticut",
+      "tags": [
+        "cyber"
+      ],
+      "home": "Stratford, CT",
+      "require_keywords": true,
+      "found": "2026-12-14"
+    },
+    {
       "slug": "ai-security-engineers-miami",
       "name": "AI Security Engineers - Miami, FL",
       "tags": [
@@ -63,6 +73,16 @@
       "home": "Albany, NY",
       "require_keywords": true,
       "found": "2026-11-26"
+    },
+    {
+      "slug": "atlanta-startup-networking-pitch-group",
+      "name": "Atlanta Startup Networking & Pitch Group",
+      "tags": [
+        "cyber"
+      ],
+      "home": "Atlanta, GA",
+      "require_keywords": true,
+      "found": "2026-12-14"
     },
     {
       "slug": "Atlanta-White-Hat-Hacking-The-Acropolis-Guard-Meetup",
@@ -125,6 +145,16 @@
       "found": "2026-11-29"
     },
     {
+      "slug": "chicago-startup-pitch-networking-group",
+      "name": "Chicago Startup Pitch & Networking Group",
+      "tags": [
+        "cyber"
+      ],
+      "home": "Chicago, IL",
+      "require_keywords": true,
+      "found": "2026-12-14"
+    },
+    {
       "slug": "Cloud-Security-Alliance-San-Diego",
       "name": "Cloud Security Alliance- San Diego",
       "tags": [
@@ -133,6 +163,16 @@
       "home": "San Diego, CA",
       "require_keywords": true,
       "found": "2026-11-26"
+    },
+    {
+      "slug": "cloud-security-meetup-new-york",
+      "name": "Cloud Security Meetup New York",
+      "tags": [
+        "cyber"
+      ],
+      "home": "New York, NY",
+      "require_keywords": true,
+      "found": "2026-12-14"
     },
     {
       "slug": "colorado-quantum",
@@ -365,6 +405,16 @@
       "found": "2026-11-29"
     },
     {
+      "slug": "milsec",
+      "name": "Milwaukee Information Security Group #milsec",
+      "tags": [
+        "cyber"
+      ],
+      "home": "New Berlin, WI",
+      "require_keywords": true,
+      "found": "2026-12-14"
+    },
+    {
       "slug": "noisebridge",
       "name": "Noisebridge Hackerspace",
       "tags": [
@@ -443,6 +493,16 @@
       "home": "Mesa, AZ",
       "require_keywords": true,
       "found": "2026-11-26"
+    },
+    {
+      "slug": "pacifichackers",
+      "name": "Pacific Hackers Meetup",
+      "tags": [
+        "cyber"
+      ],
+      "home": "San Francisco, CA",
+      "require_keywords": true,
+      "found": "2026-12-14"
     },
     {
       "slug": "rabbit-labs",
@@ -615,6 +675,16 @@
       "found": "2026-11-26"
     },
     {
+      "slug": "the-cash-flow-breakfast-club-charlotte-nc-rei",
+      "name": "The Cash-Flow Breakfast Club – Charlotte NC REI",
+      "tags": [
+        "cyber"
+      ],
+      "home": "Charlotte, NC",
+      "require_keywords": true,
+      "found": "2026-12-14"
+    },
+    {
       "slug": "unallocated-space",
       "name": "Unallocated Space",
       "tags": [
@@ -623,6 +693,26 @@
       "home": "Millersville, MD",
       "require_keywords": true,
       "found": "2026-12-06"
+    },
+    {
+      "slug": "wichita-ai-club",
+      "name": "Wichita AI Club",
+      "tags": [
+        "cyber"
+      ],
+      "home": "Wichita, KS",
+      "require_keywords": true,
+      "found": "2026-12-14"
+    },
+    {
+      "slug": "wichita-data-professionals",
+      "name": "Data Professionals of Wichita",
+      "tags": [
+        "cyber"
+      ],
+      "home": "Wichita, KS",
+      "require_keywords": true,
+      "found": "2026-12-14"
     },
     {
       "slug": "WIST-Dallas-Women-in-Security-and-Tech",
