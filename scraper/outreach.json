@@ -251,6 +251,26 @@
       "body": "Hey, I just wanted to let you know I'm running a free website called The Lineup (thelineup.dev) that lists cybersecurity, AI and IT meetups locally in people's areas. Saw your December 19 session on governing AI engineering, so I added your group this week. If there's anything coming up that isn't on Meetup, let me know and I'll be happy to add it. Just trying to help people find local groups where they can connect with others.\n\nThe Lineup",
       "status": "draft",
       "found": "2026-12-13"
+    },
+    {
+      "to": "kniveslikebutterflies@gmail.com",
+      "name": "DC212 (DEF CON NYC)",
+      "kind": "group",
+      "channel": "email (group point of contact listed on forum.defcon.org/node/231675)",
+      "subject": "DC212 meetup dates",
+      "body": "Hey,\n\nI just wanted to let you guys know that I'm running a website called The Lineup (thelineup.dev) that gives exposure to cybersecurity meetups that are local to people's areas, mostly NYC and NJ. I tried to list DC212, but since the Meetup group went private your dates don't come through.\n\nIf you're still meeting monthly and want new people to find you, send me the dates or a public page and I'll be happy to add them. Totally get it if you'd rather keep it members only. Just trying to get more cybersecurity people in NYC connected with groups like yours.\n\nThanks,\nThe Lineup",
+      "status": "draft",
+      "found": "2026-12-14"
+    },
+    {
+      "to": "",
+      "name": "CyberMorris (NJ)",
+      "kind": "group",
+      "channel": "Meetup message to organizers (meetup.com/cybermorris)",
+      "subject": "",
+      "body": "Hey, I just wanted to let you know I'm running a free website called The Lineup (thelineup.dev) that lists cybersecurity meetups locally in NJ and NYC. I tried to list CyberMorris, but since the group went private on Meetup your dates don't come through. If you want your meetups listed, send me the dates or a public link and I'll be happy to add them. If you'd rather keep it members only, no worries. Just trying to help people around Morristown find groups where they can connect with others.\n\nThe Lineup",
+      "status": "draft",
+      "found": "2026-12-14"
     }
   ],
   "test_sent": "2026-12-12",

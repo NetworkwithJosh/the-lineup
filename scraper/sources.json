@@ -103,13 +103,6 @@
       "home": "New York, NY"
     },
     {
-      "slug": "defcon212",
-      "name": "DC212 (DEF CON NYC)",
-      "tags": [
-        "cyber"
-      ]
-    },
-    {
       "slug": "artificial-intelligence-nyc",
       "name": "New York AI Forum",
       "tags": [
@@ -126,36 +119,12 @@
       "home": "New York, NY"
     },
     {
-      "slug": "cybersecurity-ai-pros",
-      "name": "Cybersecurity & AI Pros",
-      "tags": [
-        "cyber",
-        "ai"
-      ]
-    },
-    {
       "slug": "cybersecurity-and-ai-usergroup",
       "name": "Cybersecurity and AI Usergroup",
       "tags": [
         "cyber",
         "ai"
       ]
-    },
-    {
-      "slug": "cybermorris",
-      "name": "CyberMorris (NJ)",
-      "tags": [
-        "cyber"
-      ],
-      "home": "Morristown, NJ"
-    },
-    {
-      "slug": "jersey-shore-cyber-collective",
-      "name": "Jersey Shore Cyber Collective",
-      "tags": [
-        "cyber"
-      ],
-      "home": "Red Bank, NJ"
     },
     {
       "slug": "newark-cyber-security-for-control-systems",
@@ -168,14 +137,6 @@
     {
       "slug": "cybersecurity-careers",
       "name": "Cybersecurity Careers",
-      "tags": [
-        "cyber"
-      ],
-      "home": "New York, NY"
-    },
-    {
-      "slug": "Women-in-Cybersecurity-Information-Security-New-York",
-      "name": "Women's Society of Cyberjutsu NY",
       "tags": [
         "cyber"
       ],
@@ -224,14 +185,6 @@
       "home": "New York, NY"
     },
     {
-      "slug": "AzureNYC",
-      "name": "Azure NYC",
-      "tags": [
-        "it"
-      ],
-      "home": "New York, NY"
-    },
-    {
       "slug": "nycdevops",
       "name": "NYC DevOps",
       "tags": [
@@ -240,40 +193,8 @@
       "home": "New York, NY"
     },
     {
-      "slug": "nj-help-desk-it-support-networking",
-      "name": "NJ IT Support Professionals",
-      "tags": [
-        "it"
-      ],
-      "home": "Newark, NJ"
-    },
-    {
       "slug": "new-jersey-business-and-tech-meetup",
       "name": "NJ Business and Tech",
-      "tags": [
-        "it"
-      ],
-      "home": "Iselin, NJ"
-    },
-    {
-      "slug": "NorthernNJRHUG",
-      "name": "New Jersey Red Hat Users",
-      "tags": [
-        "it"
-      ],
-      "home": "Iselin, NJ"
-    },
-    {
-      "slug": "DevOpsandAutomationNJ",
-      "name": "DevOps and Automation NJ",
-      "tags": [
-        "it"
-      ],
-      "home": "Clifton, NJ"
-    },
-    {
-      "slug": "NJAzureUserGroup",
-      "name": "NJ Azure User Group",
       "tags": [
         "it"
       ],
@@ -326,14 +247,6 @@
         "cyber"
       ],
       "home": "Cambridge, MA"
-    },
-    {
-      "slug": "boston-security-group",
-      "name": "Boston Security Group",
-      "tags": [
-        "cyber"
-      ],
-      "home": "Boston, MA"
     },
     {
       "slug": "OWASPBoston",
@@ -400,14 +313,6 @@
         "cyber"
       ],
       "home": "San Francisco, CA"
-    },
-    {
-      "slug": "women-in-security-silicon-valley",
-      "name": "Women in Security Silicon Valley",
-      "tags": [
-        "cyber"
-      ],
-      "home": "San Jose, CA"
     },
     {
       "slug": "issa-la",
@@ -514,36 +419,6 @@
       "home": "Raleigh, NC"
     },
     {
-      "slug": "womenincybersecurity",
-      "name": "Women's Society of Cyberjutsu",
-      "tags": [
-        "cyber"
-      ]
-    },
-    {
-      "slug": "women-in-cybersecurity-information-security-houston",
-      "name": "Women in Cybersecurity Houston",
-      "tags": [
-        "cyber"
-      ],
-      "home": "Houston, TX"
-    },
-    {
-      "slug": "ai-security-collective",
-      "name": "AI Security Collective",
-      "tags": [
-        "cyber",
-        "ai"
-      ]
-    },
-    {
-      "slug": "free-cyber-security-training",
-      "name": "Free Cyber Security Training",
-      "tags": [
-        "cyber"
-      ]
-    },
-    {
       "slug": "desi-women-in-cybersecurity",
       "name": "Code Her Rising",
       "tags": [
@@ -556,14 +431,6 @@
       "tags": [
         "cyber"
       ]
-    },
-    {
-      "slug": "Cyber-Ladies-Toronto",
-      "name": "Leading Cyber Ladies Toronto",
-      "tags": [
-        "cyber"
-      ],
-      "home": "Toronto, Canada"
     },
     {
       "slug": "taico-toronto-artificial-intelligence-and-cybersecurity-org",
@@ -589,22 +456,6 @@
         "it"
       ],
       "home": "Toronto, Canada"
-    },
-    {
-      "slug": "sectalks-london",
-      "name": "SecTalks London",
-      "tags": [
-        "cyber"
-      ],
-      "home": "London, United Kingdom"
-    },
-    {
-      "slug": "cloud-security-london",
-      "name": "Cloud Security London",
-      "tags": [
-        "cyber"
-      ],
-      "home": "London, United Kingdom"
     },
     {
       "slug": "london-security-engineering-group",
@@ -656,22 +507,6 @@
       "home": "Amsterdam, Netherlands"
     },
     {
-      "slug": "cloud-security-alliance-csa-luxembourg-chapter",
-      "name": "CSA Luxembourg",
-      "tags": [
-        "cyber"
-      ],
-      "home": "Luxembourg, Luxembourg"
-    },
-    {
-      "slug": "Information-Systems-Security-Assn-Brussels-EU-Chapter",
-      "name": "ISSA Brussels",
-      "tags": [
-        "cyber"
-      ],
-      "home": "Brussels, Belgium"
-    },
-    {
       "slug": "div0_sg",
       "name": "Div0 Singapore",
       "tags": [
@@ -704,14 +539,6 @@
       "home": "Brisbane, Australia"
     },
     {
-      "slug": "cyberconsultingroom",
-      "name": "Cyber Consulting Room Sydney",
-      "tags": [
-        "cyber"
-      ],
-      "home": "Sydney, Australia"
-    },
-    {
       "slug": "Cyber-Risk-in-Sydney",
       "name": "Cyber Risk in Sydney",
       "tags": [
@@ -720,65 +547,8 @@
       "home": "Sydney, Australia"
     },
     {
-      "slug": "sydney-aws-devsecops",
-      "name": "Sydney DevSecOps",
-      "tags": [
-        "cyber",
-        "it"
-      ],
-      "home": "Sydney, Australia"
-    },
-    {
-      "slug": "HoustonSecurity",
-      "name": "Houston CyberSecurity (CSNP)",
-      "tags": [
-        "cyber"
-      ],
-      "home": "Houston, TX"
-    },
-    {
-      "slug": "austin-cybersecurity-meetup",
-      "name": "Austin Cybersecurity Professionals",
-      "tags": [
-        "cyber"
-      ],
-      "home": "Austin, TX"
-    },
-    {
-      "slug": "cybersecurity",
-      "name": "San Antonio Cybersecurity (CSNP)",
-      "tags": [
-        "cyber"
-      ],
-      "home": "San Antonio, TX"
-    },
-    {
       "slug": "austin-cybersecurity-collective",
       "name": "Austin Cybersecurity Collective",
-      "tags": [
-        "cyber"
-      ],
-      "home": "Austin, TX"
-    },
-    {
-      "slug": "dallas-cloud-security-meetup",
-      "name": "Dallas Cloud Security",
-      "tags": [
-        "cyber"
-      ],
-      "home": "Dallas, TX"
-    },
-    {
-      "slug": "austin-infosec",
-      "name": "Austin DFIR",
-      "tags": [
-        "cyber"
-      ],
-      "home": "Austin, TX"
-    },
-    {
-      "slug": "austinsecurity",
-      "name": "Austin CyberSecurity (CSNP)",
       "tags": [
         "cyber"
       ],
@@ -791,14 +561,6 @@
         "cyber"
       ],
       "home": "Austin, TX"
-    },
-    {
-      "slug": "DallasSecurity",
-      "name": "Dallas CyberSecurity (CSNP)",
-      "tags": [
-        "cyber"
-      ],
-      "home": "Dallas, TX"
     },
     {
       "slug": "austin-ai-security-meetup-group",
@@ -829,14 +591,6 @@
     {
       "slug": "atlanta-it-security-networking-meetup-group",
       "name": "Atlanta IT Security Networking",
-      "tags": [
-        "cyber"
-      ],
-      "home": "Atlanta, GA"
-    },
-    {
-      "slug": "atlantasecurity",
-      "name": "Atlanta CyberSecurity (CSNP)",
       "tags": [
         "cyber"
       ],
@@ -883,14 +637,6 @@
       "home": "Raleigh, NC"
     },
     {
-      "slug": "charlottesecurity",
-      "name": "Charlotte CyberSecurity (CSNP)",
-      "tags": [
-        "cyber"
-      ],
-      "home": "Charlotte, NC"
-    },
-    {
       "slug": "cyberunity",
       "name": "CyberUnity Charlotte",
       "tags": [
@@ -905,22 +651,6 @@
         "cyber"
       ],
       "home": "Nashville, TN"
-    },
-    {
-      "slug": "SeattleSecurity",
-      "name": "Seattle CyberSecurity (CSNP)",
-      "tags": [
-        "cyber"
-      ],
-      "home": "Seattle, WA"
-    },
-    {
-      "slug": "denver-security",
-      "name": "Denver CyberSecurity (CSNP)",
-      "tags": [
-        "cyber"
-      ],
-      "home": "Denver, CO"
     },
     {
       "slug": "Denver-Cloud-Security-Alliance-Meetup",
@@ -939,14 +669,6 @@
       "home": "St. Louis, MO"
     },
     {
-      "slug": "owasp-cleveland-group",
-      "name": "OWASP Cleveland",
-      "tags": [
-        "cyber"
-      ],
-      "home": "Cleveland, OH"
-    },
-    {
       "slug": "centralflcitysec",
       "name": "Central FL CitySec (CitrusSec / CigarCitySec)",
       "tags": [
@@ -961,14 +683,6 @@
         "cyber"
       ],
       "home": "Tampa, FL"
-    },
-    {
-      "slug": "csnp-orlando-cybersecurity",
-      "name": "Orlando CyberSecurity (CSNP)",
-      "tags": [
-        "cyber"
-      ],
-      "home": "Orlando, FL"
     },
     {
       "slug": "tampa-splunk-security-meetup",
@@ -987,14 +701,6 @@
       "home": "Fort Myers, FL"
     },
     {
-      "slug": "DCCISSP",
-      "name": "DC MD VA CISSP Group",
-      "tags": [
-        "cyber"
-      ],
-      "home": "Arlington, VA"
-    },
-    {
       "slug": "We-Protect-PHX",
       "name": "We Protect PHX",
       "tags": [
@@ -1003,28 +709,12 @@
       "home": "Phoenix, AZ"
     },
     {
-      "slug": "defcon617",
-      "name": "DC617 (Boston)",
-      "tags": [
-        "cyber"
-      ],
-      "home": "Boston, MA"
-    },
-    {
       "slug": "The-Boston-Amazon-Web-Services-Meetup-Group",
       "name": "AWS Boston",
       "tags": [
         "it"
       ],
       "home": "Boston, MA"
-    },
-    {
-      "slug": "chicagosecurity",
-      "name": "Chicago CyberSecurity (CSNP)",
-      "tags": [
-        "cyber"
-      ],
-      "home": "Chicago, IL"
     },
     {
       "slug": "AWS-Chicago",
@@ -1059,14 +749,6 @@
       "home": "Jackson, MI"
     },
     {
-      "slug": "Indianapolis-2600-Computer-Security-InfoSec-Group",
-      "name": "Indianapolis 2600",
-      "tags": [
-        "cyber"
-      ],
-      "home": "Indianapolis, IN"
-    },
-    {
       "slug": "meetup-group-dckbmrby",
       "name": "Indianapolis Technology & Society",
       "tags": [
@@ -1083,14 +765,6 @@
         "cyber"
       ],
       "home": "Salt Lake City, UT"
-    },
-    {
-      "slug": "okcsec",
-      "name": "OKC InfoSec",
-      "tags": [
-        "cyber"
-      ],
-      "home": "Oklahoma City, OK"
     },
     {
       "slug": "reddirthackers",
@@ -1142,14 +816,6 @@
       "home": "Huntsville, AL"
     },
     {
-      "slug": "tricy-triangle-cyber-security",
-      "name": "TriCy Triangle Cyber",
-      "tags": [
-        "cyber"
-      ],
-      "home": "Raleigh, NC"
-    },
-    {
       "slug": "iowa-infosec",
       "name": "Iowa InfoSec / SecDSM",
       "tags": [
@@ -1176,14 +842,6 @@
     {
       "slug": "cloud-security-alliance-csa-boston",
       "name": "CSA Boston",
-      "tags": [
-        "cyber"
-      ],
-      "home": "Boston, MA"
-    },
-    {
-      "slug": "bostonsecurity",
-      "name": "Boston CyberSecurity (CSNP)",
       "tags": [
         "cyber"
       ],
@@ -1365,14 +1023,6 @@
       "home": "Berlin, Germany"
     },
     {
-      "slug": "muc-sec",
-      "name": "MUC:SEC (Munich)",
-      "tags": [
-        "cyber"
-      ],
-      "home": "Munich, Germany"
-    },
-    {
       "slug": "Trust-in-Tech-Cologne",
       "name": "Security Ninjas Germany",
       "tags": [
@@ -1431,44 +1081,12 @@
       "home": "Vancouver, Canada"
     },
     {
-      "slug": "infosec-dublin",
-      "name": "InfoSec Dublin",
-      "tags": [
-        "cyber"
-      ],
-      "home": "Dublin, Ireland"
-    },
-    {
       "slug": "dub-sec",
       "name": "Dub|Sec",
       "tags": [
         "cyber"
       ],
       "home": "Dublin, Ireland"
-    },
-    {
-      "slug": "OWASP-Dublin",
-      "name": "OWASP Dublin",
-      "tags": [
-        "cyber"
-      ],
-      "home": "Dublin, Ireland"
-    },
-    {
-      "slug": "Barcelona-Cybersecurity",
-      "name": "Barcelona Cybersecurity",
-      "tags": [
-        "cyber"
-      ],
-      "home": "Barcelona, Spain"
-    },
-    {
-      "slug": "helsinki-security-meetup",
-      "name": "Helsinki Security",
-      "tags": [
-        "cyber"
-      ],
-      "home": "Helsinki, Finland"
     },
     {
       "slug": "singapore-owasp-meetup-group",
@@ -1641,15 +1259,6 @@
         "it"
       ],
       "home": "Newark, NJ"
-    },
-    {
-      "slug": "njtech",
-      "name": "NJ Tech Meetup",
-      "tags": [
-        "it"
-      ],
-      "home": "Hoboken, NJ",
-      "require_keywords": true
     },
     {
       "slug": "princeton-tech",
@@ -1833,5 +1442,497 @@
     }
   ],
   "submissions_csv": "https://docs.google.com/spreadsheets/d/1At5JtqQWBX6r5Ac3Uhcl9QDB2MJsK1yBhEGjFuZIqyI/gviz/tq?tqx=out:csv&sheet=Approved",
-  "_note_submissions": "Published CSV of the Approved tab of the submissions sheet. Empty = off."
+  "_note_submissions": "Published CSV of the Approved tab of the submissions sheet. Empty = off.",
+  "_note_retired": "Not pulled. Groups with no event in over a year, or that went private on Meetup (feed 403). Discovery re-adds a dormant group automatically once it posts events again; move a private one back if it goes public.",
+  "retired_meetup_groups": [
+    {
+      "slug": "defcon212",
+      "name": "DC212 (DEF CON NYC)",
+      "tags": [
+        "cyber"
+      ],
+      "reason": "private Meetup group (calendar feed returns 403); last event 2026-06-19",
+      "retired": "2026-12-14"
+    },
+    {
+      "slug": "cybersecurity-ai-pros",
+      "name": "Cybersecurity & AI Pros",
+      "tags": [
+        "cyber",
+        "ai"
+      ],
+      "reason": "dormant: no event since 2022-03-31",
+      "retired": "2026-12-14"
+    },
+    {
+      "slug": "cybermorris",
+      "name": "CyberMorris (NJ)",
+      "tags": [
+        "cyber"
+      ],
+      "home": "Morristown, NJ",
+      "reason": "private Meetup group (calendar feed returns 403); last event 2026-10-22",
+      "retired": "2026-12-14"
+    },
+    {
+      "slug": "jersey-shore-cyber-collective",
+      "name": "Jersey Shore Cyber Collective",
+      "tags": [
+        "cyber"
+      ],
+      "home": "Red Bank, NJ",
+      "reason": "dormant: no event since 2025-07-24",
+      "retired": "2026-12-14"
+    },
+    {
+      "slug": "Women-in-Cybersecurity-Information-Security-New-York",
+      "name": "Women's Society of Cyberjutsu NY",
+      "tags": [
+        "cyber"
+      ],
+      "home": "New York, NY",
+      "reason": "dormant: no event since 2022-12-02",
+      "retired": "2026-12-14"
+    },
+    {
+      "slug": "AzureNYC",
+      "name": "Azure NYC",
+      "tags": [
+        "it"
+      ],
+      "home": "New York, NY",
+      "reason": "dormant: no event since 2023-05-11",
+      "retired": "2026-12-14"
+    },
+    {
+      "slug": "nj-help-desk-it-support-networking",
+      "name": "NJ IT Support Professionals",
+      "tags": [
+        "it"
+      ],
+      "home": "Newark, NJ",
+      "reason": "dormant: no event since 2024-12-16",
+      "retired": "2026-12-14"
+    },
+    {
+      "slug": "NorthernNJRHUG",
+      "name": "New Jersey Red Hat Users",
+      "tags": [
+        "it"
+      ],
+      "home": "Iselin, NJ",
+      "reason": "private Meetup group (calendar feed returns 403); last event 2026-10-08",
+      "retired": "2026-12-14"
+    },
+    {
+      "slug": "DevOpsandAutomationNJ",
+      "name": "DevOps and Automation NJ",
+      "tags": [
+        "it"
+      ],
+      "home": "Clifton, NJ",
+      "reason": "dormant: no event since 2019-03-06",
+      "retired": "2026-12-14"
+    },
+    {
+      "slug": "NJAzureUserGroup",
+      "name": "NJ Azure User Group",
+      "tags": [
+        "it"
+      ],
+      "home": "Iselin, NJ",
+      "reason": "dormant: no event since 2017-03-01",
+      "retired": "2026-12-14"
+    },
+    {
+      "slug": "boston-security-group",
+      "name": "Boston Security Group",
+      "tags": [
+        "cyber"
+      ],
+      "home": "Boston, MA",
+      "reason": "dormant: no event since 2016-03-10",
+      "retired": "2026-12-14"
+    },
+    {
+      "slug": "women-in-security-silicon-valley",
+      "name": "Women in Security Silicon Valley",
+      "tags": [
+        "cyber"
+      ],
+      "home": "San Jose, CA",
+      "reason": "dormant: no event since 2018-11-14",
+      "retired": "2026-12-14"
+    },
+    {
+      "slug": "womenincybersecurity",
+      "name": "Women's Society of Cyberjutsu",
+      "tags": [
+        "cyber"
+      ],
+      "reason": "dormant: no event since 2020-12-13",
+      "retired": "2026-12-14"
+    },
+    {
+      "slug": "women-in-cybersecurity-information-security-houston",
+      "name": "Women in Cybersecurity Houston",
+      "tags": [
+        "cyber"
+      ],
+      "home": "Houston, TX",
+      "reason": "dormant: no event since 2019-04-18",
+      "retired": "2026-12-14"
+    },
+    {
+      "slug": "ai-security-collective",
+      "name": "AI Security Collective",
+      "tags": [
+        "cyber",
+        "ai"
+      ],
+      "reason": "dormant: no event since 2025-11-26",
+      "retired": "2026-12-14"
+    },
+    {
+      "slug": "free-cyber-security-training",
+      "name": "Free Cyber Security Training",
+      "tags": [
+        "cyber"
+      ],
+      "reason": "dormant: no event since 2023-10-02",
+      "retired": "2026-12-14"
+    },
+    {
+      "slug": "Cyber-Ladies-Toronto",
+      "name": "Leading Cyber Ladies Toronto",
+      "tags": [
+        "cyber"
+      ],
+      "home": "Toronto, Canada",
+      "reason": "private Meetup group (calendar feed returns 403); last event 2026-10-20",
+      "retired": "2026-12-14"
+    },
+    {
+      "slug": "sectalks-london",
+      "name": "SecTalks London",
+      "tags": [
+        "cyber"
+      ],
+      "home": "London, United Kingdom",
+      "reason": "dormant: no event since 2020-10-22",
+      "retired": "2026-12-14"
+    },
+    {
+      "slug": "cloud-security-london",
+      "name": "Cloud Security London",
+      "tags": [
+        "cyber"
+      ],
+      "home": "London, United Kingdom",
+      "reason": "dormant: no event since 2024-03-14",
+      "retired": "2026-12-14"
+    },
+    {
+      "slug": "cloud-security-alliance-csa-luxembourg-chapter",
+      "name": "CSA Luxembourg",
+      "tags": [
+        "cyber"
+      ],
+      "home": "Luxembourg, Luxembourg",
+      "reason": "private Meetup group (calendar feed returns 403); last event 2026-02-24",
+      "retired": "2026-12-14"
+    },
+    {
+      "slug": "Information-Systems-Security-Assn-Brussels-EU-Chapter",
+      "name": "ISSA Brussels",
+      "tags": [
+        "cyber"
+      ],
+      "home": "Brussels, Belgium",
+      "reason": "dormant: no event since 2018-05-16",
+      "retired": "2026-12-14"
+    },
+    {
+      "slug": "cyberconsultingroom",
+      "name": "Cyber Consulting Room Sydney",
+      "tags": [
+        "cyber"
+      ],
+      "home": "Sydney, Australia",
+      "reason": "dormant: no event since 2024-07-31",
+      "retired": "2026-12-14"
+    },
+    {
+      "slug": "sydney-aws-devsecops",
+      "name": "Sydney DevSecOps",
+      "tags": [
+        "cyber",
+        "it"
+      ],
+      "home": "Sydney, Australia",
+      "reason": "dormant: no event since 2023-12-05",
+      "retired": "2026-12-14"
+    },
+    {
+      "slug": "HoustonSecurity",
+      "name": "Houston CyberSecurity (CSNP)",
+      "tags": [
+        "cyber"
+      ],
+      "home": "Houston, TX",
+      "reason": "dormant: no event since 2024-11-20",
+      "retired": "2026-12-14"
+    },
+    {
+      "slug": "austin-cybersecurity-meetup",
+      "name": "Austin Cybersecurity Professionals",
+      "tags": [
+        "cyber"
+      ],
+      "home": "Austin, TX",
+      "reason": "dormant: no event since 2020-08-26",
+      "retired": "2026-12-14"
+    },
+    {
+      "slug": "cybersecurity",
+      "name": "San Antonio Cybersecurity (CSNP)",
+      "tags": [
+        "cyber"
+      ],
+      "home": "San Antonio, TX",
+      "reason": "dormant: no event since 2023-08-09",
+      "retired": "2026-12-14"
+    },
+    {
+      "slug": "dallas-cloud-security-meetup",
+      "name": "Dallas Cloud Security",
+      "tags": [
+        "cyber"
+      ],
+      "home": "Dallas, TX",
+      "reason": "dormant: no event since 2025-10-15",
+      "retired": "2026-12-14"
+    },
+    {
+      "slug": "austin-infosec",
+      "name": "Austin DFIR",
+      "tags": [
+        "cyber"
+      ],
+      "home": "Austin, TX",
+      "reason": "dormant: no event since 2020-07-07",
+      "retired": "2026-12-14"
+    },
+    {
+      "slug": "austinsecurity",
+      "name": "Austin CyberSecurity (CSNP)",
+      "tags": [
+        "cyber"
+      ],
+      "home": "Austin, TX",
+      "reason": "dormant: no event since 2024-11-20",
+      "retired": "2026-12-14"
+    },
+    {
+      "slug": "DallasSecurity",
+      "name": "Dallas CyberSecurity (CSNP)",
+      "tags": [
+        "cyber"
+      ],
+      "home": "Dallas, TX",
+      "reason": "dormant: no event since 2024-11-20",
+      "retired": "2026-12-14"
+    },
+    {
+      "slug": "atlantasecurity",
+      "name": "Atlanta CyberSecurity (CSNP)",
+      "tags": [
+        "cyber"
+      ],
+      "home": "Atlanta, GA",
+      "reason": "dormant: no event since 2024-11-20",
+      "retired": "2026-12-14"
+    },
+    {
+      "slug": "charlottesecurity",
+      "name": "Charlotte CyberSecurity (CSNP)",
+      "tags": [
+        "cyber"
+      ],
+      "home": "Charlotte, NC",
+      "reason": "dormant: no event since 2024-11-20",
+      "retired": "2026-12-14"
+    },
+    {
+      "slug": "SeattleSecurity",
+      "name": "Seattle CyberSecurity (CSNP)",
+      "tags": [
+        "cyber"
+      ],
+      "home": "Seattle, WA",
+      "reason": "dormant: no event since 2025-03-06",
+      "retired": "2026-12-14"
+    },
+    {
+      "slug": "denver-security",
+      "name": "Denver CyberSecurity (CSNP)",
+      "tags": [
+        "cyber"
+      ],
+      "home": "Denver, CO",
+      "reason": "dormant: no event since 2025-04-10",
+      "retired": "2026-12-14"
+    },
+    {
+      "slug": "owasp-cleveland-group",
+      "name": "OWASP Cleveland",
+      "tags": [
+        "cyber"
+      ],
+      "home": "Cleveland, OH",
+      "reason": "dormant: no event since 2025-10-16",
+      "retired": "2026-12-14"
+    },
+    {
+      "slug": "csnp-orlando-cybersecurity",
+      "name": "Orlando CyberSecurity (CSNP)",
+      "tags": [
+        "cyber"
+      ],
+      "home": "Orlando, FL",
+      "reason": "dormant: no event since 2024-11-20",
+      "retired": "2026-12-14"
+    },
+    {
+      "slug": "DCCISSP",
+      "name": "DC MD VA CISSP Group",
+      "tags": [
+        "cyber"
+      ],
+      "home": "Arlington, VA",
+      "reason": "dormant: no event since 2025-10-08",
+      "retired": "2026-12-14"
+    },
+    {
+      "slug": "defcon617",
+      "name": "DC617 (Boston)",
+      "tags": [
+        "cyber"
+      ],
+      "home": "Boston, MA",
+      "reason": "private Meetup group (calendar feed returns 403); last event 2026-04-29",
+      "retired": "2026-12-14"
+    },
+    {
+      "slug": "chicagosecurity",
+      "name": "Chicago CyberSecurity (CSNP)",
+      "tags": [
+        "cyber"
+      ],
+      "home": "Chicago, IL",
+      "reason": "dormant: no event since 2024-11-20",
+      "retired": "2026-12-14"
+    },
+    {
+      "slug": "Indianapolis-2600-Computer-Security-InfoSec-Group",
+      "name": "Indianapolis 2600",
+      "tags": [
+        "cyber"
+      ],
+      "home": "Indianapolis, IN",
+      "reason": "private Meetup group (calendar feed returns 403); last event 2026-12-04",
+      "retired": "2026-12-14"
+    },
+    {
+      "slug": "okcsec",
+      "name": "OKC InfoSec",
+      "tags": [
+        "cyber"
+      ],
+      "home": "Oklahoma City, OK",
+      "reason": "dormant: no event since 2022-08-09",
+      "retired": "2026-12-14"
+    },
+    {
+      "slug": "tricy-triangle-cyber-security",
+      "name": "TriCy Triangle Cyber",
+      "tags": [
+        "cyber"
+      ],
+      "home": "Raleigh, NC",
+      "reason": "dormant: no event since 2019-12-03",
+      "retired": "2026-12-14"
+    },
+    {
+      "slug": "bostonsecurity",
+      "name": "Boston CyberSecurity (CSNP)",
+      "tags": [
+        "cyber"
+      ],
+      "home": "Boston, MA",
+      "reason": "dormant: no event since 2024-11-20",
+      "retired": "2026-12-14"
+    },
+    {
+      "slug": "muc-sec",
+      "name": "MUC:SEC (Munich)",
+      "tags": [
+        "cyber"
+      ],
+      "home": "Munich, Germany",
+      "reason": "dormant: no event since 2025-09-15",
+      "retired": "2026-12-14"
+    },
+    {
+      "slug": "infosec-dublin",
+      "name": "InfoSec Dublin",
+      "tags": [
+        "cyber"
+      ],
+      "home": "Dublin, Ireland",
+      "reason": "dormant: no event since 2024-01-24",
+      "retired": "2026-12-14"
+    },
+    {
+      "slug": "OWASP-Dublin",
+      "name": "OWASP Dublin",
+      "tags": [
+        "cyber"
+      ],
+      "home": "Dublin, Ireland",
+      "reason": "dormant: no event since 2025-10-30",
+      "retired": "2026-12-14"
+    },
+    {
+      "slug": "Barcelona-Cybersecurity",
+      "name": "Barcelona Cybersecurity",
+      "tags": [
+        "cyber"
+      ],
+      "home": "Barcelona, Spain",
+      "reason": "dormant: no event since 2024-11-28",
+      "retired": "2026-12-14"
+    },
+    {
+      "slug": "helsinki-security-meetup",
+      "name": "Helsinki Security",
+      "tags": [
+        "cyber"
+      ],
+      "home": "Helsinki, Finland",
+      "reason": "dormant: no event since 2016-10-10",
+      "retired": "2026-12-14"
+    },
+    {
+      "slug": "njtech",
+      "name": "NJ Tech Meetup",
+      "tags": [
+        "it"
+      ],
+      "home": "Hoboken, NJ",
+      "require_keywords": true,
+      "reason": "dormant: no event since 2025-01-23",
+      "retired": "2026-12-14"
+    }
+  ]
 }
