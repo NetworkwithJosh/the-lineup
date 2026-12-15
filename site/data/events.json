@@ -1,13 +1,13 @@
 {
- "generatedAt": "2026-12-15T02:41-05:00",
+ "generatedAt": "2026-12-15T10:44-05:00",
  "baselineAt": "2026-11-25T12:56-05:00",
  "scraperVersion": "2.6",
  "windowDays": 180,
- "count": 603,
+ "count": 605,
  "changes": {
-  "new": 147,
+  "new": 151,
   "updated": 18,
-  "cancelled": 14
+  "cancelled": 16
  },
  "sources": [
   {
@@ -1214,7 +1214,7 @@
   {
    "source": "The AI Collective",
    "ok": true,
-   "events": 10
+   "events": 9
   },
   {
    "source": "NY AI Engineers",
@@ -1284,7 +1284,7 @@
   {
    "source": "ISACA chapters",
    "ok": true,
-   "events": 27
+   "events": 29
   },
   {
    "source": "Eventbrite",
@@ -1411,8 +1411,8 @@
    "url": "https://www.meetup.com/microsoft-reactor-new-york/events/317394594/",
    "about": "Microsoft Reactor New York Move beyond AI-assisted productivity to an AI-first enterprise, where the New Microsoft 365 Copilot with Copilot Cowork, Code, Autopilot and intelligent agents work alongside people to…",
    "source": "Microsoft Reactor New York",
-   "status": "listed",
-   "cancelReason": null,
+   "status": "cancelled",
+   "cancelReason": "No longer listed by the organizer",
    "rsvp": {
     "going": 13,
     "max": 0,
@@ -1421,7 +1421,8 @@
    },
    "tracks": [],
    "firstSeen": "2026-12-09T01:10-05:00",
-   "seq": 0
+   "seq": 1,
+   "cancelledAt": "2026-12-15T10:44-05:00"
   },
   {
    "id": "f4ca16c6841e",
@@ -1529,7 +1530,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 20,
+    "going": 21,
     "max": 0,
     "waitlist": 0,
     "full": false
@@ -1609,6 +1610,36 @@
    "seq": 1
   },
   {
+   "id": "ab1f2ca6a09b",
+   "title": "Grounds for Discussion",
+   "start": "2026-12-15T12:30+00:00",
+   "end": "2026-12-15T14:00+00:00",
+   "allDay": false,
+   "tz": null,
+   "venue": "Hendershot's",
+   "online": false,
+   "city": "Athens",
+   "country": "United States",
+   "metro": "Athens",
+   "state": "GA",
+   "format": "In person",
+   "cost": "Check listing",
+   "tags": [
+    "ai"
+   ],
+   "kind": "Meetup",
+   "url": "https://luma.com/aicatl",
+   "about": "Address: Hendershot's Athens, GA United States",
+   "source": "AI Collective Atlanta",
+   "status": "listed",
+   "cancelReason": null,
+   "tracks": [],
+   "lat": 33.96,
+   "lng": -83.376,
+   "firstSeen": "2026-12-15T10:44-05:00",
+   "seq": 0
+  },
+  {
    "id": "f01b3ed5b6ae",
    "title": "Grounds for Discussion",
    "start": "2026-12-15T12:30+00:00",
@@ -1630,8 +1661,8 @@
    "url": "https://luma.com/aic-at-12-15",
    "about": "Address: Hendershot's Athens, GA United States",
    "source": "The AI Collective",
-   "status": "listed",
-   "cancelReason": null,
+   "status": "cancelled",
+   "cancelReason": "No longer listed by the organizer",
    "rsvp": {
     "going": 0,
     "max": 0,
@@ -1644,7 +1675,8 @@
    "lat": 33.96,
    "lng": -83.376,
    "firstSeen": "2026-12-02T12:02-05:00",
-   "seq": 0
+   "seq": 1,
+   "cancelledAt": "2026-12-15T10:44-05:00"
   },
   {
    "id": "d641c1caac8c",
@@ -1670,15 +1702,16 @@
    "url": "https://www.wicys.org/event/webinar-building-a-defense-in-depth-ai-security-strategy-on-aws/",
    "about": "As organizations race to deploy generative AI, security teams must combat prompt injection, jailbreaking, and data leakage alongside traditional risks. In this WiCyS webinar, Amazon Web Services presents a…",
    "source": "WiCyS events",
-   "status": "listed",
-   "cancelReason": null,
+   "status": "cancelled",
+   "cancelReason": "No longer listed by the organizer",
    "tracks": [
     "cloud",
     "ai",
     "women"
    ],
    "firstSeen": "2026-11-23T17:03-05:00",
-   "seq": 0
+   "seq": 1,
+   "cancelledAt": "2026-12-15T10:44-05:00"
   },
   {
    "id": "isacaecbd7cfba",
@@ -1921,7 +1954,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 10,
+    "going": 11,
     "max": 0,
     "waitlist": 0,
     "full": false
@@ -2113,7 +2146,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 191,
+    "going": 190,
     "max": 200,
     "waitlist": 21,
     "full": true
@@ -2178,7 +2211,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 3,
+    "going": 4,
     "max": 0,
     "waitlist": 0,
     "full": false
@@ -2327,7 +2360,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 44,
+    "going": 45,
     "max": 0,
     "waitlist": 0,
     "full": false
@@ -2363,7 +2396,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 4,
+    "going": 5,
     "max": 0,
     "waitlist": 0,
     "full": false
@@ -2474,7 +2507,7 @@
     "max": 0,
     "waitlist": 0,
     "full": false,
-    "left": 63,
+    "left": 62,
     "near": false
    },
    "tracks": [],
@@ -2548,7 +2581,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 16,
+    "going": 18,
     "max": 0,
     "waitlist": 0,
     "full": false
@@ -2846,6 +2879,38 @@
    "seq": 0
   },
   {
+   "id": "isacab52df73e1",
+   "title": "2026 ISACA LA Holiday Seminar",
+   "start": "2026-12-16T17:00:00-08:00",
+   "end": "2026-12-16T20:00:00-08:00",
+   "allDay": false,
+   "tz": "America/Los_Angeles",
+   "venue": "Brickroom LA",
+   "online": false,
+   "city": "Los Angeles",
+   "country": "United States",
+   "metro": "Los Angeles area",
+   "state": "CA",
+   "format": "In person",
+   "cost": "Check listing",
+   "tags": [
+    "cyber"
+   ],
+   "kind": "Meetup",
+   "url": "https://engage.isaca.org/losangeleschapter/events/eventdescription?CalendarEventKey=b2fa2b9d-b6f2-4440-92cd-01a278d770af&CommunityKey=f7103f1d-a92a-4915-aae8-4db07da4c6ab&Home=%2flosangeleschapter%2fevents%2fcalendar",
+   "about": "ISACA Los Angeles Chapter event. ISACA chapters are where GRC, audit and risk people meet; most offer CPEs.",
+   "source": "ISACA Los Angeles Chapter",
+   "status": "listed",
+   "cancelReason": null,
+   "tracks": [
+    "grc"
+   ],
+   "lat": 34.054,
+   "lng": -118.243,
+   "firstSeen": "2026-12-15T10:44-05:00",
+   "seq": 0
+  },
+  {
    "id": "3a9a7f8c5d9d",
    "title": "Dub|Sec Year End Social",
    "start": "2026-12-16T18:00+00:00",
@@ -2872,7 +2937,7 @@
    "rsvp": {
     "going": 50,
     "max": 50,
-    "waitlist": 18,
+    "waitlist": 19,
     "full": true
    },
    "tracks": [],
@@ -3054,7 +3119,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 84,
+    "going": 85,
     "max": 0,
     "waitlist": 0,
     "full": false
@@ -3092,7 +3157,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 12,
+    "going": 13,
     "max": 0,
     "waitlist": 0,
     "full": false
@@ -3245,11 +3310,11 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 244,
+    "going": 247,
     "max": 0,
     "waitlist": 0,
     "full": false,
-    "left": 36,
+    "left": 33,
     "near": false
    },
    "tracks": [],
@@ -3837,7 +3902,7 @@
   },
   {
    "id": "331e574bc302",
-   "title": "Monthly Meeting",
+   "title": "Lockpicking Seminar",
    "start": "2026-12-17T18:00-08:00",
    "end": "2026-12-17T20:00-08:00",
    "allDay": false,
@@ -3855,7 +3920,7 @@
    ],
    "kind": "Meetup",
    "url": "https://www.meetup.com/open-web-application-security-project-san-diego-owasp-sd/events/315707457/",
-   "about": "Open Web Application Security Project San Diego (OWASP-SD) Monthly OWASP meeting",
+   "about": "Open Web Application Security Project San Diego (OWASP-SD) Join us for this years time honored tradition - OWASP San Diegos lockpicking seminar! Lockpicks will be provided, but if you have your own tooling, please bring…",
    "source": "Open Web Application Security Project San Diego (OWASP-SD)",
    "status": "listed",
    "cancelReason": null,
@@ -3866,6 +3931,7 @@
     "full": false
    },
    "tracks": [
+    "red",
     "appsec"
    ],
    "lat": 32.716,
@@ -3961,7 +4027,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 125,
+    "going": 124,
     "max": 136,
     "waitlist": 0,
     "full": false
@@ -4320,7 +4386,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 118,
+    "going": 120,
     "max": 0,
     "waitlist": 0,
     "full": false,
@@ -4359,7 +4425,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 71,
+    "going": 73,
     "max": 0,
     "waitlist": 0,
     "full": false,
@@ -4649,7 +4715,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 13,
+    "going": 14,
     "max": 0,
     "waitlist": 0,
     "full": false
@@ -4687,7 +4753,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 79,
+    "going": 80,
     "max": 0,
     "waitlist": 0,
     "full": false,
@@ -5716,7 +5782,7 @@
   },
   {
    "id": "3f189a53cbe2",
-   "title": "Mozzi On Arduino (Circuit Hacking Mondays)",
+   "title": "Soldering & Electronics Free Day",
    "start": "2026-12-21T19:30-08:00",
    "end": "2026-12-21T21:30-08:00",
    "allDay": false,
@@ -5728,18 +5794,18 @@
    "metro": "San Francisco Bay Area",
    "state": "CA",
    "format": "In person",
-   "cost": "Check listing",
+   "cost": "Free",
    "tags": [
     "cyber"
    ],
    "kind": "Meetup",
    "url": "https://www.meetup.com/noisebridge/events/317172033/",
-   "about": "Noisebridge Hackerspace Mozzi is a library of audio functions that run on Arduino and ESP 32 microprocessors. Mozzi is a well documented collection of audio programs with example sketches, detailed notes and a support…",
+   "about": "Noisebridge Hackerspace This is a free. We'll have soldering kits for you to do. Or you can finish up your kits from previous classes or work on your own projects. This will be a lot of fun. See you there!",
    "source": "Noisebridge Hackerspace",
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 6,
+    "going": 8,
     "max": 0,
     "waitlist": 0,
     "full": false
@@ -9794,11 +9860,11 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 10,
+    "going": 12,
     "max": 0,
     "waitlist": 0,
     "full": false,
-    "left": 290,
+    "left": 288,
     "near": false
    },
    "tracks": [],
@@ -9935,11 +10001,11 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 26,
+    "going": 27,
     "max": 0,
     "waitlist": 0,
     "full": false,
-    "left": 574,
+    "left": 573,
     "near": false
    },
    "tracks": [],
@@ -10079,6 +10145,38 @@
     "Now Jan 13 at 11:00 AM (was Jan 13 at 11:00 AM)"
    ],
    "changedAt": "2026-12-15T02:41-05:00"
+  },
+  {
+   "id": "8b7aa09a25a6",
+   "title": "Bicep 101: Learning the Fundamentals of Microsoft's Infrastructure as Code Langu",
+   "start": "2027-01-13T13:00-05:00",
+   "end": "2027-01-13T14:00-05:00",
+   "allDay": false,
+   "tz": "America/New_York",
+   "venue": "Location on listing",
+   "online": false,
+   "city": "New York",
+   "country": "United States",
+   "metro": "New York area",
+   "state": "NY",
+   "format": "In person",
+   "cost": "Check listing",
+   "tags": [
+    "it"
+   ],
+   "kind": "Meetup",
+   "url": "https://www.meetup.com/microsoft-reactor-new-york/events/317417673/",
+   "about": "Microsoft Reactor New York Teams that manage Azure through the portal or with scripts often cannot repeat a deployment exactly or review a change before it happens. This session teaches the fundamentals of Bicep to…",
+   "source": "Microsoft Reactor New York",
+   "status": "listed",
+   "cancelReason": null,
+   "tracks": [
+    "beginner"
+   ],
+   "lat": 40.713,
+   "lng": -74.006,
+   "firstSeen": "2026-12-15T10:44-05:00",
+   "seq": 0
   },
   {
    "id": "eb2411603f78",
@@ -11455,6 +11553,38 @@
    "seq": 4
   },
   {
+   "id": "isaca6f6c2b7d9",
+   "title": "2026 ISACA LA Chapter January Seminar",
+   "start": "2027-01-21T09:00:00-08:00",
+   "end": "2027-01-21T13:30:00-08:00",
+   "allDay": false,
+   "tz": "America/Los_Angeles",
+   "venue": "Southern California Edison",
+   "online": false,
+   "city": "Rosemead",
+   "country": "United States",
+   "metro": "Rosemead",
+   "state": "CA",
+   "format": "In person",
+   "cost": "Check listing",
+   "tags": [
+    "cyber"
+   ],
+   "kind": "Meetup",
+   "url": "https://engage.isaca.org/losangeleschapter/events/eventdescription?CalendarEventKey=1730ab91-b2c4-4df6-b3ac-01a278cb70b8&CommunityKey=f7103f1d-a92a-4915-aae8-4db07da4c6ab&Home=%2flosangeleschapter%2fevents%2fcalendar",
+   "about": "ISACA Los Angeles Chapter event. ISACA chapters are where GRC, audit and risk people meet; most offer CPEs.",
+   "source": "ISACA Los Angeles Chapter",
+   "status": "listed",
+   "cancelReason": null,
+   "tracks": [
+    "grc"
+   ],
+   "lat": 34.081,
+   "lng": -118.073,
+   "firstSeen": "2026-12-15T10:44-05:00",
+   "seq": 0
+  },
+  {
    "id": "5efaf1630646",
    "title": "AI Builders Nairobi",
    "start": "2027-01-21T11:00+00:00",
@@ -12271,7 +12401,7 @@
     "max": 0,
     "waitlist": 0,
     "full": false,
-    "left": 1023,
+    "left": 1022,
     "near": false
    },
    "tracks": [],
@@ -14320,11 +14450,11 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 0,
+    "going": 1,
     "max": 0,
     "waitlist": 0,
     "full": false,
-    "left": 300,
+    "left": 299,
     "near": false
    },
    "tracks": [],
@@ -14359,11 +14489,11 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 1,
+    "going": 2,
     "max": 0,
     "waitlist": 0,
     "full": false,
-    "left": 599,
+    "left": 598,
     "near": false
    },
    "tracks": [],
@@ -19568,16 +19698,19 @@
    "url": "https://www.wicys.org/event/wicys-austin-affiliate-monthly-social-3/2027-04-17/",
    "about": "Join the WiCyS Austin Monthly Social! It’s a relaxed, casual, and family-friendly meetup where good conversation and great connections come easy. The hosting spots vary across Austin to better accommodate different…",
    "source": "WiCyS events",
-   "status": "cancelled",
-   "cancelReason": "No longer listed by the organizer",
+   "status": "listed",
+   "cancelReason": null,
    "tracks": [
     "women"
    ],
    "lat": 30.265,
    "lng": -97.747,
    "firstSeen": "2026-12-12T13:13-05:00",
-   "seq": 1,
-   "cancelledAt": "2026-12-15T02:41-05:00"
+   "seq": 2,
+   "changes": [
+    "Back on after being cancelled"
+   ],
+   "changedAt": "2026-12-15T10:44-05:00"
   },
   {
    "id": "isacab842bb976",

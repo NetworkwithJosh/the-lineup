@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Lineup//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:8b7aa09a25a6@the-lineup
+DTSTAMP:20261215T154631Z
+SEQUENCE:0
+DTSTART:20270113T180000Z
+DTEND:20270113T190000Z
+SUMMARY:Bicep 101: Learning the Fundamentals of Microsoft's Infrastructure as Code Langu
+LOCATION:Location on listing\, New York\, United States
+DESCRIPTION:Microsoft Reactor New York Teams that manage Azure through the portal or with scripts often cannot repeat a deployment exactly or review a change before it happens. This session teaches the fundamentals of Bicep to… https://www.meetup.com/microsoft-reactor-new-york/events/317417673/
+STATUS:CONFIRMED
+URL:https://www.meetup.com/microsoft-reactor-new-york/events/317417673/
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Tomorrow
+END:VALARM
+END:VEVENT
+END:VCALENDAR

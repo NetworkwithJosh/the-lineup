@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Lineup//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:isacab52df73e1@the-lineup
+DTSTAMP:20261215T154630Z
+SEQUENCE:0
+DTSTART:20261217T010000Z
+DTEND:20261217T040000Z
+SUMMARY:2026 ISACA LA Holiday Seminar
+LOCATION:Brickroom LA\, Los Angeles\, United States
+DESCRIPTION:ISACA Los Angeles Chapter event. ISACA chapters are where GRC\, audit and risk people meet\; most offer CPEs. https://engage.isaca.org/losangeleschapter/events/eventdescription?CalendarEventKey=b2fa2b9d-b6f2-4440-92cd-01a278d770af&CommunityKey=f7103f1d-a92a-4915-aae8-4db07da4c6ab&Home=%2flosangeleschapter%2fevents%2fcalendar
+STATUS:CONFIRMED
+URL:https://engage.isaca.org/losangeleschapter/events/eventdescription?CalendarEventKey=b2fa2b9d-b6f2-4440-92cd-01a278d770af&CommunityKey=f7103f1d-a92a-4915-aae8-4db07da4c6ab&Home=%2flosangeleschapter%2fevents%2fcalendar
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Tomorrow
+END:VALARM
+END:VEVENT
+END:VCALENDAR

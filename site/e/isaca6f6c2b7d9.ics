@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Lineup//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:isaca6f6c2b7d9@the-lineup
+DTSTAMP:20261215T154631Z
+SEQUENCE:0
+DTSTART:20270121T170000Z
+DTEND:20270121T213000Z
+SUMMARY:2026 ISACA LA Chapter January Seminar
+LOCATION:Southern California Edison\, Rosemead\, United States
+DESCRIPTION:ISACA Los Angeles Chapter event. ISACA chapters are where GRC\, audit and risk people meet\; most offer CPEs. https://engage.isaca.org/losangeleschapter/events/eventdescription?CalendarEventKey=1730ab91-b2c4-4df6-b3ac-01a278cb70b8&CommunityKey=f7103f1d-a92a-4915-aae8-4db07da4c6ab&Home=%2flosangeleschapter%2fevents%2fcalendar
+STATUS:CONFIRMED
+URL:https://engage.isaca.org/losangeleschapter/events/eventdescription?CalendarEventKey=1730ab91-b2c4-4df6-b3ac-01a278cb70b8&CommunityKey=f7103f1d-a92a-4915-aae8-4db07da4c6ab&Home=%2flosangeleschapter%2fevents%2fcalendar
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Tomorrow
+END:VALARM
+END:VEVENT
+END:VCALENDAR

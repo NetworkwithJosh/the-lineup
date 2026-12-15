@@ -5,13 +5,13 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:3f189a53cbe2@the-lineup
-DTSTAMP:20261215T074408Z
+DTSTAMP:20261215T154631Z
 SEQUENCE:0
 DTSTART:20261222T033000Z
 DTEND:20261222T053000Z
-SUMMARY:Mozzi On Arduino (Circuit Hacking Mondays)
+SUMMARY:Soldering & Electronics Free Day
 LOCATION:Location on listing\, San Francisco\, United States
-DESCRIPTION:Noisebridge Hackerspace Mozzi is a library of audio functions that run on Arduino and ESP 32 microprocessors. Mozzi is a well documented collection of audio programs with example sketches\, detailed notes and a support… https://www.meetup.com/noisebridge/events/317172033/
+DESCRIPTION:Noisebridge Hackerspace This is a free. We'll have soldering kits for you to do. Or you can finish up your kits from previous classes or work on your own projects. This will be a lot of fun. See you there! https://www.meetup.com/noisebridge/events/317172033/
 STATUS:CONFIRMED
 URL:https://www.meetup.com/noisebridge/events/317172033/
 BEGIN:VALARM
