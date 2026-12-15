@@ -8,7 +8,7 @@ REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
 UID:299882387353@the-lineup
-DTSTAMP:20261214T155003Z
+DTSTAMP:20261215T074408Z
 SEQUENCE:0
 DTSTART:20261215T230000Z
 DTEND:20261216T010000Z
@@ -20,7 +20,7 @@ URL:https://www.meetup.com/new-jersey-sql-data-platform-user-group/events/317793
 END:VEVENT
 BEGIN:VEVENT
 UID:e0c79b296694@the-lineup
-DTSTAMP:20261214T155003Z
+DTSTAMP:20261215T074408Z
 SEQUENCE:0
 DTSTART:20261218T000000Z
 DTEND:20261218T030000Z
@@ -32,7 +32,7 @@ URL:https://www.meetup.com/defcon908/events/317739951/
 END:VEVENT
 BEGIN:VEVENT
 UID:3085bcfc9798@the-lineup
-DTSTAMP:20261214T155003Z
+DTSTAMP:20261215T074408Z
 SEQUENCE:0
 DTSTART:20261218T003000Z
 DTEND:20261218T020000Z
@@ -44,7 +44,7 @@ URL:https://www.meetup.com/fubarlabs/events/317612751/
 END:VEVENT
 BEGIN:VEVENT
 UID:f96b5a127bd7@the-lineup
-DTSTAMP:20261214T155003Z
+DTSTAMP:20261215T074408Z
 SEQUENCE:0
 DTSTART:20261219T193000Z
 DTEND:20261219T213000Z
@@ -56,7 +56,7 @@ URL:https://www.meetup.com/central-nj-data-science-meetup/events/317695716/
 END:VEVENT
 BEGIN:VEVENT
 UID:855935161f90@the-lineup
-DTSTAMP:20261214T155003Z
+DTSTAMP:20261215T074408Z
 SEQUENCE:0
 DTSTART:20261220T183000Z
 DTEND:20261220T203000Z
@@ -68,7 +68,7 @@ URL:https://www.meetup.com/fubarlabs/events/317648500/
 END:VEVENT
 BEGIN:VEVENT
 UID:2965db945c03@the-lineup
-DTSTAMP:20261214T155003Z
+DTSTAMP:20261215T074408Z
 SEQUENCE:0
 DTSTART:20261224T003000Z
 DTEND:20261224T023000Z
@@ -80,7 +80,7 @@ URL:https://www.meetup.com/njlinux/events/317530677/
 END:VEVENT
 BEGIN:VEVENT
 UID:8a88a055b7cf@the-lineup
-DTSTAMP:20261214T155003Z
+DTSTAMP:20261215T074408Z
 SEQUENCE:0
 DTSTART:20261225T003000Z
 DTEND:20261225T020000Z
@@ -92,7 +92,7 @@ URL:https://www.meetup.com/fubarlabs/events/317709220/
 END:VEVENT
 BEGIN:VEVENT
 UID:5beeefa2b210@the-lineup
-DTSTAMP:20261214T155003Z
+DTSTAMP:20261215T074408Z
 SEQUENCE:0
 DTSTART:20261227T183000Z
 DTEND:20261227T203000Z
@@ -104,7 +104,7 @@ URL:https://www.meetup.com/fubarlabs/events/317739485/
 END:VEVENT
 BEGIN:VEVENT
 UID:191a5d546fdc@the-lineup
-DTSTAMP:20261214T155003Z
+DTSTAMP:20261215T074408Z
 SEQUENCE:0
 DTSTART:20270101T003000Z
 DTEND:20270101T020000Z
@@ -115,20 +115,32 @@ STATUS:CONFIRMED
 URL:https://www.meetup.com/fubarlabs/events/317795486/
 END:VEVENT
 BEGIN:VEVENT
-UID:f26293c73641@the-lineup
-DTSTAMP:20261214T155003Z
+UID:ee70a241c7b9@the-lineup
+DTSTAMP:20261215T074408Z
 SEQUENCE:0
 DTSTART:20270103T183000Z
 DTEND:20270103T203000Z
 SUMMARY:Open Hack Night
 LOCATION:Location on listing\, North Brunswick\, United States
-DESCRIPTION:FUBAR Labs - Hackerspace in North Brunswick\, NJ Curious tinkerers\, code-slingers\, hardware hackers\, and first-timers are all welcome at our weekly Sunday Open Hack ! Swing by our space with areas for community\, 3D… https://www.meetup.com/fubarlabs/events/tpgzztykccbfb/
+DESCRIPTION:FUBAR Labs - Hackerspace in North Brunswick\, NJ Curious tinkerers\, code-slingers\, hardware hackers\, and first-timers are all welcome at our weekly Sunday Open Hack ! Swing by our space with areas for community\, 3D… https://www.meetup.com/fubarlabs/events/317826548/
 STATUS:CONFIRMED
-URL:https://www.meetup.com/fubarlabs/events/tpgzztykccbfb/
+URL:https://www.meetup.com/fubarlabs/events/317826548/
+END:VEVENT
+BEGIN:VEVENT
+UID:8040db3f7051@the-lineup
+DTSTAMP:20261215T074408Z
+SEQUENCE:0
+DTSTART:20270108T003000Z
+DTEND:20270108T020000Z
+SUMMARY:Open Hack Night
+LOCATION:Location on listing\, North Brunswick\, United States
+DESCRIPTION:FUBAR Labs - Hackerspace in North Brunswick\, NJ We are now in our new space at 1510 Jersey Ave. Drop by to see the new space\, help out or just to say hi. The first open hack of the month is our monthly member meeting.… https://www.meetup.com/fubarlabs/events/xmspltykccbkb/
+STATUS:CONFIRMED
+URL:https://www.meetup.com/fubarlabs/events/xmspltykccbkb/
 END:VEVENT
 BEGIN:VEVENT
 UID:8f98c4099d94@the-lineup
-DTSTAMP:20261214T155003Z
+DTSTAMP:20261215T074408Z
 SEQUENCE:0
 DTSTART:20270112T170000Z
 DTEND:20270112T190000Z
@@ -140,7 +152,7 @@ URL:https://www.meetup.com/new-jersey-business-and-tech-meetup/events/317702002/
 END:VEVENT
 BEGIN:VEVENT
 UID:8a4ef0320536@the-lineup
-DTSTAMP:20261214T155003Z
+DTSTAMP:20261215T074408Z
 SEQUENCE:0
 DTSTART:20270114T233000Z
 DTEND:20270115T013000Z
@@ -151,8 +163,20 @@ STATUS:CONFIRMED
 URL:https://luma.com/event/evt-yqvPSGDvjLNwicx
 END:VEVENT
 BEGIN:VEVENT
+UID:38ee61ab7604@the-lineup
+DTSTAMP:20261215T074408Z
+SEQUENCE:0
+DTSTART:20270115T170000Z
+DTEND:20270115T190000Z
+SUMMARY:Secure AI Agents with Microsoft Agent 365\, Entra & Purview
+LOCATION:Location on listing\, Iselin\, United States
+DESCRIPTION:New Jersey Business and Tech Meetup AI agents are opening new opportunities for businesses\, but are you prepared to control who they access\, what they do\, and how they handle sensitive data? Join our LIVE Masterclass to… https://www.meetup.com/new-jersey-business-and-tech-meetup/events/317823064/
+STATUS:CONFIRMED
+URL:https://www.meetup.com/new-jersey-business-and-tech-meetup/events/317823064/
+END:VEVENT
+BEGIN:VEVENT
 UID:36e6cbc7fc09@the-lineup
-DTSTAMP:20261214T155003Z
+DTSTAMP:20261215T074408Z
 SEQUENCE:0
 DTSTART:20270116T190000Z
 DTEND:20270116T220000Z
@@ -164,7 +188,7 @@ URL:https://www.meetup.com/nj-code-coffee/events/317806025/
 END:VEVENT
 BEGIN:VEVENT
 UID:1d5e3bd91479@the-lineup
-DTSTAMP:20261214T155003Z
+DTSTAMP:20261215T074408Z
 SEQUENCE:0
 DTSTART:20270128T003000Z
 DTEND:20270128T023000Z
@@ -176,7 +200,7 @@ URL:https://www.meetup.com/njlinux/events/gbchrtykccbkc/
 END:VEVENT
 BEGIN:VEVENT
 UID:1b0798013c4c@the-lineup
-DTSTAMP:20261214T155003Z
+DTSTAMP:20261215T074408Z
 SEQUENCE:0
 DTSTART:20270211T233000Z
 DTEND:20270212T013000Z
@@ -187,8 +211,20 @@ STATUS:CONFIRMED
 URL:https://luma.com/event/evt-DYIFGHK0Da2Jjs9
 END:VEVENT
 BEGIN:VEVENT
+UID:78fc69c4f189@the-lineup
+DTSTAMP:20261215T074408Z
+SEQUENCE:0
+DTSTART:20270220T190000Z
+DTEND:20270220T220000Z
+SUMMARY:NJ Code & Coffee - February meetup
+LOCATION:Location on listing\, Newark\, United States
+DESCRIPTION:NJ Code & Coffee Calling all New Jersey techies to the monthly NJ Code and Coffee tech community meetup at the EqualSpace ES550 Tech & Innovation campus! Code and Coffee is an inclusive\, informal networking/co-working… https://www.meetup.com/nj-code-coffee/events/317830718/
+STATUS:CONFIRMED
+URL:https://www.meetup.com/nj-code-coffee/events/317830718/
+END:VEVENT
+BEGIN:VEVENT
 UID:23a228faf350@the-lineup
-DTSTAMP:20261214T155003Z
+DTSTAMP:20261215T074408Z
 SEQUENCE:0
 DTSTART:20270225T003000Z
 DTEND:20270225T023000Z
@@ -200,7 +236,7 @@ URL:https://www.meetup.com/njlinux/events/gbchrtykcdbgc/
 END:VEVENT
 BEGIN:VEVENT
 UID:b07e9c1e1b10@the-lineup
-DTSTAMP:20261214T155003Z
+DTSTAMP:20261215T074408Z
 SEQUENCE:0
 DTSTART:20270311T233000Z
 DTEND:20270312T013000Z
@@ -211,8 +247,20 @@ STATUS:CONFIRMED
 URL:https://luma.com/event/evt-46XynEA8MBSTxSi
 END:VEVENT
 BEGIN:VEVENT
+UID:be475394c249@the-lineup
+DTSTAMP:20261215T074408Z
+SEQUENCE:0
+DTSTART:20270313T190000Z
+DTEND:20270313T220000Z
+SUMMARY:NJ Code & Coffee - March meetup
+LOCATION:Location on listing\, Newark\, United States
+DESCRIPTION:NJ Code & Coffee Calling all New Jersey techies to the monthly NJ Code and Coffee tech community meetup at the EqualSpace ES550 Tech & Innovation campus! Code and Coffee is an inclusive\, informal networking/co-working… https://www.meetup.com/nj-code-coffee/events/317830749/
+STATUS:CONFIRMED
+URL:https://www.meetup.com/nj-code-coffee/events/317830749/
+END:VEVENT
+BEGIN:VEVENT
 UID:d8eacca80e06@the-lineup
-DTSTAMP:20261214T155003Z
+DTSTAMP:20261215T074408Z
 SEQUENCE:0
 DTSTART:20270324T233000Z
 DTEND:20270325T013000Z
@@ -223,8 +271,20 @@ STATUS:CONFIRMED
 URL:https://www.meetup.com/njlinux/events/gbchrtykcfbgc/
 END:VEVENT
 BEGIN:VEVENT
+UID:52618ef8cb70@the-lineup
+DTSTAMP:20261215T074408Z
+SEQUENCE:0
+DTSTART:20270410T180000Z
+DTEND:20270410T210000Z
+SUMMARY:NJ Code & Coffee - April meetup
+LOCATION:Location on listing\, Newark\, United States
+DESCRIPTION:NJ Code & Coffee Calling all New Jersey techies to the monthly NJ Code and Coffee tech community meetup at the EqualSpace ES550 Tech & Innovation campus! Code and Coffee is an inclusive\, informal networking/co-working… https://www.meetup.com/nj-code-coffee/events/317830754/
+STATUS:CONFIRMED
+URL:https://www.meetup.com/nj-code-coffee/events/317830754/
+END:VEVENT
+BEGIN:VEVENT
 UID:fbbcb2628cf4@the-lineup
-DTSTAMP:20261214T155003Z
+DTSTAMP:20261215T074408Z
 SEQUENCE:0
 DTSTART:20270416T133000Z
 DTEND:20270418T213000Z
@@ -236,7 +296,7 @@ URL:https://www.meetup.com/njlinux/events/vjfpglykcgbvb/
 END:VEVENT
 BEGIN:VEVENT
 UID:53b1c48e7356@the-lineup
-DTSTAMP:20261214T155003Z
+DTSTAMP:20261215T074408Z
 SEQUENCE:0
 DTSTART:20270428T233000Z
 DTEND:20270429T013000Z
@@ -248,7 +308,7 @@ URL:https://www.meetup.com/njlinux/events/gbchrtykcgblc/
 END:VEVENT
 BEGIN:VEVENT
 UID:5f672d181fb7@the-lineup
-DTSTAMP:20261214T155003Z
+DTSTAMP:20261215T074408Z
 SEQUENCE:0
 DTSTART:20270521T130000Z
 DTEND:20270521T160000Z
@@ -259,8 +319,20 @@ STATUS:CONFIRMED
 URL:https://www.meetup.com/njlinux/events/cfgjqpykchbcc/
 END:VEVENT
 BEGIN:VEVENT
+UID:acaf8e969b2b@the-lineup
+DTSTAMP:20261215T074408Z
+SEQUENCE:0
+DTSTART:20270522T180000Z
+DTEND:20270522T210000Z
+SUMMARY:NJ Code & Coffee - May meetup
+LOCATION:Location on listing\, Newark\, United States
+DESCRIPTION:NJ Code & Coffee Calling all New Jersey techies to the monthly NJ Code and Coffee tech community meetup at the EqualSpace ES550 Tech & Innovation campus! Code and Coffee is an inclusive\, informal networking/co-working… https://www.meetup.com/nj-code-coffee/events/317830756/
+STATUS:CONFIRMED
+URL:https://www.meetup.com/nj-code-coffee/events/317830756/
+END:VEVENT
+BEGIN:VEVENT
 UID:6e05d056d597@the-lineup
-DTSTAMP:20261214T155003Z
+DTSTAMP:20261215T074408Z
 SEQUENCE:0
 DTSTART:20270526T233000Z
 DTEND:20270527T013000Z
@@ -269,5 +341,17 @@ LOCATION:Location on listing\, Wall\, United States
 DESCRIPTION:New Jersey Linux User Group Please join us the last Wednesday of each month for our evening online meeting where our members help one another improve their enterprise\, projects\, computers etc..... Our agenda: 7:30 … https://www.meetup.com/njlinux/events/gbchrtykchbjc/
 STATUS:CONFIRMED
 URL:https://www.meetup.com/njlinux/events/gbchrtykchbjc/
+END:VEVENT
+BEGIN:VEVENT
+UID:99ae3be80ff6@the-lineup
+DTSTAMP:20261215T074408Z
+SEQUENCE:0
+DTSTART:20270612T180000Z
+DTEND:20270612T210000Z
+SUMMARY:NJ Code & Coffee - June meetup
+LOCATION:Location on listing\, Newark\, United States
+DESCRIPTION:NJ Code & Coffee Calling all New Jersey techies to the monthly NJ Code and Coffee tech community meetup at the EqualSpace ES550 Tech & Innovation campus! Code and Coffee is an inclusive\, informal networking/co-working… https://www.meetup.com/nj-code-coffee/events/317830780/
+STATUS:CONFIRMED
+URL:https://www.meetup.com/nj-code-coffee/events/317830780/
 END:VEVENT
 END:VCALENDAR

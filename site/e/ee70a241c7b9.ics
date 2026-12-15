@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Lineup//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ee70a241c7b9@the-lineup
+DTSTAMP:20261215T074408Z
+SEQUENCE:0
+DTSTART:20270103T183000Z
+DTEND:20270103T203000Z
+SUMMARY:Open Hack Night
+LOCATION:Location on listing\, North Brunswick\, United States
+DESCRIPTION:FUBAR Labs - Hackerspace in North Brunswick\, NJ Curious tinkerers\, code-slingers\, hardware hackers\, and first-timers are all welcome at our weekly Sunday Open Hack ! Swing by our space with areas for community\, 3D… https://www.meetup.com/fubarlabs/events/317826548/
+STATUS:CONFIRMED
+URL:https://www.meetup.com/fubarlabs/events/317826548/
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Tomorrow
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Lineup//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:9f2297f435ed@the-lineup
+DTSTAMP:20261215T074408Z
+SEQUENCE:0
+DTSTART:20270115T180000Z
+DTEND:20270115T200000Z
+SUMMARY:Secure AI Agents with Microsoft Agent 365\, Entra & Purview
+LOCATION:Location on listing\, Seattle\, United States
+DESCRIPTION:Seattle Business and Technology Meetup Group AI agents are opening new opportunities for businesses\, but are you prepared to control who they access\, what they do\, and how they handle sensitive data? Join our LIVE… https://www.meetup.com/seattle-business-and-technology-meetup-group/events/317823070/
+STATUS:CONFIRMED
+URL:https://www.meetup.com/seattle-business-and-technology-meetup-group/events/317823070/
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Tomorrow
+END:VALARM
+END:VEVENT
+END:VCALENDAR

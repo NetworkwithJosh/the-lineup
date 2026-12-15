@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Lineup//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:b169ed15e856@the-lineup
+DTSTAMP:20261215T074408Z
+SEQUENCE:0
+DTSTART:20270119T130000Z
+DTEND:20270119T140000Z
+SUMMARY:Webinar | OWASP Top 10 for LLMs: What Every Builder Needs to Know
+LOCATION:Online
+DESCRIPTION:Large Language Models are reshaping how we build applications\, but they introduce an entirely new class of security risks. The OWASP Top 10 for LLM Applications (2025) is the definitive guide to these risks\, yet most… https://www.wicys.org/event/webinar-owasp-top-10-for-llms-what-every-builder-needs-to-know/
+STATUS:CONFIRMED
+URL:https://www.wicys.org/event/webinar-owasp-top-10-for-llms-what-every-builder-needs-to-know/
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Tomorrow
+END:VALARM
+END:VEVENT
+END:VCALENDAR

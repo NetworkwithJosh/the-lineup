@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Lineup//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:be475394c249@the-lineup
+DTSTAMP:20261215T074408Z
+SEQUENCE:0
+DTSTART:20270313T190000Z
+DTEND:20270313T220000Z
+SUMMARY:NJ Code & Coffee - March meetup
+LOCATION:Location on listing\, Newark\, United States
+DESCRIPTION:NJ Code & Coffee Calling all New Jersey techies to the monthly NJ Code and Coffee tech community meetup at the EqualSpace ES550 Tech & Innovation campus! Code and Coffee is an inclusive\, informal networking/co-working… https://www.meetup.com/nj-code-coffee/events/317830749/
+STATUS:CONFIRMED
+URL:https://www.meetup.com/nj-code-coffee/events/317830749/
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Tomorrow
+END:VALARM
+END:VEVENT
+END:VCALENDAR

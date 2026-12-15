@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Lineup//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:022102667fa9@the-lineup
+DTSTAMP:20261215T074408Z
+SEQUENCE:0
+DTSTART:20270128T130000Z
+DTEND:20270128T140000Z
+SUMMARY:Webinar | Near Real-Time Entity Risk Alerting at Scale in Google SecOps
+LOCATION:Online
+DESCRIPTION:Cloud-native Security Information and Event Management (SIEM) platforms rely on User and Entity Behavior Analytics (UEBA) to continuously model risk across high-throughput telemetry streams. Real-time alerting over… https://www.wicys.org/event/webinar-near-real-time-entity-risk-alerting-at-scale-in-google-secops/
+STATUS:CONFIRMED
+URL:https://www.wicys.org/event/webinar-near-real-time-entity-risk-alerting-at-scale-in-google-secops/
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Tomorrow
+END:VALARM
+END:VEVENT
+END:VCALENDAR

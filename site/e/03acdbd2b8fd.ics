@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Lineup//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:03acdbd2b8fd@the-lineup
+DTSTAMP:20261215T074408Z
+SEQUENCE:0
+DTSTART:20270210T233000Z
+DTEND:20270211T013000Z
+SUMMARY:The QR Code Is Hiding Something
+LOCATION:Location on listing\, Melbourne\, United States
+DESCRIPTION:SpaceCoastSec - Space Coast's Information Security Community Muntaser Syed\, PhD candidate in Computer Engineering\, Florida Tech\, presents MultiSpecQR and StegaQR: QR codes that carry layered payloads a standard scan… https://www.meetup.com/spacecoastsec/events/317831502/
+STATUS:CONFIRMED
+URL:https://www.meetup.com/spacecoastsec/events/317831502/
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Tomorrow
+END:VALARM
+END:VEVENT
+END:VCALENDAR

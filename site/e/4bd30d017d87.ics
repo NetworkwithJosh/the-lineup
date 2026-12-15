@@ -5,15 +5,15 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:4bd30d017d87@the-lineup
-DTSTAMP:20261214T155003Z
+DTSTAMP:20261215T074408Z
 SEQUENCE:0
 DTSTART:20270112T213000Z
 DTEND:20270113T010000Z
 SUMMARY:Monthly Hakathon: AI Agent Hackathon Series
 LOCATION:135 Constitution Dr\, Menlo Park\, United States
-DESCRIPTION:Address: 135 Constitution Dr Menlo Park\, CA United States https://luma.com/equitech-hackathon-27-0112
+DESCRIPTION:Address: 135 Constitution Dr Menlo Park\, CA United States https://luma.com/equitech-hackathon-01-12-27
 STATUS:CONFIRMED
-URL:https://luma.com/equitech-hackathon-27-0112
+URL:https://luma.com/equitech-hackathon-01-12-27
 BEGIN:VALARM
 TRIGGER:-P1D
 ACTION:DISPLAY

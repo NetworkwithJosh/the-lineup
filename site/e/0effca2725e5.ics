@@ -5,10 +5,10 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:0effca2725e5@the-lineup
-DTSTAMP:20261214T155003Z
-SEQUENCE:0
-DTSTART:20261218T210000Z
-DTEND:20261218T220000Z
+DTSTAMP:20261215T074408Z
+SEQUENCE:1
+DTSTART:20261218T070000Z
+DTEND:20261218T080000Z
 SUMMARY:Construye tu forma de trabajar con Copilot: integra la IA en tu día a día
 LOCATION:Online
 DESCRIPTION:Microsoft Reactor New York En esta sesión práctica aprenderemos a conectar diferentes formas de utilizar Microsoft Copilot y construiremos juntos un framework sencillo para diseñar una forma de trabajo potenciada por… https://www.meetup.com/microsoft-reactor-new-york/events/316558196/

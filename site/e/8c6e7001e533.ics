@@ -5,13 +5,13 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:8c6e7001e533@the-lineup
-DTSTAMP:20261214T155003Z
+DTSTAMP:20261215T074408Z
 SEQUENCE:1
 DTSTART:20261221T120000Z
 DTEND:20261221T150000Z
 SUMMARY:AI Builders Muscat - Dec 21
 LOCATION:Innovation park muscat\, Innovation park muscat\, Oman
-DESCRIPTION:Address: Innovation park muscat Innovation park muscat Sib\, Oman https://luma.com/mct-dec21
+DESCRIPTION:Address: Innovation park muscat AI Studio - Innovation park muscat Sib\, Oman https://luma.com/mct-dec21
 STATUS:CONFIRMED
 URL:https://luma.com/mct-dec21
 BEGIN:VALARM

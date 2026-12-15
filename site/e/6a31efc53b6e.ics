@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Lineup//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:6a31efc53b6e@the-lineup
+DTSTAMP:20261215T074408Z
+SEQUENCE:0
+DTSTART:20270216T013000Z
+DTEND:20270216T023000Z
+SUMMARY:DC608 Coding Night
+LOCATION:Location on listing\, Madison\, United States
+DESCRIPTION:DC608 Join the event on our Discord! Attention coding enthusiasts and tech aficionados of all skill levels! Join us for a night of coding camaraderie at one of DC608's Coding Nights! Whether you're a seasoned programmer… https://www.meetup.com/dc608madison/events/hgpsttykcdbtb/
+STATUS:CONFIRMED
+URL:https://www.meetup.com/dc608madison/events/hgpsttykcdbtb/
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Tomorrow
+END:VALARM
+END:VEVENT
+END:VCALENDAR

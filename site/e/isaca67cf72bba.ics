@@ -5,10 +5,10 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:isaca67cf72bba@the-lineup
-DTSTAMP:20261214T155003Z
-SEQUENCE:0
+DTSTAMP:20261215T074408Z
+SEQUENCE:1
 DTSTART:20270113T180000Z
-DTEND:20270113T223000Z
+DTEND:20270114T000000Z
 SUMMARY:January Chapter Meeting (3 CPE) - Joint event with ISC2
 LOCATION:Cyber Insurex\, Englewood\, United States
 DESCRIPTION:ISACA Denver Chapter event. ISACA chapters are where GRC\, audit and risk people meet\; most offer CPEs. https://engage.isaca.org/denverchapter/events/eventdescription?CalendarEventKey=0dfc5b60-ca1f-431c-9334-01a1ffc4069d&CommunityKey=9809e7d6-9c42-4cbb-ae66-87d804f3eb48&Home=%2fdenverchapter%2fevents%2fcalendar
