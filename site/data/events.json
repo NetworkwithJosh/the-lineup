@@ -1,13 +1,13 @@
 {
- "generatedAt": "2026-12-15T23:45-05:00",
+ "generatedAt": "2026-12-16T04:38-05:00",
  "baselineAt": "2026-11-25T12:56-05:00",
  "scraperVersion": "2.6",
  "windowDays": 180,
- "count": 598,
+ "count": 595,
  "changes": {
-  "new": 153,
-  "updated": 17,
-  "cancelled": 37
+  "new": 152,
+  "updated": 14,
+  "cancelled": 15
  },
  "sources": [
   {
@@ -184,7 +184,7 @@
   {
    "source": "ISSA Los Angeles",
    "ok": true,
-   "events": 2
+   "events": 1
   },
   {
    "source": "CSA Southern California",
@@ -1214,7 +1214,7 @@
   {
    "source": "The AI Collective",
    "ok": true,
-   "events": 8
+   "events": 7
   },
   {
    "source": "NY AI Engineers",
@@ -1229,7 +1229,7 @@
   {
    "source": "AI Builders",
    "ok": true,
-   "events": 28
+   "events": 27
   },
   {
    "source": "TechEquity AI (Silicon Valley)",
@@ -1239,7 +1239,7 @@
   {
    "source": "AI Collective Atlanta",
    "ok": true,
-   "events": 5
+   "events": 4
   },
   {
    "source": "North Jersey Tech Collective",
@@ -1254,7 +1254,7 @@
   {
    "source": "confs.tech: security",
    "ok": true,
-   "events": 5
+   "events": 6
   },
   {
    "source": "confs.tech: data",
@@ -1269,12 +1269,12 @@
   {
    "source": "confs.tech: devops",
    "ok": true,
-   "events": 6
+   "events": 8
   },
   {
    "source": "confs.tech: sre",
    "ok": true,
-   "events": 3
+   "events": 4
   },
   {
    "source": "confs.tech: networking",
@@ -1284,13 +1284,13 @@
   {
    "source": "ISACA chapters",
    "ok": true,
-   "events": 28
+   "events": 29
   },
   {
    "source": "Eventbrite",
    "ok": true,
-   "events": 31,
-   "note": "search failed for AL/Huntsville, AL/Birmingham, AZ/Phoenix, AZ/Tucson, CO/Denver, CO/Colorado Springs, DC/Washington, FL/Miami, FL/Tampa, HI/Honolulu, ID/Boise, IN/Indianapolis, KY/Louisville, KY/Lexington, MA/Boston, ME/Portland, MN/Minneapolis, MS/Jackson, NC/Charlotte, NC/Raleigh, NE/Omaha, NE/Lincoln, NJ/Newark, NJ/Princeton, NV/Las Vegas, NV/Reno, OH/Columbus, OH/Cleveland, OR/Portland, RI/Providence, SD/Sioux Falls, TX/Austin, TX/Dallas, VA/Arlington, VA/Richmond, WA/Seattle, WV/Charleston"
+   "events": 30,
+   "note": "search failed for AK/Anchorage, AR/Little Rock, AR/Fayetteville, CA/San Francisco, CA/Los Angeles, CT/Hartford, CT/New Haven, DE/Wilmington, DE/Dover, GA/Atlanta, GA/Augusta, IA/Des Moines, IL/Chicago, KS/Wichita, KS/Kansas City, LA/New Orleans, LA/Baton Rouge, MD/Baltimore, MD/Columbia, MI/Detroit, MI/Grand Rapids, MO/St. Louis, MO/Kansas City, MT/Billings, MT/Missoula, ND/Fargo, NH/Manchester, NM/Albuquerque, NY/New York, NY/Albany, OK/Oklahoma City, OK/Tulsa, PA/Philadelphia, PA/Pittsburgh, SC/Columbia, SC/Charleston, TN/Nashville, TN/Knoxville, UT/Salt Lake City, VT/Burlington, WI/Milwaukee, WI/Madison, WY/Cheyenne"
   }
  ],
  "events": [
@@ -1357,1075 +1357,6 @@
    "seq": 0
   },
   {
-   "id": "41da967a70c3",
-   "title": "WiCyS | SANS Difference Maker Awards 2026",
-   "start": "2026-12-15",
-   "end": "2026-12-15",
-   "allDay": true,
-   "tz": null,
-   "venue": "Westin Washington DC",
-   "online": false,
-   "city": "Washington",
-   "country": "United States",
-   "metro": "Washington DC area",
-   "state": "DC",
-   "format": "In person",
-   "cost": "Check listing",
-   "tags": [
-    "cyber"
-   ],
-   "kind": "Event",
-   "url": "https://www.wicys.org/event/wicys-sans-difference-maker-awards-2026/",
-   "about": "The SANS Difference Makers Awards recognize cybersecurity professionals who go above and beyond, including practitioners, educators, researchers, and community builders whose work quietly shapes the field. The 2026…",
-   "source": "WiCyS events",
-   "status": "cancelled",
-   "cancelReason": "No longer listed by the organizer",
-   "tracks": [
-    "women"
-   ],
-   "lat": 38.895,
-   "lng": -77.036,
-   "firstSeen": "2026-12-04T14:05-05:00",
-   "seq": 1,
-   "cancelledAt": "2026-12-15T23:45-05:00"
-  },
-  {
-   "id": "2bc33f1012c9",
-   "title": "Frontier Transformation: Reimagining Business with the New Microsoft 365 Copilot",
-   "start": "2026-12-15T08:30-05:00",
-   "end": "2026-12-15T09:30-05:00",
-   "allDay": false,
-   "tz": "America/New_York",
-   "venue": "Online",
-   "online": true,
-   "city": "Online",
-   "country": "Online",
-   "metro": "Online",
-   "state": "",
-   "format": "Online",
-   "cost": "Check listing",
-   "tags": [
-    "ai",
-    "it"
-   ],
-   "kind": "Meetup",
-   "url": "https://www.meetup.com/microsoft-reactor-new-york/events/317394594/",
-   "about": "Microsoft Reactor New York Move beyond AI-assisted productivity to an AI-first enterprise, where the New Microsoft 365 Copilot with Copilot Cowork, Code, Autopilot and intelligent agents work alongside people to…",
-   "source": "Microsoft Reactor New York",
-   "status": "cancelled",
-   "cancelReason": "No longer listed by the organizer",
-   "rsvp": {
-    "going": 13,
-    "max": 0,
-    "waitlist": 0,
-    "full": false
-   },
-   "tracks": [],
-   "firstSeen": "2026-12-09T01:10-05:00",
-   "seq": 1,
-   "cancelledAt": "2026-12-15T10:44-05:00"
-  },
-  {
-   "id": "f4ca16c6841e",
-   "title": "Securing AI Agents with Microsoft Security Copilot, Defender & Sentinel",
-   "start": "2026-12-15T09:00-08:00",
-   "end": "2026-12-15T11:00-08:00",
-   "allDay": false,
-   "tz": "America/Los_Angeles",
-   "venue": "Online",
-   "online": true,
-   "city": "Online",
-   "country": "Online",
-   "metro": "Online",
-   "state": "",
-   "format": "Online",
-   "cost": "Check listing",
-   "tags": [
-    "ai",
-    "cyber",
-    "it"
-   ],
-   "kind": "Meetup",
-   "url": "https://www.meetup.com/seattle-business-and-technology-meetup-group/events/317209249/",
-   "about": "Seattle Business and Technology Meetup Group As AI agents become part of the enterprise, new security risks demand a smarter defense strategy. Join our LIVE Masterclass to discover how Microsoft Security Copilot…",
-   "source": "Seattle Business and Technology",
-   "status": "cancelled",
-   "cancelReason": "No longer listed by the organizer",
-   "rsvp": {
-    "going": 8,
-    "max": 0,
-    "waitlist": 0,
-    "full": false
-   },
-   "tracks": [
-    "blue",
-    "ai"
-   ],
-   "firstSeen": "2026-11-26T13:18-05:00",
-   "seq": 2,
-   "cancelledAt": "2026-12-15T23:45-05:00"
-  },
-  {
-   "id": "fced1f1312f7",
-   "title": "Agentic AI Hackathon 2.0 - SF",
-   "start": "2026-12-15T09:30-08:00",
-   "end": "2026-12-15T19:00-08:00",
-   "allDay": false,
-   "tz": "America/Los_Angeles",
-   "venue": "** AWS Builder Loft",
-   "online": false,
-   "city": "San Francisco",
-   "country": "United States",
-   "metro": "San Francisco Bay Area",
-   "state": "CA",
-   "format": "In person",
-   "cost": "Check listing",
-   "tags": [
-    "ai",
-    "cyber",
-    "it"
-   ],
-   "kind": "Meetup",
-   "url": "https://www.meetup.com/aiseceng-san-francisco-bay-area/events/317746292/",
-   "about": "AI Security Engineers - San Francisco, CA 🎉 Agentic AI Hackathon – 8-Hour Hackathon at AWS Builder Loft, SF 🎉 Join us for Agentic AI Hackathon in SF, an electrifying 8-hour hackathon bringing together the brightest…",
-   "source": "AI Sec Eng SF Bay Area",
-   "status": "cancelled",
-   "cancelReason": "No longer listed by the organizer",
-   "rsvp": {
-    "going": 7,
-    "max": 0,
-    "waitlist": 0,
-    "full": false
-   },
-   "tracks": [
-    "cloud",
-    "ai"
-   ],
-   "lat": 37.788,
-   "lng": -122.408,
-   "firstSeen": "2026-12-08T16:57-05:00",
-   "seq": 1,
-   "cancelledAt": "2026-12-15T23:45-05:00"
-  },
-  {
-   "id": "886e13329c8d",
-   "title": "GitHub Copilot Day",
-   "start": "2026-12-15T11:00-05:00",
-   "end": "2026-12-15T14:00-05:00",
-   "allDay": false,
-   "tz": "America/New_York",
-   "venue": "Online",
-   "online": true,
-   "city": "Online",
-   "country": "Online",
-   "metro": "Online",
-   "state": "",
-   "format": "Online",
-   "cost": "Check listing",
-   "tags": [
-    "ai",
-    "it"
-   ],
-   "kind": "Meetup",
-   "url": "https://www.meetup.com/microsoft-reactor-new-york/events/317792372/",
-   "about": "Microsoft Reactor New York Join us live to see how GitHub Copilot keeps your work moving from idea to merge, using Copilot Fusion to choose the right models for each task and automations to run the work that repeats, so…",
-   "source": "Microsoft Reactor New York",
-   "status": "cancelled",
-   "cancelReason": "No longer listed by the organizer",
-   "rsvp": {
-    "going": 21,
-    "max": 0,
-    "waitlist": 0,
-    "full": false
-   },
-   "tracks": [],
-   "firstSeen": "2026-12-11T22:23-05:00",
-   "seq": 1,
-   "cancelledAt": "2026-12-15T23:45-05:00"
-  },
-  {
-   "title": "Microsoft workshop: Defender for Cloud posture management",
-   "venue": "Microsoft NYC (confirm venue)",
-   "format": "In person",
-   "cost": "Free",
-   "tags": [
-    "cyber"
-   ],
-   "kind": "Workshop",
-   "url": "https://developer.microsoft.com/en-us/reactor/",
-   "about": "Cloud security posture management in Azure.",
-   "online": false,
-   "city": "Manhattan",
-   "country": "United States",
-   "metro": "New York area",
-   "state": "NY",
-   "id": "f097e6155617",
-   "start": "2026-12-15T11:00-05:00",
-   "end": "2026-12-15T13:00-05:00",
-   "allDay": false,
-   "tz": "America/New_York",
-   "source": "Checked by hand",
-   "status": "verify",
-   "tracks": [
-    "cloud"
-   ],
-   "lat": 40.758,
-   "lng": -73.986,
-   "firstSeen": "2026-11-15T12:04-05:00",
-   "seq": 0
-  },
-  {
-   "id": "cf5efc44b8ac",
-   "title": "Securing AI Agents with Microsoft Security Copilot, Defender & Sentinel",
-   "start": "2026-12-15T12:00-05:00",
-   "end": "2026-12-15T14:00-05:00",
-   "allDay": false,
-   "tz": "America/New_York",
-   "venue": "Online",
-   "online": true,
-   "city": "Online",
-   "country": "Online",
-   "metro": "Online",
-   "state": "",
-   "format": "Online",
-   "cost": "Check listing",
-   "tags": [
-    "ai",
-    "cyber",
-    "it"
-   ],
-   "kind": "Meetup",
-   "url": "https://www.meetup.com/new-jersey-business-and-tech-meetup/events/317209256/",
-   "about": "New Jersey Business and Tech Meetup As AI agents become part of the enterprise, new security risks demand a smarter defense strategy. Join our LIVE Masterclass to discover how Microsoft Security Copilot, Defender &…",
-   "source": "NJ Business and Tech",
-   "status": "cancelled",
-   "cancelReason": "No longer listed by the organizer",
-   "rsvp": {
-    "going": 4,
-    "max": 0,
-    "waitlist": 0,
-    "full": false
-   },
-   "tracks": [
-    "blue",
-    "ai"
-   ],
-   "firstSeen": "2026-11-18T13:52-05:00",
-   "seq": 2,
-   "cancelledAt": "2026-12-15T23:45-05:00"
-  },
-  {
-   "id": "ab1f2ca6a09b",
-   "title": "Grounds for Discussion",
-   "start": "2026-12-15T12:30+00:00",
-   "end": "2026-12-15T14:00+00:00",
-   "allDay": false,
-   "tz": null,
-   "venue": "Hendershot's",
-   "online": false,
-   "city": "Athens",
-   "country": "United States",
-   "metro": "Athens",
-   "state": "GA",
-   "format": "In person",
-   "cost": "Check listing",
-   "tags": [
-    "ai"
-   ],
-   "kind": "Meetup",
-   "url": "https://luma.com/aicatl",
-   "about": "Address: Hendershot's Athens, GA United States",
-   "source": "AI Collective Atlanta",
-   "status": "listed",
-   "cancelReason": null,
-   "tracks": [],
-   "lat": 33.96,
-   "lng": -83.376,
-   "firstSeen": "2026-12-15T10:44-05:00",
-   "seq": 0
-  },
-  {
-   "id": "f01b3ed5b6ae",
-   "title": "Grounds for Discussion",
-   "start": "2026-12-15T12:30+00:00",
-   "end": "2026-12-15T14:00+00:00",
-   "allDay": false,
-   "tz": null,
-   "venue": "Hendershot's",
-   "online": false,
-   "city": "Athens",
-   "country": "United States",
-   "metro": "Athens",
-   "state": "GA",
-   "format": "In person",
-   "cost": "Check listing",
-   "tags": [
-    "ai"
-   ],
-   "kind": "Meetup",
-   "url": "https://luma.com/aic-at-12-15",
-   "about": "Address: Hendershot's Athens, GA United States",
-   "source": "The AI Collective",
-   "status": "cancelled",
-   "cancelReason": "No longer listed by the organizer",
-   "rsvp": {
-    "going": 0,
-    "max": 0,
-    "waitlist": 0,
-    "full": false,
-    "left": 58,
-    "near": false
-   },
-   "tracks": [],
-   "lat": 33.96,
-   "lng": -83.376,
-   "firstSeen": "2026-12-02T12:02-05:00",
-   "seq": 1,
-   "cancelledAt": "2026-12-15T10:44-05:00"
-  },
-  {
-   "id": "d641c1caac8c",
-   "title": "Webinar | Building a Defense-in-Depth AI Security Strategy on AWS",
-   "start": "2026-12-15T13:00+00:00",
-   "end": "2026-12-15T14:00+00:00",
-   "allDay": false,
-   "tz": "UTC",
-   "venue": "Online",
-   "online": true,
-   "city": "Online",
-   "country": "Online",
-   "metro": "Online",
-   "state": "",
-   "format": "Online",
-   "cost": "Check listing",
-   "tags": [
-    "ai",
-    "cyber",
-    "it"
-   ],
-   "kind": "Meetup",
-   "url": "https://www.wicys.org/event/webinar-building-a-defense-in-depth-ai-security-strategy-on-aws/",
-   "about": "As organizations race to deploy generative AI, security teams must combat prompt injection, jailbreaking, and data leakage alongside traditional risks. In this WiCyS webinar, Amazon Web Services presents a…",
-   "source": "WiCyS events",
-   "status": "cancelled",
-   "cancelReason": "No longer listed by the organizer",
-   "tracks": [
-    "cloud",
-    "ai",
-    "women"
-   ],
-   "firstSeen": "2026-11-23T17:03-05:00",
-   "seq": 1,
-   "cancelledAt": "2026-12-15T10:44-05:00"
-  },
-  {
-   "id": "isacaecbd7cfba",
-   "title": "Debate: Should organizations Tightly Secure or Open Up AI use?",
-   "start": "2026-12-15T13:00:00-05:00",
-   "end": "2026-12-15T14:35:00-05:00",
-   "allDay": false,
-   "tz": "America/New_York",
-   "venue": "Location on listing",
-   "online": false,
-   "city": "New York",
-   "country": "United States",
-   "metro": "New York area",
-   "state": "NY",
-   "format": "In person",
-   "cost": "Check listing",
-   "tags": [
-    "cyber"
-   ],
-   "kind": "Meetup",
-   "url": "https://engage.isaca.org/newyorkmetropolitanchapter/events/eventdescription?CalendarEventKey=dc5197d7-5661-4d2e-be9d-01a27623a35c&CommunityKey=bf8a8e3e-101f-4880-a2db-69da2ff823cf&Home=%2fnewyorkmetropolitanchapter%2fevents%2fcalendar",
-   "about": "ISACA New York Metropolitan Chapter event. ISACA chapters are where GRC, audit and risk people meet; most offer CPEs.",
-   "source": "ISACA New York Metropolitan Chapter",
-   "status": "cancelled",
-   "cancelReason": "No longer listed by the organizer",
-   "tracks": [
-    "grc"
-   ],
-   "lat": 40.713,
-   "lng": -74.006,
-   "firstSeen": "2026-12-15T02:41-05:00",
-   "seq": 1,
-   "cancelledAt": "2026-12-15T23:45-05:00"
-  },
-  {
-   "id": "4286deb019b1",
-   "title": "AI-Assisted Linux Operations on Azure: Deploy, Observe, Troubleshoot",
-   "start": "2026-12-15T14:00-05:00",
-   "end": "2026-12-15T15:00-05:00",
-   "allDay": false,
-   "tz": "America/New_York",
-   "venue": "Online",
-   "online": true,
-   "city": "Online",
-   "country": "Online",
-   "metro": "Online",
-   "state": "",
-   "format": "Online",
-   "cost": "Check listing",
-   "tags": [
-    "ai",
-    "it"
-   ],
-   "kind": "Meetup",
-   "url": "https://www.meetup.com/microsoft-reactor-new-york/events/316899456/",
-   "about": "Microsoft Reactor New York AI on Linux is only part of the story. In this demo-led session, Karl Abbott explores how AI can assist with operating Linux environments on Azure. Join this demo-led session exploring…",
-   "source": "Microsoft Reactor New York",
-   "status": "cancelled",
-   "cancelReason": "No longer listed by the organizer",
-   "rsvp": {
-    "going": 21,
-    "max": 0,
-    "waitlist": 0,
-    "full": false
-   },
-   "tracks": [],
-   "firstSeen": "2026-12-09T19:55-05:00",
-   "seq": 1,
-   "cancelledAt": "2026-12-15T23:45-05:00"
-  },
-  {
-   "id": "3f2afccc995b",
-   "title": "AI Builders Brussels - Bring Your Own Laptop Edition - Dec 15",
-   "start": "2026-12-15T17:00+00:00",
-   "end": "2026-12-15T20:00+00:00",
-   "allDay": false,
-   "tz": null,
-   "venue": "Commons Hub Brussels",
-   "online": false,
-   "city": "Brussels",
-   "country": "Belgium",
-   "metro": "Brussels",
-   "state": "",
-   "format": "In person",
-   "cost": "Check listing",
-   "tags": [
-    "ai"
-   ],
-   "kind": "Meetup",
-   "url": "https://luma.com/bru-dec15",
-   "about": "Address: Commons Hub Brussels Commons Hub Brussels Bruxelles, Belgium",
-   "source": "AI Builders",
-   "status": "cancelled",
-   "cancelReason": "No longer listed by the organizer",
-   "rsvp": {
-    "going": 0,
-    "max": 0,
-    "waitlist": 0,
-    "full": false,
-    "left": null,
-    "near": false
-   },
-   "tracks": [],
-   "lat": 50.847,
-   "lng": 4.352,
-   "firstSeen": "2026-11-22T12:50-05:00",
-   "seq": 1,
-   "cancelledAt": "2026-12-09T19:55-05:00"
-  },
-  {
-   "id": "a0690ca3b9de",
-   "title": "AI Builders Monthly - Berlin",
-   "start": "2026-12-15T17:00+00:00",
-   "end": "2026-12-15T20:30+00:00",
-   "allDay": false,
-   "tz": null,
-   "venue": "Mindspace Zimmerstrasse",
-   "online": false,
-   "city": "Berlin",
-   "country": "Germany",
-   "metro": "Berlin",
-   "state": "",
-   "format": "In person",
-   "cost": "Check listing",
-   "tags": [
-    "ai"
-   ],
-   "kind": "Meetup",
-   "url": "https://luma.com/ai-builders",
-   "about": "Address: Mindspace Zimmerstrasse Mindspace Zimmerstrasse Berlin, Germany",
-   "source": "AI Builders",
-   "status": "listed",
-   "cancelReason": null,
-   "rsvp": {
-    "going": 0,
-    "max": 0,
-    "waitlist": 1,
-    "full": true,
-    "left": 0,
-    "near": false
-   },
-   "tracks": [],
-   "lat": 52.517,
-   "lng": 13.395,
-   "firstSeen": "2026-11-15T17:32-05:00",
-   "seq": 0
-  },
-  {
-   "id": "ec208b001464",
-   "title": "Azure Functions en el mundo agentico",
-   "start": "2026-12-15T17:00-05:00",
-   "end": "2026-12-15T18:00-05:00",
-   "allDay": false,
-   "tz": "America/New_York",
-   "venue": "Online",
-   "online": true,
-   "city": "Online",
-   "country": "Online",
-   "metro": "Online",
-   "state": "",
-   "format": "Online",
-   "cost": "Check listing",
-   "tags": [
-    "it"
-   ],
-   "kind": "Meetup",
-   "url": "https://www.meetup.com/microsoft-reactor-new-york/events/317287616/",
-   "about": "Microsoft Reactor New York Los agentes de IA han llegado para quedarse, pero ¿sabías que con Azure Functions puedes llevarlos al siguiente nivel? Descubre cómo crear y desplegar capacidades que tus agentes pueden usar…",
-   "source": "Microsoft Reactor New York",
-   "status": "cancelled",
-   "cancelReason": "No longer listed by the organizer",
-   "rsvp": {
-    "going": 7,
-    "max": 0,
-    "waitlist": 0,
-    "full": false
-   },
-   "tracks": [],
-   "firstSeen": "2026-12-09T19:55-05:00",
-   "seq": 1,
-   "cancelledAt": "2026-12-15T23:45-05:00"
-  },
-  {
-   "id": "a0bad605337d",
-   "title": "AI Collective Berlin Christmas Edition (w/ The AI Collective)",
-   "start": "2026-12-15T17:30+00:00",
-   "end": "2026-12-15T20:00+00:00",
-   "allDay": false,
-   "tz": null,
-   "venue": "Location on listing",
-   "online": false,
-   "city": "Berlin",
-   "country": "Germany",
-   "metro": "Berlin",
-   "state": "",
-   "format": "In person",
-   "cost": "Check listing",
-   "tags": [
-    "ai"
-   ],
-   "kind": "Meetup",
-   "url": "https://luma.com/event/evt-wvbidc6durpaFOH",
-   "about": "Address: Check event page for more details.",
-   "source": "The AI Collective",
-   "status": "cancelled",
-   "cancelReason": "No longer listed by the organizer",
-   "rsvp": {
-    "going": 0,
-    "max": 0,
-    "waitlist": 1,
-    "full": true,
-    "left": 0,
-    "near": false
-   },
-   "tracks": [],
-   "lat": 52.517,
-   "lng": 13.395,
-   "firstSeen": "2026-12-09T19:55-05:00",
-   "seq": 1,
-   "cancelledAt": "2026-12-15T23:45-05:00"
-  },
-  {
-   "id": "28b637748da4",
-   "title": "Pittsburgh ISSA Holiday Meetup",
-   "start": "2026-12-15T17:30-05:00",
-   "end": "2026-12-15T20:30-05:00",
-   "allDay": false,
-   "tz": "America/New_York",
-   "venue": "Location on listing",
-   "online": false,
-   "city": "Pittsburgh",
-   "country": "United States",
-   "metro": "Pittsburgh",
-   "state": "PA",
-   "format": "In person",
-   "cost": "Check listing",
-   "tags": [
-    "cyber"
-   ],
-   "kind": "Meetup",
-   "url": "https://www.meetup.com/steel-city-infosec/events/317652478/",
-   "about": "Steel City Information Security Pittsburgh ISSA Holiday Meetup Join us on December 15, 2026, at 5:30 PM for an evening of networking, cybersecurity discussion, and holiday cheer at Dave & Buster's Pittsburgh (North…",
-   "source": "Steel City Information Security",
-   "status": "cancelled",
-   "cancelReason": "No longer listed by the organizer",
-   "rsvp": {
-    "going": 11,
-    "max": 0,
-    "waitlist": 0,
-    "full": false
-   },
-   "tracks": [],
-   "lat": 40.441,
-   "lng": -80.003,
-   "firstSeen": "2026-12-06T13:44-05:00",
-   "seq": 1,
-   "cancelledAt": "2026-12-15T23:45-05:00"
-  },
-  {
-   "id": "d07b11e93f62",
-   "title": "Code Katas",
-   "start": "2026-12-15T17:30-08:00",
-   "end": "2026-12-15T20:00-08:00",
-   "allDay": false,
-   "tz": "America/Los_Angeles",
-   "venue": "Location on listing",
-   "online": false,
-   "city": "Seattle",
-   "country": "United States",
-   "metro": "Seattle",
-   "state": "WA",
-   "format": "In person",
-   "cost": "Check listing",
-   "tags": [
-    "cyber"
-   ],
-   "kind": "Meetup",
-   "url": "https://www.meetup.com/seattlejshackers/events/317516263/",
-   "about": "SeattleJS Hackers Welcome to Code Katas with Seattle JS Hackers This event will be held in-person, participants will also need to join our Discord to post solutions and get links to Katas. Doors open at 5:30pm and event…",
-   "source": "SeattleJS Hackers",
-   "status": "cancelled",
-   "cancelReason": "No longer listed by the organizer",
-   "rsvp": {
-    "going": 4,
-    "max": 0,
-    "waitlist": 0,
-    "full": false
-   },
-   "tracks": [
-    "red"
-   ],
-   "lat": 47.604,
-   "lng": -122.33,
-   "firstSeen": "2026-11-29T13:43-05:00",
-   "seq": 1,
-   "cancelledAt": "2026-12-06T13:44-05:00"
-  },
-  {
-   "id": "74f6d1413acc",
-   "title": "Code Katas with Seattle JS Hackers",
-   "start": "2026-12-15T17:30-08:00",
-   "end": "2026-12-15T20:00-08:00",
-   "allDay": false,
-   "tz": "America/Los_Angeles",
-   "venue": "Location on listing",
-   "online": false,
-   "city": "Seattle",
-   "country": "United States",
-   "metro": "Seattle",
-   "state": "WA",
-   "format": "In person",
-   "cost": "Check listing",
-   "tags": [
-    "cyber"
-   ],
-   "kind": "Meetup",
-   "url": "https://www.meetup.com/seattlejs/events/317588056/",
-   "about": "Seattle JS Welcome to Code Katas with Seattle JS Hackers This event will be held in-person, participants will also need to join our Discord to post solutions and get links to Katas. Doors open at 5:30pm and event…",
-   "source": "Seattle JS",
-   "status": "cancelled",
-   "cancelReason": "No longer listed by the organizer",
-   "rsvp": {
-    "going": 6,
-    "max": 0,
-    "waitlist": 0,
-    "full": false
-   },
-   "tracks": [
-    "red"
-   ],
-   "lat": 47.604,
-   "lng": -122.33,
-   "firstSeen": "2026-12-06T13:44-05:00",
-   "seq": 1,
-   "cancelledAt": "2026-12-15T23:45-05:00"
-  },
-  {
-   "id": "6a4ded669109",
-   "title": "Las Vegas Cyber Holiday Party",
-   "start": "2026-12-15T17:30-08:00",
-   "end": "2026-12-15T20:30-08:00",
-   "allDay": false,
-   "tz": "America/Los_Angeles",
-   "venue": "Location on listing",
-   "online": false,
-   "city": "Las Vegas",
-   "country": "United States",
-   "metro": "Las Vegas",
-   "state": "NV",
-   "format": "In person",
-   "cost": "Check listing",
-   "tags": [
-    "cyber",
-    "it"
-   ],
-   "kind": "Meetup",
-   "url": "https://www.meetup.com/cloud-security-alliance-las-vegas/events/317294473/",
-   "about": "Cloud Security Alliance - Las Vegas Join us for the 2026 Holiday Party! Let’s bring the Las Vegas cybersecurity and technology communities together for an evening of networking, good conversation and holiday…",
-   "source": "CSA Las Vegas",
-   "status": "cancelled",
-   "cancelReason": "No longer listed by the organizer",
-   "rsvp": {
-    "going": 112,
-    "max": 120,
-    "waitlist": 0,
-    "full": false
-   },
-   "tracks": [
-    "cloud"
-   ],
-   "lat": 36.167,
-   "lng": -115.148,
-   "firstSeen": "2026-11-15T17:32-05:00",
-   "seq": 1,
-   "cancelledAt": "2026-12-15T23:45-05:00"
-  },
-  {
-   "id": "299882387353",
-   "title": "AI Agent Security by Design: Securing Autonomous Intelligence in the Enterprise",
-   "start": "2026-12-15T18:00-05:00",
-   "end": "2026-12-15T20:00-05:00",
-   "allDay": false,
-   "tz": "America/New_York",
-   "venue": "Location on listing",
-   "online": false,
-   "city": "Woodbridge",
-   "country": "United States",
-   "metro": "New York area",
-   "state": "NJ",
-   "format": "In person",
-   "cost": "Check listing",
-   "tags": [
-    "ai",
-    "cyber",
-    "it"
-   ],
-   "kind": "Meetup",
-   "url": "https://www.meetup.com/new-jersey-sql-data-platform-user-group/events/317793329/",
-   "about": "New Jersey SQL Data Platform User Group This session explores the emerging discipline of AI agent security, examining critical challenges such as agent identity, delegated authority, prompt injection, data leakage…",
-   "source": "NJ SQL Data Platform User Group",
-   "status": "cancelled",
-   "cancelReason": "No longer listed by the organizer",
-   "rsvp": {
-    "going": 3,
-    "max": 0,
-    "waitlist": 0,
-    "full": false
-   },
-   "tracks": [
-    "ai"
-   ],
-   "lat": 40.554,
-   "lng": -74.282,
-   "firstSeen": "2026-12-13T19:36-05:00",
-   "seq": 1,
-   "cancelledAt": "2026-12-15T23:45-05:00"
-  },
-  {
-   "id": "e142fd835000",
-   "title": "Google NY Site Reliability Engineering (SRE) Tech Talks, 15 Dec 2026",
-   "start": "2026-12-15T18:00-05:00",
-   "end": "2026-12-15T20:30-05:00",
-   "allDay": false,
-   "tz": "America/New_York",
-   "venue": "75 9th Ave",
-   "online": false,
-   "city": "New York",
-   "country": "United States",
-   "metro": "New York area",
-   "state": "NY",
-   "format": "In person",
-   "cost": "Check listing",
-   "tags": [
-    "it"
-   ],
-   "kind": "Meetup",
-   "url": "https://www.meetup.com/new-york-site-reliability-engineering-tech-talks/events/317690873/",
-   "about": "New York Site Reliability Engineering Tech Talks Google SRE NYC proudly announces our fourth and final Google SRE NYC Tech Talk for 2026. This event is co-sponsored by StackGen. Thank you StackGen for your partnership…",
-   "source": "NY SRE Tech Talks (Google)",
-   "status": "cancelled",
-   "cancelReason": "No longer listed by the organizer",
-   "rsvp": {
-    "going": 190,
-    "max": 200,
-    "waitlist": 21,
-    "full": true
-   },
-   "tracks": [],
-   "lat": 40.713,
-   "lng": -74.006,
-   "firstSeen": "2026-12-13T19:36-05:00",
-   "seq": 1,
-   "cancelledAt": "2026-12-15T23:45-05:00"
-  },
-  {
-   "id": "080d9ef15c05",
-   "title": "NYSEC",
-   "start": "2026-12-15T18:00-05:00",
-   "end": "2026-12-15T21:00-05:00",
-   "allDay": false,
-   "tz": "America/New_York",
-   "venue": "d.b.a., 41 1st Ave",
-   "online": false,
-   "city": "Manhattan",
-   "country": "United States",
-   "metro": "New York area",
-   "state": "NY",
-   "format": "In person",
-   "cost": "Free",
-   "tags": [
-    "cyber"
-   ],
-   "kind": "Meetup",
-   "url": "https://sockpuppet.org/nysec",
-   "about": "Informal infosec drinks meetup. No dues, no talks.",
-   "source": "Standing meetup",
-   "status": "recurring",
-   "tracks": [],
-   "lat": 40.758,
-   "lng": -73.986,
-   "firstSeen": "2026-11-15T12:04-05:00",
-   "seq": 0
-  },
-  {
-   "id": "ebc58101cc41",
-   "title": "Norfolk Cybersecurity Networking & Happy Hour",
-   "start": "2026-12-15T18:00-05:00",
-   "end": "2026-12-15T21:00-05:00",
-   "allDay": false,
-   "tz": "America/New_York",
-   "venue": "Location on listing",
-   "online": false,
-   "city": "Virginia Beach",
-   "country": "United States",
-   "metro": "Virginia Beach",
-   "state": "VA",
-   "format": "In person",
-   "cost": "Free",
-   "tags": [
-    "cyber"
-   ],
-   "kind": "Meetup",
-   "url": "https://www.meetup.com/issa-hampton-roads/events/317585882/",
-   "about": "Information Systems Security Association ISSA Hampton Roads From 6-9pm for a night of networking and fun at The OV Beach Tavern located in Ocean View, Norfolk. Happy hour is till 8pm with fantastic deals, check the 2nd…",
-   "source": "ISSA Hampton Roads",
-   "status": "cancelled",
-   "cancelReason": "No longer listed by the organizer",
-   "rsvp": {
-    "going": 4,
-    "max": 0,
-    "waitlist": 0,
-    "full": false
-   },
-   "tracks": [],
-   "lat": 36.85,
-   "lng": -75.976,
-   "firstSeen": "2026-11-25T22:46-05:00",
-   "seq": 1,
-   "cancelledAt": "2026-12-15T23:45-05:00"
-  },
-  {
-   "id": "0a1b7d8475dc",
-   "title": "ISSA Los Angeles Winter Gala",
-   "start": "2026-12-15T18:00-08:00",
-   "end": "2026-12-15T23:00-08:00",
-   "allDay": false,
-   "tz": "America/Los_Angeles",
-   "venue": "Location on listing",
-   "online": false,
-   "city": "Los Angeles",
-   "country": "United States",
-   "metro": "Los Angeles area",
-   "state": "CA",
-   "format": "In person",
-   "cost": "Check listing",
-   "tags": [
-    "cyber"
-   ],
-   "kind": "Meetup",
-   "url": "https://www.meetup.com/issa-la/events/317488452/",
-   "about": "ISSA Los Angeles \\ \\ You must purchase tickets on Eventbrite to attend: PURCHASE TICKETS HERE: \\ \\ Join us for an elevated evening featuring a top speaker, great networking, food, and drinks! Southern California’s…",
-   "source": "ISSA Los Angeles",
-   "status": "listed",
-   "cancelReason": null,
-   "rsvp": {
-    "going": 3,
-    "max": 0,
-    "waitlist": 0,
-    "full": false
-   },
-   "tracks": [],
-   "lat": 34.054,
-   "lng": -118.243,
-   "firstSeen": "2026-11-18T21:49-05:00",
-   "seq": 0
-  },
-  {
-   "id": "eb9d2c73799f",
-   "title": "ISSA Los Angeles 2026 Holiday Gala",
-   "start": "2026-12-15T18:00:00-08:00",
-   "end": "2026-12-15T23:00:00-08:00",
-   "allDay": false,
-   "tz": "America/Los_Angeles",
-   "venue": "The Grand",
-   "online": false,
-   "city": "Long Beach",
-   "country": "United States",
-   "metro": "Long Beach",
-   "state": "CA",
-   "format": "In person",
-   "cost": "Check listing",
-   "tags": [
-    "cyber"
-   ],
-   "kind": "Event",
-   "url": "https://www.eventbrite.com/e/issa-los-angeles-2026-holiday-gala-tickets-2004938660505",
-   "about": "Celebrate 45 years of ISSA at our joint SoCal InfoSec Holiday Gala! Enjoy dinner, networking, Cindy Cohn keynote, awards & Cyber Jeopardy.",
-   "source": "Eventbrite",
-   "status": "listed",
-   "cancelReason": null,
-   "rsvp": {
-    "going": 0,
-    "max": 0,
-    "waitlist": 0,
-    "full": false,
-    "near": true
-   },
-   "tracks": [],
-   "lat": 33.769,
-   "lng": -118.192,
-   "firstSeen": "2026-11-26T18:39-05:00",
-   "seq": 0
-  },
-  {
-   "id": "3fe73379ab73",
-   "title": "Cybersecurity n' Chill Networking Monthly Meetup by BlackHack Society",
-   "start": "2026-12-15T18:30-05:00",
-   "end": "2026-12-15T20:30-05:00",
-   "allDay": false,
-   "tz": "America/New_York",
-   "venue": "Location on listing",
-   "online": false,
-   "city": "Atlanta",
-   "country": "United States",
-   "metro": "Atlanta",
-   "state": "GA",
-   "format": "In person",
-   "cost": "Check listing",
-   "tags": [
-    "ai",
-    "cyber"
-   ],
-   "kind": "Meetup",
-   "url": "https://www.meetup.com/blackhack-society-atlanta/events/316031991/",
-   "about": "BlackHack Society - Atlanta This event happens the third Tuesday of every month at Hudson Grille Sandy Springs BlackHack Society - Home for Ethical Hackers Join the BlackHack Society of Atlanta , where young…",
-   "source": "BlackHack Society Atlanta",
-   "status": "cancelled",
-   "cancelReason": "No longer listed by the organizer",
-   "rsvp": {
-    "going": 14,
-    "max": 0,
-    "waitlist": 0,
-    "full": false
-   },
-   "tracks": [
-    "red"
-   ],
-   "lat": 33.754,
-   "lng": -84.39,
-   "firstSeen": "2026-11-15T18:41-05:00",
-   "seq": 1,
-   "cancelledAt": "2026-12-15T23:45-05:00"
-  },
-  {
-   "id": "6217e8a8e6e1",
-   "title": "HTB Toronto Meetup #21",
-   "start": "2026-12-15T19:00-05:00",
-   "end": "2026-12-15T22:00-05:00",
-   "allDay": false,
-   "tz": "America/Toronto",
-   "venue": "Online",
-   "online": true,
-   "city": "Online",
-   "country": "Online",
-   "metro": "Online",
-   "state": "",
-   "format": "Online",
-   "cost": "Check listing",
-   "tags": [
-    "cyber",
-    "it"
-   ],
-   "kind": "Meetup",
-   "url": "https://www.meetup.com/hack-the-box-meetup-toronto-on-ca/events/317462396/",
-   "about": "Hack The Box Meetup Toronto ON CA Join us for another community-focused learning session as we continue building practical offensive security knowledge together. 🎁 As always, we'll be giving away month-long vouchers for…",
-   "source": "Hack The Box Toronto",
-   "status": "cancelled",
-   "cancelReason": "No longer listed by the organizer",
-   "rsvp": {
-    "going": 45,
-    "max": 0,
-    "waitlist": 0,
-    "full": false
-   },
-   "tracks": [
-    "red"
-   ],
-   "firstSeen": "2026-11-26T17:15-05:00",
-   "seq": 2,
-   "cancelledAt": "2026-12-15T23:45-05:00"
-  },
-  {
-   "id": "e8e9ab1eeb8f",
-   "title": "Hack Manhattan Open House",
-   "start": "2026-12-15T19:00-05:00",
-   "end": "2026-12-15T22:00-05:00",
-   "allDay": false,
-   "tz": "America/New_York",
-   "venue": "Location on listing",
-   "online": false,
-   "city": "New York",
-   "country": "United States",
-   "metro": "New York area",
-   "state": "NY",
-   "format": "In person",
-   "cost": "Check listing",
-   "tags": [
-    "cyber"
-   ],
-   "kind": "Meetup",
-   "url": "https://www.meetup.com/hackmanhattan/events/317586459/",
-   "about": "Hack Manhattan Bring your latest project and connect with local makers, creators, artists and more and learn about starting your own maker journey! Whether it's woodworking or electronics, programming or craftwork, Hack…",
-   "source": "Hack Manhattan",
-   "status": "cancelled",
-   "cancelReason": "No longer listed by the organizer",
-   "rsvp": {
-    "going": 5,
-    "max": 0,
-    "waitlist": 0,
-    "full": false
-   },
-   "tracks": [],
-   "lat": 40.713,
-   "lng": -74.006,
-   "firstSeen": "2026-11-29T21:57-05:00",
-   "seq": 1,
-   "cancelledAt": "2026-12-15T23:45-05:00"
-  },
-  {
    "title": "Cybersecurity Summit: GRC (virtual)",
    "venue": "Online",
    "format": "Online",
@@ -2457,8 +1388,8 @@
   {
    "id": "6d400fb4fa62",
    "title": "Middle East Threat Landscape 2027",
-   "start": "2026-12-16T07:00+00:00",
-   "end": "2026-12-16T08:00+00:00",
+   "start": "2026-12-16T07:30+00:00",
+   "end": "2026-12-16T08:30+00:00",
    "allDay": false,
    "tz": null,
    "venue": "Location on listing",
@@ -2489,7 +1420,11 @@
    },
    "tracks": [],
    "firstSeen": "2026-11-15T12:04-05:00",
-   "seq": 2
+   "seq": 3,
+   "changes": [
+    "Now Dec 16 at 7:30 AM (was Dec 16 at 7:00 AM)"
+   ],
+   "changedAt": "2026-12-16T04:38-05:00"
   },
   {
    "id": "5c955720e74f",
@@ -2514,8 +1449,8 @@
    "url": "https://luma.com/build-pitch",
    "about": "Address: Department of Informatics Engineering (DEI) Sala E5.1 Coimbra, Portugal",
    "source": "The AI Collective",
-   "status": "listed",
-   "cancelReason": null,
+   "status": "cancelled",
+   "cancelReason": "No longer listed by the organizer",
    "rsvp": {
     "going": 0,
     "max": 0,
@@ -2528,11 +1463,12 @@
    "lat": 41.163,
    "lng": -8.601,
    "firstSeen": "2026-12-05T13:47-05:00",
-   "seq": 1,
+   "seq": 2,
    "changes": [
     "New venue: Department of Informatics Engineering (DEI)"
    ],
-   "changedAt": "2026-12-09T19:55-05:00"
+   "changedAt": "2026-12-09T19:55-05:00",
+   "cancelledAt": "2026-12-16T04:38-05:00"
   },
   {
    "id": "d88cd19d43e5",
@@ -3283,7 +2219,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 2,
+    "going": 3,
     "max": 0,
     "waitlist": 0,
     "full": false
@@ -3321,11 +2257,11 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 263,
+    "going": 266,
     "max": 0,
     "waitlist": 0,
     "full": false,
-    "left": 17,
+    "left": 14,
     "near": false
    },
    "tracks": [],
@@ -3599,7 +2535,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 4,
+    "going": 5,
     "max": 0,
     "waitlist": 0,
     "full": false
@@ -4402,7 +3338,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 121,
+    "going": 122,
     "max": 0,
     "waitlist": 0,
     "full": false,
@@ -5531,11 +4467,11 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 66,
+    "going": 67,
     "max": 0,
     "waitlist": 0,
     "full": false,
-    "left": 34,
+    "left": 33,
     "near": false
    },
    "tracks": [],
@@ -5762,39 +4698,6 @@
    ],
    "firstSeen": "2026-12-02T03:00-05:00",
    "seq": 0
-  },
-  {
-   "id": "a706c082ba03",
-   "title": "DC608 Coding Night",
-   "start": "2026-12-21T19:30-06:00",
-   "end": "2026-12-21T20:30-06:00",
-   "allDay": false,
-   "tz": "America/Chicago",
-   "venue": "Location on listing",
-   "online": false,
-   "city": "Madison",
-   "country": "United States",
-   "metro": "Madison",
-   "state": "WI",
-   "format": "In person",
-   "cost": "Check listing",
-   "tags": [
-    "cyber"
-   ],
-   "kind": "Meetup",
-   "url": "https://www.meetup.com/dc608madison/events/hgpsttyjcqbcc/",
-   "about": "DC608 Join the event on our Discord! Attention coding enthusiasts and tech aficionados of all skill levels! Join us for a night of coding camaraderie at one of DC608's Coding Nights! Whether you're a seasoned programmer…",
-   "source": "DCG Madison",
-   "status": "cancelled",
-   "cancelReason": "No longer listed by the organizer",
-   "tracks": [
-    "red"
-   ],
-   "lat": 43.075,
-   "lng": -89.384,
-   "firstSeen": "2026-11-15T17:32-05:00",
-   "seq": 1,
-   "cancelledAt": "2026-12-02T03:00-05:00"
   },
   {
    "id": "3f189a53cbe2",
@@ -9979,6 +8882,36 @@
    "seq": 0
   },
   {
+   "id": "isaca8ea04a9e3",
+   "title": "2027 ISACA LA January Webinar",
+   "start": "2027-01-12T17:00:00-08:00",
+   "end": "2027-01-12T18:00:00-08:00",
+   "allDay": false,
+   "tz": "America/Los_Angeles",
+   "venue": "Online",
+   "online": true,
+   "city": "Online",
+   "country": "Online",
+   "metro": "Online",
+   "state": "",
+   "format": "Online",
+   "cost": "Check listing",
+   "tags": [
+    "cyber"
+   ],
+   "kind": "Meetup",
+   "url": "https://engage.isaca.org/losangeleschapter/events/eventdescription?CalendarEventKey=2d70ba74-076c-46ac-96ad-01a27de7ee5f&CommunityKey=f7103f1d-a92a-4915-aae8-4db07da4c6ab&Home=%2flosangeleschapter%2fevents%2fcalendar",
+   "about": "ISACA Los Angeles Chapter event. ISACA chapters are where GRC, audit and risk people meet; most offer CPEs.",
+   "source": "ISACA Los Angeles Chapter",
+   "status": "listed",
+   "cancelReason": null,
+   "tracks": [
+    "grc"
+   ],
+   "firstSeen": "2026-12-16T04:38-05:00",
+   "seq": 0
+  },
+  {
    "id": "ebda7cf16f88",
    "title": "FREE Party Trivia Night to Support Cyber Bytes  Foundation",
    "start": "2027-01-12T18:00:00-05:00",
@@ -10106,11 +9039,11 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 28,
+    "going": 29,
     "max": 0,
     "waitlist": 0,
     "full": false,
-    "left": 572,
+    "left": 571,
     "near": false
    },
    "tracks": [],
@@ -10150,39 +9083,6 @@
    "lng": -74.006,
    "firstSeen": "2026-12-02T03:00-05:00",
    "seq": 0
-  },
-  {
-   "id": "isacabab16c677",
-   "title": "FORGE 2027",
-   "start": "2027-01-13T08:30:00-05:00",
-   "end": "2027-01-13T17:00:00-05:00",
-   "allDay": false,
-   "tz": "America/New_York",
-   "venue": "Location on listing",
-   "online": false,
-   "city": "New York",
-   "country": "United States",
-   "metro": "New York area",
-   "state": "NY",
-   "format": "In person",
-   "cost": "Check listing",
-   "tags": [
-    "cyber"
-   ],
-   "kind": "Meetup",
-   "url": "https://engage.isaca.org/newyorkmetropolitanchapter/events/eventdescription?CalendarEventKey=01f67617-e854-4814-a41e-01a1e6534966&CommunityKey=bf8a8e3e-101f-4880-a2db-69da2ff823cf&Home=%2fnewyorkmetropolitanchapter%2fevents%2fcalendar",
-   "about": "ISACA New York Metropolitan Chapter event. ISACA chapters are where GRC, audit and risk people meet; most offer CPEs.",
-   "source": "ISACA New York Metropolitan Chapter",
-   "status": "cancelled",
-   "cancelReason": "No longer listed by the organizer",
-   "tracks": [
-    "grc"
-   ],
-   "lat": 40.713,
-   "lng": -74.006,
-   "firstSeen": "2026-11-29T00:38-05:00",
-   "seq": 1,
-   "cancelledAt": "2026-12-02T03:00-05:00"
   },
   {
    "id": "73181bd4a005",
@@ -11813,7 +10713,7 @@
   },
   {
    "id": "isaca6f6c2b7d9",
-   "title": "2026 ISACA LA Chapter January Seminar",
+   "title": "2027 ISACA LA Chapter January Workshop/Seminar",
    "start": "2027-01-21T09:00:00-08:00",
    "end": "2027-01-21T13:30:00-08:00",
    "allDay": false,
@@ -13579,11 +12479,7 @@
    "lat": 37.788,
    "lng": -122.408,
    "firstSeen": "2026-12-02T12:02-05:00",
-   "seq": 1,
-   "changes": [
-    "New venue: Wayfare Tavern"
-   ],
-   "changedAt": "2026-12-09T01:10-05:00"
+   "seq": 1
   },
   {
    "id": "5bf7ad6fd611",
@@ -14981,11 +13877,7 @@
    "lat": 37.788,
    "lng": -122.408,
    "firstSeen": "2026-12-02T03:00-05:00",
-   "seq": 1,
-   "changes": [
-    "New venue: Wayfare Tavern"
-   ],
-   "changedAt": "2026-12-09T01:10-05:00"
+   "seq": 1
   },
   {
    "id": "beafdc55aeab",
@@ -15221,11 +14113,7 @@
    "lat": 44.832,
    "lng": -93.32,
    "firstSeen": "2026-12-04T05:49-05:00",
-   "seq": 2,
-   "changes": [
-    "Back on after being cancelled"
-   ],
-   "changedAt": "2026-12-09T01:10-05:00"
+   "seq": 2
   },
   {
    "id": "e3951da4c7f2",
@@ -22933,6 +21821,94 @@
    "lat": 40.736,
    "lng": -74.172,
    "firstSeen": "2026-12-15T02:41-05:00",
+   "seq": 0
+  },
+  {
+   "id": "a38f54b22fb6",
+   "title": "DevOpsCon Berlin",
+   "start": "2027-06-14",
+   "end": "2027-06-18",
+   "allDay": true,
+   "tz": null,
+   "venue": "Berlin",
+   "online": false,
+   "city": "Berlin",
+   "country": "Germany",
+   "metro": "Berlin",
+   "state": "",
+   "format": "In person + online",
+   "cost": "Check listing",
+   "tags": [
+    "it"
+   ],
+   "kind": "Conference",
+   "url": "https://devopscon.io/berlin",
+   "about": "",
+   "source": "confs.tech",
+   "status": "listed",
+   "tracks": [],
+   "lat": 52.517,
+   "lng": 13.395,
+   "firstSeen": "2026-12-16T04:38-05:00",
+   "seq": 0
+  },
+  {
+   "id": "71ede185e812",
+   "title": "GopherCon Europe + HeyAI",
+   "start": "2027-06-14",
+   "end": "2027-06-17",
+   "allDay": true,
+   "tz": null,
+   "venue": "Berlin",
+   "online": false,
+   "city": "Berlin",
+   "country": "Germany",
+   "metro": "Berlin",
+   "state": "",
+   "format": "In person",
+   "cost": "Check listing",
+   "tags": [
+    "it"
+   ],
+   "kind": "Conference",
+   "url": "https://www.gophercon.eu",
+   "about": "",
+   "source": "confs.tech",
+   "status": "listed",
+   "tracks": [],
+   "lat": 52.517,
+   "lng": 13.395,
+   "firstSeen": "2026-12-16T04:38-05:00",
+   "seq": 0
+  },
+  {
+   "id": "47c6dc62ba6d",
+   "title": "IT Security Summit Berlin",
+   "start": "2027-06-14",
+   "end": "2027-06-18",
+   "allDay": true,
+   "tz": null,
+   "venue": "Berlin",
+   "online": false,
+   "city": "Berlin",
+   "country": "Germany",
+   "metro": "Berlin",
+   "state": "",
+   "format": "In person + online",
+   "cost": "Check listing",
+   "tags": [
+    "cyber",
+    "it"
+   ],
+   "kind": "Conference",
+   "url": "https://it-security-summit.com/berlin",
+   "about": "",
+   "source": "confs.tech",
+   "status": "listed",
+   "tracks": [],
+   "lat": 52.517,
+   "lng": 13.395,
+   "firstSeen": "2026-12-16T04:38-05:00",
    "seq": 0
   }
  ]

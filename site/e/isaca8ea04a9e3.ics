@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Lineup//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:isaca8ea04a9e3@the-lineup
+DTSTAMP:20261216T094039Z
+SEQUENCE:0
+DTSTART:20270113T010000Z
+DTEND:20270113T020000Z
+SUMMARY:2027 ISACA LA January Webinar
+LOCATION:Online
+DESCRIPTION:ISACA Los Angeles Chapter event. ISACA chapters are where GRC\, audit and risk people meet\; most offer CPEs. https://engage.isaca.org/losangeleschapter/events/eventdescription?CalendarEventKey=2d70ba74-076c-46ac-96ad-01a27de7ee5f&CommunityKey=f7103f1d-a92a-4915-aae8-4db07da4c6ab&Home=%2flosangeleschapter%2fevents%2fcalendar
+STATUS:CONFIRMED
+URL:https://engage.isaca.org/losangeleschapter/events/eventdescription?CalendarEventKey=2d70ba74-076c-46ac-96ad-01a27de7ee5f&CommunityKey=f7103f1d-a92a-4915-aae8-4db07da4c6ab&Home=%2flosangeleschapter%2fevents%2fcalendar
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Tomorrow
+END:VALARM
+END:VEVENT
+END:VCALENDAR
