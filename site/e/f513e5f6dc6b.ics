@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Lineup//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:f513e5f6dc6b@the-lineup
+DTSTAMP:20261216T195812Z
+SEQUENCE:0
+DTSTART:20270216T170000Z
+DTEND:20270216T190000Z
+SUMMARY:Zero Trust for AI with Microsoft Entra\, Purview & Defender
+LOCATION:Location on listing\, Iselin\, United States
+DESCRIPTION:New Jersey Business and Tech Meetup As organizations accelerate AI adoption\, are traditional security measures enough to protect identities\, sensitive data\, and AI-powered workflows? Join our Masterclass to discover how… https://www.meetup.com/new-jersey-business-and-tech-meetup/events/317824651/
+STATUS:CONFIRMED
+URL:https://www.meetup.com/new-jersey-business-and-tech-meetup/events/317824651/
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Tomorrow
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,13 +1,13 @@
 {
- "generatedAt": "2026-12-16T04:38-05:00",
+ "generatedAt": "2026-12-16T14:55-05:00",
  "baselineAt": "2026-11-25T12:56-05:00",
  "scraperVersion": "2.6",
  "windowDays": 180,
  "count": 595,
  "changes": {
-  "new": 152,
-  "updated": 14,
-  "cancelled": 15
+  "new": 155,
+  "updated": 15,
+  "cancelled": 20
  },
  "sources": [
   {
@@ -94,7 +94,7 @@
   {
    "source": "Microsoft Reactor New York",
    "ok": true,
-   "events": 9
+   "events": 8
   },
   {
    "source": "AWS New York",
@@ -1229,7 +1229,7 @@
   {
    "source": "AI Builders",
    "ok": true,
-   "events": 27
+   "events": 28
   },
   {
    "source": "TechEquity AI (Silicon Valley)",
@@ -1290,7 +1290,7 @@
    "source": "Eventbrite",
    "ok": true,
    "events": 30,
-   "note": "search failed for AK/Anchorage, AR/Little Rock, AR/Fayetteville, CA/San Francisco, CA/Los Angeles, CT/Hartford, CT/New Haven, DE/Wilmington, DE/Dover, GA/Atlanta, GA/Augusta, IA/Des Moines, IL/Chicago, KS/Wichita, KS/Kansas City, LA/New Orleans, LA/Baton Rouge, MD/Baltimore, MD/Columbia, MI/Detroit, MI/Grand Rapids, MO/St. Louis, MO/Kansas City, MT/Billings, MT/Missoula, ND/Fargo, NH/Manchester, NM/Albuquerque, NY/New York, NY/Albany, OK/Oklahoma City, OK/Tulsa, PA/Philadelphia, PA/Pittsburgh, SC/Columbia, SC/Charleston, TN/Nashville, TN/Knoxville, UT/Salt Lake City, VT/Burlington, WI/Milwaukee, WI/Madison, WY/Cheyenne"
+   "note": "search failed for AL/Huntsville, AL/Birmingham, AZ/Phoenix, AZ/Tucson, CO/Denver, CO/Colorado Springs, DC/Washington, FL/Miami, FL/Tampa, HI/Honolulu, ID/Boise, IN/Indianapolis, KY/Louisville, KY/Lexington, MA/Boston, ME/Portland, MN/Minneapolis, MS/Jackson, NC/Charlotte, NC/Raleigh, NE/Omaha, NE/Lincoln, NJ/Newark, NJ/Princeton, NV/Las Vegas, NV/Reno, OH/Columbus, OH/Cleveland, OR/Portland, RI/Providence, SD/Sioux Falls, TX/Austin, TX/Dallas, VA/Arlington, VA/Richmond, WA/Seattle, WV/Charleston"
   }
  ],
  "events": [
@@ -1493,8 +1493,8 @@
    "url": "https://www.meetup.com/seattle-business-and-technology-meetup-group/events/317396540/",
    "about": "Seattle Business and Technology Meetup Group Many enterprises have invested in Microsoft Copilot, but deployment alone does not guarantee productivity gains, workflow transformation, or measurable returns. The real…",
    "source": "Seattle Business and Technology",
-   "status": "listed",
-   "cancelReason": null,
+   "status": "cancelled",
+   "cancelReason": "No longer listed by the organizer",
    "rsvp": {
     "going": 3,
     "max": 0,
@@ -1503,7 +1503,8 @@
    },
    "tracks": [],
    "firstSeen": "2026-11-26T13:18-05:00",
-   "seq": 1
+   "seq": 2,
+   "cancelledAt": "2026-12-16T14:55-05:00"
   },
   {
    "id": "b51a1c7aea90",
@@ -1563,8 +1564,8 @@
    "url": "https://www.meetup.com/new-jersey-business-and-tech-meetup/events/317396535/",
    "about": "New Jersey Business and Tech Meetup Many enterprises have invested in Microsoft Copilot, but deployment alone does not guarantee productivity gains, workflow transformation, or measurable returns. The real opportunity…",
    "source": "NJ Business and Tech",
-   "status": "listed",
-   "cancelReason": null,
+   "status": "cancelled",
+   "cancelReason": "No longer listed by the organizer",
    "rsvp": {
     "going": 1,
     "max": 0,
@@ -1573,7 +1574,8 @@
    },
    "tracks": [],
    "firstSeen": "2026-11-15T17:32-05:00",
-   "seq": 2
+   "seq": 3,
+   "cancelledAt": "2026-12-16T14:55-05:00"
   },
   {
    "id": "87f74fdc2a89",
@@ -1598,13 +1600,14 @@
    "url": "https://www.wicys.org/event/webinar-security-across-the-stack-coordinating-across-teams-from-first-ticket-to-fix/",
    "about": "Security incidents rarely stay within one team. In this WiCyS webinar, four ServiceNow practitioners follow a fictional vulnerability from the first customer ticket to the final customer update and show how customer…",
    "source": "WiCyS events",
-   "status": "listed",
-   "cancelReason": null,
+   "status": "cancelled",
+   "cancelReason": "No longer listed by the organizer",
    "tracks": [
     "women"
    ],
    "firstSeen": "2026-11-23T17:03-05:00",
-   "seq": 0
+   "seq": 1,
+   "cancelledAt": "2026-12-16T14:55-05:00"
   },
   {
    "id": "0ad76e2630d7",
@@ -1877,7 +1880,7 @@
    ],
    "kind": "Meetup",
    "url": "https://www.meetup.com/dub-sec/events/317596202/",
-   "about": "Dub Sec Our Year End Social event will happen on Wednesday 16th December in J.R. Mahon's on Burgh Quay from 6pm. There will be no speakers, but there will be beers, food, and general conversations about Information…",
+   "about": "Dub Sec we are on the top floor of JR Mahons Our Year End Social event will happen on Wednesday 16th December in J.R. Mahon's on Burgh Quay from 6pm. There will be no speakers, but there will be beers, food, and general…",
    "source": "Dub|Sec",
    "status": "listed",
    "cancelReason": null,
@@ -2066,7 +2069,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 87,
+    "going": 90,
     "max": 0,
     "waitlist": 0,
     "full": false
@@ -2234,7 +2237,7 @@
   },
   {
    "id": "a625374cdd8d",
-   "title": "AI Workshop: Build an Open Source App + Agent with your own Coding Agent",
+   "title": "AI Workshop: Build an Open Source AI App or Agent with your own Coding Agent",
    "start": "2026-12-16T21:00+00:00",
    "end": "2026-12-17T01:00+00:00",
    "allDay": false,
@@ -2257,11 +2260,11 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 266,
+    "going": 280,
     "max": 0,
-    "waitlist": 0,
-    "full": false,
-    "left": 14,
+    "waitlist": 1,
+    "full": true,
+    "left": 0,
     "near": false
    },
    "tracks": [],
@@ -2297,9 +2300,9 @@
    "rsvp": {
     "going": 0,
     "max": 0,
-    "waitlist": 0,
-    "full": false,
-    "left": 7,
+    "waitlist": 1,
+    "full": true,
+    "left": 0,
     "near": false
    },
    "tracks": [],
@@ -2337,7 +2340,7 @@
     "max": 0,
     "waitlist": 0,
     "full": false,
-    "left": 35,
+    "left": 22,
     "near": false
    },
    "tracks": [],
@@ -2499,7 +2502,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 5,
+    "going": 7,
     "max": 0,
     "waitlist": 0,
     "full": false
@@ -2510,12 +2513,12 @@
   },
   {
    "id": "e9b4dfe6cc4b",
-   "title": "Data and AI Hackathon 2.0",
+   "title": "Memory AI Summit with AWS",
    "start": "2026-12-17T09:30-08:00",
    "end": "2026-12-17T19:30-08:00",
    "allDay": false,
    "tz": "America/Los_Angeles",
-   "venue": "AWS Builder Loft",
+   "venue": "Location on listing",
    "online": false,
    "city": "San Francisco",
    "country": "United States",
@@ -2530,7 +2533,7 @@
    ],
    "kind": "Meetup",
    "url": "https://www.meetup.com/aiseceng-san-francisco-bay-area/events/317746452/",
-   "about": "AI Security Engineers - San Francisco, CA 🎉 Data and AI Hackathon 2.0: 8-Hour Hackathon at AWS Builder Loft, SF 🎉 Join us for Data and AI Hackathon 2.0, an electrifying 8-hour hackathon bringing together the brightest…",
+   "about": "AI Security Engineers - San Francisco, CA Join us for Memory AI Summit , an exclusive gathering of AI founders, developers, researchers, engineers, and technology leaders at the iconic AWS Builder Loft in San Francisco!…",
    "source": "AI Sec Eng SF Bay Area",
    "status": "listed",
    "cancelReason": null,
@@ -2542,12 +2545,17 @@
    },
    "tracks": [
     "cloud",
-    "ai"
+    "ai",
+    "leaders"
    ],
    "lat": 37.788,
    "lng": -122.408,
    "firstSeen": "2026-12-08T16:57-05:00",
-   "seq": 0
+   "seq": 1,
+   "changes": [
+    "New venue: Location on listing"
+   ],
+   "changedAt": "2026-12-16T14:55-05:00"
   },
   {
    "id": "fa87929cd955",
@@ -2608,7 +2616,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 11,
+    "going": 13,
     "max": 0,
     "waitlist": 0,
     "full": false
@@ -2764,7 +2772,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 10,
+    "going": 12,
     "max": 0,
     "waitlist": 0,
     "full": false
@@ -2979,7 +2987,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 121,
+    "going": 119,
     "max": 136,
     "waitlist": 0,
     "full": false
@@ -3338,7 +3346,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 122,
+    "going": 124,
     "max": 0,
     "waitlist": 0,
     "full": false,
@@ -3587,7 +3595,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 20,
+    "going": 22,
     "max": 0,
     "waitlist": 0,
     "full": false
@@ -3705,7 +3713,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 84,
+    "going": 86,
     "max": 0,
     "waitlist": 0,
     "full": false,
@@ -4064,7 +4072,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 8,
+    "going": 9,
     "max": 20,
     "waitlist": 0,
     "full": false
@@ -4137,7 +4145,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 31,
+    "going": 32,
     "max": 60,
     "waitlist": 0,
     "full": false
@@ -4737,7 +4745,7 @@
   },
   {
    "id": "aad20ba375f4",
-   "title": "East Holiday Party by Push Security!!",
+   "title": "East White Elephant by Push Security!!",
    "start": "2026-12-22T18:00-06:00",
    "end": "2026-12-22T23:55-06:00",
    "allDay": false,
@@ -4760,7 +4768,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 16,
+    "going": 18,
     "max": 0,
     "waitlist": 0,
     "full": false
@@ -7658,13 +7666,13 @@
    "end": "2027-01-06T15:00-05:00",
    "allDay": false,
    "tz": "America/New_York",
-   "venue": "Location on listing",
-   "online": false,
-   "city": "New York",
-   "country": "United States",
-   "metro": "New York area",
-   "state": "NY",
-   "format": "In person",
+   "venue": "Online",
+   "online": true,
+   "city": "Online",
+   "country": "Online",
+   "metro": "Online",
+   "state": "",
+   "format": "Online",
    "cost": "Check listing",
    "tags": [
     "ai",
@@ -7677,11 +7685,19 @@
    "source": "Microsoft Reactor New York",
    "status": "listed",
    "cancelReason": null,
+   "rsvp": {
+    "going": 12,
+    "max": 0,
+    "waitlist": 0,
+    "full": false
+   },
    "tracks": [],
-   "lat": 40.713,
-   "lng": -74.006,
    "firstSeen": "2026-12-10T22:31-05:00",
-   "seq": 0
+   "seq": 1,
+   "changes": [
+    "New venue: Online"
+   ],
+   "changedAt": "2026-12-16T14:55-05:00"
   },
   {
    "id": "a6329692236c",
@@ -10462,13 +10478,14 @@
    "url": "https://www.meetup.com/microsoft-reactor-new-york/events/317459227/",
    "about": "Microsoft Reactor New York En esta sesión prepararemos el entorno necesario para construir la serie de agentes sobre Microsoft Fabric. Revisaremos los requisitos de cuenta, workspace, permisos, acceso a Microsoft…",
    "source": "Microsoft Reactor New York",
-   "status": "listed",
-   "cancelReason": null,
+   "status": "cancelled",
+   "cancelReason": "No longer listed by the organizer",
    "tracks": [],
    "lat": 40.713,
    "lng": -74.006,
    "firstSeen": "2026-12-15T23:45-05:00",
-   "seq": 0
+   "seq": 1,
+   "cancelledAt": "2026-12-16T14:55-05:00"
   },
   {
    "id": "64e2e822c839",
@@ -10891,6 +10908,36 @@
    "seq": 0
   },
   {
+   "id": "fa36be83724f",
+   "title": "BurbSec West - Sponsors Wanted!",
+   "start": "2027-01-21T18:00-06:00",
+   "end": "2027-01-21T21:00-06:00",
+   "allDay": false,
+   "tz": "America/Chicago",
+   "venue": "Location on listing",
+   "online": false,
+   "city": "Chicago",
+   "country": "United States",
+   "metro": "Chicago",
+   "state": "IL",
+   "format": "In person",
+   "cost": "Check listing",
+   "tags": [
+    "cyber"
+   ],
+   "kind": "Meetup",
+   "url": "https://www.meetup.com/burbsec/events/317851175/",
+   "about": "BurbSec Chicago: The Midwest's Favorite Cybersecurity Events 🚀🔐 Unlock the Excitement at Burbsec West! 🍻🎉 Are you ready for a night of geeking out, making new friends, and expanding your network in the world of infosec?…",
+   "source": "BurbSec (Chicago)",
+   "status": "listed",
+   "cancelReason": null,
+   "tracks": [],
+   "lat": 41.876,
+   "lng": -87.624,
+   "firstSeen": "2026-12-16T14:55-05:00",
+   "seq": 0
+  },
+  {
    "id": "7f4f6b8842eb",
    "title": "BurbSec West - Sponsors Wanted!",
    "start": "2027-01-21T18:00-06:00",
@@ -10912,13 +10959,14 @@
    "url": "https://www.meetup.com/burbsec/events/dqqqxtykccbcc/",
    "about": "BurbSec Chicago: The Midwest's Favorite Cybersecurity Events 🚀🔐 Unlock the Excitement at Burbsec West! 🍻🎉 Are you ready for a night of geeking out, making new friends, and expanding your network in the world of infosec?…",
    "source": "BurbSec (Chicago)",
-   "status": "listed",
-   "cancelReason": null,
+   "status": "cancelled",
+   "cancelReason": "No longer listed by the organizer",
    "tracks": [],
    "lat": 41.876,
    "lng": -87.624,
    "firstSeen": "2026-12-11T06:10-05:00",
-   "seq": 0
+   "seq": 1,
+   "cancelledAt": "2026-12-16T14:55-05:00"
   },
   {
    "id": "08fc85f3bbaf",
@@ -11560,7 +11608,7 @@
     "max": 0,
     "waitlist": 0,
     "full": false,
-    "left": 1020,
+    "left": 1018,
     "near": false
    },
    "tracks": [],
@@ -11995,6 +12043,42 @@
     "women"
    ],
    "firstSeen": "2026-12-15T02:41-05:00",
+   "seq": 0
+  },
+  {
+   "id": "d2fb0da76e22",
+   "title": "AI Builders Vienna - Jan 28",
+   "start": "2027-01-28T17:00+00:00",
+   "end": "2027-01-28T20:00+00:00",
+   "allDay": false,
+   "tz": null,
+   "venue": "Oracle Austria GmbH",
+   "online": false,
+   "city": "Oracle Austria GmbH",
+   "country": "Austria",
+   "metro": "Oracle Austria GmbH",
+   "state": "",
+   "format": "In person",
+   "cost": "Check listing",
+   "tags": [
+    "ai"
+   ],
+   "kind": "Meetup",
+   "url": "https://luma.com/vie-jan28",
+   "about": "Address: Oracle Austria GmbH Oracle Austria GmbH Wien, Austria",
+   "source": "AI Builders",
+   "status": "listed",
+   "cancelReason": null,
+   "rsvp": {
+    "going": 0,
+    "max": 0,
+    "waitlist": 0,
+    "full": false,
+    "left": null,
+    "near": false
+   },
+   "tracks": [],
+   "firstSeen": "2026-12-16T14:55-05:00",
    "seq": 0
   },
   {
@@ -13605,11 +13689,11 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 1,
+    "going": 2,
     "max": 0,
     "waitlist": 0,
     "full": false,
-    "left": 299,
+    "left": 298,
     "near": false
    },
    "tracks": [],
@@ -14235,6 +14319,70 @@
    "lat": 43.617,
    "lng": -116.201,
    "firstSeen": "2026-12-12T15:07-05:00",
+   "seq": 0
+  },
+  {
+   "id": "df3ad9643bce",
+   "title": "Zero Trust for AI with Microsoft Entra, Purview & Defender",
+   "start": "2027-02-16T10:00-08:00",
+   "end": "2027-02-16T12:00-08:00",
+   "allDay": false,
+   "tz": "America/Los_Angeles",
+   "venue": "Location on listing",
+   "online": false,
+   "city": "Seattle",
+   "country": "United States",
+   "metro": "Seattle",
+   "state": "WA",
+   "format": "In person",
+   "cost": "Check listing",
+   "tags": [
+    "ai",
+    "cyber",
+    "it"
+   ],
+   "kind": "Meetup",
+   "url": "https://www.meetup.com/seattle-business-and-technology-meetup-group/events/317824619/",
+   "about": "Seattle Business and Technology Meetup Group As organizations accelerate AI adoption, are traditional security measures enough to protect identities, sensitive data, and AI-powered workflows? Join our Masterclass to…",
+   "source": "Seattle Business and Technology",
+   "status": "listed",
+   "cancelReason": null,
+   "tracks": [],
+   "lat": 47.604,
+   "lng": -122.33,
+   "firstSeen": "2026-12-16T14:55-05:00",
+   "seq": 0
+  },
+  {
+   "id": "f513e5f6dc6b",
+   "title": "Zero Trust for AI with Microsoft Entra, Purview & Defender",
+   "start": "2027-02-16T12:00-05:00",
+   "end": "2027-02-16T14:00-05:00",
+   "allDay": false,
+   "tz": "America/New_York",
+   "venue": "Location on listing",
+   "online": false,
+   "city": "Iselin",
+   "country": "United States",
+   "metro": "New York area",
+   "state": "NJ",
+   "format": "In person",
+   "cost": "Check listing",
+   "tags": [
+    "ai",
+    "cyber",
+    "it"
+   ],
+   "kind": "Meetup",
+   "url": "https://www.meetup.com/new-jersey-business-and-tech-meetup/events/317824651/",
+   "about": "New Jersey Business and Tech Meetup As organizations accelerate AI adoption, are traditional security measures enough to protect identities, sensitive data, and AI-powered workflows? Join our Masterclass to discover how…",
+   "source": "NJ Business and Tech",
+   "status": "listed",
+   "cancelReason": null,
+   "tracks": [],
+   "lat": 40.572,
+   "lng": -74.316,
+   "firstSeen": "2026-12-16T14:55-05:00",
    "seq": 0
   },
   {
@@ -14995,7 +15143,7 @@
     "ai"
    ],
    "kind": "Meetup",
-   "url": "https://luma.com/ams-feb24",
+   "url": "https://luma.com/ai-builders",
    "about": "Address: StartDock Coworking Prins Hendrikkade StartDock Coworking Prins Hendrikkade Amsterdam, Netherlands",
    "source": "AI Builders",
    "status": "listed",
@@ -19376,6 +19524,36 @@
    "lat": 37.452,
    "lng": -122.178,
    "firstSeen": "2026-12-15T23:45-05:00",
+   "seq": 0
+  },
+  {
+   "id": "45d11b3747a6",
+   "title": "WiCyS Virtual Conference 2027",
+   "start": "2027-04-28",
+   "end": "2027-04-29",
+   "allDay": true,
+   "tz": null,
+   "venue": "Online",
+   "online": true,
+   "city": "Online",
+   "country": "Online",
+   "metro": "Online",
+   "state": "",
+   "format": "Online",
+   "cost": "Check listing",
+   "tags": [
+    "cyber"
+   ],
+   "kind": "Conference",
+   "url": "https://www.wicys.org/event/wicys-virtual-conference-2027/",
+   "about": "We are excited to announce that the WiCyS Virtual Conference will return in 2026, shortly after our in-person event. We look forward to bringing back our 29 virtual sessions with presenters live via Zoom on April 28 and…",
+   "source": "WiCyS events",
+   "status": "listed",
+   "cancelReason": null,
+   "tracks": [
+    "women"
+   ],
+   "firstSeen": "2026-12-16T14:55-05:00",
    "seq": 0
   },
   {

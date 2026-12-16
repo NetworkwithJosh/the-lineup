@@ -5,13 +5,13 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:e9b4dfe6cc4b@the-lineup
-DTSTAMP:20261216T094039Z
-SEQUENCE:0
+DTSTAMP:20261216T195812Z
+SEQUENCE:1
 DTSTART:20261217T173000Z
 DTEND:20261218T033000Z
-SUMMARY:Data and AI Hackathon 2.0
-LOCATION:AWS Builder Loft\, San Francisco\, United States
-DESCRIPTION:AI Security Engineers - San Francisco\, CA 🎉 Data and AI Hackathon 2.0: 8-Hour Hackathon at AWS Builder Loft\, SF 🎉 Join us for Data and AI Hackathon 2.0\, an electrifying 8-hour hackathon bringing together the brightest… https://www.meetup.com/aiseceng-san-francisco-bay-area/events/317746452/
+SUMMARY:Memory AI Summit with AWS
+LOCATION:Location on listing\, San Francisco\, United States
+DESCRIPTION:AI Security Engineers - San Francisco\, CA Join us for Memory AI Summit \, an exclusive gathering of AI founders\, developers\, researchers\, engineers\, and technology leaders at the iconic AWS Builder Loft in San Francisco!… https://www.meetup.com/aiseceng-san-francisco-bay-area/events/317746452/
 STATUS:CONFIRMED
 URL:https://www.meetup.com/aiseceng-san-francisco-bay-area/events/317746452/
 BEGIN:VALARM

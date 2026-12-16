@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Lineup//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:df3ad9643bce@the-lineup
+DTSTAMP:20261216T195812Z
+SEQUENCE:0
+DTSTART:20270216T180000Z
+DTEND:20270216T200000Z
+SUMMARY:Zero Trust for AI with Microsoft Entra\, Purview & Defender
+LOCATION:Location on listing\, Seattle\, United States
+DESCRIPTION:Seattle Business and Technology Meetup Group As organizations accelerate AI adoption\, are traditional security measures enough to protect identities\, sensitive data\, and AI-powered workflows? Join our Masterclass to… https://www.meetup.com/seattle-business-and-technology-meetup-group/events/317824619/
+STATUS:CONFIRMED
+URL:https://www.meetup.com/seattle-business-and-technology-meetup-group/events/317824619/
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Tomorrow
+END:VALARM
+END:VEVENT
+END:VCALENDAR

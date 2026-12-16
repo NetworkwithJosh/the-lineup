@@ -5,11 +5,11 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:a625374cdd8d@the-lineup
-DTSTAMP:20261216T094039Z
+DTSTAMP:20261216T195812Z
 SEQUENCE:0
 DTSTART:20261216T210000Z
 DTEND:20261217T010000Z
-SUMMARY:AI Workshop: Build an Open Source App + Agent with your own Coding Agent
+SUMMARY:AI Workshop: Build an Open Source AI App or Agent with your own Coding Agent
 LOCATION:447 Sutter St\, San Francisco\, United States
 DESCRIPTION:Address: 447 Sutter St San Francisco\, CA United States https://luma.com/dec-workshop
 STATUS:CONFIRMED
