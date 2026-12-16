@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Lineup//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:cacd43185bd9@the-lineup
+DTSTAMP:20261216T044802Z
+SEQUENCE:0
+DTSTART:20270119T170000Z
+DTEND:20270119T180000Z
+SUMMARY:Guardrail Your Operations with Azure SRE Agent
+LOCATION:Location on listing\, New York\, United States
+DESCRIPTION:Microsoft Reactor New York Learn how to bring more automation into your operations without losing control. We’ll walk through how Azure SRE Agent helps guardrail your operations and showcase new capabilities designed to… https://www.meetup.com/microsoft-reactor-new-york/events/317208499/
+STATUS:CONFIRMED
+URL:https://www.meetup.com/microsoft-reactor-new-york/events/317208499/
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Tomorrow
+END:VALARM
+END:VEVENT
+END:VCALENDAR

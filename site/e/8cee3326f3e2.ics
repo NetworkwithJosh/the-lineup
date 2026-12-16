@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Lineup//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:8cee3326f3e2@the-lineup
+DTSTAMP:20261216T044802Z
+SEQUENCE:0
+DTSTART:20270210T170000Z
+DTEND:20270210T190000Z
+SUMMARY:Microsoft Copilot Cowork for Finance: From Budget Chaos to Boardroom Clarity
+LOCATION:Location on listing\, Iselin\, United States
+DESCRIPTION:New Jersey Business and Tech Meetup Most finance teams spend hours consolidating spreadsheets\, reviewing budget variances\, preparing forecasts\, and creating financial reports. But what if AI could take the complexity… https://www.meetup.com/new-jersey-business-and-tech-meetup/events/317821319/
+STATUS:CONFIRMED
+URL:https://www.meetup.com/new-jersey-business-and-tech-meetup/events/317821319/
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Tomorrow
+END:VALARM
+END:VEVENT
+END:VCALENDAR

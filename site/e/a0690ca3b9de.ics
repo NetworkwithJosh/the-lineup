@@ -5,15 +5,15 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:a0690ca3b9de@the-lineup
-DTSTAMP:20261215T154630Z
+DTSTAMP:20261216T044802Z
 SEQUENCE:0
 DTSTART:20261215T170000Z
 DTEND:20261215T203000Z
 SUMMARY:AI Builders Monthly - Berlin
 LOCATION:Mindspace Zimmerstrasse\, Berlin\, Germany
-DESCRIPTION:Address: Mindspace Zimmerstrasse Mindspace Zimmerstrasse Berlin\, Germany https://luma.com/ber-dec15
+DESCRIPTION:Address: Mindspace Zimmerstrasse Mindspace Zimmerstrasse Berlin\, Germany https://luma.com/ai-builders
 STATUS:CONFIRMED
-URL:https://luma.com/ber-dec15
+URL:https://luma.com/ai-builders
 BEGIN:VALARM
 TRIGGER:-P1D
 ACTION:DISPLAY

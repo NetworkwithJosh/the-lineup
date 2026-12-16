@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Lineup//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:f1da159e9b74@the-lineup
+DTSTAMP:20261216T044802Z
+SEQUENCE:0
+DTSTART:20270114T180000Z
+DTEND:20270114T193000Z
+SUMMARY:re:Invent re:Cap - Virtual Session
+LOCATION:Online
+DESCRIPTION:AWS Chicago User Group Missed re:Invent or overwhelmed by the sheer number of announcements? We've got your back. Join Cleveland\, Chicago + the DMV user groups for this VIRTUAL EVENT where we walk through the most… https://www.meetup.com/aws-chicago/events/317840374/
+STATUS:CONFIRMED
+URL:https://www.meetup.com/aws-chicago/events/317840374/
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Tomorrow
+END:VALARM
+END:VEVENT
+END:VCALENDAR

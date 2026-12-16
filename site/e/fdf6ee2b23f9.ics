@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Lineup//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:fdf6ee2b23f9@the-lineup
+DTSTAMP:20261216T044802Z
+SEQUENCE:0
+DTSTART:20270119T180000Z
+DTEND:20270119T193000Z
+SUMMARY:GitHub Copilot App Hands-On: From Sessions to Pull Requests
+LOCATION:Location on listing\, New York\, United States
+DESCRIPTION:Microsoft Reactor New York Explore the GitHub Copilot app\, session modes\, worktrees\, and context management. Using the course's Book App\, you'll create an isolated session\, plan and implement a bug fix\, and validate… https://www.meetup.com/microsoft-reactor-new-york/events/317414197/
+STATUS:CONFIRMED
+URL:https://www.meetup.com/microsoft-reactor-new-york/events/317414197/
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Tomorrow
+END:VALARM
+END:VEVENT
+END:VCALENDAR

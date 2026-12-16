@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Lineup//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:f4de81677ec4@the-lineup
+DTSTAMP:20261216T044802Z
+SEQUENCE:0
+DTSTART:20270210T180000Z
+DTEND:20270210T200000Z
+SUMMARY:Microsoft Copilot Cowork for Finance: From Budget Chaos to Boardroom Clarity
+LOCATION:Location on listing\, Seattle\, United States
+DESCRIPTION:Seattle Business and Technology Meetup Group Most finance teams spend hours consolidating spreadsheets\, reviewing budget variances\, preparing forecasts\, and creating financial reports. But what if AI could take the… https://www.meetup.com/seattle-business-and-technology-meetup-group/events/317821318/
+STATUS:CONFIRMED
+URL:https://www.meetup.com/seattle-business-and-technology-meetup-group/events/317821318/
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Tomorrow
+END:VALARM
+END:VEVENT
+END:VCALENDAR

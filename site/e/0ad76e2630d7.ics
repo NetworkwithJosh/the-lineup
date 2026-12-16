@@ -5,13 +5,13 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:0ad76e2630d7@the-lineup
-DTSTAMP:20261215T154630Z
-SEQUENCE:2
+DTSTAMP:20261216T044802Z
+SEQUENCE:3
 DTSTART:20261216T180000Z
-DTEND:20261216T213000Z
+DTEND:20261216T223000Z
 SUMMARY:(CS)²AI Symposium: AI in OT Cybersecurity: Governing\, Defending\, & Skills
 LOCATION:Online
-DESCRIPTION:Newark Cyber Security for Control Systems Join the (CS)²AI Online™ Symposium to explore AI governance\, defensive strategies\, and essential workforce skills for operational technology cybersecurity. Event Agenda ( All… https://www.meetup.com/newark-cyber-security-for-control-systems/events/317707214/
+DESCRIPTION:Newark Cyber Security for Control Systems (CS)²AI Online™ Symposium: AI in OT Cybersecurity: Governing\, Defending\, & Skills to Use It Date: Wednesday\, December 16\, 2026 Time: 1:00 PM – 5:15 PM US Eastern Location: Live… https://www.meetup.com/newark-cyber-security-for-control-systems/events/317707214/
 STATUS:CONFIRMED
 URL:https://www.meetup.com/newark-cyber-security-for-control-systems/events/317707214/
 BEGIN:VALARM
