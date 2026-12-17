@@ -34,6 +34,12 @@
         '<div><h2>Members by role</h2>' + table(d.roles, ["role", "n"]) + '</div></div>' +
         '<p class="muted">Counts are anonymous: page + referring site only. For countries and devices, see Cloudflare Web Analytics.</p>';
       root.querySelectorAll("[data-d]").forEach(function (b) { b.onclick = function () { days = +b.dataset.d; render(sb); }; });
+      sb.rpc("list_count", {}).then(function (r) {
+        if (r.error || r.data == null) return;
+        var d = document.createElement("p"); d.className = "muted";
+        d.innerHTML = "<b>" + r.data + "</b> on the email-only Monday list (no account).";
+        root.insertBefore(d, root.children[1] || null);
+      });
       squads(sb);
     });
   }

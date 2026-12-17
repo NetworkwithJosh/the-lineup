@@ -82,3 +82,16 @@
   setTimeout(send, 2000);
   document.addEventListener("visibilitychange", function () { if (document.visibilityState === "visible") setTimeout(send, 2000); });
 })();
+
+// Email-only weekly list: one email + a state, no account needed.
+window.lineupList = function (email, st, cb) {
+  email = (email || "").trim();
+  if (!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(email)) return cb("That email doesn't look right.");
+  if (!/^[A-Z]{2}$/.test(st || "")) return cb("Pick your state so we know which meetups to send.");
+  var K = "sb_publishable_Xx5NcuHzeKpRc_D9l8eSOQ_t_sGck7r";
+  fetch("https://pwthxugduzlcceedxqwk.supabase.co/rest/v1/rpc/subscribe", { method: "POST",
+    headers: { apikey: K, Authorization: "Bearer " + K, "Content-Type": "application/json" },
+    body: JSON.stringify({ e: email, st: st }) })
+    .then(function (r) { if (r.ok) cb(null); else r.json().then(function (j) { cb((j && j.message) || "Something went wrong. Try again."); }, function () { cb("Something went wrong. Try again."); }); })
+    .catch(function () { cb("Couldn't reach the server. Check your connection and try again."); });
+};

@@ -185,7 +185,7 @@
   .track-sel { width: 100%; padding: .55rem .6rem; border-radius: 8px; border: 1px solid var(--sc-hairline); background: var(--sc-canvas); color: var(--sc-ink); font: inherit; font-size: .9rem; }
   .trk { color: var(--sc-ink-soft); border: 1px solid var(--sc-hairline); border-radius: 999px; padding: 0 7px; font-size: .74rem; }
   .ev__meta span.trk::before { content: none !important; }
-  .cap { color: var(--sc-accent); font-weight: 600; } .cap--full { color: #ff7a6b; }
+  .cap { color: var(--sc-accent); font-weight: 600; } .cap--full { color: #ff7a6b; } .cap--go { color: #7ee0a8; }
   .ev__meta span + span::before { content: "·"; margin: 0 0.45em; color: var(--ink-dim); }
   .ev__about { font-size: var(--sc-t-sm); color: var(--sc-ink-soft); margin: var(--sc-2) 0 0; max-width: 64ch; line-height: 1.55; }
   .ev__reach { margin-top: var(--sc-2); font-family: var(--sc-font-mono); font-size: 0.76rem; letter-spacing: 0.01em; display: flex; align-items: center; gap: 0.5em; }
@@ -400,7 +400,8 @@
             <select id="g-join-state" aria-label="Your state" required></select>
             <button class="btn btn--solid" type="submit">Join free</button>
           </div>
-          <p class="g-join__fine" id="g-join-msg">One email a week. Unsubscribe anytime. You must be 18+; joining means you agree to the <a href="/terms/">terms</a>.</p>
+          <p class="g-join__fine" id="g-join-msg">One email a week. No account needed. Unsubscribe anytime. You must be 18+; joining means you agree to the <a href="/terms/">terms</a>.</p>
+          <p class="g-join__fine" id="g-join-cal" hidden>Rather skip email? Put <span id="g-join-cal-st"></span> meetups right in your calendar: <a id="g-join-gcal" href="#" target="_blank" rel="noopener">Google</a> · <a id="g-join-ical" href="#">Apple or Outlook</a></p>
         </form>
       </div>
       <div class="hero__globe"><canvas id="globe" aria-label="Globe showing where meetups are; drag to spin"></canvas><span class="hero__hint">drag to spin · hover a dot</span></div>
@@ -461,7 +462,7 @@
   const NEWSLETTER = "";  // Buttondown username; the signup box stays hidden until this is set
   const slugOf = (n) => n.toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "");
   const isUS = () => state.country === "United States";
-  let EVENTS = [], DATA = {};
+  let EVENTS = [], DATA = {}, GOING = {};
   const NOW = Date.now(), WEEK = 7 * 864e5;
 
   // ---------- time: in-person events are judged on the clock where they happen, online ones on yours
@@ -631,7 +632,8 @@
             : e.rsvp.left != null && e.rsvp.left <= 15 ? `<span class="cap">Only ${e.rsvp.left} spot${e.rsvp.left === 1 ? "" : "s"} left</span>`
             : e.rsvp.near ? `<span class="cap">Almost full</span>`
             : e.rsvp.max && e.rsvp.going / e.rsvp.max >= 0.8 ? `<span class="cap">Almost full · ${e.rsvp.going}/${e.rsvp.max}</span>`
-            : e.rsvp.going >= 5 ? `<span>${e.rsvp.going} RSVP'd</span>` : "") : "");
+            : e.rsvp.going >= 5 ? `<span>${e.rsvp.going} RSVP'd</span>` : "") : "")
+          + (GOING[e.id] && !isCx(e) ? `<span class="cap cap--go">${GOING[e.id]} going from The Lineup</span>` : "");
         const flag = ch === "new" ? `<span class="flag flag--new">New</span>` : ch === "updated" ? `<span class="flag flag--upd">Updated</span>` : ch === "cancelled" ? `<span class="flag flag--cx">Cancelled</span>` : "";
         const confirm = !ch && (e.status === "verify" || e.status === "recurring") ? ` <span class="ev__day">(confirm)</span>` : "";
         html += `<article class="ev${r.k === "off" && !isCx(e) ? " is-off" : ""}${isCx(e) ? " is-cx" : ""}${animate ? " is-new" : ""}">
@@ -777,6 +779,17 @@
     sel.value = state.track;
     sel.onchange = () => { state.track = sel.value; update(true); };
   }
+  // How many Lineup members marked "Going" (public counts only, no names).
+  function goingCounts() {
+    const ids = EVENTS.filter(e => !e.online && !isCx(e)).map(e => e.id);
+    if (!ids.length) return;
+    fetch("https://pwthxugduzlcceedxqwk.supabase.co/rest/v1/rpc/going_counts", { method: "POST",
+      headers: { apikey: "sb_publishable_Xx5NcuHzeKpRc_D9l8eSOQ_t_sGck7r", Authorization: "Bearer sb_publishable_Xx5NcuHzeKpRc_D9l8eSOQ_t_sGck7r", "Content-Type": "application/json" },
+      body: JSON.stringify({ ids }) }).then(r => r.ok ? r.json() : []).then(rows => {
+        (rows || []).forEach(r => { GOING[r.event_id] = r.going; });
+        if ((rows || []).length) render(false);
+      }).catch(() => {});
+  }
   function joinBox() {
     const f = $("#g-join"); if (!f) return;
     let signedIn = false; try { for (let i = 0; i < localStorage.length; i++) if (/^sb-.*-auth-token$/.test(localStorage.key(i))) signedIn = true; } catch (_) {}
@@ -785,16 +798,25 @@
     const opts = Object.keys(STATES).sort((a, b) => STATES[a].localeCompare(STATES[b])).map(k => `<option value="${k}">${esc(STATES[k])}</option>`).join("");
     $("#g-join-state").innerHTML = `<option value="">State</option>` + opts;
     if (isUS() && state.region) $("#g-join-state").value = state.region;
+    const calLinks = () => {   // calendar subscribe, for people who'd rather not give an email
+      const st = $("#g-join-state").value;
+      $("#g-join-cal").hidden = !st; if (!st) return;
+      const webcal = new URL(`feeds/${st.toLowerCase()}.ics`, location.href).href.replace(/^https?:/, "webcal:");
+      $("#g-join-cal-st").textContent = STATES[st];
+      $("#g-join-gcal").href = "https://calendar.google.com/calendar/r?cid=" + encodeURIComponent(webcal);
+      $("#g-join-ical").href = webcal;
+    };
+    $("#g-join-state").addEventListener("change", calLinks); calLinks();
     f.onsubmit = (ev) => {
       ev.preventDefault();
       const email = $("#g-join-email").value.trim(), st = $("#g-join-state").value, btn = f.querySelector("button");
       if (!st) { $("#g-join-msg").textContent = "Pick your state so we know which meetups to send."; return; }
       btn.disabled = true; btn.textContent = "Sending…";
-      const go = () => window.lineupSignup(email, st, (err) => {
-        btn.disabled = false; btn.textContent = "Join free";
-        $("#g-join-msg").textContent = err ? err : "Check your inbox for a link from The Lineup (peek in spam). Tap it, add your name, done.";
+      window.lineupList(email, st, (err) => {
+        btn.disabled = false; btn.textContent = err ? "Join free" : "You're in";
+        if (!err) btn.disabled = true;
+        $("#g-join-msg").textContent = err ? err : `You're in. Your first email with ${STATES[st]} meetups lands Monday morning.`;
       });
-      if (window.lineupSignup) go(); else { const t = setInterval(() => { if (window.lineupSignup) { clearInterval(t); go(); } }, 100); }
     };
   }
   function mailBox() {
@@ -929,7 +951,7 @@
       $("#bar-updated").textContent = "updated " + new Intl.DateTimeFormat("en-US", { month: "short", day: "numeric", hour: "numeric", minute: "2-digit" }).format(new Date(DATA.generatedAt));
       const ok = (DATA.sources || []).filter(s => s.ok).length, all = (DATA.sources || []).length;
       $("#sources").textContent = `Pulled from ${ok} of ${all} live sources this run, plus standing meetups and hand-checked listings. Dead sources are skipped and their events are kept, not marked cancelled.`;
-      fillPickers(); trackUi(); update(true); mailBox(); joinBox();
+      fillPickers(); trackUi(); update(true); mailBox(); joinBox(); goingCounts();
     } catch (err) {
       console.error(err);
       $("#list").innerHTML = `<p class="empty">The event list did not load. Refresh the page, or grab the calendar feed below.</p>`;

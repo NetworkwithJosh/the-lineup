@@ -48,8 +48,8 @@ JOIN_JS = """<script>(function(){var b=document.getElementById('join');if(!b)ret
 try{for(var i=0;i<localStorage.length;i++)if(/^sb-.*-auth-token$/.test(localStorage.key(i)))return;}catch(e){}
 b.hidden=false;var f=b.querySelector('form'),m=b.querySelector('small'),btn=f.querySelector('button');
 f.onsubmit=function(ev){ev.preventDefault();var em=f.email.value.trim();btn.disabled=true;btn.textContent='Sending\\u2026';
-(function go(){if(!window.lineupSignup)return setTimeout(go,100);window.lineupSignup(em,b.dataset.st,function(err){btn.disabled=false;btn.textContent='Send me the list';
-m.textContent=err?err:'Check your inbox for a link from The Lineup (peek in spam). Tap it and you\\u2019re in.';});})();};})();</script>"""
+(function go(){if(!window.lineupList)return setTimeout(go,100);window.lineupList(em,b.dataset.st,function(err){btn.disabled=!err;btn.textContent=err?'Send me the list':'You\\u2019re in';
+m.textContent=err?err:'You\\u2019re in. Your first email lands Monday morning.';});})();};})();</script>"""
 
 
 SQUAD_EVENT = "b45b9a756717"   # Squads pilot: NYSEC, Jan 19 2027
@@ -63,8 +63,8 @@ def join_box(st: str, name: str, n: int) -> str:
             f'<p>{n} upcoming right now. One short email a week with what’s new near you. Free.</p>'
             '<form><input type="email" name="email" required placeholder="you@email.com" autocomplete="email" aria-label="Email">'
             '<button class="btn btn--solid" type="submit">Send me the list</button></form>'
-            '<small>Unsubscribe anytime. 18+ only; joining means you agree to the <a href="/terms/">terms</a>.</small></div>'
-            + JOIN_JS + '<script src="/acct.js?v=8" defer></script>')
+            '<small>Just your email, no account. Unsubscribe anytime. 18+ only; joining means you agree to the <a href="/terms/">terms</a>.</small></div>'
+            + JOIN_JS)
 
 
 def slug(name: str) -> str:

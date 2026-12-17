@@ -164,7 +164,14 @@ def digest():
                 f'<div style="color:#9aa7b4;font-size:13px">{E(where)}{t}{going}</div></td></tr>')
 
     sent = 0
-    for r in rpc("digest_recipients") or []:
+    members = rpc("digest_recipients") or []
+    seen = {(r["email"] or "").lower() for r in members}
+    try:   # email-only list: no account, no name, no "going"
+        subs = [dict(s, first_name=None, going=[], list_only=True) for s in (rpc("sub_recipients") or [])
+                if (s["email"] or "").lower() not in seen]
+    except Exception as exc:
+        print("email list unavailable:", exc, file=sys.stderr); subs = []
+    for r in members + subs:
         st = r["home_state"]
         local = [e for e in up if not e.get("online") and e.get("state") == st]
         nearby = [e for e in up if not e.get("online") and e.get("state") in NEAR.get(st, [])][: max(0, 6 - len(local))]
@@ -174,7 +181,7 @@ def digest():
         name = STATE_NAMES.get(st, st)
         mine = [e for e in up if e["id"] in set(r.get("going") or [])]
         local = [e for e in local if e not in mine]
-        unsub = f"{SITE}/unsubscribe/?t={r['unsub_token']}&w=digest"
+        unsub = f"{SITE}/unsubscribe/?t={r['unsub_token']}&w=" + ("all" if r.get("list_only") else "digest")
         subj = (f"This week: {mine[0]['title'][:48]}" + (f" + {len(local)} more in {name}" if local else "") if mine
                 else f"{len(local)} meetup{'s' if len(local) != 1 else ''} in {name} this week" if local
                 else f"This week near {name}: {len(nearby)} meetups close by")
@@ -182,10 +189,11 @@ def digest():
         pre = (f"{fresh_n} new since last week. " if fresh_n else "") + (local or nearby)[0]["title"][:80] if (local or nearby) else ""
         sec = lambda h, evs: (f'<p style="font:600 12px monospace;letter-spacing:.08em;text-transform:uppercase;color:#7d8996;margin:18px 0 4px">{h}</p>'
                               f'<table style="width:100%;border-collapse:collapse">{"".join(row(e) for e in evs)}</table>') if evs else ""
-        inner = (f'<p style="color:#9aa7b4;margin:0 0 6px">Hey {E(r["first_name"])}, here\'s your lineup for the week.</p>'
+        hey = f"Hey {E(r['first_name'])}," if r.get("first_name") else "Hey,"
+        inner = (f'<p style="color:#9aa7b4;margin:0 0 6px">{hey} here\'s your lineup for the week.</p>'
                  + sec("You're going", mine) + sec(f"In {name}", local[:10]) + sec("Close by", nearby) + sec("Online", online)
                  + '<p style="margin:18px 0 0">' + button(f"{SITE}/?country=United%20States&state={st}", f"See everything in {name}")
-                 + '</p><p style="color:#7d8996;font-size:13px">Going to one? Tap "I\'m going" on its page. A week out you can see who else is going and connect.</p>'
+                 + '</p><p style="color:#7d8996;font-size:13px">Going to one? Tap "I\'m going" on its page' + (' (a free account takes a minute)' if r.get("list_only") else '') + '. A week out you can see who else is going and connect.</p>'
                  + f'<p style="color:#7d8996;font-size:13px;margin:0">Know a meetup we\'re missing? <a href="{SITE}/submit/" style="color:#ffb547">Add it</a>, it shows up for everyone.</p>')
         text = (f"Your lineup for the week in {name}:\n\n" + "\n".join(f"- {e['title']} ({nice_date(e['start'])}, {e.get('city') or 'online'}) {SITE}/event/{slug(e)}/"
                 for e in mine + local[:10] + nearby + online) + f"\n\nUnsubscribe: {unsub}")
