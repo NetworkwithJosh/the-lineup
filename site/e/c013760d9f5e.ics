@@ -5,15 +5,15 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:c013760d9f5e@the-lineup
-DTSTAMP:20261217T031218Z
+DTSTAMP:20261217T163952Z
 SEQUENCE:0
 DTSTART:20270305T183000Z
 DTEND:20270306T010000Z
-SUMMARY:Monthly Hakathon: AI Agent Hackathon Series
+SUMMARY:Monthly Hackathon: AI Agent Hackathon Series
 LOCATION:Sunnyvale City Hall\, Sunnyvale\, United States
-DESCRIPTION:Address: Sunnyvale City Hall\, 456 W. Olive Ave\, Sunnyvale\, CA 94086 https://luma.com/equitech-hackathon-27-0305
+DESCRIPTION:Address: Sunnyvale City Hall\, 456 W. Olive Ave\, Sunnyvale\, CA 94086 https://luma.com/equitech-hackathon-03-05-27
 STATUS:CONFIRMED
-URL:https://luma.com/equitech-hackathon-27-0305
+URL:https://luma.com/equitech-hackathon-03-05-27
 BEGIN:VALARM
 TRIGGER:-P1D
 ACTION:DISPLAY

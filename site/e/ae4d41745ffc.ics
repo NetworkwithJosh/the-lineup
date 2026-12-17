@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Lineup//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ae4d41745ffc@the-lineup
+DTSTAMP:20261217T163952Z
+SEQUENCE:0
+DTSTART:20270109T060000Z
+DTEND:20270109T100000Z
+SUMMARY:SHELLGym — Windows Forensics\, Logs\, system artefacts
+LOCATION:Location on listing\, Singapore\, Singapore
+DESCRIPTION:Division Zero (Div0) – Singapore Cybersecurity Community RSVP via Luma here: — ABSTRACT SHELLGym is the regular cybersecurity workout you have been looking for! Whether you're just starting out and need some exercises… https://www.meetup.com/div0_sg/events/317858187/
+STATUS:CONFIRMED
+URL:https://www.meetup.com/div0_sg/events/317858187/
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Tomorrow
+END:VALARM
+END:VEVENT
+END:VCALENDAR

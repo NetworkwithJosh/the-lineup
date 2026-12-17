@@ -5,13 +5,13 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:38c429875cc9@the-lineup
-DTSTAMP:20261217T031218Z
+DTSTAMP:20261217T163952Z
 SEQUENCE:0
 DTSTART:20261217T233000Z
 DTEND:20261218T020000Z
 SUMMARY:CiNPA - Security SIG
 LOCATION:Location on listing\, Cincinnati\, United States
-DESCRIPTION:TechLife Cincinnati Meeting Topic: Speaker: Daniel Schaupner Please stay tuned and check back later for our meeting topic(s) and speaker(s) announcement. About Us: The CiNPA Security SIG is the Cincinnati Networking… https://www.meetup.com/techlife-cincinnati/events/315297851/
+DESCRIPTION:TechLife Cincinnati Meeting Topic: “Defeating Cybersecurity Constraints with AI\,” Speaker: Daniel Schaupner Dan will explore four areas where AI significantly increases attacker capabilities and reduces barriers to… https://www.meetup.com/techlife-cincinnati/events/315297851/
 STATUS:CONFIRMED
 URL:https://www.meetup.com/techlife-cincinnati/events/315297851/
 BEGIN:VALARM

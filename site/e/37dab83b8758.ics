@@ -5,15 +5,15 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:37dab83b8758@the-lineup
-DTSTAMP:20261217T031218Z
+DTSTAMP:20261217T163952Z
 SEQUENCE:0
 DTSTART:20270209T170000Z
 DTEND:20270209T203000Z
 SUMMARY:Monthly Workshop: AI Agent Workshop Series
 LOCATION:135 Constitution Dr\, Menlo Park\, United States
-DESCRIPTION:Address: 135 Constitution Dr Menlo Park\, CA United States https://luma.com/equitech-workshop-27-0209
+DESCRIPTION:Address: 135 Constitution Dr Menlo Park\, CA United States https://luma.com/equitech-workshop-02-09-27
 STATUS:CONFIRMED
-URL:https://luma.com/equitech-workshop-27-0209
+URL:https://luma.com/equitech-workshop-02-09-27
 BEGIN:VALARM
 TRIGGER:-P1D
 ACTION:DISPLAY
