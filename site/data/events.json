@@ -1,13 +1,13 @@
 {
- "generatedAt": "2026-12-16T14:55-05:00",
+ "generatedAt": "2026-12-16T20:55-05:00",
  "baselineAt": "2026-11-25T12:56-05:00",
  "scraperVersion": "2.6",
  "windowDays": 180,
- "count": 595,
+ "count": 592,
  "changes": {
-  "new": 155,
-  "updated": 15,
-  "cancelled": 20
+  "new": 144,
+  "updated": 14,
+  "cancelled": 29
  },
  "sources": [
   {
@@ -29,7 +29,7 @@
   {
    "source": "Cybersecurity conference calendar (Smart Calendars)",
    "ok": true,
-   "events": 3
+   "events": 4
   },
   {
    "source": "Major security conferences (Smart Calendars)",
@@ -69,7 +69,7 @@
   {
    "source": "Newark OT/ICS Security",
    "ok": true,
-   "events": 1
+   "events": 0
   },
   {
    "source": "Cybersecurity Careers",
@@ -154,7 +154,7 @@
   {
    "source": "ISSA Hampton Roads",
    "ok": true,
-   "events": 2
+   "events": 1
   },
   {
    "source": "Bay Area OWASP",
@@ -264,7 +264,7 @@
   {
    "source": "Toronto OT/ICS Security",
    "ok": true,
-   "events": 1
+   "events": 0
   },
   {
    "source": "North Toronto Cloud & DevOps",
@@ -359,7 +359,7 @@
   {
    "source": "Cover6 Community Atlanta",
    "ok": true,
-   "events": 2
+   "events": 1
   },
   {
    "source": "DC404 (DEF CON Atlanta)",
@@ -470,7 +470,7 @@
   {
    "source": "Charleston Infosec Group",
    "ok": true,
-   "events": 0
+   "events": 1
   },
   {
    "source": "TriSecAI Low Country",
@@ -669,7 +669,7 @@
   {
    "source": "Dub|Sec",
    "ok": true,
-   "events": 1
+   "events": 0
   },
   {
    "source": "OWASP Singapore",
@@ -839,7 +839,7 @@
   {
    "source": "AI for All Connecticut",
    "ok": true,
-   "events": 1
+   "events": 0
   },
   {
    "source": "AI Security Engineers - Miami, FL",
@@ -1069,7 +1069,7 @@
   {
    "source": "OWASP Phoenix Chapter",
    "ok": true,
-   "events": 1
+   "events": 2
   },
   {
    "source": "Pacific Hackers Meetup",
@@ -1214,7 +1214,7 @@
   {
    "source": "The AI Collective",
    "ok": true,
-   "events": 7
+   "events": 5
   },
   {
    "source": "NY AI Engineers",
@@ -1386,6 +1386,36 @@
    "seq": 0
   },
   {
+   "id": "d879d250ddbe",
+   "title": "Reality Check: Understanding Deepfakes and Cyber Trust – A One-Day Workshop",
+   "start": "2026-12-16T05:30+00:00",
+   "end": "2026-12-16T11:30+00:00",
+   "allDay": false,
+   "tz": null,
+   "venue": "Room: E102",
+   "online": false,
+   "city": "Telengana",
+   "country": "India",
+   "metro": "Telengana",
+   "state": "",
+   "format": "In person",
+   "cost": "Check listing",
+   "tags": [
+    "cyber"
+   ],
+   "kind": "Meetup",
+   "url": "https://events.vtools.ieee.org/m/603781",
+   "about": "",
+   "source": "Cybersecurity conference calendar (Smart Calendars)",
+   "status": "listed",
+   "cancelReason": null,
+   "tracks": [],
+   "lat": 17.329,
+   "lng": 78.582,
+   "firstSeen": "2026-12-16T20:55-05:00",
+   "seq": 0
+  },
+  {
    "id": "6d400fb4fa62",
    "title": "Middle East Threat Landscape 2027",
    "start": "2026-12-16T07:30+00:00",
@@ -1529,8 +1559,8 @@
    "url": "https://www.meetup.com/microsoft-reactor-new-york/events/316780160/",
    "about": "Microsoft Reactor New York Copilot Dev Camp Summit – Winter Edition 2026 is a global, community-driven event designed for developers and makers to explore the latest innovations in Microsoft 365 Copilot and…",
    "source": "Microsoft Reactor New York",
-   "status": "listed",
-   "cancelReason": null,
+   "status": "cancelled",
+   "cancelReason": "No longer listed by the organizer",
    "rsvp": {
     "going": 21,
     "max": 0,
@@ -1539,7 +1569,8 @@
    },
    "tracks": [],
    "firstSeen": "2026-12-09T19:55-05:00",
-   "seq": 0
+   "seq": 1,
+   "cancelledAt": "2026-12-16T20:55-05:00"
   },
   {
    "id": "86321fbc6c3c",
@@ -1632,8 +1663,8 @@
    "url": "https://www.meetup.com/newark-cyber-security-for-control-systems/events/317707214/",
    "about": "Newark Cyber Security for Control Systems (CS)²AI Online™ Symposium: AI in OT Cybersecurity: Governing, Defending, & Skills to Use It Date: Wednesday, December 16, 2026 Time: 1:00 PM – 5:15 PM US Eastern Location: Live…",
    "source": "Newark OT/ICS Security",
-   "status": "listed",
-   "cancelReason": null,
+   "status": "cancelled",
+   "cancelReason": "No longer listed by the organizer",
    "rsvp": {
     "going": 3,
     "max": 0,
@@ -1642,11 +1673,12 @@
    },
    "tracks": [],
    "firstSeen": "2026-12-04T22:06-05:00",
-   "seq": 3,
+   "seq": 4,
    "changes": [
     "Now Dec 16 at 1:00 PM (was Dec 16 at 1:00 PM)"
    ],
-   "changedAt": "2026-12-15T23:45-05:00"
+   "changedAt": "2026-12-15T23:45-05:00",
+   "cancelledAt": "2026-12-16T20:55-05:00"
   },
   {
    "id": "46cd330aa688",
@@ -1748,8 +1780,8 @@
    "url": "https://www.meetup.com/microsoft-reactor-new-york/events/317210888/",
    "about": "Microsoft Reactor New York Agents are long running, stateful and expensive. When one crashes halfway through a multi-step task, you lose its progress, its memory and the tokens you've already spent. This session shows…",
    "source": "Microsoft Reactor New York",
-   "status": "listed",
-   "cancelReason": null,
+   "status": "cancelled",
+   "cancelReason": "No longer listed by the organizer",
    "rsvp": {
     "going": 11,
     "max": 0,
@@ -1758,7 +1790,8 @@
    },
    "tracks": [],
    "firstSeen": "2026-12-09T19:55-05:00",
-   "seq": 0
+   "seq": 1,
+   "cancelledAt": "2026-12-16T20:55-05:00"
   },
   {
    "id": "ebb50435fffe",
@@ -1809,7 +1842,7 @@
     "ai"
    ],
    "kind": "Meetup",
-   "url": "https://luma.com/ams-dec16",
+   "url": "https://luma.com/ai-builders",
    "about": "Address: StartDock Coworking Prins Hendrikkade StartDock Coworking Prins Hendrikkade Amsterdam, Netherlands",
    "source": "AI Builders",
    "status": "listed",
@@ -1882,8 +1915,8 @@
    "url": "https://www.meetup.com/dub-sec/events/317596202/",
    "about": "Dub Sec we are on the top floor of JR Mahons Our Year End Social event will happen on Wednesday 16th December in J.R. Mahon's on Burgh Quay from 6pm. There will be no speakers, but there will be beers, food, and general…",
    "source": "Dub|Sec",
-   "status": "listed",
-   "cancelReason": null,
+   "status": "cancelled",
+   "cancelReason": "No longer listed by the organizer",
    "rsvp": {
     "going": 50,
     "max": 50,
@@ -1894,7 +1927,8 @@
    "lat": 53.349,
    "lng": -6.261,
    "firstSeen": "2026-11-26T17:15-05:00",
-   "seq": 0
+   "seq": 1,
+   "cancelledAt": "2026-12-16T20:55-05:00"
   },
   {
    "id": "9122984d240d",
@@ -1919,8 +1953,8 @@
    "url": "https://www.meetup.com/cover6-community-atlanta/events/317486586/",
    "about": "Cover6 Community - Atlanta What did this year teach us about getting into cybersecurity, and what's coming next? Our last session of 2026 is a look back and a look ahead. Tyrone walks through every path we covered this…",
    "source": "Cover6 Community Atlanta",
-   "status": "listed",
-   "cancelReason": null,
+   "status": "cancelled",
+   "cancelReason": "No longer listed by the organizer",
    "rsvp": {
     "going": 0,
     "max": 0,
@@ -1929,7 +1963,8 @@
    },
    "tracks": [],
    "firstSeen": "2026-11-18T21:49-05:00",
-   "seq": 3
+   "seq": 4,
+   "cancelledAt": "2026-12-16T20:55-05:00"
   },
   {
    "id": "bc038b8c1429",
@@ -1953,8 +1988,8 @@
    "url": "https://www.meetup.com/issa-hampton-roads/events/317599540/",
    "about": "Information Systems Security Association ISSA Hampton Roads Information Security and Cybersecurity professionals, come out and meet some new people. Have a night out on the town. Meet new people with similar interests.…",
    "source": "ISSA Hampton Roads",
-   "status": "listed",
-   "cancelReason": null,
+   "status": "cancelled",
+   "cancelReason": "No longer listed by the organizer",
    "rsvp": {
     "going": 3,
     "max": 0,
@@ -1965,7 +2000,8 @@
    "lat": 36.85,
    "lng": -75.976,
    "firstSeen": "2026-11-26T18:15-05:00",
-   "seq": 0
+   "seq": 1,
+   "cancelledAt": "2026-12-16T20:55-05:00"
   },
   {
    "id": "0bdc2e3eb768",
@@ -2069,7 +2105,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 90,
+    "going": 92,
     "max": 0,
     "waitlist": 0,
     "full": false
@@ -2107,7 +2143,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 14,
+    "going": 13,
     "max": 0,
     "waitlist": 0,
     "full": false
@@ -2143,8 +2179,8 @@
    "url": "https://www.meetup.com/ai-for-all-connecticut/events/317719300/",
    "about": "AI for All Connecticut Who Should Attend AI developers, researchers, and data scientists Tech entrepreneurs and startup founders Business leaders exploring AI adoption Students and hobbyists interested in AI Why Join AI…",
    "source": "AI for All Connecticut",
-   "status": "listed",
-   "cancelReason": null,
+   "status": "cancelled",
+   "cancelReason": "No longer listed by the organizer",
    "rsvp": {
     "going": 4,
     "max": 10,
@@ -2159,7 +2195,8 @@
    "lat": 41.192,
    "lng": -73.13,
    "firstSeen": "2026-12-13T20:56-05:00",
-   "seq": 0
+   "seq": 1,
+   "cancelledAt": "2026-12-16T20:55-05:00"
   },
   {
    "id": "c9538f07309a",
@@ -2254,7 +2291,7 @@
     "ai"
    ],
    "kind": "Meetup",
-   "url": "https://luma.com/dec-workshop",
+   "url": "https://luma.com/techequity-ai-community",
    "about": "Address: 447 Sutter St San Francisco, CA United States",
    "source": "TechEquity AI (Silicon Valley)",
    "status": "listed",
@@ -2271,6 +2308,36 @@
    "lat": 37.788,
    "lng": -122.408,
    "firstSeen": "2026-12-10T22:31-05:00",
+   "seq": 0
+  },
+  {
+   "id": "91aa9ef6c9b9",
+   "title": "Agent Demo Night (w/ The AI Collective)",
+   "start": "2026-12-16T22:30+00:00",
+   "end": "2026-12-17T01:30+00:00",
+   "allDay": false,
+   "tz": null,
+   "venue": "Tech North Atlanta",
+   "online": false,
+   "city": "Alpharetta",
+   "country": "United States",
+   "metro": "Alpharetta",
+   "state": "GA",
+   "format": "In person",
+   "cost": "Check listing",
+   "tags": [
+    "ai"
+   ],
+   "kind": "Meetup",
+   "url": "https://luma.com/aicatl",
+   "about": "Address: Tech North Atlanta Ste 130 Alpharetta, GA United States",
+   "source": "AI Collective Atlanta",
+   "status": "listed",
+   "cancelReason": null,
+   "tracks": [],
+   "lat": 34.076,
+   "lng": -84.295,
+   "firstSeen": "2026-12-16T20:55-05:00",
    "seq": 0
   },
   {
@@ -2295,8 +2362,8 @@
    "url": "https://luma.com/aic-at-12-16",
    "about": "Address: Tech North Atlanta Ste 130 Alpharetta, GA United States",
    "source": "The AI Collective",
-   "status": "listed",
-   "cancelReason": null,
+   "status": "cancelled",
+   "cancelReason": "No longer listed by the organizer",
    "rsvp": {
     "going": 0,
     "max": 0,
@@ -2309,7 +2376,8 @@
    "lat": 34.076,
    "lng": -84.295,
    "firstSeen": "2026-12-06T21:53-05:00",
-   "seq": 0
+   "seq": 1,
+   "cancelledAt": "2026-12-16T20:55-05:00"
   },
   {
    "id": "fe5d2ac53958",
@@ -2333,8 +2401,8 @@
    "url": "https://luma.com/aic-st-12-16",
    "about": "Address: Serendipity Labs - Stamford Stamford, CT United States",
    "source": "The AI Collective",
-   "status": "listed",
-   "cancelReason": null,
+   "status": "cancelled",
+   "cancelReason": "No longer listed by the organizer",
    "rsvp": {
     "going": 0,
     "max": 0,
@@ -2347,7 +2415,8 @@
    "lat": 41.053,
    "lng": -73.539,
    "firstSeen": "2026-12-11T22:23-05:00",
-   "seq": 0
+   "seq": 1,
+   "cancelledAt": "2026-12-16T20:55-05:00"
   },
   {
    "id": "e974224430ab",
@@ -2538,7 +2607,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 5,
+    "going": 8,
     "max": 0,
     "waitlist": 0,
     "full": false
@@ -2616,7 +2685,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 13,
+    "going": 15,
     "max": 0,
     "waitlist": 0,
     "full": false
@@ -2660,7 +2729,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 24,
+    "going": 25,
     "max": 0,
     "waitlist": 0,
     "full": false
@@ -2698,7 +2767,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 20,
+    "going": 22,
     "max": 0,
     "waitlist": 0,
     "full": false
@@ -2772,7 +2841,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 12,
+    "going": 13,
     "max": 0,
     "waitlist": 0,
     "full": false
@@ -2987,7 +3056,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 119,
+    "going": 116,
     "max": 136,
     "waitlist": 0,
     "full": false
@@ -3023,7 +3092,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 12,
+    "going": 13,
     "max": 60,
     "waitlist": 0,
     "full": false
@@ -3346,7 +3415,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 124,
+    "going": 129,
     "max": 0,
     "waitlist": 0,
     "full": false,
@@ -3385,7 +3454,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 74,
+    "going": 76,
     "max": 0,
     "waitlist": 0,
     "full": false,
@@ -3675,7 +3744,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 15,
+    "going": 17,
     "max": 0,
     "waitlist": 0,
     "full": false
@@ -3713,7 +3782,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 86,
+    "going": 87,
     "max": 0,
     "waitlist": 0,
     "full": false,
@@ -4145,7 +4214,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 32,
+    "going": 34,
     "max": 60,
     "waitlist": 0,
     "full": false
@@ -4475,11 +4544,11 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 67,
+    "going": 68,
     "max": 0,
     "waitlist": 0,
     "full": false,
-    "left": 33,
+    "left": 32,
     "near": false
    },
    "tracks": [],
@@ -4732,7 +4801,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 8,
+    "going": 9,
     "max": 0,
     "waitlist": 0,
     "full": false
@@ -6042,7 +6111,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 3,
+    "going": 4,
     "max": 10,
     "waitlist": 0,
     "full": false
@@ -6053,6 +6122,42 @@
    "lat": 47.604,
    "lng": -122.33,
    "firstSeen": "2026-12-06T13:44-05:00",
+   "seq": 0
+  },
+  {
+   "id": "611d544f0de8",
+   "title": "Last Wednesday Talks on Tap",
+   "start": "2026-12-30T19:00-05:00",
+   "end": "2026-12-30T21:00-05:00",
+   "allDay": false,
+   "tz": "America/New_York",
+   "venue": "Location on listing",
+   "online": false,
+   "city": "Charleston",
+   "country": "United States",
+   "metro": "Charleston",
+   "state": "SC",
+   "format": "In person",
+   "cost": "Free",
+   "tags": [
+    "cyber"
+   ],
+   "kind": "Meetup",
+   "url": "https://www.meetup.com/chsinfosec/events/317853372/",
+   "about": "Charleston InfoSec Group Hey Ninjas! It's that time again for our monthly meet up, the last one of the year just before New Year's Eve. When you arrive at Frothy Beard, we're in the room all the way at the back past the…",
+   "source": "Charleston Infosec Group",
+   "status": "listed",
+   "cancelReason": null,
+   "rsvp": {
+    "going": 2,
+    "max": 0,
+    "waitlist": 0,
+    "full": false
+   },
+   "tracks": [],
+   "lat": 32.821,
+   "lng": -79.956,
+   "firstSeen": "2026-12-16T20:55-05:00",
    "seq": 0
   },
   {
@@ -7624,6 +7729,42 @@
    "seq": 0
   },
   {
+   "id": "b5e2a8becf89",
+   "title": "Hack Manhattan Open House",
+   "start": "2027-01-05T19:00-05:00",
+   "end": "2027-01-05T22:00-05:00",
+   "allDay": false,
+   "tz": "America/New_York",
+   "venue": "Location on listing",
+   "online": false,
+   "city": "New York",
+   "country": "United States",
+   "metro": "New York area",
+   "state": "NY",
+   "format": "In person",
+   "cost": "Check listing",
+   "tags": [
+    "cyber"
+   ],
+   "kind": "Meetup",
+   "url": "https://www.meetup.com/hackmanhattan/events/317854694/",
+   "about": "Hack Manhattan Bring your latest project and connect with local makers, creators, artists and more and learn about starting your own maker journey! Whether it's woodworking or electronics, programming or craftwork, Hack…",
+   "source": "Hack Manhattan",
+   "status": "listed",
+   "cancelReason": null,
+   "rsvp": {
+    "going": 1,
+    "max": 0,
+    "waitlist": 0,
+    "full": false
+   },
+   "tracks": [],
+   "lat": 40.713,
+   "lng": -74.006,
+   "firstSeen": "2026-12-16T20:55-05:00",
+   "seq": 0
+  },
+  {
    "id": "7b4d6244b36c",
    "title": "Hack Manhattan Open House",
    "start": "2027-01-05T19:00-05:00",
@@ -7645,8 +7786,8 @@
    "url": "https://www.meetup.com/hackmanhattan/events/jzzxktykccbhb/",
    "about": "Hack Manhattan Bring your latest project and connect with local makers, creators, artists and more and learn about starting your own maker journey! Whether it's woodworking or electronics, programming or craftwork, Hack…",
    "source": "Hack Manhattan",
-   "status": "listed",
-   "cancelReason": null,
+   "status": "cancelled",
+   "cancelReason": "No longer listed by the organizer",
    "rsvp": {
     "going": 1,
     "max": 0,
@@ -7657,6 +7798,46 @@
    "lat": 40.713,
    "lng": -74.006,
    "firstSeen": "2026-12-15T02:41-05:00",
+   "seq": 1,
+   "cancelledAt": "2026-12-16T20:55-05:00"
+  },
+  {
+   "id": "8feb3d8c70fe",
+   "title": "January 2027 Meeting",
+   "start": "2027-01-05T19:30-07:00",
+   "end": "2027-01-05T21:00-07:00",
+   "allDay": false,
+   "tz": "America/Phoenix",
+   "venue": "Location on listing",
+   "online": false,
+   "city": "Mesa",
+   "country": "United States",
+   "metro": "Mesa",
+   "state": "AZ",
+   "format": "In person",
+   "cost": "Check listing",
+   "tags": [
+    "cyber"
+   ],
+   "kind": "Meetup",
+   "url": "https://www.meetup.com/owasp-phoenix-chapter/events/317855750/",
+   "about": "OWASP Phoenix Chapter Our Journey to GRC (\\~30 min) Neither Chaz Lively nor Megan McCormick started in the roles they hold today. Both grew into governance, risk, and compliance work over the years, picking up skills…",
+   "source": "OWASP Phoenix Chapter",
+   "status": "listed",
+   "cancelReason": null,
+   "rsvp": {
+    "going": 7,
+    "max": 40,
+    "waitlist": 0,
+    "full": false
+   },
+   "tracks": [
+    "grc",
+    "appsec"
+   ],
+   "lat": 33.415,
+   "lng": -111.831,
+   "firstSeen": "2026-12-16T20:55-05:00",
    "seq": 0
   },
   {
@@ -7723,6 +7904,12 @@
    "source": "DC610 (Easton PA)",
    "status": "listed",
    "cancelReason": null,
+   "rsvp": {
+    "going": 5,
+    "max": 0,
+    "waitlist": 0,
+    "full": false
+   },
    "tracks": [
     "red"
    ],
@@ -7789,6 +7976,12 @@
    "source": "The Cash-Flow Breakfast Club – Charlotte NC REI",
    "status": "listed",
    "cancelReason": null,
+   "rsvp": {
+    "going": 7,
+    "max": 100,
+    "waitlist": 0,
+    "full": false
+   },
    "tracks": [],
    "lat": 35.227,
    "lng": -80.843,
@@ -7820,6 +8013,12 @@
    "source": "DC215 (DEF CON Philly)",
    "status": "listed",
    "cancelReason": null,
+   "rsvp": {
+    "going": 3,
+    "max": 0,
+    "waitlist": 0,
+    "full": false
+   },
    "tracks": [
     "red"
    ],
@@ -7867,13 +8066,13 @@
    "end": "2027-01-06T20:30-05:00",
    "allDay": false,
    "tz": "America/New_York",
-   "venue": "Location on listing",
-   "online": false,
-   "city": "Cincinnati",
-   "country": "United States",
-   "metro": "Cincinnati",
-   "state": "OH",
-   "format": "In person",
+   "venue": "Online",
+   "online": true,
+   "city": "Online",
+   "country": "Online",
+   "metro": "Online",
+   "state": "",
+   "format": "Online",
    "cost": "Check listing",
    "tags": [
     "cyber",
@@ -7885,11 +8084,19 @@
    "source": "TechLife Cincinnati",
    "status": "listed",
    "cancelReason": null,
+   "rsvp": {
+    "going": 3,
+    "max": 0,
+    "waitlist": 0,
+    "full": false
+   },
    "tracks": [],
-   "lat": 39.101,
-   "lng": -84.513,
    "firstSeen": "2026-12-06T13:44-05:00",
-   "seq": 0
+   "seq": 1,
+   "changes": [
+    "New venue: Online"
+   ],
+   "changedAt": "2026-12-16T20:55-05:00"
   },
   {
    "id": "8e091bc55b8b",
@@ -8750,7 +8957,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 7,
+    "going": 12,
     "max": 0,
     "waitlist": 0,
     "full": false,
@@ -8884,11 +9091,11 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 13,
+    "going": 16,
     "max": 0,
     "waitlist": 0,
     "full": false,
-    "left": 287,
+    "left": 284,
     "near": false
    },
    "tracks": [],
@@ -9055,11 +9262,11 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 29,
+    "going": 31,
     "max": 0,
     "waitlist": 0,
     "full": false,
-    "left": 571,
+    "left": 569,
     "near": false
    },
    "tracks": [],
@@ -10478,14 +10685,48 @@
    "url": "https://www.meetup.com/microsoft-reactor-new-york/events/317459227/",
    "about": "Microsoft Reactor New York En esta sesión prepararemos el entorno necesario para construir la serie de agentes sobre Microsoft Fabric. Revisaremos los requisitos de cuenta, workspace, permisos, acceso a Microsoft…",
    "source": "Microsoft Reactor New York",
-   "status": "cancelled",
-   "cancelReason": "No longer listed by the organizer",
+   "status": "listed",
+   "cancelReason": null,
    "tracks": [],
    "lat": 40.713,
    "lng": -74.006,
    "firstSeen": "2026-12-15T23:45-05:00",
-   "seq": 1,
-   "cancelledAt": "2026-12-16T14:55-05:00"
+   "seq": 2,
+   "changes": [
+    "Back on after being cancelled"
+   ],
+   "changedAt": "2026-12-16T20:55-05:00"
+  },
+  {
+   "id": "6cff600c8414",
+   "title": "GitHub Copilot App Hands-On: Skills, Custom Agents, MCP, and Plugins",
+   "start": "2027-01-20T12:00-05:00",
+   "end": "2027-01-20T13:30-05:00",
+   "allDay": false,
+   "tz": "America/New_York",
+   "venue": "Location on listing",
+   "online": false,
+   "city": "New York",
+   "country": "United States",
+   "metro": "New York area",
+   "state": "NY",
+   "format": "In person",
+   "cost": "Check listing",
+   "tags": [
+    "ai",
+    "it"
+   ],
+   "kind": "Meetup",
+   "url": "https://www.meetup.com/microsoft-reactor-new-york/events/317691361/",
+   "about": "Microsoft Reactor New York In this session, you’ll learn how to customize what GitHub Copilot knows, how it approaches repeatable tasks, and which tools it can use. You’ll compare one-time prompts, repository…",
+   "source": "Microsoft Reactor New York",
+   "status": "listed",
+   "cancelReason": null,
+   "tracks": [],
+   "lat": 40.713,
+   "lng": -74.006,
+   "firstSeen": "2026-12-16T20:55-05:00",
+   "seq": 0
   },
   {
    "id": "64e2e822c839",
@@ -11608,7 +11849,7 @@
     "max": 0,
     "waitlist": 0,
     "full": false,
-    "left": 1018,
+    "left": 1016,
     "near": false
    },
    "tracks": [],
@@ -13689,11 +13930,11 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 2,
+    "going": 3,
     "max": 0,
     "waitlist": 0,
     "full": false,
-    "left": 298,
+    "left": 297,
     "near": false
    },
    "tracks": [],
@@ -14692,11 +14933,7 @@
     "leaders"
    ],
    "firstSeen": "2026-12-04T05:49-05:00",
-   "seq": 2,
-   "changes": [
-    "Back on after being cancelled"
-   ],
-   "changedAt": "2026-12-09T19:55-05:00"
+   "seq": 2
   },
   {
    "id": "ebae9c279008",
@@ -15143,7 +15380,7 @@
     "ai"
    ],
    "kind": "Meetup",
-   "url": "https://luma.com/ai-builders",
+   "url": "https://luma.com/ams-feb24",
    "about": "Address: StartDock Coworking Prins Hendrikkade StartDock Coworking Prins Hendrikkade Amsterdam, Netherlands",
    "source": "AI Builders",
    "status": "listed",
@@ -17379,7 +17616,7 @@
   },
   {
    "id": "6c9809eb7170",
-   "title": "Community Voices: First-Time Speakers in Cyber",
+   "title": "First-Time Speaker Series: New Voices in Cyber",
    "start": "2027-03-24T18:00-04:00",
    "end": "2027-03-24T19:30-04:00",
    "allDay": false,
@@ -17397,7 +17634,7 @@
    ],
    "kind": "Meetup",
    "url": "https://www.meetup.com/cover6-community-atlanta/events/317486593/",
-   "about": "Cover6 Community - Atlanta Your first talk shouldn't be in front of 500 strangers. It should be here, with people who want you to do well. Community Voices hands the stage to three or four first-time speakers, about 10…",
+   "about": "Cover6 Community - Atlanta Your first talk shouldn't be in front of 500 strangers. It should be here, with people who want you to do well. The First-Time Speaker Series hands the stage to three or four first-time…",
    "source": "Cover6 Community Atlanta",
    "status": "listed",
    "cancelReason": null,

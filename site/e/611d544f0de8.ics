@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Lineup//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:611d544f0de8@the-lineup
+DTSTAMP:20261217T015755Z
+SEQUENCE:0
+DTSTART:20261231T000000Z
+DTEND:20261231T020000Z
+SUMMARY:Last Wednesday Talks on Tap
+LOCATION:Location on listing\, Charleston\, United States
+DESCRIPTION:Charleston InfoSec Group Hey Ninjas! It's that time again for our monthly meet up\, the last one of the year just before New Year's Eve. When you arrive at Frothy Beard\, we're in the room all the way at the back past the… https://www.meetup.com/chsinfosec/events/317853372/
+STATUS:CONFIRMED
+URL:https://www.meetup.com/chsinfosec/events/317853372/
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Tomorrow
+END:VALARM
+END:VEVENT
+END:VCALENDAR

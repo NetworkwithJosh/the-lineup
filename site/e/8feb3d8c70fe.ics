@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Lineup//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:8feb3d8c70fe@the-lineup
+DTSTAMP:20261217T015755Z
+SEQUENCE:0
+DTSTART:20270106T023000Z
+DTEND:20270106T040000Z
+SUMMARY:January 2027 Meeting
+LOCATION:Location on listing\, Mesa\, United States
+DESCRIPTION:OWASP Phoenix Chapter Our Journey to GRC (\\~30 min) Neither Chaz Lively nor Megan McCormick started in the roles they hold today. Both grew into governance\, risk\, and compliance work over the years\, picking up skills… https://www.meetup.com/owasp-phoenix-chapter/events/317855750/
+STATUS:CONFIRMED
+URL:https://www.meetup.com/owasp-phoenix-chapter/events/317855750/
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Tomorrow
+END:VALARM
+END:VEVENT
+END:VCALENDAR

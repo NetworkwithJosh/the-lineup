@@ -5,12 +5,12 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:9d0dfbb1cf21@the-lineup
-DTSTAMP:20261216T195812Z
-SEQUENCE:0
+DTSTAMP:20261217T015755Z
+SEQUENCE:1
 DTSTART:20270106T233000Z
 DTEND:20270107T013000Z
 SUMMARY:CINPA Monthly Meeting
-LOCATION:Location on listing\, Cincinnati\, United States
+LOCATION:Online
 DESCRIPTION:TechLife Cincinnati DO NOT USE MEETUP RSVP - USE THE LINK in the text in the Comments N.B.: Check comments here (below) or each month for new meeting LINK. Cincinnati Networking Professionals Association - CINPA Monthly… https://www.meetup.com/techlife-cincinnati/events/317726214/
 STATUS:CONFIRMED
 URL:https://www.meetup.com/techlife-cincinnati/events/317726214/

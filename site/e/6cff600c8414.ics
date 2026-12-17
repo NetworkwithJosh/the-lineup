@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Lineup//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:6cff600c8414@the-lineup
+DTSTAMP:20261217T015755Z
+SEQUENCE:0
+DTSTART:20270120T170000Z
+DTEND:20270120T183000Z
+SUMMARY:GitHub Copilot App Hands-On: Skills\, Custom Agents\, MCP\, and Plugins
+LOCATION:Location on listing\, New York\, United States
+DESCRIPTION:Microsoft Reactor New York In this session\, you’ll learn how to customize what GitHub Copilot knows\, how it approaches repeatable tasks\, and which tools it can use. You’ll compare one-time prompts\, repository… https://www.meetup.com/microsoft-reactor-new-york/events/317691361/
+STATUS:CONFIRMED
+URL:https://www.meetup.com/microsoft-reactor-new-york/events/317691361/
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Tomorrow
+END:VALARM
+END:VEVENT
+END:VCALENDAR
