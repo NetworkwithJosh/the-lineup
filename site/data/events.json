@@ -1,13 +1,13 @@
 {
- "generatedAt": "2026-12-16T20:55-05:00",
+ "generatedAt": "2026-12-16T21:59-05:00",
  "baselineAt": "2026-11-25T12:56-05:00",
  "scraperVersion": "2.6",
  "windowDays": 180,
- "count": 592,
+ "count": 591,
  "changes": {
-  "new": 144,
+  "new": 145,
   "updated": 14,
-  "cancelled": 29
+  "cancelled": 32
  },
  "sources": [
   {
@@ -389,7 +389,7 @@
   {
    "source": "NashSec (Nashville)",
    "ok": true,
-   "events": 3
+   "events": 2
   },
   {
    "source": "CSA Denver",
@@ -999,7 +999,7 @@
   {
    "source": "ISC2 Pittsburgh Chapter",
    "ok": true,
-   "events": 1
+   "events": 0
   },
   {
    "source": "2600/DC904",
@@ -2025,8 +2025,8 @@
    "url": "https://www.meetup.com/hackersguild/events/317778717/",
    "about": "Hackers Guild Join ISC2 for its annual Holiday Party at Hacker’s Guild. The party is sponsored by Cloudflare.",
    "source": "Hackers Guild",
-   "status": "listed",
-   "cancelReason": null,
+   "status": "cancelled",
+   "cancelReason": "No longer listed by the organizer",
    "rsvp": {
     "going": 1,
     "max": 0,
@@ -2039,7 +2039,8 @@
    "lat": 40.441,
    "lng": -80.003,
    "firstSeen": "2026-12-10T22:31-05:00",
-   "seq": 0
+   "seq": 1,
+   "cancelledAt": "2026-12-16T21:59-05:00"
   },
   {
    "id": "ef7159455380",
@@ -2105,7 +2106,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 92,
+    "going": 90,
     "max": 0,
     "waitlist": 0,
     "full": false
@@ -2140,8 +2141,8 @@
    "url": "https://www.meetup.com/nashsec/events/317489553/",
    "about": "NashSec Tech, Tinkering & Good Company Interested in technology, cybersecurity, hacking, or just figuring out how things work? Come hang out with us! We're a casual group of hackers, security folks, tech enthusiasts…",
    "source": "NashSec (Nashville)",
-   "status": "listed",
-   "cancelReason": null,
+   "status": "cancelled",
+   "cancelReason": "No longer listed by the organizer",
    "rsvp": {
     "going": 13,
     "max": 0,
@@ -2154,7 +2155,8 @@
    "lat": 36.162,
    "lng": -86.774,
    "firstSeen": "2026-11-18T21:49-05:00",
-   "seq": 0
+   "seq": 1,
+   "cancelledAt": "2026-12-16T21:59-05:00"
   },
   {
    "id": "b2c284e2cdac",
@@ -2220,8 +2222,8 @@
    "url": "https://www.meetup.com/hackmanhattan/events/317056484/",
    "about": "Hack Manhattan Come bring your broken items in need of some TLC to Hack Manhattan for this month's session of the Fixers' Collective. All are welcome, whether you have something to fix or just want to observe and watch.…",
    "source": "Hack Manhattan",
-   "status": "listed",
-   "cancelReason": null,
+   "status": "cancelled",
+   "cancelReason": "No longer listed by the organizer",
    "rsvp": {
     "going": 5,
     "max": 0,
@@ -2232,7 +2234,8 @@
    "lat": 40.713,
    "lng": -74.006,
    "firstSeen": "2026-12-01T05:11-05:00",
-   "seq": 0
+   "seq": 1,
+   "cancelledAt": "2026-12-16T21:59-05:00"
   },
   {
    "id": "a722fec1a81b",
@@ -3092,7 +3095,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 13,
+    "going": 12,
     "max": 60,
     "waitlist": 0,
     "full": false
@@ -3415,7 +3418,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 129,
+    "going": 130,
     "max": 0,
     "waitlist": 0,
     "full": false,
@@ -3493,7 +3496,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 5,
+    "going": 6,
     "max": 0,
     "waitlist": 0,
     "full": false
@@ -4837,7 +4840,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 18,
+    "going": 19,
     "max": 0,
     "waitlist": 0,
     "full": false
@@ -7826,7 +7829,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 7,
+    "going": 9,
     "max": 40,
     "waitlist": 0,
     "full": false
@@ -9195,6 +9198,36 @@
    "lat": 39.953,
    "lng": -75.164,
    "firstSeen": "2026-12-11T22:23-05:00",
+   "seq": 0
+  },
+  {
+   "id": "d1fcb69a15f4",
+   "title": "Hack Manhattan Open House",
+   "start": "2027-01-12T19:00-05:00",
+   "end": "2027-01-12T22:00-05:00",
+   "allDay": false,
+   "tz": "America/New_York",
+   "venue": "Location on listing",
+   "online": false,
+   "city": "New York",
+   "country": "United States",
+   "metro": "New York area",
+   "state": "NY",
+   "format": "In person",
+   "cost": "Check listing",
+   "tags": [
+    "cyber"
+   ],
+   "kind": "Meetup",
+   "url": "https://www.meetup.com/hackmanhattan/events/317718146/",
+   "about": "Hack Manhattan Bring your latest project and connect with local makers, creators, artists and more and learn about starting your own maker journey! Whether it's woodworking or electronics, programming or craftwork, Hack…",
+   "source": "Hack Manhattan",
+   "status": "listed",
+   "cancelReason": null,
+   "tracks": [],
+   "lat": 40.713,
+   "lng": -74.006,
+   "firstSeen": "2026-12-16T21:59-05:00",
    "seq": 0
   },
   {
@@ -12963,6 +12996,38 @@
    "lat": 41.564,
    "lng": -93.759,
    "firstSeen": "2026-11-16T08:15-05:00",
+   "seq": 0
+  },
+  {
+   "id": "42533f4da27a",
+   "title": "Open Hack Night",
+   "start": "2027-02-04T18:30-05:00",
+   "end": "2027-02-04T21:00-05:00",
+   "allDay": false,
+   "tz": "America/New_York",
+   "venue": "Location on listing",
+   "online": false,
+   "city": "Pittsburgh",
+   "country": "United States",
+   "metro": "Pittsburgh",
+   "state": "PA",
+   "format": "In person",
+   "cost": "Check listing",
+   "tags": [
+    "cyber"
+   ],
+   "kind": "Meetup",
+   "url": "https://www.meetup.com/hackersguild/events/gvwzbvykcdbgb/",
+   "about": "Hackers Guild Join us to discover how Hackers Guild is the best place in SW PA for tech people to learn, work, and build community! Every Thursday from 6:30 to 9:00 PM, Hackers Guild hosts Open Hack Night, our standing…",
+   "source": "Hackers Guild",
+   "status": "listed",
+   "cancelReason": null,
+   "tracks": [
+    "red"
+   ],
+   "lat": 40.441,
+   "lng": -80.003,
+   "firstSeen": "2026-12-16T21:59-05:00",
    "seq": 0
   },
   {

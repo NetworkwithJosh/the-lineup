@@ -7,20 +7,8 @@ X-WR-CALNAME:The Lineup: cyber, AI + IT meetups
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
-UID:3c822ecf01f5@the-lineup
-DTSTAMP:20261217T015755Z
-SEQUENCE:0
-DTSTART:20261217T003000Z
-DTEND:20261217T023000Z
-SUMMARY:NashSec
-LOCATION:Location on listing\, Nashville\, United States
-DESCRIPTION:NashSec Tech\, Tinkering & Good Company Interested in technology\, cybersecurity\, hacking\, or just figuring out how things work? Come hang out with us! We're a casual group of hackers\, security folks\, tech enthusiasts… https://www.meetup.com/nashsec/events/317489553/
-STATUS:CONFIRMED
-URL:https://www.meetup.com/nashsec/events/317489553/
-END:VEVENT
-BEGIN:VEVENT
 UID:9fb0c45c6411@the-lineup
-DTSTAMP:20261217T015755Z
+DTSTAMP:20261217T030203Z
 SEQUENCE:0
 DTSTART:20270121T003000Z
 DTEND:20270121T023000Z
@@ -32,7 +20,7 @@ URL:https://www.meetup.com/nashsec/events/317691405/
 END:VEVENT
 BEGIN:VEVENT
 UID:9287b6b51650@the-lineup
-DTSTAMP:20261217T015755Z
+DTSTAMP:20261217T030203Z
 SEQUENCE:0
 DTSTART:20270218T003000Z
 DTEND:20270218T023000Z
