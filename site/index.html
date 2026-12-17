@@ -185,7 +185,7 @@
   .track-sel { width: 100%; padding: .55rem .6rem; border-radius: 8px; border: 1px solid var(--sc-hairline); background: var(--sc-canvas); color: var(--sc-ink); font: inherit; font-size: .9rem; }
   .trk { color: var(--sc-ink-soft); border: 1px solid var(--sc-hairline); border-radius: 999px; padding: 0 7px; font-size: .74rem; }
   .ev__meta span.trk::before { content: none !important; }
-  .cap { color: var(--sc-accent); font-weight: 600; } .cap--full { color: #ff7a6b; } .cap--go { color: #7ee0a8; }
+  .cap { color: var(--sc-accent); font-weight: 600; } .cap--full { color: #ff7a6b; } .cap--go { color: #7ee0a8; } .trk--cpe { color: #7ee0a8; border-color: #2c5a41; }
   .ev__meta span + span::before { content: "·"; margin: 0 0.45em; color: var(--ink-dim); }
   .ev__about { font-size: var(--sc-t-sm); color: var(--sc-ink-soft); margin: var(--sc-2) 0 0; max-width: 64ch; line-height: 1.55; }
   .ev__reach { margin-top: var(--sc-2); font-family: var(--sc-font-mono); font-size: 0.76rem; letter-spacing: 0.01em; display: flex; align-items: center; gap: 0.5em; }
@@ -271,7 +271,7 @@
   .sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
 </style>
 <script src="/a.js" defer></script>
-<script src="/acct.js?v=8" defer></script>
+<script src="/acct.js?v=9" defer></script>
 <script type="module" src="/globe.js?v=12"></script>
 </head>
 <body>
@@ -326,6 +326,7 @@
       <select id="track" class="track-sel">
         <option value="all">Everyone</option>
         <option value="me" id="track-me" hidden>My role</option>
+        <option value="cpe">Earning CPEs (likely)</option>
         <option value="beginner">Beginner-friendly</option>
         <option value="grc">GRC, risk and audit</option>
         <option value="blue">SOC and blue team</option>
@@ -536,7 +537,7 @@
     const monday = sat.getTime() + 2 * 864e5;
     return s < monday && en >= sat.getTime();
   }
-  const TRACK_NAMES = { beginner: "Beginner-friendly", grc: "GRC", blue: "Blue team", red: "Hacking", appsec: "AppSec", cloud: "Cloud", ai: "AI security", women: "Women in cyber", leaders: "Leaders" };
+  const TRACK_NAMES = { cpe: "CPE likely", beginner: "Beginner-friendly", grc: "GRC", blue: "Blue team", red: "Hacking", appsec: "AppSec", cloud: "Cloud", ai: "AI security", women: "Women in cyber", leaders: "Leaders" };
   const ROLE_TRACKS = { "Student": ["beginner"], "IT Support / Help Desk": ["beginner", "blue"], "SOC / Analyst": ["blue"], "GRC / Audit": ["grc"],
     "Security Engineer": ["blue", "cloud", "appsec"], "Pentest / Red Team": ["red"], "Cloud / DevOps": ["cloud"], "Network Engineer": ["blue", "cloud"],
     "Software / AI Engineer": ["appsec", "ai"], "Data / ML": ["ai"], "Manager / Leader": ["leaders", "grc"], "Founder": ["leaders", "ai"] };
@@ -627,7 +628,7 @@
         const where = e.online ? ["Online"] : [e.venue !== e.city ? e.venue : "", e.city + (e.state && !(isUS() && state.region) ? ", " + e.state : ""), e.country !== "United States" || !state.country ? e.country : ""];
         const mi = NEAR && !e.online ? milesTo(e) : Infinity;
         const meta = [...where, mi < Infinity ? (mi < 1 ? "under 1 mi" : `${Math.round(mi)} mi away`) : "", e.cost, e.kind].filter(x => x && x !== "Unknown" && x !== "Location on listing").filter((x, i, a) => a.indexOf(x) === i).map(x => `<span>${esc(x)}</span>`).join("")
-          + (e.tracks || []).slice(0, 2).map(t => `<span class="trk">${esc(TRACK_NAMES[t] || t)}</span>`).join("")
+          + (e.tracks || []).slice(0, 2).map(t => `<span class="trk${t === "cpe" ? " trk--cpe" : ""}">${esc(TRACK_NAMES[t] || t)}</span>`).join("")
           + (e.rsvp && !isCx(e) ? (e.rsvp.full ? `<span class="cap cap--full">Full · waitlist</span>`
             : e.rsvp.left != null && e.rsvp.left <= 15 ? `<span class="cap">Only ${e.rsvp.left} spot${e.rsvp.left === 1 ? "" : "s"} left</span>`
             : e.rsvp.near ? `<span class="cap">Almost full</span>`

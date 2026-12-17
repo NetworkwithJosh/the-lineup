@@ -40,6 +40,12 @@
         d.innerHTML = "<b>" + r.data + "</b> on the email-only Monday list (no account).";
         root.insertBefore(d, root.children[1] || null);
       });
+      sb.rpc("cpe_stats", {}).then(function (r) {
+        if (r.error || !r.data) return;
+        var d = document.createElement("p"); d.className = "muted";
+        d.innerHTML = "CPE log: <b>" + r.data.people + "</b> people, " + r.data.entries + " entries, " + r.data.hours + " hours logged.";
+        root.insertBefore(d, root.children[1] || null);
+      });
       squads(sb);
     });
   }

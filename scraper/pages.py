@@ -58,6 +58,15 @@ SQUAD_BOX = ('<div class="join" style="margin:0 0 20px"><b>Don\u2019t walk in al
              '<a class="btn btn--solid" href="/squads/">Join a Squad</a></div>')
 
 
+GENERIC_SOURCES = {"Standing meetup", "Checked by hand", "Eventbrite", "confs.tech", "Submitted", "Cybersecurity conferences"}
+
+
+def organizer(x: dict) -> str:
+    """Who ran it, for CPE records. Aggregator names aren't organizers, so leave those blank."""
+    src = (x.get("source") or "").strip()
+    return "" if src in GENERIC_SOURCES or src.startswith("Cybersecurity conferen") else src[:120]
+
+
 def join_box(st: str, name: str, n: int) -> str:
     return (f'<div class="join" id="join" data-st="{html.escape(st)}" hidden><b>Get {html.escape(name)}’s meetups every Monday</b>'
             f'<p>{n} upcoming right now. One short email a week with what’s new near you. Free.</p>'
@@ -181,10 +190,15 @@ def build_events(events: list[dict], state_names: dict, now: datetime, site: Pat
                 + f'<a class="btn" href="/e/{x["id"]}.ics">Add to calendar</a>{back}<a class="btn" href="/">All events</a></div>'
                 + (f'<div id="going" data-event="{esc(x["id"])}" data-start="{esc(x["start"])}" data-state="{esc(st or "")}"></div>'
                    if not x.get("online") and st else "")
+                + (f'<p class="meta" style="color:#7ee0a8">Likely CPE-eligible · about {x["cpe"]:g} hour{"s" if x["cpe"] != 1 else ""}. '
+                   'Your cert body decides what counts, so keep your own record.</p>' if x.get("cpe") else "")
+                + (f'<div id="cpe" data-event="{esc(x["id"])}" data-title="{esc(x["title"][:200])}" data-start="{esc(x["start"])}" '
+                   f'data-hours="{x.get("cpe") or 1:g}" data-org="{esc(organizer(x))}" data-url="{esc(x.get("url") or "")}" '
+                   f'data-where="{esc("Online" if x.get("online") else (place or ""))}"></div>')
                 + f'<div class="tags">{" · ".join(TAG.get(t, t) for t in x["tags"])} · listed via {esc(x.get("source") or "")}</div>'
                 + (f'<p class="meta">Good for: {" · ".join(TRACKS.get(t, t) for t in x["tracks"])}</p>' if x.get("tracks") else "")
                 + FLAG.replace("__ID__", esc(x["id"]))
-                + '<script src="/acct.js?v=8" defer></script>')
+                + '<script src="/acct.js?v=9" defer></script>')
         (out / sl).mkdir(parents=True, exist_ok=True)
         img = ""
         if cards.make(og / f"{x['id'][:12]}.jpg", x["title"], f"{day} · {t}",
@@ -196,7 +210,7 @@ def build_events(events: list[dict], state_names: dict, now: datetime, site: Pat
     return urls
 
 
-TRACKS = {"beginner": "Beginner-friendly", "grc": "GRC, risk and audit", "blue": "SOC and blue team", "red": "Hacking and red team", "appsec": "AppSec", "cloud": "Cloud security", "ai": "AI security", "women": "Women in cyber", "leaders": "Leaders and CISOs"}
+TRACKS = {"cpe": "Earning CPEs", "beginner": "Beginner-friendly", "grc": "GRC, risk and audit", "blue": "SOC and blue team", "red": "Hacking and red team", "appsec": "AppSec", "cloud": "Cloud security", "ai": "AI security", "women": "Women in cyber", "leaders": "Leaders and CISOs"}
 SB_URL, SB_KEY = "https://pwthxugduzlcceedxqwk.supabase.co", "sb_publishable_Xx5NcuHzeKpRc_D9l8eSOQ_t_sGck7r"
 FLAG = ("""<details class="flag" style="margin:26px 0 0;color:var(--soft);font-size:.9rem"><summary style="cursor:pointer">Something wrong with this listing?</summary>
 <form id="flag" style="margin-top:10px;display:grid;gap:8px;max-width:420px">
@@ -249,10 +263,10 @@ ORGANIZERS = """<h1>Run a cyber, AI or IT meetup? Get it in front of more people
 def build_static(site: Path) -> None:
     for path, title, desc, body in [
         ("account", "Your account | The Lineup", "Sign in to mark events you're going to and connect with others going.",
-         '<div id="account"><p class="lede">Loading…</p></div><script src="/acct.js?v=8" defer></script>'
+         '<div id="account"><p class="lede">Loading…</p></div><script src="/acct.js?v=9" defer></script>'
          '<p class="meta"><a href="/privacy/">Privacy</a> · <a href="/terms/">Terms</a></p>'),
         ("unsubscribe", "Unsubscribe | The Lineup", "Stop emails from The Lineup.",
-         '<h1>Email settings</h1><p class="lede" id="unsub">Working on it…</p><script src="/acct.js?v=8" defer></script>'
+         '<h1>Email settings</h1><p class="lede" id="unsub">Working on it…</p><script src="/acct.js?v=9" defer></script>'
          '<p class="meta"><a href="/account/">Account</a> · <a href="/">All events</a></p>'),
         ("organizers", "List your meetup free | The Lineup", "Run a cybersecurity, AI or IT meetup? Get it on The Lineup's map, state pages and Monday email, free.", ORGANIZERS),
         ("admin", "Dashboard | The Lineup", "Private dashboard.",

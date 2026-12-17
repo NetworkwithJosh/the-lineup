@@ -29,12 +29,12 @@
     s.textContent = ".acct{border:1px solid var(--line);border-radius:10px;background:var(--card);padding:18px;margin:0 0 26px}" +
       ".acct h3{margin:0 0 6px;font-size:1rem}.acct p{color:var(--soft);margin:0 0 12px;font-size:.92rem}" +
       ".acct label{display:block;font-size:.85rem;color:var(--soft);margin:10px 0 4px}" +
-      ".acct input[type=text],.acct input[type=email],.acct select,.acct textarea{width:100%;padding:.6rem .7rem;border-radius:8px;border:1px solid var(--line);background:var(--bg);color:var(--ink);font:inherit}" +
+      ".acct input[type=text],.acct input[type=email],.acct input[type=number],.acct input[type=date],.acct select,.acct textarea{width:100%;padding:.6rem .7rem;border-radius:8px;border:1px solid var(--line);background:var(--bg);color:var(--ink);font:inherit}" +
       ".acct .chk{display:flex;gap:8px;align-items:flex-start;color:var(--soft);font-size:.88rem;margin:10px 0}" +
       ".acct .row{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:10px 0;border-top:1px solid var(--line)}" +
       ".acct .row small{color:var(--dim);display:block}.acct .btn{cursor:pointer;background:transparent;color:var(--ink);font:inherit;font-size:.85rem}" +
       ".acct .btn--solid{background:var(--acc);color:#17120a}.acct .link{background:none;border:0;color:var(--dim);cursor:pointer;font-size:.78rem;text-decoration:underline;padding:0 0 0 8px}" +
-      ".acct .msg{color:var(--acc);font-size:.88rem;margin-top:10px}.acct .count{font:500 .85rem 'Geist Mono',monospace;color:var(--soft)}";
+      ".acct .btn{white-space:nowrap}.acct input[type=number]{width:5.5em}.acct .msg{color:var(--acc);font-size:.88rem;margin-top:10px}.acct .count{font:500 .85rem 'Geist Mono',monospace;color:var(--soft)}";
     document.head.appendChild(s);
   }
   function loadLib(cb) {
@@ -195,6 +195,7 @@
     card.appendChild(el("button", { class: "btn", style: "margin-left:8px", text: "Sign out", onclick: function () { try { localStorage.removeItem("lineup_role"); } catch (e) {} sb.auth.signOut().then(function () { location.reload(); }); } }));
     root.appendChild(card);
     inbox(root);
+    cpeLog(root);
     connections(root);
   }
 
@@ -308,6 +309,134 @@
     root.appendChild(card);
   }
 
+
+  /* ---------------- CPE: "I went" + my log ---------------- */
+  function hrs(n) { n = Math.round(Number(n) * 2) / 2; return (n % 1 ? n.toFixed(1) : String(n)); }
+  function ymd(d) { var z = function (x) { return (x < 10 ? "0" : "") + x; }; return d.getFullYear() + "-" + z(d.getMonth() + 1) + "-" + z(d.getDate()); }
+  function hoursInput(v) { return el("input", { type: "number", min: "0.5", max: "40", step: "0.5", value: hrs(v || 1), style: "width:5.5em;display:inline-block", "aria-label": "Hours" }); }
+
+  // Event page: after it starts, signed-in people can log it.
+  function cpeBox(box) {
+    var start = new Date(box.dataset.start); if (isNaN(start) || new Date() < start) return;
+    css();
+    var card = el("div", { class: "acct" }); box.appendChild(card);
+    if (!user) {
+      card.appendChild(el("h3", { text: "Went to this?" }));
+      card.appendChild(el("p", { text: "Sign in to save it to your CPE log, so you have a record when your cert renewal comes up." }));
+      card.appendChild(el("a", { class: "btn btn--solid", href: "/account/?next=" + encodeURIComponent(location.pathname), text: "Sign in" }));
+      return;
+    }
+    sb.from("cpe_log").select("id,hours").eq("event_id", box.dataset.event).then(function (r) {
+      card.innerHTML = "";
+      var have = r.data && r.data[0];
+      if (have) {
+        card.appendChild(el("h3", { text: "In your CPE log · " + hrs(have.hours) + " hours" }));
+        card.appendChild(el("a", { class: "btn", href: "/account/#cpe", text: "See my CPE log" }));
+        return;
+      }
+      var h = hoursInput(box.dataset.hours), msg = el("div", { class: "msg" });
+      var b = el("button", { class: "btn btn--solid", text: "I went · save to my CPE log", onclick: function () {
+        var n = Number(h.value); if (!(n > 0 && n <= 40)) return (msg.textContent = "Hours should be between 0.5 and 40.");
+        b.disabled = true;
+        sb.from("cpe_log").insert({ event_id: box.dataset.event, title: box.dataset.title, organizer: box.dataset.org || "",
+          activity_date: ymd(start), hours: n, location: box.dataset.where || "", url: box.dataset.url || location.href })
+          .then(function (x) { if (x.error) { b.disabled = false; msg.textContent = nice(x.error); } else cpeBox((box.innerHTML = "", box)); });
+      } });
+      card.appendChild(el("h3", { text: "Went to this?" }));
+      card.appendChild(el("p", { text: "Save it to your CPE log. Change the hours to what you actually attended." }));
+      card.appendChild(el("div", { style: "display:flex;gap:8px;align-items:center;flex-wrap:wrap" }, [h, el("span", { class: "count", text: "hours" }), b]));
+      card.appendChild(msg);
+    });
+  }
+
+  // Account page section.
+  function cpeLog(root) {
+    var card = el("div", { class: "acct", id: "cpe" });
+    root.appendChild(card);
+    function draw() {
+      Promise.all([sb.rpc("cpe_to_confirm"), sb.from("cpe_log").select("*").order("activity_date", { ascending: false })]).then(function (res) {
+        var todo = res[0].data || [], log = res[1].data || [];
+        card.innerHTML = "";
+        var year = new Date().getFullYear(), yearHrs = log.filter(function (x) { return +x.activity_date.slice(0, 4) === year; })
+          .reduce(function (a, x) { return a + Number(x.hours); }, 0);
+        card.appendChild(el("h3", { text: "My CPE log" }));
+        card.appendChild(el("p", { text: hrs(yearHrs) + " hours logged in " + year + ". Keep this as your own proof for CISSP, CISA, CISM, Security+ and other renewals. Your cert body decides what counts; most accept chapter meetings, talks, workshops and conferences." }));
+        if (todo.length) {
+          card.appendChild(el("p", { style: "color:var(--acc);margin-top:14px", text: "Did you go to these?" }));
+          todo.forEach(function (t) {
+            var h = hoursInput(Number(t.cpe_hours) || 1);
+            var row = el("div", { class: "row" }, [
+              el("div", {}, [el("b", { text: t.title }), el("small", { text: fmt(new Date(t.starts_at)) + (t.organizer ? " · " + t.organizer : "") })]),
+              el("div", { style: "display:flex;gap:6px;align-items:center" }, [h,
+                el("button", { class: "btn btn--solid", text: "I went", onclick: function () {
+                  sb.from("cpe_log").insert({ event_id: t.event_id, title: t.title, organizer: t.organizer || "", activity_date: ymd(new Date(t.starts_at)),
+                    hours: Number(h.value), location: t.location || "", url: t.url || "" }).then(function (x) { if (x.error) alert(nice(x.error)); draw(); });
+                } })])]);
+            card.appendChild(row);
+          });
+        }
+        if (log.length) {
+          card.appendChild(el("p", { style: "margin-top:14px", text: "Logged" }));
+          log.forEach(function (x) {
+            card.appendChild(el("div", { class: "row" }, [
+              el("div", {}, [el("b", { text: x.title }), el("small", { text: x.activity_date + " · " + hrs(x.hours) + " hrs" + (x.organizer ? " · " + x.organizer : "") })]),
+              el("button", { class: "link", text: "Remove", onclick: function () {
+                if (!confirm("Remove " + x.title + " from your log?")) return;
+                sb.from("cpe_log").delete().eq("id", x.id).then(draw);
+              } })]));
+          });
+        } else if (!todo.length) {
+          card.appendChild(el("p", { text: "Nothing logged yet. Mark \"I'm going\" on an event, and after it happens it shows up here so you can log it in one tap. You can also add anything by hand below." }));
+        }
+        // add by hand: webinars, a con you found elsewhere, a course
+        var ft = el("input", { type: "text", maxlength: "200", placeholder: "What was it? e.g. ISACA NJ chapter meeting" });
+        var fo = el("input", { type: "text", maxlength: "120", placeholder: "Who ran it (optional)" });
+        var fd = el("input", { type: "date", value: ymd(new Date()) }), fh = hoursInput(1), fm = el("div", { class: "msg" });
+        var add = el("button", { class: "btn", text: "Add to log", onclick: function () {
+          if (ft.value.trim().length < 2 || !fd.value) return (fm.textContent = "Add what it was and the date.");
+          sb.from("cpe_log").insert({ title: ft.value.trim(), organizer: fo.value.trim(), activity_date: fd.value, hours: Number(fh.value) })
+            .then(function (x) { if (x.error) fm.textContent = nice(x.error); else draw(); });
+        } });
+        card.appendChild(el("details", { style: "margin-top:14px" }, [el("summary", { text: "Add something by hand", style: "cursor:pointer;color:var(--soft)" }),
+          el("label", { text: "Activity" }), ft, el("label", { text: "Organizer" }), fo,
+          el("div", { style: "display:flex;gap:10px;align-items:end;flex-wrap:wrap;margin-top:10px" }, [
+            el("div", {}, [el("label", { text: "Date" }), fd]), el("div", {}, [el("label", { text: "Hours" }), fh]), add]), fm]));
+        if (log.length) {
+          card.appendChild(el("div", { style: "display:flex;gap:8px;flex-wrap:wrap;margin-top:14px" }, [
+            el("button", { class: "btn btn--solid", text: "Download CSV", onclick: function () { cpeCsv(log); } }),
+            el("button", { class: "btn", text: "Printable record", onclick: function () { cpePrint(log); } })]));
+        }
+      });
+    }
+    draw();
+  }
+  function cpeRows(log) {
+    return log.slice().sort(function (a, b) { return a.activity_date < b.activity_date ? -1 : 1; });
+  }
+  function cpeCsv(log) {
+    var q = function (v) { return '"' + String(v == null ? "" : v).replace(/"/g, '""') + '"'; };
+    var lines = [["Date", "Activity", "Organizer", "Hours", "Location", "Link", "Notes"].join(",")].concat(cpeRows(log).map(function (x) {
+      return [x.activity_date, x.title, x.organizer, hrs(x.hours), x.location, x.url, x.notes].map(q).join(","); }));
+    var a = el("a", { href: URL.createObjectURL(new Blob([lines.join("\n")], { type: "text/csv" })), download: "cpe-log.csv" });
+    document.body.appendChild(a); a.click(); a.remove();
+  }
+  function cpePrint(log) {
+    var rows = cpeRows(log), total = rows.reduce(function (a, x) { return a + Number(x.hours); }, 0);
+    var e = function (t) { return String(t == null ? "" : t).replace(/[&<>"]/g, function (c) { return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]; }); };
+    var name = profile ? profile.first_name + " " + profile.last_name : "";
+    var w = window.open("", "_blank"); if (!w) return alert("Allow pop-ups to open the printable record.");
+    w.document.write('<!doctype html><title>CPE record</title><style>body{font:14px/1.45 system-ui,sans-serif;color:#111;margin:32px}h1{font-size:20px;margin:0 0 4px}' +
+      'p{color:#555;margin:0 0 16px}table{border-collapse:collapse;width:100%}th,td{border-bottom:1px solid #ddd;padding:7px 6px;text-align:left;vertical-align:top}' +
+      'th{font-size:12px;text-transform:uppercase;letter-spacing:.04em;color:#555}td.n{text-align:right}tfoot td{font-weight:700;border:0}</style>' +
+      '<h1>Continuing education record' + (name ? ": " + e(name) : "") + '</h1><p>Self-reported attendance log kept with The Lineup (thelineup.dev). Printed ' + e(new Date().toLocaleDateString()) +
+      '. Keep agendas, slides or sign-in confirmations as extra proof where your certification body asks for it.</p>' +
+      '<table><thead><tr><th>Date</th><th>Activity</th><th>Organizer</th><th>Location</th><th class="n">Hours</th></tr></thead><tbody>' +
+      rows.map(function (x) { return "<tr><td>" + e(x.activity_date) + "</td><td>" + e(x.title) + (x.url ? '<br><small style="color:#777">' + e(x.url) + "</small>" : "") +
+        "</td><td>" + e(x.organizer) + "</td><td>" + e(x.location) + '</td><td class="n">' + hrs(x.hours) + "</td></tr>"; }).join("") +
+      '</tbody><tfoot><tr><td colspan="4">Total</td><td class="n">' + hrs(total) + "</td></tr></tfoot></table><script>print()<\/script>");
+    w.document.close();
+  }
+
   /* ---------------- header link ---------------- */
   function headerLink() {
     var label = user ? (profile ? profile.first_name : "Finish profile") : "Sign in";
@@ -324,9 +453,10 @@
     return /access_token=|code=/.test(location.hash + location.search);
   }
 
-  var box = document.getElementById("going"), acct = document.getElementById("account");
+  var box = document.getElementById("going"), acct = document.getElementById("account"), cpe = document.getElementById("cpe");
+  if (cpe && !(new Date() >= new Date(cpe.dataset.start))) cpe = null;   // "I went" only once the event has started
   // Pages with nothing account-related (like the homepage) only load the login library if you're signed in.
-  if (!box && !acct && !document.getElementById("unsub") && !hasSession()) return;
+  if (!box && !acct && !cpe && !document.getElementById("unsub") && !hasSession()) return;
   var unsub = document.getElementById("unsub");
   if (unsub) {
     loadLib(function () {
@@ -343,6 +473,7 @@
   boot(function () {
     if (acct) accountPage(acct);
     if (box) eventBox(box);
+    if (cpe) cpeBox(cpe);
     headerLink();
   });
 })();

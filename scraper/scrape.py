@@ -859,6 +859,10 @@ def main() -> int:
     import tracks  # who each event is good for (beginner, GRC, red team...)
     for e in events:
         e["tracks"] = tracks.classify(e)
+        ok, hrs = tracks.cpe(e)          # likely CPE-eligible, and roughly how many hours
+        e["cpe"] = hrs if ok else 0
+        if ok:
+            e["tracks"] = ["cpe"] + e["tracks"]
     import geo  # coordinates for "Near me", one cached lookup per city
     geo.attach(events, offline=args.offline)
     events, baseline, stats = track_changes(events, prev, failed, now)
