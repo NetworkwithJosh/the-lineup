@@ -74,5 +74,10 @@ def cpe(e: dict):
             hours = 6.0 * min(days, 5)
     except Exception:
         pass
-    hours = max(1.0, round(hours * 2) / 2)
+    try:   # a listing open for weeks (a submission window, an on-demand series) isn't weeks of attendance
+        if (datetime.fromisoformat(e["end"][:10]) - datetime.fromisoformat(e["start"][:10])).days > 5:
+            hours = 1.0
+    except Exception:
+        pass
+    hours = max(1.0, min(round(hours * 2) / 2, 40.0))
     return True, hours
