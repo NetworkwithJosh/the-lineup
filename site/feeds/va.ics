@@ -7,32 +7,8 @@ X-WR-CALNAME:The Lineup: cyber, AI + IT meetups
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
-UID:119f4c3c0404@the-lineup
-DTSTAMP:20261217T163952Z
-SEQUENCE:1
-DTSTART:20261217T220000Z
-DTEND:20261218T000000Z
-SUMMARY:RVAsec Monthly Meeting - December
-LOCATION:2900 W Broad St\, Richmond\, United States
-DESCRIPTION:RVAsec Security Community RVAsec Monthly is Richmond's unparalleled networking event for security professionals and anyone looking to break into the industry. Come by our relaxed meetings and socialize with others in… https://www.meetup.com/rvasec/events/312117162/
-STATUS:CONFIRMED
-URL:https://www.meetup.com/rvasec/events/312117162/
-END:VEVENT
-BEGIN:VEVENT
-UID:57161fc55f21@the-lineup
-DTSTAMP:20261217T163952Z
-SEQUENCE:0
-DTSTART:20261217T223000Z
-DTEND:20261218T003000Z
-SUMMARY:Holiday Happy Hour
-LOCATION:Location on listing\, Reston\, United States
-DESCRIPTION:OWASP Northern Virginia Chapter Join us as we wrap up 2026 with a relaxed holiday social to swap InfoSec war stories\, reflect on the year\, and share ideas for next year. It’s a great opportunity to connect (or… https://www.meetup.com/owasp-northern-virginia-chapter/events/317661610/
-STATUS:CONFIRMED
-URL:https://www.meetup.com/owasp-northern-virginia-chapter/events/317661610/
-END:VEVENT
-BEGIN:VEVENT
 UID:eb3dd3f9de27@the-lineup
-DTSTAMP:20261217T163952Z
+DTSTAMP:20261218T010208Z
 SEQUENCE:0
 DTSTART:20261217T233000Z
 DTEND:20261218T003000Z
@@ -44,7 +20,7 @@ URL:https://www.eventbrite.com/e/cybersecurity-101-tickets-1998911145044
 END:VEVENT
 BEGIN:VEVENT
 UID:eba1acb1d701@the-lineup
-DTSTAMP:20261217T163952Z
+DTSTAMP:20261218T010208Z
 SEQUENCE:1
 DTSTART:20261219T220000Z
 DTEND:20261220T030000Z
@@ -56,7 +32,7 @@ URL:https://www.eventbrite.com/e/esfp-9th-annual-dinner-gala-ai-cybersecurity-th
 END:VEVENT
 BEGIN:VEVENT
 UID:e5d8f12393f1@the-lineup
-DTSTAMP:20261217T163952Z
+DTSTAMP:20261218T010208Z
 SEQUENCE:0
 DTSTART:20270105T223000Z
 DTEND:20270106T003000Z
@@ -68,7 +44,7 @@ URL:https://www.meetup.com/issa-hampton-roads/events/317829733/
 END:VEVENT
 BEGIN:VEVENT
 UID:eb88e1606694@the-lineup
-DTSTAMP:20261217T163952Z
+DTSTAMP:20261218T010208Z
 SEQUENCE:0
 DTSTART:20270108T130000Z
 DTEND:20270108T203000Z
@@ -80,7 +56,7 @@ URL:https://www.eventbrite.com/e/critical-infrastructure-security-summit-tickets
 END:VEVENT
 BEGIN:VEVENT
 UID:08896ffe92be@the-lineup
-DTSTAMP:20261217T163952Z
+DTSTAMP:20261218T010208Z
 SEQUENCE:0
 DTSTART:20270111T233000Z
 DTEND:20270112T013000Z
@@ -92,7 +68,7 @@ URL:https://www.meetup.com/nova-hackers/events/317829699/
 END:VEVENT
 BEGIN:VEVENT
 UID:ebda7cf16f88@the-lineup
-DTSTAMP:20261217T163952Z
+DTSTAMP:20261218T010208Z
 SEQUENCE:0
 DTSTART:20270112T230000Z
 DTEND:20270113T010000Z
@@ -104,7 +80,7 @@ URL:https://www.eventbrite.com/e/free-party-trivia-night-to-support-cyber-bytes-
 END:VEVENT
 BEGIN:VEVENT
 UID:697a2d8567a3@the-lineup
-DTSTAMP:20261217T163952Z
+DTSTAMP:20261218T010208Z
 SEQUENCE:0
 DTSTART:20270208T233000Z
 DTEND:20270209T013000Z

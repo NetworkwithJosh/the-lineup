@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Lineup//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:40ca1b7c9aa1@the-lineup
+DTSTAMP:20261218T010208Z
+SEQUENCE:0
+DTSTART:20270218T233000Z
+DTEND:20270219T020000Z
+SUMMARY:CiNPA - Security SIG
+LOCATION:Location on listing\, Cincinnati\, United States
+DESCRIPTION:TechLife Cincinnati Meeting Topic: TBD Please stay tuned and check back later for our meeting topic(s) and speaker(s) announcement. About Us: The CiNPA Security SIG is the Cincinnati Networking Professionals Association… https://www.meetup.com/techlife-cincinnati/events/317856762/
+STATUS:CONFIRMED
+URL:https://www.meetup.com/techlife-cincinnati/events/317856762/
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Tomorrow
+END:VALARM
+END:VEVENT
+END:VCALENDAR

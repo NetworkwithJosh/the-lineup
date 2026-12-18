@@ -1,13 +1,13 @@
 {
- "generatedAt": "2026-12-17T11:37-05:00",
+ "generatedAt": "2026-12-17T20:00-05:00",
  "baselineAt": "2026-11-25T12:56-05:00",
  "scraperVersion": "2.6",
  "windowDays": 180,
- "count": 589,
+ "count": 585,
  "changes": {
-  "new": 147,
-  "updated": 13,
-  "cancelled": 13
+  "new": 151,
+  "updated": 14,
+  "cancelled": 21
  },
  "sources": [
   {
@@ -18,8 +18,8 @@
   },
   {
    "source": "WiCyS events",
-   "ok": false,
-   "error": "HTTP Error 504: Gateway Timeout"
+   "ok": true,
+   "events": 30
   },
   {
    "source": "OpenSSF events",
@@ -109,7 +109,7 @@
   {
    "source": "NJ Business and Tech",
    "ok": true,
-   "events": 10
+   "events": 8
   },
   {
    "source": "DC215 (DEF CON Philly)",
@@ -538,7 +538,7 @@
   {
    "source": "Seattle Business and Technology",
    "ok": true,
-   "events": 8
+   "events": 6
   },
   {
    "source": "Veterans in Technology (Portland)",
@@ -964,7 +964,7 @@
   {
    "source": "H4cK3Яs ❤️ Computer Social Club + DefCon 502 Louisville",
    "ok": true,
-   "events": 1
+   "events": 0
   },
   {
    "source": "HacDC",
@@ -1064,7 +1064,7 @@
   {
    "source": "OWASP Northern Virginia Chapter",
    "ok": true,
-   "events": 1
+   "events": 0
   },
   {
    "source": "OWASP Phoenix Chapter",
@@ -1099,7 +1099,7 @@
   {
    "source": "RVAsec Security Community",
    "ok": true,
-   "events": 1
+   "events": 0
   },
   {
    "source": "San Antonio Cyber Ops Training Academy Meetup Group",
@@ -1159,7 +1159,7 @@
   {
    "source": "TechLife Cincinnati",
    "ok": true,
-   "events": 4
+   "events": 5
   },
   {
    "source": "The Cash-Flow Breakfast Club – Charlotte NC REI",
@@ -1290,10 +1290,76 @@
    "source": "Eventbrite",
    "ok": true,
    "events": 29,
-   "note": "search failed for AK/Anchorage, AR/Little Rock, AR/Fayetteville, CA/San Francisco, CA/Los Angeles, CT/Hartford, CT/New Haven, DE/Wilmington, DE/Dover, GA/Atlanta, GA/Augusta, IA/Des Moines, IL/Chicago, KS/Wichita, KS/Kansas City, LA/New Orleans, LA/Baton Rouge, MD/Baltimore, MD/Columbia, MI/Detroit, MI/Grand Rapids, MO/St. Louis, MO/Kansas City, MT/Billings, MT/Missoula, ND/Fargo, NH/Manchester, NM/Albuquerque, NY/New York, NY/Albany, OK/Oklahoma City, OK/Tulsa, PA/Philadelphia, PA/Pittsburgh, SC/Columbia, SC/Charleston, TN/Nashville, TN/Knoxville, UT/Salt Lake City, VT/Burlington, WI/Milwaukee, WI/Madison, WY/Cheyenne"
+   "note": "search failed for AL/Huntsville, AL/Birmingham, AZ/Phoenix, AZ/Tucson, CO/Denver, CO/Colorado Springs, DC/Washington, FL/Miami, FL/Tampa, HI/Honolulu, ID/Boise, IN/Indianapolis, KY/Louisville, KY/Lexington, MA/Boston, ME/Portland, MN/Minneapolis, MS/Jackson, NC/Charlotte, NC/Raleigh, NE/Omaha, NE/Lincoln, NJ/Newark, NJ/Princeton, NV/Las Vegas, NV/Reno, OH/Columbus, OH/Cleveland, OR/Portland, RI/Providence, SD/Sioux Falls, TX/Austin, TX/Dallas, VA/Arlington, VA/Richmond, WA/Seattle, WV/Charleston"
   }
  ],
  "events": [
+  {
+   "id": "7660748c2fa0",
+   "title": "WiCyS | Your Experience Can Help Shape Cybersecurity Standards with ISC2",
+   "start": "2026-11-03",
+   "end": "2026-12-31",
+   "allDay": true,
+   "tz": null,
+   "venue": "Online",
+   "online": true,
+   "city": "Online",
+   "country": "Online",
+   "metro": "Online",
+   "state": "",
+   "format": "Online",
+   "cost": "Check listing",
+   "tags": [
+    "cyber"
+   ],
+   "kind": "Conference",
+   "url": "https://www.wicys.org/event/wicys-your-experience-can-help-shape-cybersecurity-standards-with-isc2/",
+   "about": "Cybersecurity professionals don’t just implement standards. They help shape them. WiCyS has partnered with the ISC2 Standards Development Group to bring together practitioners and stakeholders to contribute to…",
+   "source": "WiCyS events",
+   "status": "listed",
+   "cancelReason": null,
+   "tracks": [
+    "cpe",
+    "women"
+   ],
+   "cpe": 1.0,
+   "firstSeen": "2026-12-17T20:00-05:00",
+   "seq": 0
+  },
+  {
+   "id": "2749c662ce93",
+   "title": "WiCyS | Share your Experience to Build a Global Benchmark for Workforce Planning with SANS Survey",
+   "start": "2026-11-17",
+   "end": "2026-12-21",
+   "allDay": true,
+   "tz": null,
+   "venue": "Online",
+   "online": true,
+   "city": "Online",
+   "country": "Online",
+   "metro": "Online",
+   "state": "",
+   "format": "Online",
+   "cost": "$100",
+   "tags": [
+    "ai",
+    "cyber"
+   ],
+   "kind": "Conference",
+   "url": "https://www.wicys.org/event/wicys-share-your-experience-to-build-a-global-benchmark-for-workforce-planning-with-sans-survey/",
+   "about": "What’s helping organizations build and retain capable cybersecurity teams? Where are the challenges? HR and cybersecurity managers and senior leaders: contribute your experience to the 2027 Cybersecurity Workforce…",
+   "source": "WiCyS events",
+   "status": "listed",
+   "cancelReason": null,
+   "tracks": [
+    "cpe",
+    "women",
+    "leaders"
+   ],
+   "cpe": 1.0,
+   "firstSeen": "2026-12-17T20:00-05:00",
+   "seq": 0
+  },
   {
    "id": "a625374cdd8d",
    "title": "AI Workshop: Build an Open Source AI App or Agent with your own Coding Agent",
@@ -1414,8 +1480,8 @@
    "url": "https://www.wicys.org/event/wicys-senior-leaders-network-2-2-2/2026-12-17/",
    "about": "The Executive Leaders Network brings together top cybersecurity leaders to share insights, solve challenges, and build a trusted community of peers. In a field that is constantly changing and where leadership can often…",
    "source": "WiCyS events",
-   "status": "listed",
-   "cancelReason": null,
+   "status": "cancelled",
+   "cancelReason": "No longer listed by the organizer",
    "tracks": [
     "cpe",
     "women",
@@ -1423,7 +1489,8 @@
    ],
    "cpe": 6.0,
    "firstSeen": "2026-11-15T12:04-05:00",
-   "seq": 0
+   "seq": 1,
+   "cancelledAt": "2026-12-17T20:00-05:00"
   },
   {
    "id": "9c974c2e1641",
@@ -1448,8 +1515,8 @@
    "url": "https://www.meetup.com/seattle-business-and-technology-meetup-group/events/317646918/",
    "about": "Seattle Business and Technology Meetup Group 🤖 Don't Just Use AI. Build Your Own AI Agent! Join our FREE Microsoft Agent in a Day \\ Hands\\-on Workshop and learn how to create intelligent AI agents using Microsoft…",
    "source": "Seattle Business and Technology",
-   "status": "listed",
-   "cancelReason": null,
+   "status": "cancelled",
+   "cancelReason": "No longer listed by the organizer",
    "rsvp": {
     "going": 6,
     "max": 0,
@@ -1459,7 +1526,8 @@
    "tracks": [],
    "cpe": 0,
    "firstSeen": "2026-11-30T18:26-05:00",
-   "seq": 0
+   "seq": 1,
+   "cancelledAt": "2026-12-17T20:00-05:00"
   },
   {
    "id": "470785ffe06e",
@@ -1484,8 +1552,8 @@
    "url": "https://www.meetup.com/new-jersey-business-and-tech-meetup/events/317646939/",
    "about": "New Jersey Business and Tech Meetup 🤖 Don't Just Use AI. Build Your Own AI Agent! Join our FREE Microsoft Agent in a Day \\ Hands\\-on Workshop and learn how to create intelligent AI agents using Microsoft Copilot Studio.…",
    "source": "NJ Business and Tech",
-   "status": "listed",
-   "cancelReason": null,
+   "status": "cancelled",
+   "cancelReason": "No longer listed by the organizer",
    "rsvp": {
     "going": 4,
     "max": 0,
@@ -1495,7 +1563,8 @@
    "tracks": [],
    "cpe": 0,
    "firstSeen": "2026-11-30T18:26-05:00",
-   "seq": 0
+   "seq": 1,
+   "cancelledAt": "2026-12-17T20:00-05:00"
   },
   {
    "id": "28b9c3f48653",
@@ -1519,8 +1588,8 @@
    "url": "https://www.meetup.com/seattle-business-and-technology-meetup-group/events/317369177/",
    "about": "Seattle Business and Technology Meetup Group AWS Discovery Day: Engineering Modern Applications on AWS Modern application development demands more than cloud infrastructure—it requires scalable architectures, resilient…",
    "source": "Seattle Business and Technology",
-   "status": "listed",
-   "cancelReason": null,
+   "status": "cancelled",
+   "cancelReason": "No longer listed by the organizer",
    "rsvp": {
     "going": 8,
     "max": 0,
@@ -1530,7 +1599,8 @@
    "tracks": [],
    "cpe": 0,
    "firstSeen": "2026-11-26T13:18-05:00",
-   "seq": 1
+   "seq": 2,
+   "cancelledAt": "2026-12-17T20:00-05:00"
   },
   {
    "id": "e9b4dfe6cc4b",
@@ -1602,8 +1672,8 @@
    "url": "https://www.meetup.com/new-jersey-business-and-tech-meetup/events/317369171/",
    "about": "New Jersey Business and Tech Meetup AWS Discovery Day: Engineering Modern Applications on AWS Modern application development demands more than cloud infrastructure—it requires scalable architectures, resilient…",
    "source": "NJ Business and Tech",
-   "status": "listed",
-   "cancelReason": null,
+   "status": "cancelled",
+   "cancelReason": "No longer listed by the organizer",
    "rsvp": {
     "going": 2,
     "max": 0,
@@ -1613,7 +1683,8 @@
    "tracks": [],
    "cpe": 0,
    "firstSeen": "2026-11-18T13:52-05:00",
-   "seq": 1
+   "seq": 2,
+   "cancelledAt": "2026-12-17T20:00-05:00"
   },
   {
    "id": "119f4c3c0404",
@@ -1637,8 +1708,8 @@
    "url": "https://www.meetup.com/rvasec/events/312117162/",
    "about": "RVAsec Security Community RVAsec Monthly is Richmond's unparalleled networking event for security professionals and anyone looking to break into the industry. Come by our relaxed meetings and socialize with others in…",
    "source": "RVAsec Security Community",
-   "status": "listed",
-   "cancelReason": null,
+   "status": "cancelled",
+   "cancelReason": "No longer listed by the organizer",
    "rsvp": {
     "going": 16,
     "max": 0,
@@ -1653,12 +1724,13 @@
    "lat": 37.539,
    "lng": -77.434,
    "firstSeen": "2026-11-26T18:15-05:00",
-   "seq": 1,
+   "seq": 2,
    "changes": [
     "Now Dec 17 at 5:00 PM (was Dec 17 at 5:00 PM)",
     "New venue: 2900 W Broad St"
    ],
-   "changedAt": "2026-12-15T23:45-05:00"
+   "changedAt": "2026-12-15T23:45-05:00",
+   "cancelledAt": "2026-12-17T20:00-05:00"
   },
   {
    "id": "57161fc55f21",
@@ -1683,8 +1755,8 @@
    "url": "https://www.meetup.com/owasp-northern-virginia-chapter/events/317661610/",
    "about": "OWASP Northern Virginia Chapter Join us as we wrap up 2026 with a relaxed holiday social to swap InfoSec war stories, reflect on the year, and share ideas for next year. It’s a great opportunity to connect (or…",
    "source": "OWASP Northern Virginia Chapter",
-   "status": "listed",
-   "cancelReason": null,
+   "status": "cancelled",
+   "cancelReason": "No longer listed by the organizer",
    "rsvp": {
     "going": 25,
     "max": 0,
@@ -1698,7 +1770,8 @@
    "lat": 38.959,
    "lng": -77.359,
    "firstSeen": "2026-12-06T13:44-05:00",
-   "seq": 0
+   "seq": 1,
+   "cancelledAt": "2026-12-17T20:00-05:00"
   },
   {
    "id": "ea1599ed69d9",
@@ -1761,8 +1834,8 @@
    "url": "https://www.meetup.com/h4ck3%D1%8Fs-%EF%B8%8F-computer-social-club-defcon-502-louisville/events/317715259/",
    "about": "H4cK3Яs ❤️ Computer Social Club + DefCon 502 Louisville ❤️ Computer? Terminally online? Is ur favorite language DOS? Come make some new IRL friends over low-stakes 🍸 and 🍢! Welcoming all programmers, hax0rs, creative…",
    "source": "H4cK3Яs ❤️ Computer Social Club + DefCon 502 Louisville",
-   "status": "listed",
-   "cancelReason": null,
+   "status": "cancelled",
+   "cancelReason": "No longer listed by the organizer",
    "rsvp": {
     "going": 5,
     "max": 0,
@@ -1776,7 +1849,8 @@
    "lat": 38.254,
    "lng": -85.759,
    "firstSeen": "2026-12-05T13:47-05:00",
-   "seq": 0
+   "seq": 1,
+   "cancelledAt": "2026-12-17T20:00-05:00"
   },
   {
    "id": "cdee48bb00ef",
@@ -1803,7 +1877,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 13,
+    "going": 14,
     "max": 0,
     "waitlist": 0,
     "full": false
@@ -1840,7 +1914,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 9,
+    "going": 10,
     "max": 0,
     "waitlist": 0,
     "full": false
@@ -2026,7 +2100,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 113,
+    "going": 114,
     "max": 136,
     "waitlist": 0,
     "full": false
@@ -2064,7 +2138,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 14,
+    "going": 17,
     "max": 60,
     "waitlist": 0,
     "full": false
@@ -2175,7 +2249,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 15,
+    "going": 13,
     "max": 0,
     "waitlist": 0,
     "full": false
@@ -2214,7 +2288,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 3,
+    "going": 2,
     "max": 0,
     "waitlist": 0,
     "full": false
@@ -2392,7 +2466,7 @@
     "cyber"
    ],
    "kind": "Meetup",
-   "url": "https://luma.com/yo2sgij1",
+   "url": "https://luma.com/cycore-secure",
    "about": "Address: Rum Room Restaurant & Venu Miami Beach, FL United States",
    "source": "Cycore Secure",
    "status": "listed",
@@ -2438,7 +2512,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 77,
+    "going": 79,
     "max": 0,
     "waitlist": 0,
     "full": false,
@@ -2614,7 +2688,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 25,
+    "going": 26,
     "max": 0,
     "waitlist": 0,
     "full": false
@@ -2775,7 +2849,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 91,
+    "going": 94,
     "max": 0,
     "waitlist": 0,
     "full": false,
@@ -2854,7 +2928,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 7,
+    "going": 9,
     "max": 0,
     "waitlist": 0,
     "full": false
@@ -3077,7 +3151,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 22,
+    "going": 30,
     "max": 0,
     "waitlist": 0,
     "full": false,
@@ -3188,7 +3262,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 2,
+    "going": 4,
     "max": 0,
     "waitlist": 0,
     "full": false
@@ -3226,7 +3300,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 34,
+    "going": 32,
     "max": 60,
     "waitlist": 0,
     "full": false
@@ -3488,7 +3562,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 2,
+    "going": 3,
     "max": 0,
     "waitlist": 0,
     "full": false
@@ -3567,11 +3641,11 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 69,
+    "going": 71,
     "max": 0,
     "waitlist": 0,
     "full": false,
-    "left": 31,
+    "left": 29,
     "near": false
    },
    "tracks": [],
@@ -3844,6 +3918,51 @@
    "seq": 0
   },
   {
+   "id": "617dd6487d2c",
+   "title": "BurbSec Northwest Chapter Networking Event - Sponsored by Jointli",
+   "start": "2026-12-22T18:00-06:00",
+   "end": "2026-12-22T21:00-06:00",
+   "allDay": false,
+   "tz": "America/Chicago",
+   "venue": "** 150 N Main St",
+   "online": false,
+   "city": "Crystal Lake",
+   "country": "United States",
+   "metro": "Crystal Lake",
+   "state": "IL",
+   "format": "In person",
+   "cost": "Check listing",
+   "tags": [
+    "ai",
+    "cyber"
+   ],
+   "kind": "Meetup",
+   "url": "https://www.meetup.com/burbsec/events/317708927/",
+   "about": "BurbSec Chicago: The Midwest's Favorite Cybersecurity Events Join us every month in Crystal Lake, IL for the BurbSec Northwest hacker community chapter networking event. Meet a world-class group of engineers, hackers…",
+   "source": "BurbSec (Chicago)",
+   "status": "listed",
+   "cancelReason": null,
+   "rsvp": {
+    "going": 3,
+    "max": 0,
+    "waitlist": 0,
+    "full": false
+   },
+   "tracks": [
+    "red"
+   ],
+   "cpe": 0,
+   "lat": 42.241,
+   "lng": -88.316,
+   "firstSeen": "2026-12-04T22:06-05:00",
+   "seq": 1,
+   "changes": [
+    "Now Dec 22 at 6:00 PM (was Dec 24 at 6:00 PM)",
+    "New venue: ** 150 N Main St"
+   ],
+   "changedAt": "2026-12-17T20:00-05:00"
+  },
+  {
    "id": "aad20ba375f4",
    "title": "East White Elephant by Push Security!!",
    "start": "2026-12-22T18:00-06:00",
@@ -3946,7 +4065,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 3,
+    "going": 4,
     "max": 0,
     "waitlist": 0,
     "full": false
@@ -4207,7 +4326,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 4,
+    "going": 5,
     "max": 46,
     "waitlist": 0,
     "full": false
@@ -4217,43 +4336,6 @@
    "lat": 40.174,
    "lng": -74.09,
    "firstSeen": "2026-12-13T19:36-05:00",
-   "seq": 0
-  },
-  {
-   "id": "617dd6487d2c",
-   "title": "Burbsec Northwest - Sponsors Welcome!",
-   "start": "2026-12-24T18:00-06:00",
-   "end": "2026-12-24T20:00-06:00",
-   "allDay": false,
-   "tz": "America/Chicago",
-   "venue": "Location on listing",
-   "online": false,
-   "city": "Chicago",
-   "country": "United States",
-   "metro": "Chicago",
-   "state": "IL",
-   "format": "In person",
-   "cost": "Check listing",
-   "tags": [
-    "cyber"
-   ],
-   "kind": "Meetup",
-   "url": "https://www.meetup.com/burbsec/events/317708927/",
-   "about": "BurbSec Chicago: The Midwest's Favorite Cybersecurity Events 🚀🔐 Unlock the Excitement at Burbsec Northwest! 🍻🎉 Are you ready for a night of geeking out, making new friends, and expanding your network in the world of…",
-   "source": "BurbSec (Chicago)",
-   "status": "listed",
-   "cancelReason": null,
-   "rsvp": {
-    "going": 2,
-    "max": 0,
-    "waitlist": 0,
-    "full": false
-   },
-   "tracks": [],
-   "cpe": 0,
-   "lat": 41.876,
-   "lng": -87.624,
-   "firstSeen": "2026-12-04T22:06-05:00",
    "seq": 0
   },
   {
@@ -4690,7 +4772,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 7,
+    "going": 8,
     "max": 15,
     "waitlist": 0,
     "full": false
@@ -5213,7 +5295,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 5,
+    "going": 6,
     "max": 10,
     "waitlist": 0,
     "full": false
@@ -7351,6 +7433,12 @@
    "source": "BurbSec (Chicago)",
    "status": "listed",
    "cancelReason": null,
+   "rsvp": {
+    "going": 5,
+    "max": 0,
+    "waitlist": 0,
+    "full": false
+   },
    "tracks": [],
    "cpe": 0,
    "lat": 41.876,
@@ -7413,6 +7501,12 @@
    "source": "BurbSec (Chicago)",
    "status": "listed",
    "cancelReason": null,
+   "rsvp": {
+    "going": 4,
+    "max": 0,
+    "waitlist": 0,
+    "full": false
+   },
    "tracks": [],
    "cpe": 0,
    "lat": 41.876,
@@ -7444,6 +7538,12 @@
    "source": "Iowa InfoSec / SecDSM",
    "status": "listed",
    "cancelReason": null,
+   "rsvp": {
+    "going": 1,
+    "max": 0,
+    "waitlist": 0,
+    "full": false
+   },
    "tracks": [
     "cpe"
    ],
@@ -7477,6 +7577,12 @@
    "source": "Hackers Guild",
    "status": "listed",
    "cancelReason": null,
+   "rsvp": {
+    "going": 1,
+    "max": 0,
+    "waitlist": 0,
+    "full": false
+   },
    "tracks": [
     "red"
    ],
@@ -7510,6 +7616,12 @@
    "source": "Hack Manhattan",
    "status": "listed",
    "cancelReason": null,
+   "rsvp": {
+    "going": 1,
+    "max": 0,
+    "waitlist": 0,
+    "full": false
+   },
    "tracks": [],
    "cpe": 0,
    "lat": 40.713,
@@ -7542,6 +7654,12 @@
    "source": "Houston Area Hackers Anonymous",
    "status": "listed",
    "cancelReason": null,
+   "rsvp": {
+    "going": 6,
+    "max": 0,
+    "waitlist": 0,
+    "full": false
+   },
    "tracks": [
     "red"
    ],
@@ -7606,6 +7724,12 @@
    "source": "FUBAR Labs (NJ hackerspace)",
    "status": "listed",
    "cancelReason": null,
+   "rsvp": {
+    "going": 2,
+    "max": 0,
+    "waitlist": 0,
+    "full": false
+   },
    "tracks": [],
    "cpe": 0,
    "lat": 40.454,
@@ -8338,11 +8462,11 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 18,
+    "going": 20,
     "max": 0,
     "waitlist": 0,
     "full": false,
-    "left": 282,
+    "left": 280,
     "near": false
    },
    "tracks": [],
@@ -8547,11 +8671,11 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 32,
+    "going": 36,
     "max": 0,
     "waitlist": 0,
     "full": false,
-    "left": 568,
+    "left": 564,
     "near": false
    },
    "tracks": [],
@@ -10257,37 +10381,6 @@
    "seq": 0
   },
   {
-   "id": "bf74cdfe68eb",
-   "title": "NashSec",
-   "start": "2027-01-20T18:30-06:00",
-   "end": "2027-01-20T20:30-06:00",
-   "allDay": false,
-   "tz": "America/Chicago",
-   "venue": "Location on listing",
-   "online": false,
-   "city": "Nashville",
-   "country": "United States",
-   "metro": "Nashville",
-   "state": "TN",
-   "format": "In person",
-   "cost": "Check listing",
-   "tags": [
-    "cyber"
-   ],
-   "kind": "Meetup",
-   "url": "https://www.meetup.com/nashsec/events/gtbdbvykccbbc/",
-   "about": "NashSec 📍 Meetup Location: TBD We’re currently moving the meetup around Nashville and trying out some new venues. There are a lot of fun spots around town, so we want to switch things up and check them out! We’ll update…",
-   "source": "NashSec (Nashville)",
-   "status": "cancelled",
-   "cancelReason": "No longer listed by the organizer",
-   "tracks": [],
-   "lat": 36.162,
-   "lng": -86.774,
-   "firstSeen": "2026-11-15T18:41-05:00",
-   "seq": 1,
-   "cancelledAt": "2026-12-03T16:11-05:00"
-  },
-  {
    "id": "88a2cbe185ec",
    "title": "WiCyS | Executive Leaders Network",
    "start": "2027-01-21",
@@ -10916,7 +11009,7 @@
    "end": "2027-01-23T02:00+00:00",
    "allDay": false,
    "tz": null,
-   "venue": "The HUB @ Office Logic",
+   "venue": "Miami Dade College",
    "online": false,
    "city": "Miami",
    "country": "United States",
@@ -10929,7 +11022,7 @@
    ],
    "kind": "Meetup",
    "url": "https://luma.com/mia-jan22",
-   "about": "Address: The HUB @ Office Logic The Hub @LOGIC Miami, FL United States",
+   "about": "Address: Miami Dade College Miami, FL United States",
    "source": "AI Builders",
    "status": "listed",
    "cancelReason": null,
@@ -10946,7 +11039,11 @@
    "lat": 25.774,
    "lng": -80.194,
    "firstSeen": "2026-11-15T17:32-05:00",
-   "seq": 0
+   "seq": 1,
+   "changes": [
+    "New venue: Miami Dade College"
+   ],
+   "changedAt": "2026-12-17T20:00-05:00"
   },
   {
    "id": "d9d57132f4f0",
@@ -11272,7 +11369,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 10,
+    "going": 12,
     "max": 0,
     "waitlist": 0,
     "full": false,
@@ -14675,6 +14772,39 @@
    "lat": 32.716,
    "lng": -117.164,
    "firstSeen": "2026-11-26T18:15-05:00",
+   "seq": 0
+  },
+  {
+   "id": "40ca1b7c9aa1",
+   "title": "CiNPA - Security SIG",
+   "start": "2027-02-18T18:30-05:00",
+   "end": "2027-02-18T21:00-05:00",
+   "allDay": false,
+   "tz": "America/New_York",
+   "venue": "Location on listing",
+   "online": false,
+   "city": "Cincinnati",
+   "country": "United States",
+   "metro": "Cincinnati",
+   "state": "OH",
+   "format": "In person",
+   "cost": "Check listing",
+   "tags": [
+    "cyber"
+   ],
+   "kind": "Meetup",
+   "url": "https://www.meetup.com/techlife-cincinnati/events/317856762/",
+   "about": "TechLife Cincinnati Meeting Topic: TBD Please stay tuned and check back later for our meeting topic(s) and speaker(s) announcement. About Us: The CiNPA Security SIG is the Cincinnati Networking Professionals Association…",
+   "source": "TechLife Cincinnati",
+   "status": "listed",
+   "cancelReason": null,
+   "tracks": [
+    "cpe"
+   ],
+   "cpe": 2.5,
+   "lat": 39.101,
+   "lng": -84.513,
+   "firstSeen": "2026-12-17T20:00-05:00",
    "seq": 0
   },
   {
@@ -20574,6 +20704,39 @@
    "lat": 41.259,
    "lng": -95.938,
    "firstSeen": "2026-11-29T00:38-05:00",
+   "seq": 0
+  },
+  {
+   "id": "14c4aee97dda",
+   "title": "WiCyS Austin Affiliate | Monthly Social",
+   "start": "2027-05-15T09:00-05:00",
+   "end": "2027-05-15T11:00-05:00",
+   "allDay": false,
+   "tz": "America/Chicago",
+   "venue": "Austin",
+   "online": false,
+   "city": "Austin",
+   "country": "United States",
+   "metro": "Austin",
+   "state": "TX",
+   "format": "In person",
+   "cost": "Check listing",
+   "tags": [
+    "cyber"
+   ],
+   "kind": "Meetup",
+   "url": "https://www.wicys.org/event/wicys-austin-affiliate-monthly-social-3/2027-05-15/",
+   "about": "Join the WiCyS Austin Monthly Social! It’s a relaxed, casual, and family-friendly meetup where good conversation and great connections come easy. The hosting spots vary across Austin to better accommodate different…",
+   "source": "WiCyS events",
+   "status": "listed",
+   "cancelReason": null,
+   "tracks": [
+    "women"
+   ],
+   "cpe": 0,
+   "lat": 30.265,
+   "lng": -97.747,
+   "firstSeen": "2026-12-17T20:00-05:00",
    "seq": 0
   },
   {

@@ -8,7 +8,7 @@ REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
 UID:38c429875cc9@the-lineup
-DTSTAMP:20261217T163952Z
+DTSTAMP:20261218T010208Z
 SEQUENCE:0
 DTSTART:20261217T233000Z
 DTEND:20261218T020000Z
@@ -20,7 +20,7 @@ URL:https://www.meetup.com/techlife-cincinnati/events/315297851/
 END:VEVENT
 BEGIN:VEVENT
 UID:9a8d4061f76a@the-lineup
-DTSTAMP:20261217T163952Z
+DTSTAMP:20261218T010208Z
 SEQUENCE:0
 DTSTART:20270121T233000Z
 DTEND:20270122T020000Z
@@ -32,7 +32,7 @@ URL:https://www.meetup.com/techlife-cincinnati/events/316997800/
 END:VEVENT
 BEGIN:VEVENT
 UID:0062a4124e66@the-lineup
-DTSTAMP:20261217T163952Z
+DTSTAMP:20261218T010208Z
 SEQUENCE:0
 DTSTART:20270203T233000Z
 DTEND:20270204T013000Z
@@ -41,5 +41,17 @@ LOCATION:Location on listing\, Cincinnati\, United States
 DESCRIPTION:TechLife Cincinnati DO NOT USE MEETUP RSVP - USE THE LINK in the text in the Comments N.B.: Check comments here (below) or each month for new meeting LINK. Cincinnati Networking Professionals Association - CINPA Monthly… https://www.meetup.com/techlife-cincinnati/events/wtrrptykcdbfb/
 STATUS:CONFIRMED
 URL:https://www.meetup.com/techlife-cincinnati/events/wtrrptykcdbfb/
+END:VEVENT
+BEGIN:VEVENT
+UID:40ca1b7c9aa1@the-lineup
+DTSTAMP:20261218T010208Z
+SEQUENCE:0
+DTSTART:20270218T233000Z
+DTEND:20270219T020000Z
+SUMMARY:CiNPA - Security SIG
+LOCATION:Location on listing\, Cincinnati\, United States
+DESCRIPTION:TechLife Cincinnati Meeting Topic: TBD Please stay tuned and check back later for our meeting topic(s) and speaker(s) announcement. About Us: The CiNPA Security SIG is the Cincinnati Networking Professionals Association… https://www.meetup.com/techlife-cincinnati/events/317856762/
+STATUS:CONFIRMED
+URL:https://www.meetup.com/techlife-cincinnati/events/317856762/
 END:VEVENT
 END:VCALENDAR
