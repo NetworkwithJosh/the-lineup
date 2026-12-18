@@ -5,15 +5,15 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:8a4ef0320536@the-lineup
-DTSTAMP:20261218T010208Z
-SEQUENCE:0
+DTSTAMP:20261218T161759Z
+SEQUENCE:1
 DTSTART:20270114T233000Z
 DTEND:20270115T013000Z
 SUMMARY:AI Demo Night #16 – Brought to you by TechUnited & BetterFutureLabs
-LOCATION:Location on listing\, Newark\, United States
-DESCRIPTION:https://luma.com/event/evt-yqvPSGDvjLNwicx
+LOCATION:Apprentice\, Jersey City\, United States
+DESCRIPTION:Address: Apprentice Jersey City\, NJ United States https://luma.com/aidn-jan
 STATUS:CONFIRMED
-URL:https://luma.com/event/evt-yqvPSGDvjLNwicx
+URL:https://luma.com/aidn-jan
 BEGIN:VALARM
 TRIGGER:-P1D
 ACTION:DISPLAY
