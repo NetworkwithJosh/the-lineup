@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Lineup//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:03a42904edad@the-lineup
+DTSTAMP:20261219T005605Z
+SEQUENCE:0
+DTSTART:20270108T000000Z
+DTEND:20270108T030000Z
+SUMMARY:Hack Manhattan Open House
+LOCATION:Location on listing\, New York\, United States
+DESCRIPTION:Hack Manhattan Bring your latest project and connect with local makers\, creators\, artists and more and learn about starting your own maker journey! Whether it's woodworking or electronics\, programming or craftwork\, Hack… https://www.meetup.com/hackmanhattan/events/317879596/
+STATUS:CONFIRMED
+URL:https://www.meetup.com/hackmanhattan/events/317879596/
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Tomorrow
+END:VALARM
+END:VEVENT
+END:VCALENDAR

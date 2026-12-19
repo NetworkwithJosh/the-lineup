@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Lineup//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:531e10ce008d@the-lineup
+DTSTAMP:20261219T005605Z
+SEQUENCE:0
+DTSTART:20270114T130000Z
+DTEND:20270114T140000Z
+SUMMARY:Webinar | Quantum Leap: Architecting Business Growth Beyond Disruption
+LOCATION:Online
+DESCRIPTION:Quantum computing is set to redefine what is possible across every industry\, and the individuals and organizations that stay ahead of evolving trends\, innovations\, and applications will be best positioned for the… https://www.wicys.org/event/webinar-quantum-leap-architecting-business-growth-beyond-disruption/
+STATUS:CONFIRMED
+URL:https://www.wicys.org/event/webinar-quantum-leap-architecting-business-growth-beyond-disruption/
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Tomorrow
+END:VALARM
+END:VEVENT
+END:VCALENDAR

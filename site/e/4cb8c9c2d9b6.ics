@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Lineup//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:4cb8c9c2d9b6@the-lineup
+DTSTAMP:20261219T005605Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270113
+DTEND;VALUE=DATE:20270114
+SUMMARY:WiCyS NY Metro Affiliate | FORGE 2027: Navigating Rick in an Agentic World
+LOCATION:Pace University\, New York\, United States
+DESCRIPTION:How can organizations balance AI innovation with accountability? Join the conversation with the WiCyS NY Metro Affiliate and ISACA New York Metropolitan Chapter at 𝗙𝗢𝗥𝗚𝗘 𝟮𝟬𝟮𝟳: 𝗡𝗮𝘃𝗶𝗴𝗮𝘁𝗶𝗻𝗴 𝗥𝗶𝘀𝗸 𝗶𝗻 𝗮𝗻 𝗔𝗴𝗲𝗻𝘁𝗶𝗰 𝗪𝗼𝗿𝗹𝗱! As… https://www.wicys.org/event/wicys-ny-metro-affiliate-forge-2027-navigating-rick-in-an-agentic-world/
+STATUS:CONFIRMED
+URL:https://www.wicys.org/event/wicys-ny-metro-affiliate-forge-2027-navigating-rick-in-an-agentic-world/
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Tomorrow
+END:VALARM
+END:VEVENT
+END:VCALENDAR

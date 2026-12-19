@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Lineup//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:06f0657e3c54@the-lineup
+DTSTAMP:20261219T005605Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270120
+DTEND;VALUE=DATE:20270121
+SUMMARY:WiCyS DFW Affiliate | FutureCon Dallas 2027
+LOCATION:Renaissance Dallas Richardson Hotel\, Richardson\, United States
+DESCRIPTION:WiCyS DFW Affiliate invites the community to join them for a full day of cybersecurity insights\, professional development\, and networking with industry leaders and fellow cybersecurity professionals. Whether you’re… https://www.wicys.org/event/wicys-dfw-affiliate-futurecon-dallas-2027/
+STATUS:CONFIRMED
+URL:https://www.wicys.org/event/wicys-dfw-affiliate-futurecon-dallas-2027/
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Tomorrow
+END:VALARM
+END:VEVENT
+END:VCALENDAR

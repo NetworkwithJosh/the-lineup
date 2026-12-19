@@ -1,13 +1,13 @@
 {
- "generatedAt": "2026-12-18T11:15-05:00",
+ "generatedAt": "2026-12-18T19:54-05:00",
  "baselineAt": "2026-11-25T12:56-05:00",
  "scraperVersion": "2.6",
  "windowDays": 180,
- "count": 568,
+ "count": 562,
  "changes": {
   "new": 131,
-  "updated": 16,
-  "cancelled": 14
+  "updated": 15,
+  "cancelled": 29
  },
  "sources": [
   {
@@ -94,7 +94,7 @@
   {
    "source": "Microsoft Reactor New York",
    "ok": true,
-   "events": 8
+   "events": 7
   },
   {
    "source": "AWS New York",
@@ -109,7 +109,7 @@
   {
    "source": "NJ Business and Tech",
    "ok": true,
-   "events": 8
+   "events": 7
   },
   {
    "source": "DC215 (DEF CON Philly)",
@@ -214,7 +214,7 @@
   {
    "source": "CSA Triangle (NC)",
    "ok": true,
-   "events": 1
+   "events": 0
   },
   {
    "source": "OWASP Denver",
@@ -538,7 +538,7 @@
   {
    "source": "Seattle Business and Technology",
    "ok": true,
-   "events": 6
+   "events": 5
   },
   {
    "source": "Veterans in Technology (Portland)",
@@ -909,7 +909,7 @@
   {
    "source": "Cloud Security Meetup New York",
    "ok": true,
-   "events": 1
+   "events": 0
   },
   {
    "source": "Colorado Quantum",
@@ -1290,7 +1290,7 @@
    "source": "Eventbrite",
    "ok": true,
    "events": 27,
-   "note": "search failed for AK/Anchorage, AR/Little Rock, AR/Fayetteville, CA/San Francisco, CA/Los Angeles, CT/Hartford, CT/New Haven, DE/Wilmington, DE/Dover, GA/Atlanta, GA/Augusta, IA/Des Moines, IL/Chicago, KS/Wichita, KS/Kansas City, LA/New Orleans, LA/Baton Rouge, MD/Baltimore, MD/Columbia, MI/Detroit, MI/Grand Rapids, MO/St. Louis, MO/Kansas City, MT/Billings, MT/Missoula, ND/Fargo, NH/Manchester, NM/Albuquerque, NY/New York, NY/Albany, OK/Oklahoma City, OK/Tulsa, PA/Philadelphia, PA/Pittsburgh, SC/Columbia, SC/Charleston, TN/Nashville, TN/Knoxville, UT/Salt Lake City, VT/Burlington, WI/Milwaukee, WI/Madison, WY/Cheyenne"
+   "note": "search failed for AL/Huntsville, AL/Birmingham, AZ/Phoenix, AZ/Tucson, CO/Denver, CO/Colorado Springs, DC/Washington, FL/Miami, FL/Tampa, HI/Honolulu, ID/Boise, IN/Indianapolis, KY/Louisville, KY/Lexington, MA/Boston, ME/Portland, MN/Minneapolis, MS/Jackson, NC/Charlotte, NC/Raleigh, NE/Omaha, NE/Lincoln, NJ/Newark, NJ/Princeton, NV/Las Vegas, NV/Reno, OH/Columbus, OH/Cleveland, OR/Portland, RI/Providence, SD/Sioux Falls, TX/Austin, TX/Dallas, VA/Arlington, VA/Richmond, WA/Seattle, WV/Charleston"
   }
  ],
  "events": [
@@ -1491,8 +1491,8 @@
    "url": "https://www.meetup.com/seattle-business-and-technology-meetup-group/events/317551559/",
    "about": "Seattle Business and Technology Meetup Group Discover how Generative AI can improve business decision-making, streamline operations, and drive innovation with this COMPLIMENTARY session. Explore Google's generative AI…",
    "source": "Seattle Business and Technology",
-   "status": "listed",
-   "cancelReason": null,
+   "status": "cancelled",
+   "cancelReason": "No longer listed by the organizer",
    "rsvp": {
     "going": 1,
     "max": 0,
@@ -1502,7 +1502,8 @@
    "tracks": [],
    "cpe": 0,
    "firstSeen": "2026-11-26T13:18-05:00",
-   "seq": 3
+   "seq": 4,
+   "cancelledAt": "2026-12-18T19:54-05:00"
   },
   {
    "id": "8404855a0608",
@@ -1527,8 +1528,8 @@
    "url": "https://www.meetup.com/new-jersey-business-and-tech-meetup/events/317551545/",
    "about": "New Jersey Business and Tech Meetup Discover how Generative AI can improve business decision-making, streamline operations, and drive innovation with this COMPLIMENTARY session. Explore Google's generative AI tools…",
    "source": "NJ Business and Tech",
-   "status": "listed",
-   "cancelReason": null,
+   "status": "cancelled",
+   "cancelReason": "No longer listed by the organizer",
    "rsvp": {
     "going": 1,
     "max": 0,
@@ -1538,7 +1539,8 @@
    "tracks": [],
    "cpe": 0,
    "firstSeen": "2026-11-23T17:03-05:00",
-   "seq": 1
+   "seq": 2,
+   "cancelledAt": "2026-12-18T19:54-05:00"
   },
   {
    "id": "eb8d24678392",
@@ -1630,7 +1632,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 31,
+    "going": 34,
     "max": 0,
     "waitlist": 0,
     "full": false
@@ -1708,8 +1710,8 @@
    "url": "https://www.meetup.com/cloud-security-alliance-triangle-chapter/events/317793586/",
    "about": "Cloud Security Alliance Triangle Chapter AI is reshaping cybersecurity on several fronts at once. Most organizations are feeling all of them at the same time: • Attackers are using AI to find vulnerabilities, build…",
    "source": "CSA Triangle (NC)",
-   "status": "listed",
-   "cancelReason": null,
+   "status": "cancelled",
+   "cancelReason": "No longer listed by the organizer",
    "rsvp": {
     "going": 19,
     "max": 0,
@@ -1724,7 +1726,8 @@
    "lat": 35.78,
    "lng": -78.639,
    "firstSeen": "2026-12-11T22:23-05:00",
-   "seq": 0
+   "seq": 1,
+   "cancelledAt": "2026-12-18T19:54-05:00"
   },
   {
    "id": "0effca2725e5",
@@ -1749,8 +1752,8 @@
    "url": "https://www.meetup.com/microsoft-reactor-new-york/events/316558196/",
    "about": "Microsoft Reactor New York En esta sesión práctica aprenderemos a conectar diferentes formas de utilizar Microsoft Copilot y construiremos juntos un framework sencillo para diseñar una forma de trabajo potenciada por…",
    "source": "Microsoft Reactor New York",
-   "status": "listed",
-   "cancelReason": null,
+   "status": "cancelled",
+   "cancelReason": "No longer listed by the organizer",
    "rsvp": {
     "going": 6,
     "max": 0,
@@ -1760,11 +1763,12 @@
    "tracks": [],
    "cpe": 0,
    "firstSeen": "2026-12-10T22:31-05:00",
-   "seq": 2,
+   "seq": 3,
    "changes": [
     "Now Dec 18 at 2:00 PM (was Dec 18 at 2:00 AM)"
    ],
-   "changedAt": "2026-12-17T11:37-05:00"
+   "changedAt": "2026-12-17T11:37-05:00",
+   "cancelledAt": "2026-12-18T19:54-05:00"
   },
   {
    "id": "59a49f99fc70",
@@ -1791,7 +1795,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 100,
+    "going": 103,
     "max": 0,
     "waitlist": 0,
     "full": false,
@@ -1828,8 +1832,8 @@
    "url": "https://www.meetup.com/cloud-security-meetup-new-york/events/317792785/",
    "about": "Cloud Security Meetup New York ​🍸 NYC Tech \\ Cyber \\ Founder Crew: Let’s wrap up 2026 over drinks\\! 🚀 ​Stop by for an end-of-year Happy Hour at Porchlight (271 11th Ave, Chelsea) on Friday, Dec 18 from 6:00–7:00 PM.…",
    "source": "Cloud Security Meetup New York",
-   "status": "listed",
-   "cancelReason": null,
+   "status": "cancelled",
+   "cancelReason": "No longer listed by the organizer",
    "rsvp": {
     "going": 1,
     "max": 0,
@@ -1843,7 +1847,8 @@
    "lat": 40.713,
    "lng": -74.006,
    "firstSeen": "2026-12-13T20:56-05:00",
-   "seq": 0
+   "seq": 1,
+   "cancelledAt": "2026-12-18T19:54-05:00"
   },
   {
    "id": "d3c9195a79a3",
@@ -2093,11 +2098,11 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 30,
+    "going": 34,
     "max": 0,
     "waitlist": 0,
     "full": false,
-    "left": null,
+    "left": 0,
     "near": false
    },
    "tracks": [],
@@ -2242,7 +2247,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 32,
+    "going": 33,
     "max": 60,
     "waitlist": 0,
     "full": false
@@ -2544,10 +2549,10 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 3,
+    "going": 4,
     "max": 4,
     "waitlist": 0,
-    "full": false
+    "full": true
    },
    "tracks": [
     "cpe"
@@ -2583,11 +2588,11 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 75,
+    "going": 79,
     "max": 0,
     "waitlist": 0,
     "full": false,
-    "left": 25,
+    "left": 21,
     "near": false
    },
    "tracks": [],
@@ -2843,7 +2848,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 11,
+    "going": 13,
     "max": 0,
     "waitlist": 0,
     "full": false
@@ -2925,7 +2930,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 24,
+    "going": 26,
     "max": 0,
     "waitlist": 0,
     "full": false
@@ -5057,7 +5062,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 2,
+    "going": 3,
     "max": 0,
     "waitlist": 0,
     "full": false
@@ -5959,7 +5964,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 10,
+    "going": 11,
     "max": 40,
     "waitlist": 0,
     "full": false
@@ -6310,6 +6315,39 @@
    "seq": 0
   },
   {
+   "id": "7894bc122bb9",
+   "title": "Webinar | Reskilling Cybersecurity Roles and Teams in the AI Era",
+   "start": "2027-01-07T13:00+00:00",
+   "end": "2027-01-07T14:00+00:00",
+   "allDay": false,
+   "tz": "UTC",
+   "venue": "Online",
+   "online": true,
+   "city": "Online",
+   "country": "Online",
+   "metro": "Online",
+   "state": "",
+   "format": "Online",
+   "cost": "Check listing",
+   "tags": [
+    "ai",
+    "cyber"
+   ],
+   "kind": "Meetup",
+   "url": "https://www.wicys.org/event/webinar-reskilling-cybersecurity-roles-and-teams-in-the-ai-era/",
+   "about": "Upskilling a cybersecurity team to meet the ever-changing threat landscape has always been a challenge. With changes in AI moving at lightning speed, adaptions to cybersecurity roles and teams must occur to prevent…",
+   "source": "WiCyS events",
+   "status": "listed",
+   "cancelReason": null,
+   "tracks": [
+    "cpe",
+    "women"
+   ],
+   "cpe": 1.0,
+   "firstSeen": "2026-12-18T19:54-05:00",
+   "seq": 0
+  },
+  {
    "id": "926e165d9604",
    "title": "CigarSec - Co-Working & Cigars before Prime!",
    "start": "2027-01-07T14:00-06:00",
@@ -6416,6 +6454,45 @@
    "seq": 0
   },
   {
+   "id": "704e2e465d62",
+   "title": "SecDSM Monthly Meeting",
+   "start": "2027-01-07T18:00-06:00",
+   "end": "2027-01-07T21:00-06:00",
+   "allDay": false,
+   "tz": "America/Chicago",
+   "venue": "Location on listing",
+   "online": false,
+   "city": "West Des Moines",
+   "country": "United States",
+   "metro": "West Des Moines",
+   "state": "IA",
+   "format": "In person",
+   "cost": "Free",
+   "tags": [
+    "cyber"
+   ],
+   "kind": "Meetup",
+   "url": "https://www.meetup.com/iowa-infosec/events/317879885/",
+   "about": "Iowa InfoSec About SecDSM: a monthly meetup group to network with other InfoSec pros and listen to short tech talks presented by your fellow members (or give a presentation yourself!) while enjoying some…",
+   "source": "Iowa InfoSec / SecDSM",
+   "status": "listed",
+   "cancelReason": null,
+   "rsvp": {
+    "going": 1,
+    "max": 0,
+    "waitlist": 0,
+    "full": false
+   },
+   "tracks": [
+    "cpe"
+   ],
+   "cpe": 3.0,
+   "lat": 41.564,
+   "lng": -93.759,
+   "firstSeen": "2026-12-18T19:54-05:00",
+   "seq": 0
+  },
+  {
    "id": "75ac5122faad",
    "title": "SecDSM Monthly Meeting",
    "start": "2027-01-07T18:00-06:00",
@@ -6437,8 +6514,8 @@
    "url": "https://www.meetup.com/iowa-infosec/events/fvlwbvykccbkb/",
    "about": "Iowa InfoSec About SecDSM: a monthly meetup group to network with other InfoSec pros and listen to short tech talks presented by your fellow members (or give a presentation yourself!) while enjoying some…",
    "source": "Iowa InfoSec / SecDSM",
-   "status": "listed",
-   "cancelReason": null,
+   "status": "cancelled",
+   "cancelReason": "No longer listed by the organizer",
    "rsvp": {
     "going": 1,
     "max": 0,
@@ -6452,6 +6529,46 @@
    "lat": 41.564,
    "lng": -93.759,
    "firstSeen": "2026-11-16T08:15-05:00",
+   "seq": 1,
+   "cancelledAt": "2026-12-18T19:54-05:00"
+  },
+  {
+   "id": "32497f3483ad",
+   "title": "Open Hack Night",
+   "start": "2027-01-07T18:30-05:00",
+   "end": "2027-01-07T21:00-05:00",
+   "allDay": false,
+   "tz": "America/New_York",
+   "venue": "Location on listing",
+   "online": false,
+   "city": "Pittsburgh",
+   "country": "United States",
+   "metro": "Pittsburgh",
+   "state": "PA",
+   "format": "In person",
+   "cost": "Check listing",
+   "tags": [
+    "cyber"
+   ],
+   "kind": "Meetup",
+   "url": "https://www.meetup.com/hackersguild/events/317879426/",
+   "about": "Hackers Guild Join us to discover how Hackers Guild is the best place in SW PA for tech people to learn, work, and build community! Every Thursday from 6:30 to 9:00 PM, Hackers Guild hosts Open Hack Night, our standing…",
+   "source": "Hackers Guild",
+   "status": "listed",
+   "cancelReason": null,
+   "rsvp": {
+    "going": 1,
+    "max": 0,
+    "waitlist": 0,
+    "full": false
+   },
+   "tracks": [
+    "red"
+   ],
+   "cpe": 0,
+   "lat": 40.441,
+   "lng": -80.003,
+   "firstSeen": "2026-12-18T19:54-05:00",
    "seq": 0
   },
   {
@@ -6476,8 +6593,8 @@
    "url": "https://www.meetup.com/hackersguild/events/gvwzbvykccbkb/",
    "about": "Hackers Guild Join us to discover how Hackers Guild is the best place in SW PA for tech people to learn, work, and build community! Every Thursday from 6:30 to 9:00 PM, Hackers Guild hosts Open Hack Night, our standing…",
    "source": "Hackers Guild",
-   "status": "listed",
-   "cancelReason": null,
+   "status": "cancelled",
+   "cancelReason": "No longer listed by the organizer",
    "rsvp": {
     "going": 1,
     "max": 0,
@@ -6491,6 +6608,44 @@
    "lat": 40.441,
    "lng": -80.003,
    "firstSeen": "2026-11-26T18:15-05:00",
+   "seq": 1,
+   "cancelledAt": "2026-12-18T19:54-05:00"
+  },
+  {
+   "id": "03a42904edad",
+   "title": "Hack Manhattan Open House",
+   "start": "2027-01-07T19:00-05:00",
+   "end": "2027-01-07T22:00-05:00",
+   "allDay": false,
+   "tz": "America/New_York",
+   "venue": "Location on listing",
+   "online": false,
+   "city": "New York",
+   "country": "United States",
+   "metro": "New York area",
+   "state": "NY",
+   "format": "In person",
+   "cost": "Check listing",
+   "tags": [
+    "cyber"
+   ],
+   "kind": "Meetup",
+   "url": "https://www.meetup.com/hackmanhattan/events/317879596/",
+   "about": "Hack Manhattan Bring your latest project and connect with local makers, creators, artists and more and learn about starting your own maker journey! Whether it's woodworking or electronics, programming or craftwork, Hack…",
+   "source": "Hack Manhattan",
+   "status": "listed",
+   "cancelReason": null,
+   "rsvp": {
+    "going": 1,
+    "max": 0,
+    "waitlist": 0,
+    "full": false
+   },
+   "tracks": [],
+   "cpe": 0,
+   "lat": 40.713,
+   "lng": -74.006,
+   "firstSeen": "2026-12-18T19:54-05:00",
    "seq": 0
   },
   {
@@ -6515,8 +6670,8 @@
    "url": "https://www.meetup.com/hackmanhattan/events/jzzxktykccbkb/",
    "about": "Hack Manhattan Bring your latest project and connect with local makers, creators, artists and more and learn about starting your own maker journey! Whether it's woodworking or electronics, programming or craftwork, Hack…",
    "source": "Hack Manhattan",
-   "status": "listed",
-   "cancelReason": null,
+   "status": "cancelled",
+   "cancelReason": "No longer listed by the organizer",
    "rsvp": {
     "going": 1,
     "max": 0,
@@ -6528,7 +6683,8 @@
    "lat": 40.713,
    "lng": -74.006,
    "firstSeen": "2026-12-15T23:45-05:00",
-   "seq": 0
+   "seq": 1,
+   "cancelledAt": "2026-12-18T19:54-05:00"
   },
   {
    "id": "56482b68c908",
@@ -6556,7 +6712,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 6,
+    "going": 7,
     "max": 0,
     "waitlist": 0,
     "full": false
@@ -6602,6 +6758,43 @@
    "seq": 0
   },
   {
+   "id": "a1672281e14f",
+   "title": "Open Hack Night",
+   "start": "2027-01-07T19:30-05:00",
+   "end": "2027-01-07T21:00-05:00",
+   "allDay": false,
+   "tz": "America/New_York",
+   "venue": "Location on listing",
+   "online": false,
+   "city": "North Brunswick",
+   "country": "United States",
+   "metro": "North Brunswick",
+   "state": "NJ",
+   "format": "In person",
+   "cost": "Check listing",
+   "tags": [
+    "cyber"
+   ],
+   "kind": "Meetup",
+   "url": "https://www.meetup.com/fubarlabs/events/317880280/",
+   "about": "FUBAR Labs - Hackerspace in North Brunswick, NJ We are now in our new space at 1510 Jersey Ave. Drop by to see the new space, help out or just to say hi. The first open hack of the month is our monthly member meeting.…",
+   "source": "FUBAR Labs (NJ hackerspace)",
+   "status": "listed",
+   "cancelReason": null,
+   "rsvp": {
+    "going": 2,
+    "max": 0,
+    "waitlist": 0,
+    "full": false
+   },
+   "tracks": [],
+   "cpe": 0,
+   "lat": 40.454,
+   "lng": -74.477,
+   "firstSeen": "2026-12-18T19:54-05:00",
+   "seq": 0
+  },
+  {
    "id": "8040db3f7051",
    "title": "Open Hack Night",
    "start": "2027-01-07T19:30-05:00",
@@ -6623,8 +6816,8 @@
    "url": "https://www.meetup.com/fubarlabs/events/xmspltykccbkb/",
    "about": "FUBAR Labs - Hackerspace in North Brunswick, NJ We are now in our new space at 1510 Jersey Ave. Drop by to see the new space, help out or just to say hi. The first open hack of the month is our monthly member meeting.…",
    "source": "FUBAR Labs (NJ hackerspace)",
-   "status": "listed",
-   "cancelReason": null,
+   "status": "cancelled",
+   "cancelReason": "No longer listed by the organizer",
    "rsvp": {
     "going": 2,
     "max": 0,
@@ -6636,7 +6829,8 @@
    "lat": 40.454,
    "lng": -74.477,
    "firstSeen": "2026-12-15T02:41-05:00",
-   "seq": 0
+   "seq": 1,
+   "cancelledAt": "2026-12-18T19:54-05:00"
   },
   {
    "id": "233cd02687d7",
@@ -6771,6 +6965,12 @@
    "source": "CYBERLUNCH",
    "status": "listed",
    "cancelReason": null,
+   "rsvp": {
+    "going": 6,
+    "max": 0,
+    "waitlist": 0,
+    "full": false
+   },
    "tracks": [
     "cpe"
    ],
@@ -7363,11 +7563,11 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 21,
+    "going": 26,
     "max": 0,
     "waitlist": 0,
     "full": false,
-    "left": 279,
+    "left": 274,
     "near": false
    },
    "tracks": [],
@@ -7532,7 +7732,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 49,
+    "going": 52,
     "max": 0,
     "waitlist": 0,
     "full": false,
@@ -7572,11 +7772,11 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 39,
+    "going": 43,
     "max": 0,
     "waitlist": 0,
     "full": false,
-    "left": 561,
+    "left": 557,
     "near": false
    },
    "tracks": [],
@@ -7584,6 +7784,42 @@
    "lat": 37.452,
    "lng": -122.178,
    "firstSeen": "2026-12-10T22:31-05:00",
+   "seq": 0
+  },
+  {
+   "id": "4cb8c9c2d9b6",
+   "title": "WiCyS NY Metro Affiliate | FORGE 2027: Navigating Rick in an Agentic World",
+   "start": "2027-01-13",
+   "end": "2027-01-13",
+   "allDay": true,
+   "tz": null,
+   "venue": "Pace University",
+   "online": false,
+   "city": "New York",
+   "country": "United States",
+   "metro": "New York area",
+   "state": "NY",
+   "format": "In person",
+   "cost": "Check listing",
+   "tags": [
+    "ai",
+    "cyber"
+   ],
+   "kind": "Event",
+   "url": "https://www.wicys.org/event/wicys-ny-metro-affiliate-forge-2027-navigating-rick-in-an-agentic-world/",
+   "about": "How can organizations balance AI innovation with accountability? Join the conversation with the WiCyS NY Metro Affiliate and ISACA New York Metropolitan Chapter at 𝗙𝗢𝗥𝗚𝗘 𝟮𝟬𝟮𝟳: 𝗡𝗮𝘃𝗶𝗴𝗮𝘁𝗶𝗻𝗴 𝗥𝗶𝘀𝗸 𝗶𝗻 𝗮𝗻 𝗔𝗴𝗲𝗻𝘁𝗶𝗰 𝗪𝗼𝗿𝗹𝗱! As…",
+   "source": "WiCyS events",
+   "status": "listed",
+   "cancelReason": null,
+   "tracks": [
+    "cpe",
+    "grc",
+    "women"
+   ],
+   "cpe": 6.0,
+   "lat": 40.713,
+   "lng": -74.006,
+   "firstSeen": "2026-12-18T19:54-05:00",
    "seq": 0
   },
   {
@@ -7883,6 +8119,39 @@
    "tracks": [],
    "cpe": 0,
    "firstSeen": "2026-12-15T23:45-05:00",
+   "seq": 0
+  },
+  {
+   "id": "531e10ce008d",
+   "title": "Webinar | Quantum Leap: Architecting Business Growth Beyond Disruption",
+   "start": "2027-01-14T13:00+00:00",
+   "end": "2027-01-14T14:00+00:00",
+   "allDay": false,
+   "tz": "UTC",
+   "venue": "Online",
+   "online": true,
+   "city": "Online",
+   "country": "Online",
+   "metro": "Online",
+   "state": "",
+   "format": "Online",
+   "cost": "Check listing",
+   "tags": [
+    "cyber",
+    "it"
+   ],
+   "kind": "Meetup",
+   "url": "https://www.wicys.org/event/webinar-quantum-leap-architecting-business-growth-beyond-disruption/",
+   "about": "Quantum computing is set to redefine what is possible across every industry, and the individuals and organizations that stay ahead of evolving trends, innovations, and applications will be best positioned for the…",
+   "source": "WiCyS events",
+   "status": "listed",
+   "cancelReason": null,
+   "tracks": [
+    "cpe",
+    "women"
+   ],
+   "cpe": 1.0,
+   "firstSeen": "2026-12-18T19:54-05:00",
    "seq": 0
   },
   {
@@ -9061,6 +9330,42 @@
    "lat": 33.754,
    "lng": -84.39,
    "firstSeen": "2026-11-15T18:41-05:00",
+   "seq": 0
+  },
+  {
+   "id": "06f0657e3c54",
+   "title": "WiCyS DFW Affiliate | FutureCon Dallas 2027",
+   "start": "2027-01-20",
+   "end": "2027-01-20",
+   "allDay": true,
+   "tz": null,
+   "venue": "Renaissance Dallas Richardson Hotel",
+   "online": false,
+   "city": "Richardson",
+   "country": "United States",
+   "metro": "Richardson",
+   "state": "TX",
+   "format": "In person",
+   "cost": "Check listing",
+   "tags": [
+    "ai",
+    "cyber"
+   ],
+   "kind": "Event",
+   "url": "https://www.wicys.org/event/wicys-dfw-affiliate-futurecon-dallas-2027/",
+   "about": "WiCyS DFW Affiliate invites the community to join them for a full day of cybersecurity insights, professional development, and networking with industry leaders and fellow cybersecurity professionals. Whether you’re…",
+   "source": "WiCyS events",
+   "status": "listed",
+   "cancelReason": null,
+   "tracks": [
+    "cpe",
+    "women",
+    "leaders"
+   ],
+   "cpe": 6.0,
+   "lat": 32.948,
+   "lng": -96.73,
+   "firstSeen": "2026-12-18T19:54-05:00",
    "seq": 0
   },
   {
@@ -13114,6 +13419,39 @@
    "seq": 2
   },
   {
+   "id": "6c50bde97bc9",
+   "title": "WiCyS | Black Educated Lesbians (BEL) 2027 Valentine's Gala & Community Celebration",
+   "start": "2027-02-13T17:00+00:00",
+   "end": "2027-02-13T22:00+00:00",
+   "allDay": false,
+   "tz": "UTC",
+   "venue": "Kimpton Shne Hotel",
+   "online": false,
+   "city": "Atlanta",
+   "country": "United States",
+   "metro": "Atlanta",
+   "state": "GA",
+   "format": "In person",
+   "cost": "Check listing",
+   "tags": [
+    "cyber"
+   ],
+   "kind": "Meetup",
+   "url": "https://www.wicys.org/event/wicys-black-educated-lesbians-bel-2027-valentines-gala-community-celebration/",
+   "about": "WiCyS is proud to partner with Black Educated Lesbians® (BEL) and invites you to the 2027 Valentine’s Gala & Community Celebration at the beautiful Kimpton Shane Hotel in Midtown Atlanta. As we celebrate 2027…",
+   "source": "WiCyS events",
+   "status": "listed",
+   "cancelReason": null,
+   "tracks": [
+    "women"
+   ],
+   "cpe": 0,
+   "lat": 33.754,
+   "lng": -84.39,
+   "firstSeen": "2026-12-18T19:54-05:00",
+   "seq": 0
+  },
+  {
    "id": "e3951da4c7f2",
    "title": "First Discussion at Cafe Intermezzo (Dunwoody): The Apple FBI iPhone case",
    "start": "2027-02-14T09:30-05:00",
@@ -15322,11 +15660,11 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 2,
+    "going": 1,
     "max": 0,
     "waitlist": 0,
     "full": false,
-    "left": 598,
+    "left": 599,
     "near": false
    },
    "tracks": [],
@@ -17812,15 +18150,16 @@
    "url": "https://www.wicys.org/event/wicys-rsac-meet-up-2027/",
    "about": "We are pleased to announce that Women in CyberSecurity (WiCyS) will be at RSAC and is hosting a meetup on Tuesday, April 6th, at 6:30 p.m. This meetup is an opportunity to kick back and network while enjoying some…",
    "source": "WiCyS events",
-   "status": "listed",
-   "cancelReason": null,
+   "status": "cancelled",
+   "cancelReason": "No longer listed by the organizer",
    "tracks": [
     "cpe",
     "women"
    ],
    "cpe": 3.0,
    "firstSeen": "2026-12-10T22:31-05:00",
-   "seq": 0
+   "seq": 1,
+   "cancelledAt": "2026-12-18T19:54-05:00"
   },
   {
    "id": "fa0cfb696a00",
@@ -18200,8 +18539,8 @@
    "url": "https://www.wicys.org/event/wicys-senior-leaders-network-2-2-2/2027-04-15/",
    "about": "The Executive Leaders Network brings together top cybersecurity leaders to share insights, solve challenges, and build a trusted community of peers. In a field that is constantly changing and where leadership can often…",
    "source": "WiCyS events",
-   "status": "listed",
-   "cancelReason": null,
+   "status": "cancelled",
+   "cancelReason": "No longer listed by the organizer",
    "tracks": [
     "cpe",
     "women",
@@ -18209,7 +18548,8 @@
    ],
    "cpe": 6.0,
    "firstSeen": "2026-12-12T06:30-05:00",
-   "seq": 0
+   "seq": 1,
+   "cancelledAt": "2026-12-18T19:54-05:00"
   },
   {
    "id": "isacab20cf29f3",
@@ -18367,8 +18707,8 @@
    "url": "https://www.wicys.org/event/wicys-austin-affiliate-monthly-social-3/2027-04-17/",
    "about": "Join the WiCyS Austin Monthly Social! It’s a relaxed, casual, and family-friendly meetup where good conversation and great connections come easy. The hosting spots vary across Austin to better accommodate different…",
    "source": "WiCyS events",
-   "status": "listed",
-   "cancelReason": null,
+   "status": "cancelled",
+   "cancelReason": "No longer listed by the organizer",
    "tracks": [
     "women"
    ],
@@ -18376,11 +18716,12 @@
    "lat": 30.265,
    "lng": -97.747,
    "firstSeen": "2026-12-12T13:13-05:00",
-   "seq": 2,
+   "seq": 3,
    "changes": [
     "Back on after being cancelled"
    ],
-   "changedAt": "2026-12-15T10:44-05:00"
+   "changedAt": "2026-12-15T10:44-05:00",
+   "cancelledAt": "2026-12-18T19:54-05:00"
   },
   {
    "id": "isacab842bb976",
@@ -18696,8 +19037,8 @@
    "url": "https://www.wicys.org/event/wicys-student-chapter-leaders-only-meeting-15/2027-04-21/",
    "about": "WiCyS Student Chapter Leaders-Only Meeting: WiCyS Student Chapters are being developed and launched rapidly around the world, and help showcase the collective strength of the Women in CyberSecurity community. Each…",
    "source": "WiCyS events",
-   "status": "listed",
-   "cancelReason": null,
+   "status": "cancelled",
+   "cancelReason": "No longer listed by the organizer",
    "tracks": [
     "beginner",
     "women",
@@ -18705,7 +19046,8 @@
    ],
    "cpe": 0,
    "firstSeen": "2026-12-15T23:45-05:00",
-   "seq": 0
+   "seq": 1,
+   "cancelledAt": "2026-12-18T19:54-05:00"
   },
   {
    "id": "393b78d48bee",
@@ -18799,15 +19141,16 @@
    "url": "https://www.wicys.org/event/wicys-virtual-conference-2027/",
    "about": "We are excited to announce that the WiCyS Virtual Conference will return in 2026, shortly after our in-person event. We look forward to bringing back our 29 virtual sessions with presenters live via Zoom on April 28 and…",
    "source": "WiCyS events",
-   "status": "listed",
-   "cancelReason": null,
+   "status": "cancelled",
+   "cancelReason": "No longer listed by the organizer",
    "tracks": [
     "cpe",
     "women"
    ],
    "cpe": 12.0,
    "firstSeen": "2026-12-16T14:55-05:00",
-   "seq": 0
+   "seq": 1,
+   "cancelledAt": "2026-12-18T19:54-05:00"
   },
   {
    "id": "b1d68d361b0c",
@@ -19767,8 +20110,8 @@
    "url": "https://www.wicys.org/event/wicys-austin-affiliate-monthly-social-3/2027-05-15/",
    "about": "Join the WiCyS Austin Monthly Social! It’s a relaxed, casual, and family-friendly meetup where good conversation and great connections come easy. The hosting spots vary across Austin to better accommodate different…",
    "source": "WiCyS events",
-   "status": "listed",
-   "cancelReason": null,
+   "status": "cancelled",
+   "cancelReason": "No longer listed by the organizer",
    "tracks": [
     "women"
    ],
@@ -19776,7 +20119,8 @@
    "lat": 30.265,
    "lng": -97.747,
    "firstSeen": "2026-12-17T20:00-05:00",
-   "seq": 0
+   "seq": 1,
+   "cancelledAt": "2026-12-18T19:54-05:00"
   },
   {
    "id": "f4ff98097444",
