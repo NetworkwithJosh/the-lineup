@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Lineup//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:b6b51f828417@the-lineup
+DTSTAMP:20261219T153103Z
+SEQUENCE:0
+DTSTART:20270618T010000Z
+DTEND:20270618T030000Z
+SUMMARY:Hardware Hacking Hands-On Workshop
+LOCATION:Location on listing\, Seattle\, United States
+DESCRIPTION:Symbol Crash: Proper Hacker Training IMPORTANT: This event has moved! It is at Seattle Makers' new location: 3012 16th Ave W Use this Discord invite to join our chatroom! --- Join us as we start actually hacking on some… https://www.meetup.com/symbol-crash-proper-hacker-training/events/tpdkktykcjbwb/
+STATUS:CONFIRMED
+URL:https://www.meetup.com/symbol-crash-proper-hacker-training/events/tpdkktykcjbwb/
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Tomorrow
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,13 +1,13 @@
 {
- "generatedAt": "2026-12-18T19:54-05:00",
+ "generatedAt": "2026-12-19T10:28-05:00",
  "baselineAt": "2026-11-25T12:56-05:00",
  "scraperVersion": "2.6",
  "windowDays": 180,
- "count": 562,
+ "count": 558,
  "changes": {
-  "new": 131,
-  "updated": 15,
-  "cancelled": 29
+  "new": 124,
+  "updated": 13,
+  "cancelled": 21
  },
  "sources": [
   {
@@ -1049,7 +1049,7 @@
   {
    "source": "Open Web Application Security Project San Diego (OWASP-SD)",
    "ok": true,
-   "events": 5
+   "events": 6
   },
   {
    "source": "OWASP Atlanta Chapter",
@@ -1074,7 +1074,7 @@
   {
    "source": "Pacific Hackers Meetup",
    "ok": true,
-   "events": 1
+   "events": 0
   },
   {
    "source": "Rabbit-Labs Learning Lab",
@@ -1149,7 +1149,7 @@
   {
    "source": "Symbol Crash: Proper Hacker Training",
    "ok": true,
-   "events": 5
+   "events": 6
   },
   {
    "source": "Tampa Cybersecurity Training",
@@ -1169,7 +1169,7 @@
   {
    "source": "Unallocated Space",
    "ok": true,
-   "events": 2
+   "events": 1
   },
   {
    "source": "Wichita AI Club",
@@ -1194,7 +1194,7 @@
   {
    "source": "Cycore Secure",
    "ok": true,
-   "events": 2
+   "events": 1
   },
   {
    "source": "CloudSEK Events",
@@ -1214,7 +1214,7 @@
   {
    "source": "The AI Collective",
    "ok": true,
-   "events": 5
+   "events": 6
   },
   {
    "source": "NY AI Engineers",
@@ -1239,7 +1239,7 @@
   {
    "source": "AI Collective Atlanta",
    "ok": true,
-   "events": 3
+   "events": 2
   },
   {
    "source": "North Jersey Tech Collective",
@@ -1259,7 +1259,7 @@
   {
    "source": "confs.tech: data",
    "ok": true,
-   "events": 14
+   "events": 13
   },
   {
    "source": "confs.tech: general",
@@ -1284,13 +1284,13 @@
   {
    "source": "ISACA chapters",
    "ok": true,
-   "events": 26
+   "events": 27
   },
   {
    "source": "Eventbrite",
    "ok": true,
-   "events": 27,
-   "note": "search failed for AL/Huntsville, AL/Birmingham, AZ/Phoenix, AZ/Tucson, CO/Denver, CO/Colorado Springs, DC/Washington, FL/Miami, FL/Tampa, HI/Honolulu, ID/Boise, IN/Indianapolis, KY/Louisville, KY/Lexington, MA/Boston, ME/Portland, MN/Minneapolis, MS/Jackson, NC/Charlotte, NC/Raleigh, NE/Omaha, NE/Lincoln, NJ/Newark, NJ/Princeton, NV/Las Vegas, NV/Reno, OH/Columbus, OH/Cleveland, OR/Portland, RI/Providence, SD/Sioux Falls, TX/Austin, TX/Dallas, VA/Arlington, VA/Richmond, WA/Seattle, WV/Charleston"
+   "events": 24,
+   "note": "search failed for AK/Anchorage, AR/Little Rock, AR/Fayetteville, CA/San Francisco, CA/Los Angeles, CT/Hartford, CT/New Haven, DE/Wilmington, DE/Dover, GA/Atlanta, GA/Augusta, IA/Des Moines, IL/Chicago, KS/Wichita, KS/Kansas City, LA/New Orleans, LA/Baton Rouge, MD/Baltimore, MD/Columbia, MI/Detroit, MI/Grand Rapids, MO/St. Louis, MO/Kansas City, MT/Billings, MT/Missoula, ND/Fargo, NH/Manchester, NM/Albuquerque, NY/New York, NY/Albany, OK/Oklahoma City, OK/Tulsa, PA/Philadelphia, PA/Pittsburgh, SC/Columbia, SC/Charleston, TN/Nashville, TN/Knoxville, UT/Salt Lake City, VT/Burlington, WI/Milwaukee, WI/Madison, WY/Cheyenne"
   }
  ],
  "events": [
@@ -1361,416 +1361,6 @@
    "seq": 0
   },
   {
-   "id": "e974224430ab",
-   "title": "AI for Developers",
-   "start": "2026-12-17",
-   "end": "2026-12-18",
-   "allDay": true,
-   "tz": null,
-   "venue": "Online",
-   "online": true,
-   "city": "Online",
-   "country": "Online",
-   "metro": "Online",
-   "state": "",
-   "format": "Online",
-   "cost": "Check listing",
-   "tags": [
-    "ai"
-   ],
-   "kind": "Conference",
-   "url": "https://aiconference.dev",
-   "about": "",
-   "source": "confs.tech",
-   "status": "listed",
-   "tracks": [],
-   "cpe": 0,
-   "firstSeen": "2026-11-15T12:04-05:00",
-   "seq": 0
-  },
-  {
-   "id": "4b29a67ae135",
-   "title": "Miami Health Tech Meetup: Health Tech Flock + Cycore",
-   "start": "2026-12-17T22:30+00:00",
-   "end": "2026-12-18T00:30+00:00",
-   "allDay": false,
-   "tz": null,
-   "venue": "Rum Room Restaurant & Venu",
-   "online": false,
-   "city": "Washington",
-   "country": "United States",
-   "metro": "Washington DC area",
-   "state": "FL",
-   "format": "In person",
-   "cost": "Check listing",
-   "tags": [
-    "ai",
-    "cyber"
-   ],
-   "kind": "Meetup",
-   "url": "https://luma.com/cycore-secure",
-   "about": "Address: Rum Room Restaurant & Venu Miami Beach, FL United States",
-   "source": "Cycore Secure",
-   "status": "listed",
-   "cancelReason": null,
-   "rsvp": {
-    "going": 134,
-    "max": 0,
-    "waitlist": 0,
-    "full": false,
-    "left": null,
-    "near": false
-   },
-   "tracks": [],
-   "cpe": 0,
-   "lat": 30.601,
-   "lng": -85.676,
-   "firstSeen": "2026-11-24T15:40-05:00",
-   "seq": 0
-  },
-  {
-   "id": "d9d9e6e303ab",
-   "title": "Find a Cofounder, Help or Join a Startup - ATL Division Championship",
-   "start": "2026-12-17T23:00+00:00",
-   "end": "2026-12-18T01:30+00:00",
-   "allDay": false,
-   "tz": null,
-   "venue": "ATDC",
-   "online": false,
-   "city": "Atlanta",
-   "country": "United States",
-   "metro": "Atlanta",
-   "state": "GA",
-   "format": "In person",
-   "cost": "Check listing",
-   "tags": [
-    "ai",
-    "cyber"
-   ],
-   "kind": "Meetup",
-   "url": "https://luma.com/aicatl",
-   "about": "Address: ATDC The building says \"75 5th St\" above the front door inside the courtyard. After you enter, walk past the security desk and take an elevator to the 2nd floor. You'll see the check-in desk in the lobby once…",
-   "source": "AI Collective Atlanta",
-   "status": "listed",
-   "cancelReason": null,
-   "rsvp": {
-    "going": 79,
-    "max": 0,
-    "waitlist": 0,
-    "full": false,
-    "left": null,
-    "near": false
-   },
-   "tracks": [],
-   "cpe": 0,
-   "lat": 33.754,
-   "lng": -84.39,
-   "firstSeen": "2026-12-03T07:38-05:00",
-   "seq": 0
-  },
-  {
-   "id": "c32b55ed0be0",
-   "title": "Empower Decision Makers with Generative AI",
-   "start": "2026-12-18T07:00-08:00",
-   "end": "2026-12-18T15:00-08:00",
-   "allDay": false,
-   "tz": "America/Los_Angeles",
-   "venue": "Online",
-   "online": true,
-   "city": "Online",
-   "country": "Online",
-   "metro": "Online",
-   "state": "",
-   "format": "Online",
-   "cost": "Check listing",
-   "tags": [
-    "ai",
-    "it"
-   ],
-   "kind": "Meetup",
-   "url": "https://www.meetup.com/seattle-business-and-technology-meetup-group/events/317551559/",
-   "about": "Seattle Business and Technology Meetup Group Discover how Generative AI can improve business decision-making, streamline operations, and drive innovation with this COMPLIMENTARY session. Explore Google's generative AI…",
-   "source": "Seattle Business and Technology",
-   "status": "cancelled",
-   "cancelReason": "No longer listed by the organizer",
-   "rsvp": {
-    "going": 1,
-    "max": 0,
-    "waitlist": 0,
-    "full": false
-   },
-   "tracks": [],
-   "cpe": 0,
-   "firstSeen": "2026-11-26T13:18-05:00",
-   "seq": 4,
-   "cancelledAt": "2026-12-18T19:54-05:00"
-  },
-  {
-   "id": "8404855a0608",
-   "title": "Empower Decision Makers with Generative AI",
-   "start": "2026-12-18T10:00-05:00",
-   "end": "2026-12-18T18:00-05:00",
-   "allDay": false,
-   "tz": "America/New_York",
-   "venue": "Online",
-   "online": true,
-   "city": "Online",
-   "country": "Online",
-   "metro": "Online",
-   "state": "",
-   "format": "Online",
-   "cost": "Check listing",
-   "tags": [
-    "ai",
-    "it"
-   ],
-   "kind": "Meetup",
-   "url": "https://www.meetup.com/new-jersey-business-and-tech-meetup/events/317551545/",
-   "about": "New Jersey Business and Tech Meetup Discover how Generative AI can improve business decision-making, streamline operations, and drive innovation with this COMPLIMENTARY session. Explore Google's generative AI tools…",
-   "source": "NJ Business and Tech",
-   "status": "cancelled",
-   "cancelReason": "No longer listed by the organizer",
-   "rsvp": {
-    "going": 1,
-    "max": 0,
-    "waitlist": 0,
-    "full": false
-   },
-   "tracks": [],
-   "cpe": 0,
-   "firstSeen": "2026-11-23T17:03-05:00",
-   "seq": 2,
-   "cancelledAt": "2026-12-18T19:54-05:00"
-  },
-  {
-   "id": "eb8d24678392",
-   "title": "MCDP-M 2026 Q4 Regional Cyber Event",
-   "start": "2026-12-18T11:00:00-05:00",
-   "end": "2026-12-18T15:00:00-05:00",
-   "allDay": false,
-   "tz": "America/New_York",
-   "venue": "Luther Bonney Hall",
-   "online": false,
-   "city": "Portland",
-   "country": "United States",
-   "metro": "Portland",
-   "state": "ME",
-   "format": "In person",
-   "cost": "Check listing",
-   "tags": [
-    "cyber"
-   ],
-   "kind": "Event",
-   "url": "https://www.eventbrite.com/e/mcdp-m-2026-q4-regional-cyber-event-tickets-2005292244083",
-   "about": "AI has changed the game!  Learn about current AI-enabled cyber threats, risk, and attacks and how to mitigate your increased risk.",
-   "source": "Eventbrite",
-   "status": "cancelled",
-   "cancelReason": "No longer listed by the organizer",
-   "tracks": [],
-   "lat": 43.657,
-   "lng": -70.259,
-   "firstSeen": "2026-11-29T00:51-05:00",
-   "seq": 1,
-   "cancelledAt": "2026-12-12T15:07-05:00"
-  },
-  {
-   "id": "ebdcbb976248",
-   "title": "ISACA Kentuckiana Chapter - 2026 December",
-   "start": "2026-12-18T11:30:00-05:00",
-   "end": "2026-12-18T13:00:00-05:00",
-   "allDay": false,
-   "tz": "America/New_York",
-   "venue": "435 N Whittington Pkwy suite 400",
-   "online": false,
-   "city": "Louisville",
-   "country": "United States",
-   "metro": "Louisville",
-   "state": "KY",
-   "format": "In person",
-   "cost": "Check listing",
-   "tags": [
-    "cyber"
-   ],
-   "kind": "Event",
-   "url": "https://www.eventbrite.com/e/isaca-kentuckiana-chapter-2026-december-tickets-2005796755089",
-   "about": "ISACA Kentuckiana Chapter Monthly Meeting",
-   "source": "Eventbrite",
-   "status": "listed",
-   "cancelReason": null,
-   "tracks": [
-    "cpe",
-    "grc"
-   ],
-   "cpe": 1.5,
-   "lat": 38.254,
-   "lng": -85.759,
-   "firstSeen": "2026-12-12T15:07-05:00",
-   "seq": 0
-  },
-  {
-   "id": "fb8934b5c374",
-   "title": "WinterHackingFest 2026",
-   "start": "2026-12-18T12:00-08:00",
-   "end": "2026-12-18T18:00-08:00",
-   "allDay": false,
-   "tz": "America/Los_Angeles",
-   "venue": "Location on listing",
-   "online": false,
-   "city": "San Francisco",
-   "country": "United States",
-   "metro": "San Francisco Bay Area",
-   "state": "CA",
-   "format": "In person",
-   "cost": "Check listing",
-   "tags": [
-    "cyber"
-   ],
-   "kind": "Meetup",
-   "url": "https://www.meetup.com/pacifichackers/events/317745041/",
-   "about": "Pacific Hackers Meetup Join Pacific Hackers for our last meetup of 2026! Note : The sponsor requires advance registration per their security team. It's time to wind down the year and celebrate the holiday season with…",
-   "source": "Pacific Hackers Meetup",
-   "status": "listed",
-   "cancelReason": null,
-   "rsvp": {
-    "going": 34,
-    "max": 0,
-    "waitlist": 0,
-    "full": false
-   },
-   "tracks": [
-    "red"
-   ],
-   "cpe": 0,
-   "lat": 37.788,
-   "lng": -122.408,
-   "firstSeen": "2026-12-13T20:56-05:00",
-   "seq": 0
-  },
-  {
-   "id": "80bbe7ecf33f",
-   "title": "Avengers Doomsday Screening",
-   "start": "2026-12-18T12:30+00:00",
-   "end": "2026-12-18T16:30+00:00",
-   "allDay": false,
-   "tz": null,
-   "venue": "INOX Garuda Mall",
-   "online": false,
-   "city": "Bengaluru",
-   "country": "India",
-   "metro": "Bengaluru",
-   "state": "",
-   "format": "In person",
-   "cost": "Check listing",
-   "tags": [
-    "ai",
-    "cyber"
-   ],
-   "kind": "Meetup",
-   "url": "https://luma.com/cloudsek-doomsdayblr",
-   "about": "Address: INOX Garuda Mall, Magrath Road Bengaluru, India",
-   "source": "CloudSEK Events",
-   "status": "cancelled",
-   "cancelReason": "No longer listed by the organizer",
-   "rsvp": {
-    "going": 8,
-    "max": 0,
-    "waitlist": 0,
-    "full": false,
-    "left": null,
-    "near": false
-   },
-   "tracks": [],
-   "lat": 12.977,
-   "lng": 77.59,
-   "firstSeen": "2026-12-02T03:00-05:00",
-   "seq": 1,
-   "cancelledAt": "2026-12-08T02:18-05:00"
-  },
-  {
-   "id": "7ad2441c7267",
-   "title": "AI Storm Readiness Workshop @ BSidesRDU Conference",
-   "start": "2026-12-18T13:00-05:00",
-   "end": "2026-12-18T16:00-05:00",
-   "allDay": false,
-   "tz": "America/New_York",
-   "venue": "Location on listing",
-   "online": false,
-   "city": "Raleigh",
-   "country": "United States",
-   "metro": "Raleigh",
-   "state": "NC",
-   "format": "In person",
-   "cost": "Check listing",
-   "tags": [
-    "ai",
-    "cyber",
-    "it"
-   ],
-   "kind": "Meetup",
-   "url": "https://www.meetup.com/cloud-security-alliance-triangle-chapter/events/317793586/",
-   "about": "Cloud Security Alliance Triangle Chapter AI is reshaping cybersecurity on several fronts at once. Most organizations are feeling all of them at the same time: • Attackers are using AI to find vulnerabilities, build…",
-   "source": "CSA Triangle (NC)",
-   "status": "cancelled",
-   "cancelReason": "No longer listed by the organizer",
-   "rsvp": {
-    "going": 19,
-    "max": 0,
-    "waitlist": 0,
-    "full": false
-   },
-   "tracks": [
-    "cpe",
-    "cloud"
-   ],
-   "cpe": 3.0,
-   "lat": 35.78,
-   "lng": -78.639,
-   "firstSeen": "2026-12-11T22:23-05:00",
-   "seq": 1,
-   "cancelledAt": "2026-12-18T19:54-05:00"
-  },
-  {
-   "id": "0effca2725e5",
-   "title": "Construye tu forma de trabajar con Copilot: integra la IA en tu día a día",
-   "start": "2026-12-18T14:00-05:00",
-   "end": "2026-12-18T15:00-05:00",
-   "allDay": false,
-   "tz": "America/New_York",
-   "venue": "Online",
-   "online": true,
-   "city": "Online",
-   "country": "Online",
-   "metro": "Online",
-   "state": "",
-   "format": "Online",
-   "cost": "Check listing",
-   "tags": [
-    "ai",
-    "it"
-   ],
-   "kind": "Meetup",
-   "url": "https://www.meetup.com/microsoft-reactor-new-york/events/316558196/",
-   "about": "Microsoft Reactor New York En esta sesión práctica aprenderemos a conectar diferentes formas de utilizar Microsoft Copilot y construiremos juntos un framework sencillo para diseñar una forma de trabajo potenciada por…",
-   "source": "Microsoft Reactor New York",
-   "status": "cancelled",
-   "cancelReason": "No longer listed by the organizer",
-   "rsvp": {
-    "going": 6,
-    "max": 0,
-    "waitlist": 0,
-    "full": false
-   },
-   "tracks": [],
-   "cpe": 0,
-   "firstSeen": "2026-12-10T22:31-05:00",
-   "seq": 3,
-   "changes": [
-    "Now Dec 18 at 2:00 PM (was Dec 18 at 2:00 AM)"
-   ],
-   "changedAt": "2026-12-17T11:37-05:00",
-   "cancelledAt": "2026-12-18T19:54-05:00"
-  },
-  {
    "id": "59a49f99fc70",
    "title": "Find a Cofounder, Help or Join a Startup - ATL Summit",
    "start": "2026-12-18T17:00+00:00",
@@ -1789,7 +1379,7 @@
     "ai"
    ],
    "kind": "Meetup",
-   "url": "https://luma.com/wo1wfnm2",
+   "url": "https://luma.com/aicatl",
    "about": "Address: Curiosity Lab at Peachtree Corners Peachtree Corners, GA United States",
    "source": "AI Collective Atlanta",
    "status": "listed",
@@ -1807,121 +1397,6 @@
    "lat": 33.97,
    "lng": -84.222,
    "firstSeen": "2026-12-03T07:38-05:00",
-   "seq": 0
-  },
-  {
-   "id": "8ebbaf021af9",
-   "title": "Leap Trace Consulting Happy Hour: Spotlight on DataHowz",
-   "start": "2026-12-18T18:00-05:00",
-   "end": "2026-12-18T19:00-05:00",
-   "allDay": false,
-   "tz": "America/New_York",
-   "venue": "Location on listing",
-   "online": false,
-   "city": "New York",
-   "country": "United States",
-   "metro": "New York area",
-   "state": "NY",
-   "format": "In person",
-   "cost": "Check listing",
-   "tags": [
-    "cyber",
-    "it"
-   ],
-   "kind": "Meetup",
-   "url": "https://www.meetup.com/cloud-security-meetup-new-york/events/317792785/",
-   "about": "Cloud Security Meetup New York ​🍸 NYC Tech \\ Cyber \\ Founder Crew: Let’s wrap up 2026 over drinks\\! 🚀 ​Stop by for an end-of-year Happy Hour at Porchlight (271 11th Ave, Chelsea) on Friday, Dec 18 from 6:00–7:00 PM.…",
-   "source": "Cloud Security Meetup New York",
-   "status": "cancelled",
-   "cancelReason": "No longer listed by the organizer",
-   "rsvp": {
-    "going": 1,
-    "max": 0,
-    "waitlist": 0,
-    "full": false
-   },
-   "tracks": [
-    "cloud"
-   ],
-   "cpe": 0,
-   "lat": 40.713,
-   "lng": -74.006,
-   "firstSeen": "2026-12-13T20:56-05:00",
-   "seq": 1,
-   "cancelledAt": "2026-12-18T19:54-05:00"
-  },
-  {
-   "id": "d3c9195a79a3",
-   "title": "Third Friday Lockpicking Workshop",
-   "start": "2026-12-18T18:00-05:00",
-   "end": "2026-12-18T21:00-05:00",
-   "allDay": false,
-   "tz": "America/New_York",
-   "venue": "Location on listing",
-   "online": false,
-   "city": "Philadelphia",
-   "country": "United States",
-   "metro": "Philadelphia area",
-   "state": "PA",
-   "format": "In person",
-   "cost": "Check listing",
-   "tags": [
-    "cyber"
-   ],
-   "kind": "Meetup",
-   "url": "https://www.meetup.com/dc_215/events/317481568/",
-   "about": "DC215 Come join us for our monthly Third Friday Lockpicking Workshop at Wooden Shoe Books! Whether you're a novice who just stumbled upon LockpickingLawyer, a seasoned safecracker, or somewhere in between, come join us…",
-   "source": "DC215 (DEF CON Philly)",
-   "status": "listed",
-   "cancelReason": null,
-   "rsvp": {
-    "going": 9,
-    "max": 0,
-    "waitlist": 0,
-    "full": false
-   },
-   "tracks": [
-    "cpe",
-    "red"
-   ],
-   "cpe": 3.0,
-   "lat": 39.953,
-   "lng": -75.164,
-   "firstSeen": "2026-11-18T13:52-05:00",
-   "seq": 0
-  },
-  {
-   "id": "eb22b314a979",
-   "title": "Cyber, AI & Robotics SIG Special Holiday Event",
-   "start": "2026-12-18T18:00:00-06:00",
-   "end": "2026-12-18T20:00:00-06:00",
-   "allDay": false,
-   "tz": "America/Chicago",
-   "venue": "622 Dolorosa St",
-   "online": false,
-   "city": "San Antonio",
-   "country": "United States",
-   "metro": "San Antonio",
-   "state": "TX",
-   "format": "In person",
-   "cost": "Check listing",
-   "tags": [
-    "cyber",
-    "ai"
-   ],
-   "kind": "Event",
-   "url": "https://www.eventbrite.com/e/cyber-ai-robotics-sig-special-holiday-event-tickets-2003119389015",
-   "about": "This is a special end-of-year holiday celebration with a key note speaker in the robotics industry.",
-   "source": "Eventbrite",
-   "status": "listed",
-   "cancelReason": null,
-   "tracks": [
-    "cpe"
-   ],
-   "cpe": 2.0,
-   "lat": 29.425,
-   "lng": -98.495,
-   "firstSeen": "2026-12-12T15:07-05:00",
    "seq": 0
   },
   {
@@ -1959,120 +1434,6 @@
    "seq": 0
   },
   {
-   "id": "26a1aa41c74c",
-   "title": "Cyber Security / DC443 Meetup",
-   "start": "2026-12-18T19:00-05:00",
-   "end": "2026-12-18T21:00-05:00",
-   "allDay": false,
-   "tz": "America/New_York",
-   "venue": "Location on listing",
-   "online": false,
-   "city": "Millersville",
-   "country": "United States",
-   "metro": "Millersville",
-   "state": "MD",
-   "format": "In person",
-   "cost": "Check listing",
-   "tags": [
-    "cyber"
-   ],
-   "kind": "Meetup",
-   "url": "https://www.meetup.com/unallocated-space/events/317622891/",
-   "about": "Unallocated Space SUMMARY: The DEF CON Group 443, also known as DC443, is an interest group designed to discuss general hacking and its culture, information security (InfoSec), and related topics. Our group’s interests…",
-   "source": "Unallocated Space",
-   "status": "listed",
-   "cancelReason": null,
-   "rsvp": {
-    "going": 1,
-    "max": 0,
-    "waitlist": 0,
-    "full": false
-   },
-   "tracks": [
-    "red"
-   ],
-   "cpe": 0,
-   "lat": 39.06,
-   "lng": -76.648,
-   "firstSeen": "2026-12-06T13:44-05:00",
-   "seq": 0
-  },
-  {
-   "id": "75d756c0f131",
-   "title": "Showcase Showdown",
-   "start": "2026-12-18T19:00-08:00",
-   "end": "2026-12-18T23:59-08:00",
-   "allDay": false,
-   "tz": "America/Los_Angeles",
-   "venue": "Location on listing",
-   "online": false,
-   "city": "San Francisco",
-   "country": "United States",
-   "metro": "San Francisco Bay Area",
-   "state": "CA",
-   "format": "In person",
-   "cost": "Check listing",
-   "tags": [
-    "cyber"
-   ],
-   "kind": "Meetup",
-   "url": "https://www.meetup.com/noisebridge/events/317624477/",
-   "about": "Noisebridge Hackerspace WIKI: Showcase Showdown 2nd & 4th Fridays Showcase Showdown is an indie game showcase and fighting game tourney featuring Smash Melee competition. WHEN: 2 nd and 4th Fridays at Noisebridge at…",
-   "source": "Noisebridge Hackerspace",
-   "status": "listed",
-   "cancelReason": null,
-   "rsvp": {
-    "going": 4,
-    "max": 0,
-    "waitlist": 0,
-    "full": false
-   },
-   "tracks": [],
-   "cpe": 0,
-   "lat": 37.788,
-   "lng": -122.408,
-   "firstSeen": "2026-12-08T02:18-05:00",
-   "seq": 0
-  },
-  {
-   "id": "eb9e124d2cdc",
-   "title": "️ NYC Cybersecurity & InfoSec Social Mixer – Every Friday @ 7PM",
-   "start": "2026-12-18T19:00:00-05:00",
-   "end": "2026-12-18T21:00:00-05:00",
-   "allDay": false,
-   "tz": "America/New_York",
-   "venue": "The Irish American Pub",
-   "online": false,
-   "city": "New York",
-   "country": "United States",
-   "metro": "New York area",
-   "state": "NY",
-   "format": "In person",
-   "cost": "Check listing",
-   "tags": [
-    "cyber"
-   ],
-   "kind": "Event",
-   "url": "https://www.eventbrite.com/e/nyc-cybersecurity-infosec-social-mixer-every-friday-7pm-tickets-1507681508979",
-   "about": "Calling all cybersecurity professionals, ethical hackers, SOC analysts",
-   "source": "Eventbrite",
-   "status": "listed",
-   "cancelReason": null,
-   "tracks": [
-    "blue",
-    "red"
-   ],
-   "changes": [
-    "Back on after being cancelled"
-   ],
-   "changedAt": "2026-12-14T10:44-05:00",
-   "cpe": 0,
-   "lat": 40.713,
-   "lng": -74.006,
-   "firstSeen": "2026-12-12T15:07-05:00",
-   "seq": 2
-  },
-  {
    "id": "05937049c665",
    "title": "Avengers Doomsday Screening- New York",
    "start": "2026-12-18T23:00+00:00",
@@ -2092,7 +1453,7 @@
     "cyber"
    ],
    "kind": "Meetup",
-   "url": "https://luma.com/cloudsek-doomsdaymum",
+   "url": "https://luma.com/cloudsekevents",
    "about": "Address: AMC 34th Street 14 New York, NY United States",
    "source": "CloudSEK Events",
    "status": "listed",
@@ -2170,7 +1531,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 9,
+    "going": 11,
     "max": 20,
     "waitlist": 0,
     "full": false
@@ -2209,7 +1570,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 4,
+    "going": 8,
     "max": 0,
     "waitlist": 0,
     "full": false
@@ -2247,7 +1608,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 33,
+    "going": 35,
     "max": 60,
     "waitlist": 0,
     "full": false
@@ -2588,11 +1949,11 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 79,
+    "going": 80,
     "max": 0,
     "waitlist": 0,
     "full": false,
-    "left": 21,
+    "left": 20,
     "near": false
    },
    "tracks": [],
@@ -2886,7 +2247,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 3,
+    "going": 4,
     "max": 0,
     "waitlist": 0,
     "full": false
@@ -2930,7 +2291,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 26,
+    "going": 29,
     "max": 0,
     "waitlist": 0,
     "full": false
@@ -3018,6 +2379,43 @@
    "lat": 40.713,
    "lng": -74.006,
    "firstSeen": "2026-12-03T07:38-05:00",
+   "seq": 0
+  },
+  {
+   "id": "dac5dda4fed8",
+   "title": "The Future We're Building: People, Community & Artificial Intelligence (w/ The AI Collective)",
+   "start": "2026-12-22T23:30+00:00",
+   "end": "2026-12-23T02:00+00:00",
+   "allDay": false,
+   "tz": null,
+   "venue": "Online",
+   "online": true,
+   "city": "Online",
+   "country": "Online",
+   "metro": "Online",
+   "state": "",
+   "format": "Online",
+   "cost": "Check listing",
+   "tags": [
+    "ai"
+   ],
+   "kind": "Meetup",
+   "url": "https://luma.com/aic-mu-12-22",
+   "about": "Address: Muscle Shoals Public Library/Zoom",
+   "source": "The AI Collective",
+   "status": "listed",
+   "cancelReason": null,
+   "rsvp": {
+    "going": 0,
+    "max": 0,
+    "waitlist": 0,
+    "full": false,
+    "left": 58,
+    "near": false
+   },
+   "tracks": [],
+   "cpe": 0,
+   "firstSeen": "2026-12-19T10:28-05:00",
    "seq": 0
   },
   {
@@ -3245,43 +2643,6 @@
    "seq": 0
   },
   {
-   "id": "45f58208a84a",
-   "title": "Burbsec Northwest - Sponsors Welcome!",
-   "start": "2026-12-24T18:00-06:00",
-   "end": "2026-12-24T20:00-06:00",
-   "allDay": false,
-   "tz": "America/Chicago",
-   "venue": "Location on listing",
-   "online": false,
-   "city": "Chicago",
-   "country": "United States",
-   "metro": "Chicago",
-   "state": "IL",
-   "format": "In person",
-   "cost": "Check listing",
-   "tags": [
-    "cyber"
-   ],
-   "kind": "Meetup",
-   "url": "https://www.meetup.com/burbsec/events/btbjbvyjcqbgc/",
-   "about": "BurbSec Chicago: The Midwest's Favorite Cybersecurity Events 🚀🔐 Unlock the Excitement at Burbsec Northwest! 🍻🎉 Are you ready for a night of geeking out, making new friends, and expanding your network in the world of…",
-   "source": "BurbSec (Chicago)",
-   "status": "cancelled",
-   "cancelReason": "No longer listed by the organizer",
-   "rsvp": {
-    "going": 2,
-    "max": 0,
-    "waitlist": 0,
-    "full": false
-   },
-   "tracks": [],
-   "lat": 41.876,
-   "lng": -87.624,
-   "firstSeen": "2026-11-26T13:18-05:00",
-   "seq": 1,
-   "cancelledAt": "2026-12-04T22:06-05:00"
-  },
-  {
    "id": "21702411ad60",
    "title": "Open Hack Night",
    "start": "2026-12-24T18:30-05:00",
@@ -3321,45 +2682,6 @@
    "seq": 0
   },
   {
-   "id": "05b69560e575",
-   "title": "Open Hack Night",
-   "start": "2026-12-24T18:30-05:00",
-   "end": "2026-12-24T21:00-05:00",
-   "allDay": false,
-   "tz": "America/New_York",
-   "venue": "Location on listing",
-   "online": false,
-   "city": "Pittsburgh",
-   "country": "United States",
-   "metro": "Pittsburgh",
-   "state": "PA",
-   "format": "In person",
-   "cost": "Check listing",
-   "tags": [
-    "cyber"
-   ],
-   "kind": "Meetup",
-   "url": "https://www.meetup.com/hackersguild/events/gvwzbvyjcqbgc/",
-   "about": "Hackers Guild Join us to discover how Hackers Guild is the best place in SW PA for tech people to learn, work, and build community! Every Thursday from 6:30 to 9:00 PM, Hackers Guild hosts Open Hack Night, our standing…",
-   "source": "Hackers Guild",
-   "status": "cancelled",
-   "cancelReason": "No longer listed by the organizer",
-   "rsvp": {
-    "going": 1,
-    "max": 0,
-    "waitlist": 0,
-    "full": false
-   },
-   "tracks": [
-    "red"
-   ],
-   "lat": 40.441,
-   "lng": -80.003,
-   "firstSeen": "2026-11-26T18:15-05:00",
-   "seq": 1,
-   "cancelledAt": "2026-12-04T22:06-05:00"
-  },
-  {
    "id": "49067b701cf8",
    "title": "Hack Manhattan Open House",
    "start": "2026-12-24T19:00-05:00",
@@ -3397,43 +2719,6 @@
    "seq": 0
   },
   {
-   "id": "310d71bf821d",
-   "title": "Hack Manhattan Open House",
-   "start": "2026-12-24T19:00-05:00",
-   "end": "2026-12-24T22:00-05:00",
-   "allDay": false,
-   "tz": "America/New_York",
-   "venue": "Location on listing",
-   "online": false,
-   "city": "New York",
-   "country": "United States",
-   "metro": "New York area",
-   "state": "NY",
-   "format": "In person",
-   "cost": "Check listing",
-   "tags": [
-    "cyber"
-   ],
-   "kind": "Meetup",
-   "url": "https://www.meetup.com/hackmanhattan/events/jzzxktyjcqbgc/",
-   "about": "Hack Manhattan Bring your latest project and connect with local makers, creators, artists and more and learn about starting your own maker journey! Whether it's woodworking or electronics, programming or craftwork, Hack…",
-   "source": "Hack Manhattan",
-   "status": "cancelled",
-   "cancelReason": "No longer listed by the organizer",
-   "rsvp": {
-    "going": 1,
-    "max": 0,
-    "waitlist": 0,
-    "full": false
-   },
-   "tracks": [],
-   "lat": 40.713,
-   "lng": -74.006,
-   "firstSeen": "2026-12-04T05:49-05:00",
-   "seq": 1,
-   "cancelledAt": "2026-12-04T22:06-05:00"
-  },
-  {
    "id": "1962781e3ee8",
    "title": "Hardware Hacking Night",
    "start": "2026-12-24T19:00-05:00",
@@ -3469,43 +2754,6 @@
    "lng": -77.036,
    "firstSeen": "2026-12-04T22:06-05:00",
    "seq": 0
-  },
-  {
-   "id": "ddc559b7bf95",
-   "title": "Hardware Hacking Night",
-   "start": "2026-12-24T19:00-05:00",
-   "end": "2026-12-24T21:00-05:00",
-   "allDay": false,
-   "tz": "America/New_York",
-   "venue": "Location on listing",
-   "online": false,
-   "city": "Washington",
-   "country": "United States",
-   "metro": "Washington DC area",
-   "state": "DC",
-   "format": "In person",
-   "cost": "Free",
-   "tags": [
-    "cyber"
-   ],
-   "kind": "Meetup",
-   "url": "https://www.meetup.com/hac-dc/events/szjzwtyjcqbgc/",
-   "about": "HacDC Want to mess with some electronics? Or perhaps contribute to HacDC's main group project? HacDC's latest event brings hardware projects to the community. We will focus primarily on the main project (Space Blimp!)…",
-   "source": "HacDC",
-   "status": "cancelled",
-   "cancelReason": "No longer listed by the organizer",
-   "rsvp": {
-    "going": 1,
-    "max": 0,
-    "waitlist": 0,
-    "full": false
-   },
-   "tracks": [],
-   "lat": 38.895,
-   "lng": -77.036,
-   "firstSeen": "2026-11-26T18:15-05:00",
-   "seq": 1,
-   "cancelledAt": "2026-12-04T22:06-05:00"
   },
   {
    "id": "8a88a055b7cf",
@@ -3678,7 +2926,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 8,
+    "going": 9,
     "max": 15,
     "waitlist": 0,
     "full": false
@@ -3992,6 +3240,43 @@
    "lat": 40.713,
    "lng": -74.006,
    "firstSeen": "2026-12-09T01:10-05:00",
+   "seq": 0
+  },
+  {
+   "id": "ae3b63708734",
+   "title": "Woodworking Workshop",
+   "start": "2026-12-28T18:00-08:00",
+   "end": "2026-12-28T21:00-08:00",
+   "allDay": false,
+   "tz": "America/Los_Angeles",
+   "venue": "Location on listing",
+   "online": false,
+   "city": "San Francisco",
+   "country": "United States",
+   "metro": "San Francisco Bay Area",
+   "state": "CA",
+   "format": "In person",
+   "cost": "Check listing",
+   "tags": [
+    "cyber"
+   ],
+   "kind": "Meetup",
+   "url": "https://www.meetup.com/noisebridge/events/317756686/",
+   "about": "Noisebridge Hackerspace -please read the whole updated description!- Come to work on your own projects and get some feedback from your fellow woodchucks. We have a planer, drill presses, hand tools, a table saw, and…",
+   "source": "Noisebridge Hackerspace",
+   "status": "listed",
+   "cancelReason": null,
+   "rsvp": {
+    "going": 2,
+    "max": 10,
+    "waitlist": 0,
+    "full": false
+   },
+   "tracks": [],
+   "cpe": 0,
+   "lat": 37.788,
+   "lng": -122.408,
+   "firstSeen": "2026-12-19T10:28-05:00",
    "seq": 0
   },
   {
@@ -5190,11 +4475,7 @@
    ],
    "cpe": 0,
    "firstSeen": "2026-12-07T18:50-05:00",
-   "seq": 1,
-   "changes": [
-    "New venue: Online"
-   ],
-   "changedAt": "2026-12-11T22:23-05:00"
+   "seq": 1
   },
   {
    "id": "274994734892",
@@ -7068,6 +6349,12 @@
    "source": "Div0 Singapore",
    "status": "listed",
    "cancelReason": null,
+   "rsvp": {
+    "going": 5,
+    "max": 0,
+    "waitlist": 0,
+    "full": false
+   },
    "tracks": [
     "blue"
    ],
@@ -7435,11 +6722,7 @@
    "lat": 37.336,
    "lng": -121.891,
    "firstSeen": "2026-11-24T15:40-05:00",
-   "seq": 1,
-   "changes": [
-    "Now Jan 12 at 1:00 AM (was Jan 12 at 2:00 AM)"
-   ],
-   "changedAt": "2026-12-11T22:23-05:00"
+   "seq": 1
   },
   {
    "id": "cf61b0b22302",
@@ -7563,11 +6846,11 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 26,
+    "going": 27,
     "max": 0,
     "waitlist": 0,
     "full": false,
-    "left": 274,
+    "left": 273,
     "near": false
    },
    "tracks": [],
@@ -7772,11 +7055,11 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 43,
+    "going": 45,
     "max": 0,
     "waitlist": 0,
     "full": false,
-    "left": 557,
+    "left": 555,
     "near": false
    },
    "tracks": [],
@@ -10609,7 +9892,7 @@
     "max": 0,
     "waitlist": 0,
     "full": false,
-    "left": 1012,
+    "left": 1010,
     "near": false
    },
    "tracks": [],
@@ -18686,6 +17969,40 @@
    "seq": 0
   },
   {
+   "id": "9a9b9ff86427",
+   "title": "Third Friday Lockpicking Workshop",
+   "start": "2027-04-16T18:00-04:00",
+   "end": "2027-04-16T21:00-04:00",
+   "allDay": false,
+   "tz": "America/New_York",
+   "venue": "Location on listing",
+   "online": false,
+   "city": "Philadelphia",
+   "country": "United States",
+   "metro": "Philadelphia area",
+   "state": "PA",
+   "format": "In person",
+   "cost": "Check listing",
+   "tags": [
+    "cyber"
+   ],
+   "kind": "Meetup",
+   "url": "https://www.meetup.com/dc_215/events/tgsrztykcgbvb/",
+   "about": "DC215 Come join us for our monthly Third Friday Lockpicking Workshop at Wooden Shoe Books! Whether you're a novice who just stumbled upon LockpickingLawyer, a seasoned safecracker, or somewhere in between, come join us…",
+   "source": "DC215 (DEF CON Philly)",
+   "status": "listed",
+   "cancelReason": null,
+   "tracks": [
+    "cpe",
+    "red"
+   ],
+   "cpe": 3.0,
+   "lat": 39.953,
+   "lng": -75.164,
+   "firstSeen": "2026-12-19T10:28-05:00",
+   "seq": 0
+  },
+  {
    "id": "4d7d6adc43a2",
    "title": "WiCyS Austin Affiliate | Monthly Social",
    "start": "2027-04-17T09:00-05:00",
@@ -20569,7 +19886,7 @@
     "max": 0,
     "waitlist": 0,
     "full": false,
-    "left": null,
+    "left": 1100,
     "near": false
    },
    "tracks": [],
@@ -21949,6 +21266,106 @@
    "lat": 33.754,
    "lng": -84.39,
    "firstSeen": "2026-12-17T11:37-05:00",
+   "seq": 0
+  },
+  {
+   "id": "isacab1975d748",
+   "title": "June 2027 Pittsburgh ISACA Chapter Summer Networking Social",
+   "start": "2027-06-17T15:00:00-04:00",
+   "end": "2027-06-17T20:00:00-04:00",
+   "allDay": false,
+   "tz": "America/New_York",
+   "venue": "TBD",
+   "online": false,
+   "city": "TBD",
+   "country": "United States",
+   "metro": "TBD",
+   "state": "PA",
+   "format": "In person",
+   "cost": "Check listing",
+   "tags": [
+    "cyber"
+   ],
+   "kind": "Meetup",
+   "url": "https://engage.isaca.org/pittsburghchapter/events/eventdescription?CalendarEventKey=d9e780c8-6b75-4201-959e-01a2334c7d6d&CommunityKey=c3d40fb7-d507-4788-908d-a62b1f529d32&Home=%2fpittsburghchapter%2fevents%2fcalendar",
+   "about": "ISACA Pittsburgh Chapter event. ISACA chapters are where GRC, audit and risk people meet; most offer CPEs.",
+   "source": "ISACA Pittsburgh Chapter",
+   "status": "listed",
+   "cancelReason": null,
+   "tracks": [
+    "grc"
+   ],
+   "cpe": 0,
+   "firstSeen": "2026-12-19T10:28-05:00",
+   "seq": 0
+  },
+  {
+   "id": "b6b51f828417",
+   "title": "Hardware Hacking Hands-On Workshop",
+   "start": "2027-06-17T18:00-07:00",
+   "end": "2027-06-17T20:00-07:00",
+   "allDay": false,
+   "tz": "America/Los_Angeles",
+   "venue": "Location on listing",
+   "online": false,
+   "city": "Seattle",
+   "country": "United States",
+   "metro": "Seattle",
+   "state": "WA",
+   "format": "In person",
+   "cost": "Check listing",
+   "tags": [
+    "cyber",
+    "it"
+   ],
+   "kind": "Meetup",
+   "url": "https://www.meetup.com/symbol-crash-proper-hacker-training/events/tpdkktykcjbwb/",
+   "about": "Symbol Crash: Proper Hacker Training IMPORTANT: This event has moved! It is at Seattle Makers' new location: 3012 16th Ave W Use this Discord invite to join our chatroom! --- Join us as we start actually hacking on some…",
+   "source": "Symbol Crash: Proper Hacker Training",
+   "status": "listed",
+   "cancelReason": null,
+   "tracks": [
+    "cpe",
+    "red"
+   ],
+   "cpe": 2.0,
+   "lat": 47.604,
+   "lng": -122.33,
+   "firstSeen": "2026-12-19T10:28-05:00",
+   "seq": 0
+  },
+  {
+   "id": "1c2bb32b7aa4",
+   "title": "Monthly Meeting",
+   "start": "2027-06-17T18:00-07:00",
+   "end": "2027-06-17T20:00-07:00",
+   "allDay": false,
+   "tz": "America/Los_Angeles",
+   "venue": "Location on listing",
+   "online": false,
+   "city": "San Diego",
+   "country": "United States",
+   "metro": "San Diego",
+   "state": "CA",
+   "format": "In person",
+   "cost": "Check listing",
+   "tags": [
+    "cyber"
+   ],
+   "kind": "Meetup",
+   "url": "https://www.meetup.com/open-web-application-security-project-san-diego-owasp-sd/events/sgmnttykcjbwb/",
+   "about": "Open Web Application Security Project San Diego (OWASP-SD) Monthly OWASP meeting",
+   "source": "Open Web Application Security Project San Diego (OWASP-SD)",
+   "status": "listed",
+   "cancelReason": null,
+   "tracks": [
+    "cpe",
+    "appsec"
+   ],
+   "cpe": 2.0,
+   "lat": 32.716,
+   "lng": -117.164,
+   "firstSeen": "2026-12-19T10:28-05:00",
    "seq": 0
   }
  ]

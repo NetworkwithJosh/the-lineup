@@ -8,7 +8,7 @@ REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
 UID:ae8c12653d0b@the-lineup
-DTSTAMP:20261219T005605Z
+DTSTAMP:20261219T153103Z
 SEQUENCE:0
 DTSTART:20261230T030000Z
 DTEND:20261230T050000Z
@@ -20,7 +20,7 @@ URL:https://www.meetup.com/seattle-hackers-anonymous/events/317695732/
 END:VEVENT
 BEGIN:VEVENT
 UID:cf61b0b22302@the-lineup
-DTSTAMP:20261219T005605Z
+DTSTAMP:20261219T153103Z
 SEQUENCE:0
 DTSTART:20270112T170000Z
 DTEND:20270112T190000Z
@@ -32,7 +32,7 @@ URL:https://www.meetup.com/seattle-business-and-technology-meetup-group/events/3
 END:VEVENT
 BEGIN:VEVENT
 UID:9f2297f435ed@the-lineup
-DTSTAMP:20261219T005605Z
+DTSTAMP:20261219T153103Z
 SEQUENCE:0
 DTSTART:20270115T180000Z
 DTEND:20270115T200000Z
@@ -44,7 +44,7 @@ URL:https://www.meetup.com/seattle-business-and-technology-meetup-group/events/3
 END:VEVENT
 BEGIN:VEVENT
 UID:b4448ca34e9d@the-lineup
-DTSTAMP:20261219T005605Z
+DTSTAMP:20261219T153103Z
 SEQUENCE:0
 DTSTART:20270120T013000Z
 DTEND:20270120T040000Z
@@ -56,7 +56,7 @@ URL:https://www.meetup.com/seattlejs/events/tzwxvtykccbzb/
 END:VEVENT
 BEGIN:VEVENT
 UID:08fc85f3bbaf@the-lineup
-DTSTAMP:20261219T005605Z
+DTSTAMP:20261219T153103Z
 SEQUENCE:0
 DTSTART:20270122T020000Z
 DTEND:20270122T040000Z
@@ -68,7 +68,7 @@ URL:https://www.meetup.com/symbol-crash-proper-hacker-training/events/tpdkktykcc
 END:VEVENT
 BEGIN:VEVENT
 UID:f4de81677ec4@the-lineup
-DTSTAMP:20261219T005605Z
+DTSTAMP:20261219T153103Z
 SEQUENCE:0
 DTSTART:20270210T180000Z
 DTEND:20270210T200000Z
@@ -80,7 +80,7 @@ URL:https://www.meetup.com/seattle-business-and-technology-meetup-group/events/3
 END:VEVENT
 BEGIN:VEVENT
 UID:df3ad9643bce@the-lineup
-DTSTAMP:20261219T005605Z
+DTSTAMP:20261219T153103Z
 SEQUENCE:0
 DTSTART:20270216T180000Z
 DTEND:20270216T200000Z
@@ -92,7 +92,7 @@ URL:https://www.meetup.com/seattle-business-and-technology-meetup-group/events/3
 END:VEVENT
 BEGIN:VEVENT
 UID:ced5830e91fe@the-lineup
-DTSTAMP:20261219T005605Z
+DTSTAMP:20261219T153103Z
 SEQUENCE:0
 DTSTART:20270217T013000Z
 DTEND:20270217T040000Z
@@ -104,7 +104,7 @@ URL:https://www.meetup.com/seattlejs/events/tzwxvtykcdbvb/
 END:VEVENT
 BEGIN:VEVENT
 UID:4d7a48b8dd2b@the-lineup
-DTSTAMP:20261219T005605Z
+DTSTAMP:20261219T153103Z
 SEQUENCE:0
 DTSTART:20270219T020000Z
 DTEND:20270219T040000Z
@@ -116,7 +116,7 @@ URL:https://www.meetup.com/symbol-crash-proper-hacker-training/events/tpdkktykcd
 END:VEVENT
 BEGIN:VEVENT
 UID:ff4c71c98c9f@the-lineup
-DTSTAMP:20261219T005605Z
+DTSTAMP:20261219T153103Z
 SEQUENCE:0
 DTSTART:20270317T003000Z
 DTEND:20270317T030000Z
@@ -128,7 +128,7 @@ URL:https://www.meetup.com/seattlejs/events/tzwxvtykcfbvb/
 END:VEVENT
 BEGIN:VEVENT
 UID:71a2fb598e78@the-lineup
-DTSTAMP:20261219T005605Z
+DTSTAMP:20261219T153103Z
 SEQUENCE:0
 DTSTART:20270319T010000Z
 DTEND:20270319T030000Z
@@ -140,7 +140,7 @@ URL:https://www.meetup.com/symbol-crash-proper-hacker-training/events/tpdkktykcf
 END:VEVENT
 BEGIN:VEVENT
 UID:f3434dd78c2d@the-lineup
-DTSTAMP:20261219T005605Z
+DTSTAMP:20261219T153103Z
 SEQUENCE:0
 DTSTART:20270416T010000Z
 DTEND:20270416T030000Z
@@ -152,7 +152,7 @@ URL:https://www.meetup.com/symbol-crash-proper-hacker-training/events/tpdkktykcg
 END:VEVENT
 BEGIN:VEVENT
 UID:dacafabc2500@the-lineup
-DTSTAMP:20261219T005605Z
+DTSTAMP:20261219T153103Z
 SEQUENCE:0
 DTSTART:20270421T003000Z
 DTEND:20270421T030000Z
@@ -164,7 +164,7 @@ URL:https://www.meetup.com/seattlejs/events/tzwxvtykcgbbc/
 END:VEVENT
 BEGIN:VEVENT
 UID:0bb177099186@the-lineup
-DTSTAMP:20261219T005605Z
+DTSTAMP:20261219T153103Z
 SEQUENCE:0
 DTSTART:20270519T003000Z
 DTEND:20270519T030000Z
@@ -176,7 +176,7 @@ URL:https://www.meetup.com/seattlejs/events/tzwxvtykchbxb/
 END:VEVENT
 BEGIN:VEVENT
 UID:31350b5a1c65@the-lineup
-DTSTAMP:20261219T005605Z
+DTSTAMP:20261219T153103Z
 SEQUENCE:0
 DTSTART:20270521T010000Z
 DTEND:20270521T030000Z
@@ -188,7 +188,7 @@ URL:https://www.meetup.com/symbol-crash-proper-hacker-training/events/tpdkktykch
 END:VEVENT
 BEGIN:VEVENT
 UID:70c0d90a381b@the-lineup
-DTSTAMP:20261219T005605Z
+DTSTAMP:20261219T153103Z
 SEQUENCE:0
 DTSTART;VALUE=DATE:20270606
 DTEND;VALUE=DATE:20270612
@@ -200,7 +200,7 @@ URL:https://aiconusa.techwell.com
 END:VEVENT
 BEGIN:VEVENT
 UID:4a11a404e7d2@the-lineup
-DTSTAMP:20261219T005605Z
+DTSTAMP:20261219T153103Z
 SEQUENCE:0
 DTSTART:20270616T003000Z
 DTEND:20270616T030000Z
@@ -209,5 +209,17 @@ LOCATION:Location on listing\, Seattle\, United States
 DESCRIPTION:Seattle JS Welcome to Code Katas with Seattle JS Hackers This event will be held in-person\, participants will also need to join our Discord to post solutions and get links to Katas. Doors open at 5:30pm and event… https://www.meetup.com/seattlejs/events/tzwxvtykcjbtb/
 STATUS:CONFIRMED
 URL:https://www.meetup.com/seattlejs/events/tzwxvtykcjbtb/
+END:VEVENT
+BEGIN:VEVENT
+UID:b6b51f828417@the-lineup
+DTSTAMP:20261219T153103Z
+SEQUENCE:0
+DTSTART:20270618T010000Z
+DTEND:20270618T030000Z
+SUMMARY:Hardware Hacking Hands-On Workshop
+LOCATION:Location on listing\, Seattle\, United States
+DESCRIPTION:Symbol Crash: Proper Hacker Training IMPORTANT: This event has moved! It is at Seattle Makers' new location: 3012 16th Ave W Use this Discord invite to join our chatroom! --- Join us as we start actually hacking on some… https://www.meetup.com/symbol-crash-proper-hacker-training/events/tpdkktykcjbwb/
+STATUS:CONFIRMED
+URL:https://www.meetup.com/symbol-crash-proper-hacker-training/events/tpdkktykcjbwb/
 END:VEVENT
 END:VCALENDAR

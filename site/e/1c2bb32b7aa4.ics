@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Lineup//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:1c2bb32b7aa4@the-lineup
+DTSTAMP:20261219T153103Z
+SEQUENCE:0
+DTSTART:20270618T010000Z
+DTEND:20270618T030000Z
+SUMMARY:Monthly Meeting
+LOCATION:Location on listing\, San Diego\, United States
+DESCRIPTION:Open Web Application Security Project San Diego (OWASP-SD) Monthly OWASP meeting https://www.meetup.com/open-web-application-security-project-san-diego-owasp-sd/events/sgmnttykcjbwb/
+STATUS:CONFIRMED
+URL:https://www.meetup.com/open-web-application-security-project-san-diego-owasp-sd/events/sgmnttykcjbwb/
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Tomorrow
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Lineup//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:isacab1975d748@the-lineup
+DTSTAMP:20261219T153103Z
+SEQUENCE:0
+DTSTART:20270617T190000Z
+DTEND:20270618T000000Z
+SUMMARY:June 2027 Pittsburgh ISACA Chapter Summer Networking Social
+LOCATION:TBD\, TBD\, United States
+DESCRIPTION:ISACA Pittsburgh Chapter event. ISACA chapters are where GRC\, audit and risk people meet\; most offer CPEs. https://engage.isaca.org/pittsburghchapter/events/eventdescription?CalendarEventKey=d9e780c8-6b75-4201-959e-01a2334c7d6d&CommunityKey=c3d40fb7-d507-4788-908d-a62b1f529d32&Home=%2fpittsburghchapter%2fevents%2fcalendar
+STATUS:CONFIRMED
+URL:https://engage.isaca.org/pittsburghchapter/events/eventdescription?CalendarEventKey=d9e780c8-6b75-4201-959e-01a2334c7d6d&CommunityKey=c3d40fb7-d507-4788-908d-a62b1f529d32&Home=%2fpittsburghchapter%2fevents%2fcalendar
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Tomorrow
+END:VALARM
+END:VEVENT
+END:VCALENDAR
