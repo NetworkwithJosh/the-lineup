@@ -35,6 +35,16 @@
       "found": "2026-12-14"
     },
     {
+      "slug": "ai-security-engineers-boston",
+      "name": "AI Security Engineers - Boston, MA",
+      "tags": [
+        "cyber"
+      ],
+      "home": "Boston, MA",
+      "require_keywords": true,
+      "found": "2026-12-20"
+    },
+    {
       "slug": "ai-security-engineers-miami",
       "name": "AI Security Engineers - Miami, FL",
       "tags": [
@@ -153,6 +163,16 @@
       "home": "Chicago, IL",
       "require_keywords": true,
       "found": "2026-12-14"
+    },
+    {
+      "slug": "chsinfosec",
+      "name": "Charleston InfoSec Group",
+      "tags": [
+        "cyber"
+      ],
+      "home": "Charleston, SC",
+      "require_keywords": true,
+      "found": "2026-12-20"
     },
     {
       "slug": "Cloud-Security-Alliance-San-Diego",
