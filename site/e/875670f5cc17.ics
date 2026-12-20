@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Lineup//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:875670f5cc17@the-lineup
+DTSTAMP:20261220T154407Z
+SEQUENCE:0
+DTSTART:20270109T020000Z
+DTEND:20270109T040000Z
+SUMMARY:⚡ Seattle 2600 Monthly Meetup (January 8\, 2027) ⚡
+LOCATION:Location on listing\, Seattle\, United States
+DESCRIPTION:Seattle 2600 Looking for your community of tech enthusiasts\, privacy advocates\, and hardware tinkerers? Look no further. Born from the global legacy of 2600 Magazine —the legendary\, anarchist-flavored quarterly by and… https://www.meetup.com/seattle-2600/events/317892164/
+STATUS:CONFIRMED
+URL:https://www.meetup.com/seattle-2600/events/317892164/
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Tomorrow
+END:VALARM
+END:VEVENT
+END:VCALENDAR

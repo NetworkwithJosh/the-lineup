@@ -1,13 +1,13 @@
 {
- "generatedAt": "2026-12-19T19:01-05:00",
+ "generatedAt": "2026-12-20T10:41-05:00",
  "baselineAt": "2026-11-25T12:56-05:00",
  "scraperVersion": "2.6",
  "windowDays": 180,
- "count": 558,
+ "count": 553,
  "changes": {
-  "new": 112,
-  "updated": 13,
-  "cancelled": 22
+  "new": 107,
+  "updated": 12,
+  "cancelled": 17
  },
  "sources": [
   {
@@ -29,7 +29,7 @@
   {
    "source": "Cybersecurity conference calendar (Smart Calendars)",
    "ok": true,
-   "events": 3
+   "events": 2
   },
   {
    "source": "Major security conferences (Smart Calendars)",
@@ -169,7 +169,7 @@
   {
    "source": "Bay Area AI Security Research",
    "ok": true,
-   "events": 4
+   "events": 3
   },
   {
    "source": "AI Security Community",
@@ -1119,7 +1119,7 @@
   {
    "source": "Seattle 2600",
    "ok": true,
-   "events": 0
+   "events": 1
   },
   {
    "source": "Seattle Hackers Anonymous",
@@ -1199,7 +1199,7 @@
   {
    "source": "CloudSEK Events",
    "ok": true,
-   "events": 1
+   "events": 0
   },
   {
    "source": "Aikido Security",
@@ -1239,7 +1239,7 @@
   {
    "source": "AI Collective Atlanta",
    "ok": true,
-   "events": 2
+   "events": 1
   },
   {
    "source": "North Jersey Tech Collective",
@@ -1289,8 +1289,8 @@
   {
    "source": "Eventbrite",
    "ok": true,
-   "events": 24,
-   "note": "search failed for AL/Huntsville, AL/Birmingham, AZ/Phoenix, AZ/Tucson, CO/Denver, CO/Colorado Springs, DC/Washington, FL/Miami, FL/Tampa, HI/Honolulu, ID/Boise, IN/Indianapolis, KY/Louisville, KY/Lexington, MA/Boston, ME/Portland, MN/Minneapolis, MS/Jackson, NC/Charlotte, NC/Raleigh, NE/Omaha, NE/Lincoln, NJ/Newark, NJ/Princeton, NV/Las Vegas, NV/Reno, OH/Columbus, OH/Cleveland, OR/Portland, RI/Providence, SD/Sioux Falls, TX/Austin, TX/Dallas, VA/Arlington, VA/Richmond, WA/Seattle, WV/Charleston"
+   "events": 22,
+   "note": "search failed for AK/Anchorage, AR/Little Rock, AR/Fayetteville, CA/San Francisco, CA/Los Angeles, CT/Hartford, CT/New Haven, DE/Wilmington, DE/Dover, GA/Atlanta, GA/Augusta, IA/Des Moines, IL/Chicago, KS/Wichita, KS/Kansas City, LA/New Orleans, LA/Baton Rouge, MD/Baltimore, MD/Columbia, MI/Detroit, MI/Grand Rapids, MO/St. Louis, MO/Kansas City, MT/Billings, MT/Missoula, ND/Fargo, NH/Manchester, NM/Albuquerque, NY/New York, NY/Albany, OK/Oklahoma City, OK/Tulsa, PA/Philadelphia, PA/Pittsburgh, SC/Columbia, SC/Charleston, TN/Nashville, TN/Knoxville, UT/Salt Lake City, VT/Burlington, WI/Milwaukee, WI/Madison, WY/Cheyenne"
   }
  ],
  "events": [
@@ -1358,379 +1358,6 @@
    ],
    "cpe": 1.0,
    "firstSeen": "2026-12-17T20:00-05:00",
-   "seq": 0
-  },
-  {
-   "id": "59a49f99fc70",
-   "title": "Find a Cofounder, Help or Join a Startup - ATL Summit",
-   "start": "2026-12-18T17:00+00:00",
-   "end": "2026-12-19T01:00+00:00",
-   "allDay": false,
-   "tz": null,
-   "venue": "Curiosity Lab at Peachtree Corners",
-   "online": false,
-   "city": "Peachtree Corners",
-   "country": "United States",
-   "metro": "Peachtree Corners",
-   "state": "GA",
-   "format": "In person",
-   "cost": "Check listing",
-   "tags": [
-    "ai"
-   ],
-   "kind": "Meetup",
-   "url": "https://luma.com/aicatl",
-   "about": "Address: Curiosity Lab at Peachtree Corners Peachtree Corners, GA United States",
-   "source": "AI Collective Atlanta",
-   "status": "listed",
-   "cancelReason": null,
-   "rsvp": {
-    "going": 103,
-    "max": 0,
-    "waitlist": 0,
-    "full": false,
-    "left": null,
-    "near": false
-   },
-   "tracks": [],
-   "cpe": 0,
-   "lat": 33.97,
-   "lng": -84.222,
-   "firstSeen": "2026-12-03T07:38-05:00",
-   "seq": 0
-  },
-  {
-   "id": "fa0eafcc9aac",
-   "title": "IEEE Lone Star Section – Advanced Wireless, AI, Quantum & Cybersecurity Consortium Technical Workshop: Invited Speakers - Software Radio Systems (SRS) and OCUDU Roadmap",
-   "start": "2026-12-18T18:30+00:00",
-   "end": "2026-12-19T00:30+00:00",
-   "allDay": false,
-   "tz": null,
-   "venue": "Bldg: San Pedro I",
-   "online": false,
-   "city": "San Antonio",
-   "country": "United States",
-   "metro": "San Antonio",
-   "state": "TX",
-   "format": "In person",
-   "cost": "Check listing",
-   "tags": [
-    "ai",
-    "cyber"
-   ],
-   "kind": "Meetup",
-   "url": "https://events.vtools.ieee.org/m/599556",
-   "about": "",
-   "source": "Cybersecurity conference calendar (Smart Calendars)",
-   "status": "listed",
-   "cancelReason": null,
-   "tracks": [
-    "cpe"
-   ],
-   "cpe": 16.0,
-   "lat": 29.425,
-   "lng": -98.495,
-   "firstSeen": "2026-12-04T05:49-05:00",
-   "seq": 0
-  },
-  {
-   "id": "05937049c665",
-   "title": "Avengers Doomsday Screening- New York",
-   "start": "2026-12-18T23:00+00:00",
-   "end": "2026-12-19T03:00+00:00",
-   "allDay": false,
-   "tz": null,
-   "venue": "AMC 34th Street 14",
-   "online": false,
-   "city": "New York",
-   "country": "United States",
-   "metro": "New York area",
-   "state": "NY",
-   "format": "In person",
-   "cost": "Check listing",
-   "tags": [
-    "ai",
-    "cyber"
-   ],
-   "kind": "Meetup",
-   "url": "https://luma.com/cloudsekevents",
-   "about": "Address: AMC 34th Street 14 New York, NY United States",
-   "source": "CloudSEK Events",
-   "status": "listed",
-   "cancelReason": null,
-   "rsvp": {
-    "going": 34,
-    "max": 0,
-    "waitlist": 0,
-    "full": false,
-    "left": 0,
-    "near": false
-   },
-   "tracks": [],
-   "cpe": 0,
-   "lat": 40.713,
-   "lng": -74.006,
-   "firstSeen": "2026-12-08T02:18-05:00",
-   "seq": 0
-  },
-  {
-   "id": "5bce2a4ab826",
-   "title": "WiCyS Austin Affiliate | Monthly Social",
-   "start": "2026-12-19T09:00-06:00",
-   "end": "2026-12-19T11:00-06:00",
-   "allDay": false,
-   "tz": "America/Chicago",
-   "venue": "Austin",
-   "online": false,
-   "city": "Austin",
-   "country": "United States",
-   "metro": "Austin",
-   "state": "TX",
-   "format": "In person",
-   "cost": "Check listing",
-   "tags": [
-    "cyber"
-   ],
-   "kind": "Meetup",
-   "url": "https://www.wicys.org/event/wicys-austin-affiliate-monthly-social-3/2026-12-19/",
-   "about": "Join the WiCyS Austin Monthly Social! It’s a relaxed, casual, and family-friendly meetup where good conversation and great connections come easy. The hosting spots vary across Austin to better accommodate different…",
-   "source": "WiCyS events",
-   "status": "cancelled",
-   "cancelReason": "No longer listed by the organizer",
-   "tracks": [
-    "women"
-   ],
-   "cpe": 0,
-   "lat": 30.265,
-   "lng": -97.747,
-   "firstSeen": "2026-11-15T12:04-05:00",
-   "seq": 1,
-   "cancelledAt": "2026-12-19T19:01-05:00"
-  },
-  {
-   "id": "549cc22a0b76",
-   "title": "Designing Interfaces for Musical Devices!",
-   "start": "2026-12-19T13:00-08:00",
-   "end": "2026-12-19T15:00-08:00",
-   "allDay": false,
-   "tz": "America/Los_Angeles",
-   "venue": "Location on listing",
-   "online": false,
-   "city": "San Francisco",
-   "country": "United States",
-   "metro": "San Francisco Bay Area",
-   "state": "CA",
-   "format": "In person",
-   "cost": "Check listing",
-   "tags": [
-    "cyber"
-   ],
-   "kind": "Meetup",
-   "url": "https://www.meetup.com/noisebridge/events/317768487/",
-   "about": "Noisebridge Hackerspace Design and layout for musical electronic devices The topic is designing music electronics. Making your own guitar pedals, synth modules, or stand alone musical devices? Lets talk about where to…",
-   "source": "Noisebridge Hackerspace",
-   "status": "cancelled",
-   "cancelReason": "No longer listed by the organizer",
-   "rsvp": {
-    "going": 11,
-    "max": 20,
-    "waitlist": 0,
-    "full": false
-   },
-   "tracks": [
-    "cpe"
-   ],
-   "cpe": 2.0,
-   "lat": 37.788,
-   "lng": -122.408,
-   "firstSeen": "2026-12-09T19:55-05:00",
-   "seq": 1,
-   "cancelledAt": "2026-12-19T19:01-05:00"
-  },
-  {
-   "id": "719c128ffc8f",
-   "title": "Godot Gamedev Meetup",
-   "start": "2026-12-19T14:00-08:00",
-   "end": "2026-12-19T18:00-08:00",
-   "allDay": false,
-   "tz": "America/Los_Angeles",
-   "venue": "Location on listing",
-   "online": false,
-   "city": "San Francisco",
-   "country": "United States",
-   "metro": "San Francisco Bay Area",
-   "state": "CA",
-   "format": "In person",
-   "cost": "Check listing",
-   "tags": [
-    "cyber"
-   ],
-   "kind": "Meetup",
-   "url": "https://www.meetup.com/noisebridge/events/317634702/",
-   "about": "Noisebridge Hackerspace We host TWO meetups every March: our regular meetup on the 3rd Saturday of the month, and an additional meetup for the annual Game Developer's Conference (GDC)! This year's extra meetup for GDC…",
-   "source": "Noisebridge Hackerspace",
-   "status": "listed",
-   "cancelReason": null,
-   "rsvp": {
-    "going": 9,
-    "max": 0,
-    "waitlist": 0,
-    "full": false
-   },
-   "tracks": [],
-   "cpe": 0,
-   "lat": 37.788,
-   "lng": -122.408,
-   "firstSeen": "2026-12-08T02:18-05:00",
-   "seq": 0
-  },
-  {
-   "id": "f96b5a127bd7",
-   "title": "Governing AI Engineering: Identity, Control, and Auditability",
-   "start": "2026-12-19T14:30-05:00",
-   "end": "2026-12-19T16:30-05:00",
-   "allDay": false,
-   "tz": "America/New_York",
-   "venue": "Location on listing",
-   "online": false,
-   "city": "East Brunswick",
-   "country": "United States",
-   "metro": "East Brunswick",
-   "state": "NJ",
-   "format": "In person",
-   "cost": "Check listing",
-   "tags": [
-    "ai",
-    "cyber"
-   ],
-   "kind": "Meetup",
-   "url": "https://www.meetup.com/central-nj-data-science-meetup/events/317695716/",
-   "about": "Central NJ Data Science & AI Meetup Hi everyone, This is a quick reminder for our upcoming Central NJ Data Science & AI Meetup session on Saturday, December 9th at 2:30 PM at the East Brunswick Public Library! Featured…",
-   "source": "Central NJ Data Science & AI",
-   "status": "cancelled",
-   "cancelReason": "No longer listed by the organizer",
-   "rsvp": {
-    "going": 35,
-    "max": 60,
-    "waitlist": 0,
-    "full": false
-   },
-   "tracks": [],
-   "cpe": 0,
-   "lat": 40.428,
-   "lng": -74.416,
-   "firstSeen": "2026-12-13T19:36-05:00",
-   "seq": 1,
-   "cancelledAt": "2026-12-19T19:01-05:00"
-  },
-  {
-   "id": "74529c39491f",
-   "title": "Breaking Models 🚨AI Security",
-   "start": "2026-12-19T14:30-08:00",
-   "end": "2026-12-19T16:30-08:00",
-   "allDay": false,
-   "tz": "America/Los_Angeles",
-   "venue": "Location on listing",
-   "online": false,
-   "city": "San Francisco",
-   "country": "United States",
-   "metro": "San Francisco Bay Area",
-   "state": "CA",
-   "format": "In person",
-   "cost": "Free",
-   "tags": [
-    "ai",
-    "cyber"
-   ],
-   "kind": "Meetup",
-   "url": "https://www.meetup.com/bay-area-ai-security-research/events/317729538/",
-   "about": "Breaking Models 🚨 AI Security Research Breaking Models 🚨 AI Security A free AI security meetup. Each session breaks down real attacks on AI models and agents: how they work, and what actually stops them. Many sessions…",
-   "source": "Bay Area AI Security Research",
-   "status": "listed",
-   "cancelReason": null,
-   "rsvp": {
-    "going": 3,
-    "max": 0,
-    "waitlist": 0,
-    "full": false
-   },
-   "tracks": [
-    "ai"
-   ],
-   "cpe": 0,
-   "lat": 37.788,
-   "lng": -122.408,
-   "firstSeen": "2026-12-06T21:53-05:00",
-   "seq": 0
-  },
-  {
-   "id": "eba1acb1d701",
-   "title": "ESFP 9th Annual  Dinner Gala - AI & Cybersecurity:  the Future of Finance",
-   "start": "2026-12-19T17:00:00-05:00",
-   "end": "2026-12-19T22:00:00-05:00",
-   "allDay": false,
-   "tz": "America/New_York",
-   "venue": "Hotel Belvoir Springfield",
-   "online": false,
-   "city": "Springfield",
-   "country": "United States",
-   "metro": "Springfield",
-   "state": "VA",
-   "format": "In person",
-   "cost": "Check listing",
-   "tags": [
-    "cyber",
-    "ai"
-   ],
-   "kind": "Event",
-   "url": "https://www.eventbrite.com/e/esfp-9th-annual-dinner-gala-ai-cybersecurity-the-future-of-finance-tickets-2005159453904",
-   "about": "ESFP's  9th annual conference. Theme: AI & Cybersecurity:  Navigating Risks and Opportunities and the Future of Finance",
-   "source": "Eventbrite",
-   "status": "listed",
-   "cancelReason": null,
-   "tracks": [],
-   "changes": [
-    "Now Dec 19 at 5:00 PM (was Dec 19 at 5:30 PM)",
-    "New venue: Hotel Belvoir Springfield"
-   ],
-   "changedAt": "2026-12-12T15:07-05:00",
-   "cpe": 0,
-   "lat": 38.779,
-   "lng": -77.186,
-   "firstSeen": "2026-11-26T18:39-05:00",
-   "seq": 1
-  },
-  {
-   "id": "eba35d9d11d6",
-   "title": "Cyber Christmas | STL Vintage Nightfest",
-   "start": "2026-12-19T19:00:00-06:00",
-   "end": "2026-12-20T03:00:00-06:00",
-   "allDay": false,
-   "tz": "America/Chicago",
-   "venue": "7147 Manchester Ave",
-   "online": false,
-   "city": "St. Louis",
-   "country": "United States",
-   "metro": "St. Louis",
-   "state": "MO",
-   "format": "In person",
-   "cost": "Check listing",
-   "tags": [
-    "cyber"
-   ],
-   "kind": "Conference",
-   "url": "https://www.eventbrite.com/e/cyber-christmas-stl-vintage-nightfest-tickets-2006235196479",
-   "about": "Get ready to mix retro vibes with holiday cheer at the coolest vintage nightfest this Christmas season!",
-   "source": "Eventbrite",
-   "status": "listed",
-   "cancelReason": null,
-   "tracks": [
-    "cpe"
-   ],
-   "cpe": 16.0,
-   "lat": 38.625,
-   "lng": -90.19,
-   "firstSeen": "2026-12-13T04:17-05:00",
    "seq": 0
   },
   {
@@ -1873,7 +1500,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 4,
+    "going": 6,
     "max": 0,
     "waitlist": 0,
     "full": false
@@ -1991,11 +1618,11 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 80,
+    "going": 84,
     "max": 0,
     "waitlist": 0,
     "full": false,
-    "left": 20,
+    "left": 16,
     "near": false
    },
    "tracks": [],
@@ -2095,16 +1722,16 @@
    ],
    "kind": "Meetup",
    "url": "https://luma.com/mct-dec21",
-   "about": "Address: Innovation park muscat AI Studio - Innovation park muscat Sib, Oman",
+   "about": "Address: Innovation park muscat AI Studio - Innovation park muscat - Coming from Al Khoudh, follow Mazoun Street east, then the road south to the gate SQU Cultural Center Gate : - Drive south 380 m, then turn right - At…",
    "source": "AI Builders",
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
     "going": 0,
     "max": 0,
-    "waitlist": 0,
-    "full": false,
-    "left": null,
+    "waitlist": 1,
+    "full": true,
+    "left": 0,
     "near": false
    },
    "tracks": [],
@@ -2139,7 +1766,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 3,
+    "going": 4,
     "max": 10,
     "waitlist": 0,
     "full": false
@@ -2177,7 +1804,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 3,
+    "going": 4,
     "max": 0,
     "waitlist": 0,
     "full": false
@@ -2251,7 +1878,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 14,
+    "going": 18,
     "max": 0,
     "waitlist": 0,
     "full": false
@@ -2371,7 +1998,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 5,
+    "going": 6,
     "max": 0,
     "waitlist": 0,
     "full": false
@@ -2411,7 +2038,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 6,
+    "going": 8,
     "max": 0,
     "waitlist": 0,
     "full": false
@@ -2490,7 +2117,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 3,
+    "going": 4,
     "max": 0,
     "waitlist": 0,
     "full": false
@@ -2939,7 +2566,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 9,
+    "going": 10,
     "max": 15,
     "waitlist": 0,
     "full": false
@@ -3042,7 +2669,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 1,
+    "going": 2,
     "max": 0,
     "waitlist": 0,
     "full": false
@@ -3240,7 +2867,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 3,
+    "going": 4,
     "max": 9,
     "waitlist": 0,
     "full": false
@@ -3407,6 +3034,43 @@
    ],
    "changedAt": "2026-12-07T21:43-05:00",
    "cancelledAt": "2026-12-09T01:10-05:00"
+  },
+  {
+   "id": "eac5720733c6",
+   "title": "Soldering & Electronics Free Day",
+   "start": "2026-12-28T19:30-08:00",
+   "end": "2026-12-28T21:30-08:00",
+   "allDay": false,
+   "tz": "America/Los_Angeles",
+   "venue": "Location on listing",
+   "online": false,
+   "city": "San Francisco",
+   "country": "United States",
+   "metro": "San Francisco Bay Area",
+   "state": "CA",
+   "format": "In person",
+   "cost": "Free",
+   "tags": [
+    "cyber"
+   ],
+   "kind": "Meetup",
+   "url": "https://www.meetup.com/noisebridge/events/317172035/",
+   "about": "Noisebridge Hackerspace This is a free. We'll have soldering kits for you to do. Or you can finish up your kits from previous classes or work on your own projects. This will be a lot of fun. See you there!",
+   "source": "Noisebridge Hackerspace",
+   "status": "listed",
+   "cancelReason": null,
+   "rsvp": {
+    "going": 7,
+    "max": 0,
+    "waitlist": 0,
+    "full": false
+   },
+   "tracks": [],
+   "cpe": 0,
+   "lat": 37.788,
+   "lng": -122.408,
+   "firstSeen": "2026-12-20T10:41-05:00",
+   "seq": 0
   },
   {
    "id": "456e7a66eb2d",
@@ -5111,7 +4775,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 3,
+    "going": 4,
     "max": 0,
     "waitlist": 0,
     "full": false
@@ -6313,6 +5977,46 @@
    "seq": 0
   },
   {
+   "id": "875670f5cc17",
+   "title": "⚡ Seattle 2600 Monthly Meetup (January 8, 2027) ⚡",
+   "start": "2027-01-08T18:00-08:00",
+   "end": "2027-01-08T20:00-08:00",
+   "allDay": false,
+   "tz": "America/Los_Angeles",
+   "venue": "Location on listing",
+   "online": false,
+   "city": "Seattle",
+   "country": "United States",
+   "metro": "Seattle",
+   "state": "WA",
+   "format": "In person",
+   "cost": "Check listing",
+   "tags": [
+    "cyber"
+   ],
+   "kind": "Meetup",
+   "url": "https://www.meetup.com/seattle-2600/events/317892164/",
+   "about": "Seattle 2600 Looking for your community of tech enthusiasts, privacy advocates, and hardware tinkerers? Look no further. Born from the global legacy of 2600 Magazine —the legendary, anarchist-flavored quarterly by and…",
+   "source": "Seattle 2600",
+   "status": "listed",
+   "cancelReason": null,
+   "rsvp": {
+    "going": 1,
+    "max": 10,
+    "waitlist": 0,
+    "full": false
+   },
+   "tracks": [
+    "grc",
+    "red"
+   ],
+   "cpe": 0,
+   "lat": 47.604,
+   "lng": -122.33,
+   "firstSeen": "2026-12-20T10:41-05:00",
+   "seq": 0
+  },
+  {
    "id": "9de7e769d0a5",
    "title": "AI Conf Asia",
    "start": "2027-01-09",
@@ -6479,6 +6183,12 @@
    "source": "Atlanta White Hat Hacking, The Acropolis Guard Meetup",
    "status": "listed",
    "cancelReason": null,
+   "rsvp": {
+    "going": 1,
+    "max": 0,
+    "waitlist": 0,
+    "full": false
+   },
    "tracks": [],
    "cpe": 0,
    "lat": 33.946,
@@ -6903,11 +6613,11 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 30,
+    "going": 32,
     "max": 0,
     "waitlist": 0,
     "full": false,
-    "left": 270,
+    "left": 268,
     "near": false
    },
    "tracks": [],
@@ -7112,11 +6822,11 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 49,
+    "going": 52,
     "max": 0,
     "waitlist": 0,
     "full": false,
-    "left": 551,
+    "left": 548,
     "near": false
    },
    "tracks": [],
@@ -9949,7 +9659,7 @@
     "max": 0,
     "waitlist": 0,
     "full": false,
-    "left": 1010,
+    "left": 1008,
     "near": false
    },
    "tracks": [],
@@ -12155,11 +11865,11 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 4,
+    "going": 5,
     "max": 0,
     "waitlist": 0,
     "full": false,
-    "left": 296,
+    "left": 295,
     "near": false
    },
    "tracks": [],
@@ -12228,11 +11938,11 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 5,
+    "going": 6,
     "max": 0,
     "waitlist": 0,
     "full": false,
-    "left": 595,
+    "left": 594,
     "near": false
    },
    "tracks": [],
@@ -15000,11 +14710,11 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 1,
+    "going": 2,
     "max": 0,
     "waitlist": 0,
     "full": false,
-    "left": 599,
+    "left": 598,
     "near": false
    },
    "tracks": [],
