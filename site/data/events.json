@@ -1,13 +1,13 @@
 {
- "generatedAt": "2026-12-19T10:28-05:00",
+ "generatedAt": "2026-12-19T19:01-05:00",
  "baselineAt": "2026-11-25T12:56-05:00",
  "scraperVersion": "2.6",
  "windowDays": 180,
  "count": 558,
  "changes": {
-  "new": 124,
+  "new": 112,
   "updated": 13,
-  "cancelled": 21
+  "cancelled": 22
  },
  "sources": [
   {
@@ -399,7 +399,7 @@
   {
    "source": "STL Cyber (St. Louis)",
    "ok": true,
-   "events": 0
+   "events": 1
   },
   {
    "source": "Central FL CitySec (CitrusSec / CigarCitySec)",
@@ -819,7 +819,7 @@
   {
    "source": "Central NJ Data Science & AI",
    "ok": true,
-   "events": 1
+   "events": 0
   },
   {
    "source": "NJ SQL Data Platform User Group",
@@ -1290,7 +1290,7 @@
    "source": "Eventbrite",
    "ok": true,
    "events": 24,
-   "note": "search failed for AK/Anchorage, AR/Little Rock, AR/Fayetteville, CA/San Francisco, CA/Los Angeles, CT/Hartford, CT/New Haven, DE/Wilmington, DE/Dover, GA/Atlanta, GA/Augusta, IA/Des Moines, IL/Chicago, KS/Wichita, KS/Kansas City, LA/New Orleans, LA/Baton Rouge, MD/Baltimore, MD/Columbia, MI/Detroit, MI/Grand Rapids, MO/St. Louis, MO/Kansas City, MT/Billings, MT/Missoula, ND/Fargo, NH/Manchester, NM/Albuquerque, NY/New York, NY/Albany, OK/Oklahoma City, OK/Tulsa, PA/Philadelphia, PA/Pittsburgh, SC/Columbia, SC/Charleston, TN/Nashville, TN/Knoxville, UT/Salt Lake City, VT/Burlington, WI/Milwaukee, WI/Madison, WY/Cheyenne"
+   "note": "search failed for AL/Huntsville, AL/Birmingham, AZ/Phoenix, AZ/Tucson, CO/Denver, CO/Colorado Springs, DC/Washington, FL/Miami, FL/Tampa, HI/Honolulu, ID/Boise, IN/Indianapolis, KY/Louisville, KY/Lexington, MA/Boston, ME/Portland, MN/Minneapolis, MS/Jackson, NC/Charlotte, NC/Raleigh, NE/Omaha, NE/Lincoln, NJ/Newark, NJ/Princeton, NV/Las Vegas, NV/Reno, OH/Columbus, OH/Cleveland, OR/Portland, RI/Providence, SD/Sioux Falls, TX/Austin, TX/Dallas, VA/Arlington, VA/Richmond, WA/Seattle, WV/Charleston"
   }
  ],
  "events": [
@@ -1495,8 +1495,8 @@
    "url": "https://www.wicys.org/event/wicys-austin-affiliate-monthly-social-3/2026-12-19/",
    "about": "Join the WiCyS Austin Monthly Social! It’s a relaxed, casual, and family-friendly meetup where good conversation and great connections come easy. The hosting spots vary across Austin to better accommodate different…",
    "source": "WiCyS events",
-   "status": "listed",
-   "cancelReason": null,
+   "status": "cancelled",
+   "cancelReason": "No longer listed by the organizer",
    "tracks": [
     "women"
    ],
@@ -1504,7 +1504,8 @@
    "lat": 30.265,
    "lng": -97.747,
    "firstSeen": "2026-11-15T12:04-05:00",
-   "seq": 0
+   "seq": 1,
+   "cancelledAt": "2026-12-19T19:01-05:00"
   },
   {
    "id": "549cc22a0b76",
@@ -1528,8 +1529,8 @@
    "url": "https://www.meetup.com/noisebridge/events/317768487/",
    "about": "Noisebridge Hackerspace Design and layout for musical electronic devices The topic is designing music electronics. Making your own guitar pedals, synth modules, or stand alone musical devices? Lets talk about where to…",
    "source": "Noisebridge Hackerspace",
-   "status": "listed",
-   "cancelReason": null,
+   "status": "cancelled",
+   "cancelReason": "No longer listed by the organizer",
    "rsvp": {
     "going": 11,
     "max": 20,
@@ -1543,7 +1544,8 @@
    "lat": 37.788,
    "lng": -122.408,
    "firstSeen": "2026-12-09T19:55-05:00",
-   "seq": 0
+   "seq": 1,
+   "cancelledAt": "2026-12-19T19:01-05:00"
   },
   {
    "id": "719c128ffc8f",
@@ -1570,7 +1572,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 8,
+    "going": 9,
     "max": 0,
     "waitlist": 0,
     "full": false
@@ -1605,8 +1607,8 @@
    "url": "https://www.meetup.com/central-nj-data-science-meetup/events/317695716/",
    "about": "Central NJ Data Science & AI Meetup Hi everyone, This is a quick reminder for our upcoming Central NJ Data Science & AI Meetup session on Saturday, December 9th at 2:30 PM at the East Brunswick Public Library! Featured…",
    "source": "Central NJ Data Science & AI",
-   "status": "listed",
-   "cancelReason": null,
+   "status": "cancelled",
+   "cancelReason": "No longer listed by the organizer",
    "rsvp": {
     "going": 35,
     "max": 60,
@@ -1618,7 +1620,8 @@
    "lat": 40.428,
    "lng": -74.416,
    "firstSeen": "2026-12-13T19:36-05:00",
-   "seq": 0
+   "seq": 1,
+   "cancelledAt": "2026-12-19T19:01-05:00"
   },
   {
    "id": "74529c39491f",
@@ -1646,7 +1649,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 1,
+    "going": 3,
     "max": 0,
     "waitlist": 0,
     "full": false
@@ -1870,7 +1873,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 3,
+    "going": 4,
     "max": 0,
     "waitlist": 0,
     "full": false
@@ -1923,6 +1926,45 @@
    "lng": -122.408,
    "firstSeen": "2026-12-08T02:18-05:00",
    "seq": 2
+  },
+  {
+   "id": "fdd3e6228983",
+   "title": "Cellular Core on Kubernetes: Live Open5GS 5G Demo with Simulated and Real Phones",
+   "start": "2026-12-20T15:30-06:00",
+   "end": "2026-12-20T17:00-06:00",
+   "allDay": false,
+   "tz": "America/Chicago",
+   "venue": "Online",
+   "online": true,
+   "city": "Online",
+   "country": "Online",
+   "metro": "Online",
+   "state": "",
+   "format": "Online",
+   "cost": "Check listing",
+   "tags": [
+    "cyber",
+    "it"
+   ],
+   "kind": "Meetup",
+   "url": "https://www.meetup.com/stl-cyber-meetup/events/317890970/",
+   "about": "STL CYBER Meetup Can a full 5G core run as just another workload on Kubernetes? Join me online and watch one come up live, from Helm install to a phone browsing the internet through it. In this session I'll deploy the…",
+   "source": "STL Cyber (St. Louis)",
+   "status": "listed",
+   "cancelReason": null,
+   "rsvp": {
+    "going": 1,
+    "max": 0,
+    "waitlist": 0,
+    "full": false
+   },
+   "tracks": [
+    "cpe",
+    "cloud"
+   ],
+   "cpe": 1.5,
+   "firstSeen": "2026-12-19T19:01-05:00",
+   "seq": 0
   },
   {
    "id": "6db6daa6463a",
@@ -2209,7 +2251,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 13,
+    "going": 14,
     "max": 0,
     "waitlist": 0,
     "full": false
@@ -2369,7 +2411,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 4,
+    "going": 6,
     "max": 0,
     "waitlist": 0,
     "full": false
@@ -2385,7 +2427,7 @@
    "id": "dac5dda4fed8",
    "title": "The Future We're Building: People, Community & Artificial Intelligence (w/ The AI Collective)",
    "start": "2026-12-22T23:30+00:00",
-   "end": "2026-12-23T02:00+00:00",
+   "end": "2026-12-23T00:30+00:00",
    "allDay": false,
    "tz": null,
    "venue": "Online",
@@ -2416,7 +2458,11 @@
    "tracks": [],
    "cpe": 0,
    "firstSeen": "2026-12-19T10:28-05:00",
-   "seq": 0
+   "seq": 1,
+   "changes": [
+    "Now Dec 22 at 11:30 PM (was Dec 22 at 11:30 PM)"
+   ],
+   "changedAt": "2026-12-19T19:01-05:00"
   },
   {
    "id": "058241cdaa98",
@@ -2591,7 +2637,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 1,
+    "going": 2,
     "max": 0,
     "waitlist": 0,
     "full": false
@@ -2667,7 +2713,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 1,
+    "going": 2,
     "max": 0,
     "waitlist": 0,
     "full": false
@@ -2817,7 +2863,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 1,
+    "going": 2,
     "max": 0,
     "waitlist": 0,
     "full": false
@@ -2867,39 +2913,6 @@
    "lng": -75.164,
    "firstSeen": "2026-12-05T13:47-05:00",
    "seq": 0
-  },
-  {
-   "id": "4b56132467ac",
-   "title": "Study Hall / Work on CTFs",
-   "start": "2026-12-26T11:00-05:00",
-   "end": "2026-12-26T13:00-05:00",
-   "allDay": false,
-   "tz": "America/New_York",
-   "venue": "Location on listing",
-   "online": false,
-   "city": "Philadelphia",
-   "country": "United States",
-   "metro": "Philadelphia area",
-   "state": "PA",
-   "format": "In person",
-   "cost": "Check listing",
-   "tags": [
-    "cyber"
-   ],
-   "kind": "Meetup",
-   "url": "https://www.meetup.com/dc_215/events/pplcztyjcqbjc/",
-   "about": "DC215 Time to get together and work on or just discuss the CTF.",
-   "source": "DC215 (DEF CON Philly)",
-   "status": "cancelled",
-   "cancelReason": "No longer listed by the organizer",
-   "tracks": [
-    "red"
-   ],
-   "lat": 39.953,
-   "lng": -75.164,
-   "firstSeen": "2026-11-15T17:32-05:00",
-   "seq": 1,
-   "cancelledAt": "2026-12-05T13:47-05:00"
   },
   {
    "id": "2b7293562c04",
@@ -3280,6 +3293,44 @@
    "seq": 0
   },
   {
+   "id": "7e14674872d7",
+   "title": "All things software infrastructure",
+   "start": "2026-12-28T19:00-08:00",
+   "end": "2026-12-28T20:30-08:00",
+   "allDay": false,
+   "tz": "America/Los_Angeles",
+   "venue": "Location on listing",
+   "online": false,
+   "city": "San Francisco",
+   "country": "United States",
+   "metro": "San Francisco Bay Area",
+   "state": "CA",
+   "format": "In person",
+   "cost": "Check listing",
+   "tags": [
+    "cyber",
+    "it"
+   ],
+   "kind": "Meetup",
+   "url": "https://www.meetup.com/noisebridge/events/317735144/",
+   "about": "Noisebridge Hackerspace Bring a laptop if you can. Meeting format: Introductions. Background & goals/interests for the meeting. Lesson or Demo Questions & Discussion Readings & Exercises, for future meetings Find past…",
+   "source": "Noisebridge Hackerspace",
+   "status": "listed",
+   "cancelReason": null,
+   "rsvp": {
+    "going": 4,
+    "max": 0,
+    "waitlist": 0,
+    "full": false
+   },
+   "tracks": [],
+   "cpe": 0,
+   "lat": 37.788,
+   "lng": -122.408,
+   "firstSeen": "2026-12-19T19:01-05:00",
+   "seq": 0
+  },
+  {
    "id": "e189e1394fee",
    "title": "DC608 Coding Night",
    "start": "2026-12-28T19:30-06:00",
@@ -3595,7 +3646,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 1,
+    "going": 2,
     "max": 0,
     "waitlist": 0,
     "full": false
@@ -5838,7 +5889,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 1,
+    "going": 2,
     "max": 0,
     "waitlist": 0,
     "full": false
@@ -6389,6 +6440,12 @@
    "source": "Bay Area AI Security Research",
    "status": "listed",
    "cancelReason": null,
+   "rsvp": {
+    "going": 2,
+    "max": 0,
+    "waitlist": 0,
+    "full": false
+   },
    "tracks": [
     "ai"
    ],
@@ -6846,11 +6903,11 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 27,
+    "going": 30,
     "max": 0,
     "waitlist": 0,
     "full": false,
-    "left": 273,
+    "left": 270,
     "near": false
    },
    "tracks": [],
@@ -7015,7 +7072,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 52,
+    "going": 53,
     "max": 0,
     "waitlist": 0,
     "full": false,
@@ -7055,11 +7112,11 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 45,
+    "going": 49,
     "max": 0,
     "waitlist": 0,
     "full": false,
-    "left": 555,
+    "left": 551,
     "near": false
    },
    "tracks": [],
@@ -10017,35 +10074,6 @@
    "seq": 2
   },
   {
-   "id": "a6cc2fdbc6cf",
-   "title": "AI Barcelona Community Virtual Gathering 2027 (w/ The AI Collective)",
-   "start": "2027-01-27T18:00+00:00",
-   "end": "2027-01-27T19:30+00:00",
-   "allDay": false,
-   "tz": null,
-   "venue": "Online",
-   "online": true,
-   "city": "Online",
-   "country": "Online",
-   "metro": "Online",
-   "state": "",
-   "format": "Online",
-   "cost": "Check listing",
-   "tags": [
-    "ai"
-   ],
-   "kind": "Meetup",
-   "url": "https://luma.com/event/evt-GMPJKjpY1TpmEiz",
-   "about": "",
-   "source": "The AI Collective",
-   "status": "listed",
-   "cancelReason": null,
-   "tracks": [],
-   "cpe": 0,
-   "firstSeen": "2026-12-03T07:38-05:00",
-   "seq": 0
-  },
-  {
    "id": "08fcd68509d7",
    "title": "AI Builders Lisbon - Jan 27",
    "start": "2027-01-27T18:00+00:00",
@@ -10746,11 +10774,7 @@
    "lat": 25.774,
    "lng": -80.194,
    "firstSeen": "2026-11-29T13:43-05:00",
-   "seq": 1,
-   "changes": [
-    "Now Feb 2 at 7:00 PM (was Dec 14 at 7:00 PM)"
-   ],
-   "changedAt": "2026-12-12T13:13-05:00"
+   "seq": 1
   },
   {
    "id": "b025929dd1df",
@@ -12144,6 +12168,39 @@
    "lng": -122.178,
    "firstSeen": "2026-12-10T22:31-05:00",
    "seq": 0
+  },
+  {
+   "id": "a6cc2fdbc6cf",
+   "title": "AI Barcelona Community Virtual Gathering 2027 (w/ The AI Collective)",
+   "start": "2027-02-09T18:00+00:00",
+   "end": "2027-02-09T19:30+00:00",
+   "allDay": false,
+   "tz": null,
+   "venue": "Online",
+   "online": true,
+   "city": "Online",
+   "country": "Online",
+   "metro": "Online",
+   "state": "",
+   "format": "Online",
+   "cost": "Check listing",
+   "tags": [
+    "ai"
+   ],
+   "kind": "Meetup",
+   "url": "https://luma.com/event/evt-GMPJKjpY1TpmEiz",
+   "about": "",
+   "source": "The AI Collective",
+   "status": "listed",
+   "cancelReason": null,
+   "tracks": [],
+   "cpe": 0,
+   "firstSeen": "2026-12-03T07:38-05:00",
+   "seq": 1,
+   "changes": [
+    "Now Feb 9 at 6:00 PM (was Jan 27 at 6:00 PM)"
+   ],
+   "changedAt": "2026-12-19T19:01-05:00"
   },
   {
    "id": "311904f6be3d",
@@ -17433,16 +17490,19 @@
    "url": "https://www.wicys.org/event/wicys-rsac-meet-up-2027/",
    "about": "We are pleased to announce that Women in CyberSecurity (WiCyS) will be at RSAC and is hosting a meetup on Tuesday, April 6th, at 6:30 p.m. This meetup is an opportunity to kick back and network while enjoying some…",
    "source": "WiCyS events",
-   "status": "cancelled",
-   "cancelReason": "No longer listed by the organizer",
+   "status": "listed",
+   "cancelReason": null,
    "tracks": [
     "cpe",
     "women"
    ],
    "cpe": 3.0,
    "firstSeen": "2026-12-10T22:31-05:00",
-   "seq": 1,
-   "cancelledAt": "2026-12-18T19:54-05:00"
+   "seq": 2,
+   "changes": [
+    "Back on after being cancelled"
+   ],
+   "changedAt": "2026-12-19T19:01-05:00"
   },
   {
    "id": "fa0cfb696a00",
