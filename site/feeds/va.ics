@@ -8,7 +8,7 @@ REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
 UID:e5d8f12393f1@the-lineup
-DTSTAMP:20261221T004633Z
+DTSTAMP:20261221T195433Z
 SEQUENCE:0
 DTSTART:20270105T223000Z
 DTEND:20270106T003000Z
@@ -20,7 +20,7 @@ URL:https://www.meetup.com/issa-hampton-roads/events/317829733/
 END:VEVENT
 BEGIN:VEVENT
 UID:eb88e1606694@the-lineup
-DTSTAMP:20261221T004633Z
+DTSTAMP:20261221T195433Z
 SEQUENCE:0
 DTSTART:20270108T130000Z
 DTEND:20270108T203000Z
@@ -32,7 +32,7 @@ URL:https://www.eventbrite.com/e/critical-infrastructure-security-summit-tickets
 END:VEVENT
 BEGIN:VEVENT
 UID:08896ffe92be@the-lineup
-DTSTAMP:20261221T004633Z
+DTSTAMP:20261221T195433Z
 SEQUENCE:0
 DTSTART:20270111T233000Z
 DTEND:20270112T013000Z
@@ -44,7 +44,7 @@ URL:https://www.meetup.com/nova-hackers/events/317829699/
 END:VEVENT
 BEGIN:VEVENT
 UID:ebda7cf16f88@the-lineup
-DTSTAMP:20261221T004633Z
+DTSTAMP:20261221T195433Z
 SEQUENCE:0
 DTSTART:20270112T230000Z
 DTEND:20270113T010000Z
@@ -55,8 +55,32 @@ STATUS:CONFIRMED
 URL:https://www.eventbrite.com/e/free-party-trivia-night-to-support-cyber-bytes-foundation-tickets-2006265503127
 END:VEVENT
 BEGIN:VEVENT
+UID:eb4b8a3315fb@the-lineup
+DTSTAMP:20261221T195433Z
+SEQUENCE:0
+DTSTART:20270121T230000Z
+DTEND:20270122T010000Z
+SUMMARY:Pull Up a Chair: Women in Cyber & Tech Social
+LOCATION:Keagan's Irish Pub & Kitchen\, Virginia Beach\, United States
+DESCRIPTION:A casual\, fun in-person social for women in cyber and tech to connect with fellow professionals. https://www.eventbrite.com/e/pull-up-a-chair-women-in-cyber-tech-social-tickets-2005304830730
+STATUS:CONFIRMED
+URL:https://www.eventbrite.com/e/pull-up-a-chair-women-in-cyber-tech-social-tickets-2005304830730
+END:VEVENT
+BEGIN:VEVENT
+UID:eb9da9c21fad@the-lineup
+DTSTAMP:20261221T195433Z
+SEQUENCE:0
+DTSTART:20270130T220000Z
+DTEND:20270131T030000Z
+SUMMARY:ESFP 9th Annual  Dinner Gala - AI & Cybersecurity:  the Future of Finance
+LOCATION:Hotel Belvoir Springfield\, Springfield\, United States
+DESCRIPTION:ESFP's  9th annual conference. Theme: AI & Cybersecurity:  Navigating Risks and Opportunities and the Future of Finance https://www.eventbrite.com/e/esfp-9th-annual-dinner-gala-ai-cybersecurity-the-future-of-finance-tickets-2007607251332
+STATUS:CONFIRMED
+URL:https://www.eventbrite.com/e/esfp-9th-annual-dinner-gala-ai-cybersecurity-the-future-of-finance-tickets-2007607251332
+END:VEVENT
+BEGIN:VEVENT
 UID:697a2d8567a3@the-lineup
-DTSTAMP:20261221T004633Z
+DTSTAMP:20261221T195433Z
 SEQUENCE:0
 DTSTART:20270208T233000Z
 DTEND:20270209T013000Z
@@ -65,5 +89,17 @@ LOCATION:2310 Colts Neck Rd\, Reston\, United States
 DESCRIPTION:NoVA Hackers Inflow 6:00 PM - Talks Start \\~6:30 PM Reston Community Center - 2310 Colts Neck Rd\, Reston\, VA 20191 NoVA Hackers is a group located in the Northern Virginia area and is made up of Information Security… https://www.meetup.com/nova-hackers/events/317829701/
 STATUS:CONFIRMED
 URL:https://www.meetup.com/nova-hackers/events/317829701/
+END:VEVENT
+BEGIN:VEVENT
+UID:ebe68d0935d7@the-lineup
+DTSTAMP:20261221T195433Z
+SEQUENCE:0
+DTSTART:20270313T150000Z
+DTEND:20270313T200000Z
+SUMMARY:Jerusalem Baptist Church Safety & Security Conference
+LOCATION:21180 Bagby Rd\, Bowling Green\, United States
+DESCRIPTION:Join us at Jerusalem Baptist Church in Sparta\, VA\, as we provide practical safety & security training for Church's in Rural Areas. https://www.eventbrite.com/e/jerusalem-baptist-church-safety-security-conference-tickets-2004871075356
+STATUS:CONFIRMED
+URL:https://www.eventbrite.com/e/jerusalem-baptist-church-safety-security-conference-tickets-2004871075356
 END:VEVENT
 END:VCALENDAR

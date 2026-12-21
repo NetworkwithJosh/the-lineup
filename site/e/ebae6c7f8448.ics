@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Lineup//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ebae6c7f8448@the-lineup
+DTSTAMP:20261221T195433Z
+SEQUENCE:0
+DTSTART:20270416T200000Z
+DTEND:20270417T223000Z
+SUMMARY:Technology & National Security Conference 2027
+LOCATION:Klarman Hall\, Harvard Business School\, Boston\, United States
+DESCRIPTION:Fri 4/16: MIT Samberg Center\, Cambridge · Sat 4/17: HBS Klarman Hall\, Boston. An MIT Sloan & HBS student-led conference. https://www.eventbrite.com/e/technology-national-security-conference-2027-tickets-2002745615047
+STATUS:CONFIRMED
+URL:https://www.eventbrite.com/e/technology-national-security-conference-2027-tickets-2002745615047
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Tomorrow
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Lineup//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2e7ee110321b@the-lineup
+DTSTAMP:20261221T195433Z
+SEQUENCE:0
+DTSTART:20261222T000000Z
+DTEND:20261222T020000Z
+SUMMARY:Shakespeare Night Presents: Wilde's "The Importance of Being Earnest" (cont'd)
+LOCATION:Online
+DESCRIPTION:Hack Manhattan We will continue doing Oscar Wilde's 1895 play\, "The Importance of Being Earnest". You can find the text\, e.g.\, at Projcect Gutenberg: Here's a snippet to whet your appetite ... ALGERNON. ... Where have… https://www.meetup.com/hackmanhattan/events/317904047/
+STATUS:CONFIRMED
+URL:https://www.meetup.com/hackmanhattan/events/317904047/
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Tomorrow
+END:VALARM
+END:VEVENT
+END:VCALENDAR

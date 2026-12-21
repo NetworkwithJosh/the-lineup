@@ -1,13 +1,13 @@
 {
- "generatedAt": "2026-12-20T19:44-05:00",
+ "generatedAt": "2026-12-21T14:49-05:00",
  "baselineAt": "2026-11-25T12:56-05:00",
  "scraperVersion": "2.6",
  "windowDays": 180,
  "count": 564,
  "changes": {
   "updated": 13,
-  "new": 108,
-  "cancelled": 21
+  "new": 107,
+  "cancelled": 26
  },
  "sources": [
   {
@@ -99,7 +99,7 @@
   {
    "source": "Microsoft Reactor New York",
    "ok": true,
-   "events": 7
+   "events": 8
   },
   {
    "source": "AWS New York",
@@ -114,7 +114,7 @@
   {
    "source": "NJ Business and Tech",
    "ok": true,
-   "events": 7
+   "events": 6
   },
   {
    "source": "DC215 (DEF CON Philly)",
@@ -1274,7 +1274,7 @@
   {
    "source": "AI Collective Atlanta",
    "ok": true,
-   "events": 2
+   "events": 1
   },
   {
    "source": "North Jersey Tech Collective",
@@ -1319,13 +1319,13 @@
   {
    "source": "ISACA chapters",
    "ok": true,
-   "events": 28
+   "events": 25
   },
   {
    "source": "Eventbrite",
    "ok": true,
-   "events": 22,
-   "note": "search failed for AL/Huntsville, AL/Birmingham, AZ/Phoenix, AZ/Tucson, CO/Denver, CO/Colorado Springs, DC/Washington, FL/Miami, FL/Tampa, HI/Honolulu, ID/Boise, IN/Indianapolis, KY/Louisville, KY/Lexington, MA/Boston, ME/Portland, MN/Minneapolis, MS/Jackson, NC/Charlotte, NC/Raleigh, NE/Omaha, NE/Lincoln, NJ/Newark, NJ/Princeton, NV/Las Vegas, NV/Reno, OH/Columbus, OH/Cleveland, OR/Portland, RI/Providence, SD/Sioux Falls, TX/Austin, TX/Dallas, VA/Arlington, VA/Richmond, WA/Seattle, WV/Charleston"
+   "events": 27,
+   "note": "search failed for WA/Seattle, WV/Charleston"
   }
  ],
  "events": [
@@ -1362,10 +1362,10 @@
    "seq": 0
   },
   {
-   "id": "2749c662ce93",
+   "id": "43f0e1123ba9",
    "title": "WiCyS | Share your Experience to Build a Global Benchmark for Workforce Planning with SANS Survey",
    "start": "2026-11-17",
-   "end": "2026-12-21",
+   "end": "2027-01-19",
    "allDay": true,
    "tz": null,
    "venue": "Online",
@@ -1392,245 +1392,7 @@
     "leaders"
    ],
    "cpe": 1.0,
-   "firstSeen": "2026-12-17T20:00-05:00",
-   "seq": 0
-  },
-  {
-   "id": "5e54c576e6ba",
-   "title": "First Discussion at Cafe Intermezzo (Dunwoody): The Apple FBI iPhone case",
-   "start": "2026-12-20T09:30-05:00",
-   "end": "2026-12-20T11:15-05:00",
-   "allDay": false,
-   "tz": "America/New_York",
-   "venue": "Location on listing",
-   "online": false,
-   "city": "Dunwoody",
-   "country": "United States",
-   "metro": "Dunwoody",
-   "state": "GA",
-   "format": "In person",
-   "cost": "Check listing",
-   "tags": [
-    "cyber"
-   ],
-   "kind": "Meetup",
-   "url": "https://www.meetup.com/atlanta-white-hat-hacking-the-acropolis-guard-meetup/events/317643751/",
-   "about": "Atlanta White Hat Hacking, The Acropolis Guard Meetup Cafe Intermezzo off Ashford Dunwoody, across the street from Perimeter Mall, is accessible by MARTA (take the red-line to Dunwoody Station, walk through the mall…",
-   "source": "Atlanta White Hat Hacking, The Acropolis Guard Meetup",
-   "status": "cancelled",
-   "cancelReason": "No longer listed by the organizer",
-   "rsvp": {
-    "going": 1,
-    "max": 0,
-    "waitlist": 0,
-    "full": false
-   },
-   "tracks": [],
-   "cpe": 0,
-   "lat": 33.946,
-   "lng": -84.334,
-   "firstSeen": "2026-11-30T18:26-05:00",
-   "seq": 1,
-   "cancelledAt": "2026-12-20T19:44-05:00"
-  },
-  {
-   "id": "89cdd1d10226",
-   "title": "1 Hour Hackathon + Presentations!",
-   "start": "2026-12-20T11:00-08:00",
-   "end": "2026-12-20T13:00-08:00",
-   "allDay": false,
-   "tz": "America/Los_Angeles",
-   "venue": "Online",
-   "online": true,
-   "city": "Online",
-   "country": "Online",
-   "metro": "Online",
-   "state": "",
-   "format": "Online",
-   "cost": "Check listing",
-   "tags": [
-    "cyber"
-   ],
-   "kind": "Meetup",
-   "url": "https://www.meetup.com/seattlejs/events/316724934/",
-   "about": "Seattle JS Join us every other week for a Seattle JS Hackathon session stewarded through frg.earth . These sessions are for builders, researchers, designers, and technically curious people who want focused time to make…",
-   "source": "Seattle JS",
-   "status": "cancelled",
-   "cancelReason": "No longer listed by the organizer",
-   "rsvp": {
-    "going": 1,
-    "max": 0,
-    "waitlist": 0,
-    "full": false
-   },
-   "tracks": [
-    "cpe"
-   ],
-   "cpe": 2.0,
-   "firstSeen": "2026-12-06T13:44-05:00",
-   "seq": 1,
-   "cancelledAt": "2026-12-20T19:44-05:00"
-  },
-  {
-   "id": "52c213a16fa7",
-   "title": "Intro to 3D Printing",
-   "start": "2026-12-20T13:00-05:00",
-   "end": "2026-12-20T15:30-05:00",
-   "allDay": false,
-   "tz": "America/New_York",
-   "venue": "2247 Babcock Blvd",
-   "online": false,
-   "city": "Pittsburgh",
-   "country": "United States",
-   "metro": "Pittsburgh",
-   "state": "PA",
-   "format": "In person",
-   "cost": "Check listing",
-   "tags": [
-    "cyber"
-   ],
-   "kind": "Meetup",
-   "url": "https://www.meetup.com/hackersguild/events/317054246/",
-   "about": "Hackers Guild New to 3D printing? This session walks through how the Guild's printers work, how a digital model becomes a physical object (slicing, materials, settings), and what to know before your first print.…",
-   "source": "Hackers Guild",
-   "status": "cancelled",
-   "cancelReason": "No longer listed by the organizer",
-   "rsvp": {
-    "going": 1,
-    "max": 0,
-    "waitlist": 0,
-    "full": false
-   },
-   "tracks": [
-    "beginner",
-    "red"
-   ],
-   "cpe": 0,
-   "lat": 40.441,
-   "lng": -80.003,
-   "firstSeen": "2026-11-26T18:15-05:00",
-   "seq": 1,
-   "cancelledAt": "2026-12-20T19:44-05:00"
-  },
-  {
-   "id": "855935161f90",
-   "title": "Open Hack Night",
-   "start": "2026-12-20T13:30-05:00",
-   "end": "2026-12-20T15:30-05:00",
-   "allDay": false,
-   "tz": "America/New_York",
-   "venue": "Location on listing",
-   "online": false,
-   "city": "North Brunswick",
-   "country": "United States",
-   "metro": "North Brunswick",
-   "state": "NJ",
-   "format": "In person",
-   "cost": "Check listing",
-   "tags": [
-    "ai",
-    "cyber"
-   ],
-   "kind": "Meetup",
-   "url": "https://www.meetup.com/fubarlabs/events/317648500/",
-   "about": "FUBAR Labs - Hackerspace in North Brunswick, NJ Curious tinkerers, code-slingers, hardware hackers, and first-timers are all welcome at our weekly Sunday Open Hack ! Swing by our space with areas for community, 3D…",
-   "source": "FUBAR Labs (NJ hackerspace)",
-   "status": "cancelled",
-   "cancelReason": "No longer listed by the organizer",
-   "rsvp": {
-    "going": 6,
-    "max": 0,
-    "waitlist": 0,
-    "full": false
-   },
-   "tracks": [
-    "beginner",
-    "red"
-   ],
-   "cpe": 0,
-   "lat": 40.454,
-   "lng": -74.477,
-   "firstSeen": "2026-12-13T19:36-05:00",
-   "seq": 1,
-   "cancelledAt": "2026-12-20T19:44-05:00"
-  },
-  {
-   "id": "2bc1ef93d67f",
-   "title": "Laser Cutter Safety Training",
-   "start": "2026-12-20T14:00-08:00",
-   "end": "2026-12-20T16:00-08:00",
-   "allDay": false,
-   "tz": "America/Los_Angeles",
-   "venue": "Location on listing",
-   "online": false,
-   "city": "San Francisco",
-   "country": "United States",
-   "metro": "San Francisco Bay Area",
-   "state": "CA",
-   "format": "In person",
-   "cost": "Check listing",
-   "tags": [
-    "cyber"
-   ],
-   "kind": "Meetup",
-   "url": "https://www.meetup.com/noisebridge/events/317650862/",
-   "about": "Noisebridge Hackerspace Learn how to be safe while using the laser cutter! We have a 150W, CO2 laser cutter with a 3 x 4 ft bed. This training is required to use the laser cutter because we don't want people setting our…",
-   "source": "Noisebridge Hackerspace",
-   "status": "cancelled",
-   "cancelReason": "No longer listed by the organizer",
-   "rsvp": {
-    "going": 4,
-    "max": 4,
-    "waitlist": 0,
-    "full": true
-   },
-   "tracks": [
-    "cpe"
-   ],
-   "cpe": 2.0,
-   "lat": 37.788,
-   "lng": -122.408,
-   "firstSeen": "2026-12-08T02:18-05:00",
-   "seq": 3,
-   "cancelledAt": "2026-12-20T19:44-05:00"
-  },
-  {
-   "id": "6db6daa6463a",
-   "title": "Codex Community Meetup: Charlotte, NC",
-   "start": "2026-12-20T16:00+00:00",
-   "end": "2026-12-20T17:00+00:00",
-   "allDay": false,
-   "tz": null,
-   "venue": "Location on listing",
-   "online": false,
-   "city": "Charlotte",
-   "country": "United States",
-   "metro": "Charlotte",
-   "state": "NC",
-   "format": "In person",
-   "cost": "Check listing",
-   "tags": [
-    "ai"
-   ],
-   "kind": "Meetup",
-   "url": "https://luma.com/event/evt-1U4I1rKiMZMVJ7h",
-   "about": "Address: Check event page for more details.",
-   "source": "AI Collective Atlanta",
-   "status": "listed",
-   "cancelReason": null,
-   "rsvp": {
-    "going": 84,
-    "max": 0,
-    "waitlist": 0,
-    "full": false,
-    "left": 16,
-    "near": false
-   },
-   "tracks": [],
-   "cpe": 0,
-   "lat": 35.227,
-   "lng": -80.843,
-   "firstSeen": "2026-12-06T21:53-05:00",
+   "firstSeen": "2026-12-21T14:49-05:00",
    "seq": 0
   },
   {
@@ -1690,8 +1452,8 @@
    "url": "https://www.meetup.com/new-jersey-business-and-tech-meetup/events/317674944/",
    "about": "New Jersey Business and Tech Meetup Is your workforce ready to deliver on public sector projects in 2027? Discover how to identify skill gaps, plan critical capabilities, and build a project-ready workforce for the year…",
    "source": "NJ Business and Tech",
-   "status": "listed",
-   "cancelReason": null,
+   "status": "cancelled",
+   "cancelReason": "No longer listed by the organizer",
    "rsvp": {
     "going": 2,
     "max": 0,
@@ -1701,7 +1463,8 @@
    "tracks": [],
    "cpe": 0,
    "firstSeen": "2026-12-03T07:38-05:00",
-   "seq": 0
+   "seq": 1,
+   "cancelledAt": "2026-12-21T14:49-05:00"
   },
   {
    "id": "8c6e7001e533",
@@ -1722,7 +1485,7 @@
     "ai"
    ],
    "kind": "Meetup",
-   "url": "https://luma.com/mct-dec21",
+   "url": "https://luma.com/ai-builders",
    "about": "Address: Innovation park muscat AI Studio - Innovation park muscat - Coming from Al Khoudh, follow Mazoun Street east, then the road south to the gate SQU Cultural Center Gate : - Drive south 380 m, then turn right - At…",
    "source": "AI Builders",
    "status": "listed",
@@ -1823,6 +1586,41 @@
    "seq": 0
   },
   {
+   "id": "2e7ee110321b",
+   "title": "Shakespeare Night Presents: Wilde's \"The Importance of Being Earnest\" (cont'd)",
+   "start": "2026-12-21T19:00-05:00",
+   "end": "2026-12-21T21:00-05:00",
+   "allDay": false,
+   "tz": "America/New_York",
+   "venue": "Online",
+   "online": true,
+   "city": "Online",
+   "country": "Online",
+   "metro": "Online",
+   "state": "",
+   "format": "Online",
+   "cost": "Check listing",
+   "tags": [
+    "cyber"
+   ],
+   "kind": "Meetup",
+   "url": "https://www.meetup.com/hackmanhattan/events/317904047/",
+   "about": "Hack Manhattan We will continue doing Oscar Wilde's 1895 play, \"The Importance of Being Earnest\". You can find the text, e.g., at Projcect Gutenberg: Here's a snippet to whet your appetite ... ALGERNON. ... Where have…",
+   "source": "Hack Manhattan",
+   "status": "listed",
+   "cancelReason": null,
+   "rsvp": {
+    "going": 3,
+    "max": 14,
+    "waitlist": 0,
+    "full": false
+   },
+   "tracks": [],
+   "cpe": 0,
+   "firstSeen": "2026-12-21T14:49-05:00",
+   "seq": 0
+  },
+  {
    "id": "d551afdc01ef",
    "title": "All things software infrastructure",
    "start": "2026-12-21T19:00-08:00",
@@ -1848,7 +1646,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 4,
+    "going": 5,
     "max": 0,
     "waitlist": 0,
     "full": false
@@ -1885,7 +1683,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 3,
+    "going": 5,
     "max": 0,
     "waitlist": 0,
     "full": false
@@ -1922,7 +1720,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 18,
+    "going": 19,
     "max": 0,
     "waitlist": 0,
     "full": false
@@ -2004,7 +1802,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 30,
+    "going": 39,
     "max": 0,
     "waitlist": 0,
     "full": false
@@ -2042,7 +1840,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 6,
+    "going": 7,
     "max": 0,
     "waitlist": 0,
     "full": false
@@ -2082,7 +1880,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 8,
+    "going": 16,
     "max": 0,
     "waitlist": 0,
     "full": false
@@ -2123,7 +1921,7 @@
     "max": 0,
     "waitlist": 0,
     "full": false,
-    "left": 56,
+    "left": 53,
     "near": false
    },
    "tracks": [],
@@ -2308,7 +2106,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 2,
+    "going": 3,
     "max": 0,
     "waitlist": 0,
     "full": false
@@ -2423,7 +2221,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 1,
+    "going": 3,
     "max": 0,
     "waitlist": 0,
     "full": false
@@ -2497,7 +2295,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 2,
+    "going": 3,
     "max": 0,
     "waitlist": 0,
     "full": false
@@ -2610,7 +2408,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 10,
+    "going": 14,
     "max": 15,
     "waitlist": 0,
     "full": false
@@ -2829,7 +2627,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 4,
+    "going": 6,
     "max": 0,
     "waitlist": 0,
     "full": false
@@ -2911,7 +2709,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 4,
+    "going": 6,
     "max": 9,
     "waitlist": 0,
     "full": false
@@ -2989,7 +2787,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 4,
+    "going": 5,
     "max": 0,
     "waitlist": 0,
     "full": false
@@ -3026,7 +2824,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 1,
+    "going": 2,
     "max": 0,
     "waitlist": 0,
     "full": false
@@ -4552,6 +4350,14 @@
    "source": "The AI Collective",
    "status": "listed",
    "cancelReason": null,
+   "rsvp": {
+    "going": 0,
+    "max": 0,
+    "waitlist": 0,
+    "full": false,
+    "left": 60,
+    "near": false
+   },
    "tracks": [],
    "cpe": 0,
    "lat": 28.666,
@@ -4740,7 +4546,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 1,
+    "going": 2,
     "max": 0,
     "waitlist": 0,
     "full": false
@@ -5004,7 +4810,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 11,
+    "going": 12,
     "max": 40,
     "waitlist": 0,
     "full": false
@@ -5160,7 +4966,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 7,
+    "going": 8,
     "max": 100,
     "waitlist": 0,
     "full": false
@@ -5320,6 +5126,39 @@
    "lat": 33.597,
    "lng": -111.891,
    "firstSeen": "2026-11-26T18:39-05:00",
+   "seq": 0
+  },
+  {
+   "id": "ebf094fab918",
+   "title": "January 7, 2026 Boise ISSA Meeting",
+   "start": "2027-01-07T11:30:00-07:00",
+   "end": "2027-01-07T13:00:00-07:00",
+   "allDay": false,
+   "tz": "America/Boise",
+   "venue": "Cottonwood Grille",
+   "online": false,
+   "city": "Boise",
+   "country": "United States",
+   "metro": "Boise",
+   "state": "ID",
+   "format": "In person",
+   "cost": "Check listing",
+   "tags": [
+    "cyber"
+   ],
+   "kind": "Event",
+   "url": "https://www.eventbrite.com/e/january-7-2026-boise-issa-meeting-tickets-2007650956054",
+   "about": "Sponsor: Boise ISSA, \nSpeaker: Cammas Freeman, \nDate: January 7, 2026",
+   "source": "Eventbrite",
+   "status": "listed",
+   "cancelReason": null,
+   "tracks": [
+    "cpe"
+   ],
+   "cpe": 1.5,
+   "lat": 43.617,
+   "lng": -116.201,
+   "firstSeen": "2026-12-21T14:49-05:00",
    "seq": 0
   },
   {
@@ -5753,7 +5592,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 7,
+    "going": 8,
     "max": 0,
     "waitlist": 0,
     "full": false
@@ -6007,7 +5846,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 6,
+    "going": 7,
     "max": 0,
     "waitlist": 0,
     "full": false
@@ -6233,7 +6072,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 2,
+    "going": 3,
     "max": 0,
     "waitlist": 0,
     "full": false
@@ -6245,6 +6084,43 @@
    "lat": 37.788,
    "lng": -122.408,
    "firstSeen": "2026-12-06T21:53-05:00",
+   "seq": 0
+  },
+  {
+   "id": "cd3973aafdb9",
+   "title": "First Discussion at Cafe Intermezzo (Dunwoody): The Apple FBI iPhone case",
+   "start": "2027-01-10T09:30-05:00",
+   "end": "2027-01-10T11:15-05:00",
+   "allDay": false,
+   "tz": "America/New_York",
+   "venue": "Location on listing",
+   "online": false,
+   "city": "Dunwoody",
+   "country": "United States",
+   "metro": "Dunwoody",
+   "state": "GA",
+   "format": "In person",
+   "cost": "Check listing",
+   "tags": [
+    "cyber"
+   ],
+   "kind": "Meetup",
+   "url": "https://www.meetup.com/atlanta-white-hat-hacking-the-acropolis-guard-meetup/events/317908841/",
+   "about": "Atlanta White Hat Hacking, The Acropolis Guard Meetup Cafe Intermezzo off Ashford Dunwoody, across the street from Perimeter Mall, is accessible by MARTA (take the red-line to Dunwoody Station, walk through the mall…",
+   "source": "Atlanta White Hat Hacking, The Acropolis Guard Meetup",
+   "status": "listed",
+   "cancelReason": null,
+   "rsvp": {
+    "going": 1,
+    "max": 0,
+    "waitlist": 0,
+    "full": false
+   },
+   "tracks": [],
+   "cpe": 0,
+   "lat": 33.946,
+   "lng": -84.334,
+   "firstSeen": "2026-12-21T14:49-05:00",
    "seq": 0
   },
   {
@@ -6269,8 +6145,8 @@
    "url": "https://www.meetup.com/atlanta-white-hat-hacking-the-acropolis-guard-meetup/events/mkrjslykccbnb/",
    "about": "Atlanta White Hat Hacking, The Acropolis Guard Meetup Cafe Intermezzo off Ashford Dunwoody, across the street from Perimeter Mall, is accessible by MARTA (take the red-line to Dunwoody Station, walk through the mall…",
    "source": "Atlanta White Hat Hacking, The Acropolis Guard Meetup",
-   "status": "listed",
-   "cancelReason": null,
+   "status": "cancelled",
+   "cancelReason": "No longer listed by the organizer",
    "rsvp": {
     "going": 1,
     "max": 0,
@@ -6282,6 +6158,48 @@
    "lat": 33.946,
    "lng": -84.334,
    "firstSeen": "2026-11-26T18:15-05:00",
+   "seq": 1,
+   "cancelledAt": "2026-12-21T14:49-05:00"
+  },
+  {
+   "id": "8210e45b1dba",
+   "title": "Open Hack Night",
+   "start": "2027-01-10T13:30-05:00",
+   "end": "2027-01-10T15:30-05:00",
+   "allDay": false,
+   "tz": "America/New_York",
+   "venue": "Location on listing",
+   "online": false,
+   "city": "North Brunswick",
+   "country": "United States",
+   "metro": "North Brunswick",
+   "state": "NJ",
+   "format": "In person",
+   "cost": "Check listing",
+   "tags": [
+    "ai",
+    "cyber"
+   ],
+   "kind": "Meetup",
+   "url": "https://www.meetup.com/fubarlabs/events/317912283/",
+   "about": "FUBAR Labs - Hackerspace in North Brunswick, NJ Curious tinkerers, code-slingers, hardware hackers, and first-timers are all welcome at our weekly Sunday Open Hack ! Swing by our space with areas for community, 3D…",
+   "source": "FUBAR Labs (NJ hackerspace)",
+   "status": "listed",
+   "cancelReason": null,
+   "rsvp": {
+    "going": 2,
+    "max": 0,
+    "waitlist": 0,
+    "full": false
+   },
+   "tracks": [
+    "beginner",
+    "red"
+   ],
+   "cpe": 0,
+   "lat": 40.454,
+   "lng": -74.477,
+   "firstSeen": "2026-12-21T14:49-05:00",
    "seq": 0
   },
   {
@@ -6307,8 +6225,8 @@
    "url": "https://www.meetup.com/fubarlabs/events/tpgzztykccbnb/",
    "about": "FUBAR Labs - Hackerspace in North Brunswick, NJ Curious tinkerers, code-slingers, hardware hackers, and first-timers are all welcome at our weekly Sunday Open Hack ! Swing by our space with areas for community, 3D…",
    "source": "FUBAR Labs (NJ hackerspace)",
-   "status": "listed",
-   "cancelReason": null,
+   "status": "cancelled",
+   "cancelReason": "No longer listed by the organizer",
    "rsvp": {
     "going": 2,
     "max": 0,
@@ -6323,7 +6241,8 @@
    "lat": 40.454,
    "lng": -74.477,
    "firstSeen": "2026-12-20T19:44-05:00",
-   "seq": 0
+   "seq": 1,
+   "cancelledAt": "2026-12-21T14:49-05:00"
   },
   {
    "id": "a1d9412a9980",
@@ -6580,6 +6499,39 @@
    "seq": 0
   },
   {
+   "id": "9a9d834c9d09",
+   "title": "DC608 Coding Night",
+   "start": "2027-01-11T19:30-06:00",
+   "end": "2027-01-11T20:30-06:00",
+   "allDay": false,
+   "tz": "America/Chicago",
+   "venue": "Location on listing",
+   "online": false,
+   "city": "Madison",
+   "country": "United States",
+   "metro": "Madison",
+   "state": "WI",
+   "format": "In person",
+   "cost": "Check listing",
+   "tags": [
+    "cyber"
+   ],
+   "kind": "Meetup",
+   "url": "https://www.meetup.com/dc608madison/events/317904081/",
+   "about": "DC608 Join the event on our Discord! Attention coding enthusiasts and tech aficionados of all skill levels! Join us for a night of coding camaraderie at one of DC608's Coding Nights! Whether you're a seasoned programmer…",
+   "source": "DCG Madison",
+   "status": "listed",
+   "cancelReason": null,
+   "tracks": [
+    "red"
+   ],
+   "cpe": 0,
+   "lat": 43.075,
+   "lng": -89.384,
+   "firstSeen": "2026-12-21T14:49-05:00",
+   "seq": 0
+  },
+  {
    "id": "8dd1f53a9076",
    "title": "DC608 Coding Night",
    "start": "2027-01-11T19:30-06:00",
@@ -6601,8 +6553,8 @@
    "url": "https://www.meetup.com/dc608madison/events/hgpsttykccbpb/",
    "about": "DC608 Join the event on our Discord! Attention coding enthusiasts and tech aficionados of all skill levels! Join us for a night of coding camaraderie at one of DC608's Coding Nights! Whether you're a seasoned programmer…",
    "source": "DCG Madison",
-   "status": "listed",
-   "cancelReason": null,
+   "status": "cancelled",
+   "cancelReason": "No longer listed by the organizer",
    "tracks": [
     "red"
    ],
@@ -6610,7 +6562,8 @@
    "lat": 43.075,
    "lng": -89.384,
    "firstSeen": "2026-11-15T17:32-05:00",
-   "seq": 0
+   "seq": 1,
+   "cancelledAt": "2026-12-21T14:49-05:00"
   },
   {
    "id": "e82b9de95042",
@@ -6650,6 +6603,38 @@
    "lng": -121.891,
    "firstSeen": "2026-11-24T15:40-05:00",
    "seq": 1
+  },
+  {
+   "id": "889c42bf1f80",
+   "title": "Beyond the Prototype: Building Production-Ready Copilot Studio Agents",
+   "start": "2027-01-12T08:30-05:00",
+   "end": "2027-01-12T09:30-05:00",
+   "allDay": false,
+   "tz": "America/New_York",
+   "venue": "Location on listing",
+   "online": false,
+   "city": "New York",
+   "country": "United States",
+   "metro": "New York area",
+   "state": "NY",
+   "format": "In person",
+   "cost": "Check listing",
+   "tags": [
+    "ai",
+    "it"
+   ],
+   "kind": "Meetup",
+   "url": "https://www.meetup.com/microsoft-reactor-new-york/events/317747517/",
+   "about": "Microsoft Reactor New York Building a Copilot Studio agent that works in a demo is easy. Building one that someone else can deploy, secure, upgrade and support is a different story. In this session, we'll use CLARA…",
+   "source": "Microsoft Reactor New York",
+   "status": "listed",
+   "cancelReason": null,
+   "tracks": [],
+   "cpe": 0,
+   "lat": 40.713,
+   "lng": -74.006,
+   "firstSeen": "2026-12-21T14:49-05:00",
+   "seq": 0
   },
   {
    "id": "cf61b0b22302",
@@ -6773,11 +6758,11 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 35,
+    "going": 37,
     "max": 0,
     "waitlist": 0,
     "full": false,
-    "left": 265,
+    "left": 263,
     "near": false
    },
    "tracks": [],
@@ -6982,11 +6967,11 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 53,
+    "going": 55,
     "max": 0,
     "waitlist": 0,
     "full": false,
-    "left": 547,
+    "left": 545,
     "near": false
    },
    "tracks": [],
@@ -7753,14 +7738,15 @@
    "url": "https://www.meetup.com/hackmanhattan/events/jzzxktykccbsb/",
    "about": "Hack Manhattan Bring your latest project and connect with local makers, creators, artists and more and learn about starting your own maker journey! Whether it's woodworking or electronics, programming or craftwork, Hack…",
    "source": "Hack Manhattan",
-   "status": "listed",
-   "cancelReason": null,
+   "status": "cancelled",
+   "cancelReason": "No longer listed by the organizer",
    "tracks": [],
    "cpe": 0,
    "lat": 40.713,
    "lng": -74.006,
    "firstSeen": "2026-12-18T11:15-05:00",
-   "seq": 0
+   "seq": 1,
+   "cancelledAt": "2026-12-21T14:49-05:00"
   },
   {
    "id": "8a4ef0320536",
@@ -7995,8 +7981,8 @@
    "url": "https://www.eventbrite.com/e/noctis-presents-cyber-goth-night-at-powersurge-bar-arcade-tickets-2005429676146",
    "about": "Our first ever goth night hosted at PowerSurge Bar Arcade in Fitchburg MA for our central Mass creatures of the night.",
    "source": "Eventbrite",
-   "status": "listed",
-   "cancelReason": null,
+   "status": "cancelled",
+   "cancelReason": "No longer listed by the organizer",
    "tracks": [
     "cpe"
    ],
@@ -8008,7 +7994,8 @@
    "lat": 42.584,
    "lng": -71.804,
    "firstSeen": "2026-11-29T00:51-05:00",
-   "seq": 2
+   "seq": 3,
+   "cancelledAt": "2026-12-21T14:49-05:00"
   },
   {
    "id": "4a68f8b9f50f",
@@ -8174,6 +8161,39 @@
    "cancelledAt": "2026-12-13T19:36-05:00"
   },
   {
+   "id": "04e89be4ec99",
+   "title": "DC608 Coding Night",
+   "start": "2027-01-18T19:30-06:00",
+   "end": "2027-01-18T20:30-06:00",
+   "allDay": false,
+   "tz": "America/Chicago",
+   "venue": "Location on listing",
+   "online": false,
+   "city": "Madison",
+   "country": "United States",
+   "metro": "Madison",
+   "state": "WI",
+   "format": "In person",
+   "cost": "Check listing",
+   "tags": [
+    "cyber"
+   ],
+   "kind": "Meetup",
+   "url": "https://www.meetup.com/dc608madison/events/317904087/",
+   "about": "DC608 Join the event on our Discord! Attention coding enthusiasts and tech aficionados of all skill levels! Join us for a night of coding camaraderie at one of DC608's Coding Nights! Whether you're a seasoned programmer…",
+   "source": "DCG Madison",
+   "status": "listed",
+   "cancelReason": null,
+   "tracks": [
+    "red"
+   ],
+   "cpe": 0,
+   "lat": 43.075,
+   "lng": -89.384,
+   "firstSeen": "2026-12-21T14:49-05:00",
+   "seq": 0
+  },
+  {
    "id": "4ec284774b5e",
    "title": "DC608 Coding Night",
    "start": "2027-01-18T19:30-06:00",
@@ -8195,8 +8215,8 @@
    "url": "https://www.meetup.com/dc608madison/events/hgpsttykccbxb/",
    "about": "DC608 Join the event on our Discord! Attention coding enthusiasts and tech aficionados of all skill levels! Join us for a night of coding camaraderie at one of DC608's Coding Nights! Whether you're a seasoned programmer…",
    "source": "DCG Madison",
-   "status": "listed",
-   "cancelReason": null,
+   "status": "cancelled",
+   "cancelReason": "No longer listed by the organizer",
    "tracks": [
     "red"
    ],
@@ -8204,7 +8224,8 @@
    "lat": 43.075,
    "lng": -89.384,
    "firstSeen": "2026-11-16T23:11-05:00",
-   "seq": 0
+   "seq": 1,
+   "cancelledAt": "2026-12-21T14:49-05:00"
   },
   {
    "id": "6b47907c2677",
@@ -8368,7 +8389,7 @@
     "max": 0,
     "waitlist": 0,
     "full": false,
-    "left": 94,
+    "left": 93,
     "near": false
    },
    "tracks": [],
@@ -9217,6 +9238,39 @@
    "seq": 0
   },
   {
+   "id": "eb4b8a3315fb",
+   "title": "Pull Up a Chair: Women in Cyber & Tech Social",
+   "start": "2027-01-21T18:00:00-05:00",
+   "end": "2027-01-21T20:00:00-05:00",
+   "allDay": false,
+   "tz": "America/New_York",
+   "venue": "Keagan's Irish Pub & Kitchen",
+   "online": false,
+   "city": "Virginia Beach",
+   "country": "United States",
+   "metro": "Virginia Beach",
+   "state": "VA",
+   "format": "In person",
+   "cost": "Check listing",
+   "tags": [
+    "cyber"
+   ],
+   "kind": "Event",
+   "url": "https://www.eventbrite.com/e/pull-up-a-chair-women-in-cyber-tech-social-tickets-2005304830730",
+   "about": "A casual, fun in-person social for women in cyber and tech to connect with fellow professionals.",
+   "source": "Eventbrite",
+   "status": "listed",
+   "cancelReason": null,
+   "tracks": [
+    "women"
+   ],
+   "cpe": 0,
+   "lat": 36.85,
+   "lng": -75.976,
+   "firstSeen": "2026-12-21T14:49-05:00",
+   "seq": 0
+  },
+  {
    "id": "9a8d4061f76a",
    "title": "CiNPA - Security SIG",
    "start": "2027-01-21T18:30-05:00",
@@ -9898,7 +9952,7 @@
     "max": 0,
     "waitlist": 0,
     "full": false,
-    "left": 11,
+    "left": 6,
     "near": false
    },
    "tracks": [],
@@ -10380,6 +10434,38 @@
    "lat": 25.774,
    "lng": -80.194,
    "firstSeen": "2026-11-29T00:38-05:00",
+   "seq": 0
+  },
+  {
+   "id": "eb9da9c21fad",
+   "title": "ESFP 9th Annual  Dinner Gala - AI & Cybersecurity:  the Future of Finance",
+   "start": "2027-01-30T17:00:00-05:00",
+   "end": "2027-01-30T22:00:00-05:00",
+   "allDay": false,
+   "tz": "America/New_York",
+   "venue": "Hotel Belvoir Springfield",
+   "online": false,
+   "city": "Springfield",
+   "country": "United States",
+   "metro": "Springfield",
+   "state": "VA",
+   "format": "In person",
+   "cost": "Check listing",
+   "tags": [
+    "cyber",
+    "ai"
+   ],
+   "kind": "Event",
+   "url": "https://www.eventbrite.com/e/esfp-9th-annual-dinner-gala-ai-cybersecurity-the-future-of-finance-tickets-2007607251332",
+   "about": "ESFP's  9th annual conference. Theme: AI & Cybersecurity:  Navigating Risks and Opportunities and the Future of Finance",
+   "source": "Eventbrite",
+   "status": "listed",
+   "cancelReason": null,
+   "tracks": [],
+   "cpe": 0,
+   "lat": 38.779,
+   "lng": -77.186,
+   "firstSeen": "2026-12-21T14:49-05:00",
    "seq": 0
   },
   {
@@ -12091,11 +12177,11 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 6,
+    "going": 7,
     "max": 0,
     "waitlist": 0,
     "full": false,
-    "left": 294,
+    "left": 293,
     "near": false
    },
    "tracks": [],
@@ -12164,11 +12250,11 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 8,
+    "going": 11,
     "max": 0,
     "waitlist": 0,
     "full": false,
-    "left": 592,
+    "left": 589,
     "near": false
    },
    "tracks": [],
@@ -12614,8 +12700,8 @@
    "url": "https://www.eventbrite.com/e/issa-kentuckiana-february-2027-tickets-2003667068138",
    "about": "ISSA Kentuckiana Monthly Meeting",
    "source": "Eventbrite",
-   "status": "listed",
-   "cancelReason": null,
+   "status": "cancelled",
+   "cancelReason": "No longer listed by the organizer",
    "tracks": [
     "cpe"
    ],
@@ -12623,7 +12709,8 @@
    "lat": 38.194,
    "lng": -85.564,
    "firstSeen": "2026-12-12T15:07-05:00",
-   "seq": 0
+   "seq": 1,
+   "cancelledAt": "2026-12-21T14:49-05:00"
   },
   {
    "id": "d5f30c042a31",
@@ -13562,7 +13649,7 @@
     "max": 0,
     "waitlist": 0,
     "full": false,
-    "left": 263,
+    "left": 262,
     "near": false
    },
    "tracks": [],
@@ -15443,6 +15530,39 @@
    "lat": 30.509,
    "lng": -97.679,
    "firstSeen": "2026-11-26T18:15-05:00",
+   "seq": 0
+  },
+  {
+   "id": "ebe68d0935d7",
+   "title": "Jerusalem Baptist Church Safety & Security Conference",
+   "start": "2027-03-13T10:00:00-05:00",
+   "end": "2027-03-13T15:00:00-05:00",
+   "allDay": false,
+   "tz": "America/New_York",
+   "venue": "21180 Bagby Rd",
+   "online": false,
+   "city": "Bowling Green",
+   "country": "United States",
+   "metro": "Bowling Green",
+   "state": "VA",
+   "format": "In person",
+   "cost": "Check listing",
+   "tags": [
+    "cyber"
+   ],
+   "kind": "Conference",
+   "url": "https://www.eventbrite.com/e/jerusalem-baptist-church-safety-security-conference-tickets-2004871075356",
+   "about": "Join us at Jerusalem Baptist Church in Sparta, VA, as we provide practical safety & security training for Church's in Rural Areas.",
+   "source": "Eventbrite",
+   "status": "listed",
+   "cancelReason": null,
+   "tracks": [
+    "cpe"
+   ],
+   "cpe": 5.0,
+   "lat": 38.05,
+   "lng": -77.347,
+   "firstSeen": "2026-12-21T14:49-05:00",
    "seq": 0
   },
   {
@@ -17536,6 +17656,37 @@
    "seq": 0
   },
   {
+   "id": "eb7c493ba3e4",
+   "title": "Cyber Expo 2027",
+   "start": "2027-04-06T15:00:00-04:00",
+   "end": "2027-04-06T20:00:00-04:00",
+   "allDay": false,
+   "tz": "America/New_York",
+   "venue": "Adelphi University",
+   "online": false,
+   "city": "Garden City",
+   "country": "United States",
+   "metro": "Garden City",
+   "state": "NY",
+   "format": "In person",
+   "cost": "Check listing",
+   "tags": [
+    "cyber"
+   ],
+   "kind": "Event",
+   "url": "https://www.eventbrite.com/e/cyber-expo-2027-tickets-2007172580219",
+   "about": "Cyber Expo 2027 brings the coolest tech, cyber trends, and hands-on demos all in one buzzing spot!",
+   "source": "Eventbrite",
+   "status": "listed",
+   "cancelReason": null,
+   "tracks": [],
+   "cpe": 0,
+   "lat": 40.727,
+   "lng": -73.634,
+   "firstSeen": "2026-12-21T14:49-05:00",
+   "seq": 0
+  },
+  {
    "id": "6d4ab12f7d17",
    "title": "WiCyS @ RSAC Meet-Up 2027",
    "start": "2027-04-06T18:00+00:00",
@@ -17691,8 +17842,8 @@
    "url": "https://engage.isaca.org/pittsburghchapter/events/eventdescription?CalendarEventKey=e2836ceb-9fbe-456b-bc39-01a2334ab1ad&CommunityKey=c3d40fb7-d507-4788-908d-a62b1f529d32&Home=%2fpittsburghchapter%2fevents%2fcalendar",
    "about": "ISACA Pittsburgh Chapter event. ISACA chapters are where GRC, audit and risk people meet; most offer CPEs.",
    "source": "ISACA Pittsburgh Chapter",
-   "status": "listed",
-   "cancelReason": null,
+   "status": "cancelled",
+   "cancelReason": "No longer listed by the organizer",
    "tracks": [
     "cpe",
     "grc"
@@ -17701,7 +17852,8 @@
    "lat": 40.441,
    "lng": -80.003,
    "firstSeen": "2026-12-02T03:00-05:00",
-   "seq": 0
+   "seq": 1,
+   "cancelledAt": "2026-12-21T14:49-05:00"
   },
   {
    "id": "isacaa62c17894",
@@ -18124,6 +18276,40 @@
    "lat": 40.174,
    "lng": -74.09,
    "firstSeen": "2026-12-13T19:36-05:00",
+   "seq": 0
+  },
+  {
+   "id": "ebae6c7f8448",
+   "title": "Technology & National Security Conference 2027",
+   "start": "2027-04-16T16:00:00-04:00",
+   "end": "2027-04-17T18:30:00-04:00",
+   "allDay": false,
+   "tz": "America/New_York",
+   "venue": "Klarman Hall, Harvard Business School",
+   "online": false,
+   "city": "Boston",
+   "country": "United States",
+   "metro": "Boston area",
+   "state": "MA",
+   "format": "In person",
+   "cost": "Check listing",
+   "tags": [
+    "cyber"
+   ],
+   "kind": "Conference",
+   "url": "https://www.eventbrite.com/e/technology-national-security-conference-2027-tickets-2002745615047",
+   "about": "Fri 4/16: MIT Samberg Center, Cambridge · Sat 4/17: HBS Klarman Hall, Boston. An MIT Sloan & HBS student-led conference.",
+   "source": "Eventbrite",
+   "status": "listed",
+   "cancelReason": null,
+   "tracks": [
+    "cpe",
+    "beginner"
+   ],
+   "cpe": 16.0,
+   "lat": 42.359,
+   "lng": -71.058,
+   "firstSeen": "2026-12-21T14:49-05:00",
    "seq": 0
   },
   {
@@ -19648,15 +19834,16 @@
    "url": "https://engage.isaca.org/pittsburghchapter/events/eventdescription?CalendarEventKey=f32e9976-9395-4c3e-b005-01a2333a60f6&CommunityKey=c3d40fb7-d507-4788-908d-a62b1f529d32&Home=%2fpittsburghchapter%2fevents%2fcalendar",
    "about": "ISACA Pittsburgh Chapter event. ISACA chapters are where GRC, audit and risk people meet; most offer CPEs.",
    "source": "ISACA Pittsburgh Chapter",
-   "status": "listed",
-   "cancelReason": null,
+   "status": "cancelled",
+   "cancelReason": "No longer listed by the organizer",
    "tracks": [
     "cpe",
     "grc"
    ],
    "cpe": 2.0,
    "firstSeen": "2026-12-02T03:00-05:00",
-   "seq": 0
+   "seq": 1,
+   "cancelledAt": "2026-12-21T14:49-05:00"
   },
   {
    "id": "68ff0826c436",
@@ -21444,14 +21631,15 @@
    "url": "https://engage.isaca.org/pittsburghchapter/events/eventdescription?CalendarEventKey=d9e780c8-6b75-4201-959e-01a2334c7d6d&CommunityKey=c3d40fb7-d507-4788-908d-a62b1f529d32&Home=%2fpittsburghchapter%2fevents%2fcalendar",
    "about": "ISACA Pittsburgh Chapter event. ISACA chapters are where GRC, audit and risk people meet; most offer CPEs.",
    "source": "ISACA Pittsburgh Chapter",
-   "status": "listed",
-   "cancelReason": null,
+   "status": "cancelled",
+   "cancelReason": "No longer listed by the organizer",
    "tracks": [
     "grc"
    ],
    "cpe": 0,
    "firstSeen": "2026-12-19T10:28-05:00",
-   "seq": 0
+   "seq": 1,
+   "cancelledAt": "2026-12-21T14:49-05:00"
   },
   {
    "id": "b6b51f828417",

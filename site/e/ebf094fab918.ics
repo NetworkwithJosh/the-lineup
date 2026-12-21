@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Lineup//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ebf094fab918@the-lineup
+DTSTAMP:20261221T195433Z
+SEQUENCE:0
+DTSTART:20270107T183000Z
+DTEND:20270107T200000Z
+SUMMARY:January 7\, 2026 Boise ISSA Meeting
+LOCATION:Cottonwood Grille\, Boise\, United States
+DESCRIPTION:Sponsor: Boise ISSA\, \nSpeaker: Cammas Freeman\, \nDate: January 7\, 2026 https://www.eventbrite.com/e/january-7-2026-boise-issa-meeting-tickets-2007650956054
+STATUS:CONFIRMED
+URL:https://www.eventbrite.com/e/january-7-2026-boise-issa-meeting-tickets-2007650956054
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Tomorrow
+END:VALARM
+END:VEVENT
+END:VCALENDAR

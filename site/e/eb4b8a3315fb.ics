@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Lineup//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:eb4b8a3315fb@the-lineup
+DTSTAMP:20261221T195433Z
+SEQUENCE:0
+DTSTART:20270121T230000Z
+DTEND:20270122T010000Z
+SUMMARY:Pull Up a Chair: Women in Cyber & Tech Social
+LOCATION:Keagan's Irish Pub & Kitchen\, Virginia Beach\, United States
+DESCRIPTION:A casual\, fun in-person social for women in cyber and tech to connect with fellow professionals. https://www.eventbrite.com/e/pull-up-a-chair-women-in-cyber-tech-social-tickets-2005304830730
+STATUS:CONFIRMED
+URL:https://www.eventbrite.com/e/pull-up-a-chair-women-in-cyber-tech-social-tickets-2005304830730
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Tomorrow
+END:VALARM
+END:VEVENT
+END:VCALENDAR

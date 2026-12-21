@@ -5,15 +5,15 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:8c6e7001e533@the-lineup
-DTSTAMP:20261221T004632Z
+DTSTAMP:20261221T195433Z
 SEQUENCE:1
 DTSTART:20261221T120000Z
 DTEND:20261221T150000Z
 SUMMARY:AI Builders Muscat - Dec 21
 LOCATION:Innovation park muscat\, Innovation park muscat\, Oman
-DESCRIPTION:Address: Innovation park muscat AI Studio - Innovation park muscat - Coming from Al Khoudh\, follow Mazoun Street east\, then the road south to the gate SQU Cultural Center Gate : - Drive south 380 m\, then turn right - At… https://luma.com/mct-dec21
+DESCRIPTION:Address: Innovation park muscat AI Studio - Innovation park muscat - Coming from Al Khoudh\, follow Mazoun Street east\, then the road south to the gate SQU Cultural Center Gate : - Drive south 380 m\, then turn right - At… https://luma.com/ai-builders
 STATUS:CONFIRMED
-URL:https://luma.com/mct-dec21
+URL:https://luma.com/ai-builders
 BEGIN:VALARM
 TRIGGER:-P1D
 ACTION:DISPLAY

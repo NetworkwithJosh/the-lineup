@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Lineup//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:eb7c493ba3e4@the-lineup
+DTSTAMP:20261221T195433Z
+SEQUENCE:0
+DTSTART:20270406T190000Z
+DTEND:20270407T000000Z
+SUMMARY:Cyber Expo 2027
+LOCATION:Adelphi University\, Garden City\, United States
+DESCRIPTION:Cyber Expo 2027 brings the coolest tech\, cyber trends\, and hands-on demos all in one buzzing spot! https://www.eventbrite.com/e/cyber-expo-2027-tickets-2007172580219
+STATUS:CONFIRMED
+URL:https://www.eventbrite.com/e/cyber-expo-2027-tickets-2007172580219
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Tomorrow
+END:VALARM
+END:VEVENT
+END:VCALENDAR
