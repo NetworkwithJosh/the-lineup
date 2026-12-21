@@ -271,6 +271,86 @@
       "body": "Hey, I just wanted to let you know I'm running a free website called The Lineup (thelineup.dev) that lists cybersecurity meetups locally in NJ and NYC. I tried to list CyberMorris, but since the group went private on Meetup your dates don't come through. If you want your meetups listed, send me the dates or a public link and I'll be happy to add them. If you'd rather keep it members only, no worries. Just trying to help people around Morristown find groups where they can connect with others.\n\nThe Lineup",
       "status": "draft",
       "found": "2026-12-14"
+    },
+    {
+      "to": "nymetro-affiliate@wicys.org",
+      "name": "WiCyS NY Metro Affiliate",
+      "kind": "group",
+      "channel": "email (Contact Us on sites.google.com/wicys.org/wicysnymetro/leadership-team)",
+      "subject": "FORGE 2027 is on a NYC meetup list",
+      "body": "Hey,\n\nI just wanted to let you guys know that I'm running a website called The Lineup (thelineup.dev) that gives exposure to different cybersecurity meetups that are local to people's areas. Your FORGE 2027 event on January 13 is already showing up on it through the WiCyS national calendar, so people looking for things to go to in NYC can find it.\n\nIf there are any further meetings on the way, please let me know, as I'll be happy to add them. If you have smaller affiliate meetups or socials that don't make it onto the national calendar, send them over too. Just trying to get other cybersecurity people exposed to different environments and able to find meetups where they can connect with others.\n\nThanks,\nThe Lineup",
+      "status": "draft",
+      "found": "2026-12-20"
+    },
+    {
+      "to": "jerseyctf@njit.edu",
+      "name": "JerseyCTF (NJIT ACM / NICC)",
+      "kind": "school",
+      "channel": "email (listed on jerseyctf.com)",
+      "subject": "listing JerseyCTF VII on a NJ cyber events site",
+      "body": "Hey,\n\nI just wanted to let you guys know that I'm running a website called The Lineup (thelineup.dev) that gives exposure to different cybersecurity meetups that are local to people's areas. I saw JerseyCTF VII is coming in Spring 2027, and I'd like to put it on the site once you have a date, since it's one of the bigger cyber events in NJ.\n\nIf there are any further meetings on the way, please let me know, as I'll be happy to add them. Same goes for any NICC or ACM meetings that are open to people outside NJIT. Just trying to get other cybersecurity people exposed to different environments and able to find meetups where they can connect with others.\n\nThanks,\nThe Lineup",
+      "status": "draft",
+      "found": "2026-12-20"
+    },
+    {
+      "to": "",
+      "name": "NYSEC",
+      "kind": "group",
+      "channel": "Twitter/X DM @nysecsec (listed on nysec.io)",
+      "subject": "",
+      "body": "Hey,\n\nI just wanted to let you guys know that I'm running a website called The Lineup (thelineup.dev) that gives exposure to different cybersecurity meetups that are local to people's areas. NYSEC is already on it, third Tuesdays at d.b.a. and the Brooklyn edition on fifth Tuesdays at Someday Bar, including the one on December 29.\n\nIf there are any further meetings on the way, please let me know, as I'll be happy to add them. If the bar or the night ever changes, tell me and I'll update it. Just trying to get other cybersecurity people exposed to different environments and able to find meetups where they can connect with others.\n\nThanks,\nThe Lineup",
+      "status": "draft",
+      "found": "2026-12-20"
+    },
+    {
+      "to": "",
+      "name": "NYC2600",
+      "kind": "group",
+      "channel": "Mastodon DM @NYC2600@infosec.exchange (listed on nyc2600.net)",
+      "subject": "",
+      "body": "Hey,\n\nI just wanted to let you guys know that I'm running a website called The Lineup (thelineup.dev) that gives exposure to different cybersecurity meetups that are local to people's areas. The first Friday meetings at the Citigroup Center are already listed on it.\n\nIf there are any further meetings on the way, please let me know, as I'll be happy to add them. If a month gets moved or skipped, let me know and I'll fix it. Just trying to get other cybersecurity people exposed to different environments and able to find meetups where they can connect with others.\n\nThanks,\nThe Lineup",
+      "status": "draft",
+      "found": "2026-12-20"
+    },
+    {
+      "to": "",
+      "name": "CUCyber (Columbia University)",
+      "kind": "school",
+      "channel": "Twitter/X DM @cucyberlions (linked from cucyber.cs.columbia.edu)",
+      "subject": "",
+      "body": "Hey,\n\nI just wanted to let you guys know that I'm running a website called The Lineup (thelineup.dev) that gives exposure to different cybersecurity meetups that are local to people's areas. I know your Thursday night meetings are mostly for Columbia people, but if you run anything open to the public, like the NYC Collegiate Security Meetup you put on before, I'd like to list it.\n\nIf there are any further meetings on the way, please let me know, as I'll be happy to add them. The site is also free for your members to use if they want to find other security meetups around NYC. Just trying to get other cybersecurity people exposed to different environments and able to find meetups where they can connect with others.\n\nThanks,\nThe Lineup",
+      "status": "draft",
+      "found": "2026-12-20"
+    },
+    {
+      "to": "",
+      "name": "Cloud Security Alliance New Jersey Chapter",
+      "kind": "group",
+      "channel": "contact form at the bottom of cloudsecurityalliance.org/chapters/new-jersey-chapter",
+      "subject": "",
+      "body": "Hey,\n\nI just wanted to let you guys know that I'm running a website called The Lineup (thelineup.dev) that gives exposure to different cybersecurity meetups that are local to people's areas. NJ is the area I care about most and I don't have any CSA New Jersey events on it yet, so I'd like to fix that.\n\nIf there are any further meetings on the way, please let me know, as I'll be happy to add them. If you post your forums and workshops somewhere public, just point me to it and I'll pull them in. Just trying to get other cybersecurity people exposed to different environments and able to find meetups where they can connect with others.\n\nThanks,\nThe Lineup",
+      "status": "draft",
+      "found": "2026-12-20"
+    },
+    {
+      "to": "",
+      "name": "Secure Sips NYC",
+      "kind": "group",
+      "channel": "Meetup message to organizers (meetup.com/secure-sips-nyc)",
+      "subject": "",
+      "body": "Hey,\n\nI just wanted to let you guys know that I'm running a website called The Lineup (thelineup.dev) that gives exposure to different cybersecurity meetups that are local to people's areas. I added Secure Sips NYC to it this week, so when you post the next one after the July meetup it'll show up there automatically.\n\nIf there are any further meetings on the way, please let me know, as I'll be happy to add them. Just trying to get other cybersecurity people exposed to different environments and able to find meetups where they can connect with others.\n\nThanks,\nThe Lineup",
+      "status": "draft",
+      "found": "2026-12-20"
+    },
+    {
+      "to": "",
+      "name": "OWASP Delaware",
+      "kind": "group",
+      "channel": "Meetup message to organizers (meetup.com/owasp-delaware-chapter)",
+      "subject": "",
+      "body": "Hey,\n\nI just wanted to let you guys know that I'm running a website called The Lineup (thelineup.dev) that gives exposure to different cybersecurity meetups that are local to people's areas. I added OWASP Delaware to it this week. Delaware had nothing listed before, so once you post your next meetup or MetaCTF Flash CTF, it'll be one of the first things people there see.\n\nIf there are any further meetings on the way, please let me know, as I'll be happy to add them. Just trying to get other cybersecurity people exposed to different environments and able to find meetups where they can connect with others.\n\nThanks,\nThe Lineup",
+      "status": "draft",
+      "found": "2026-12-20"
     }
   ],
   "test_sent": "2026-12-12",

@@ -43,6 +43,14 @@
         "cyber"
       ],
       "skip_titles": "webinar|on-demand|virtual summit"
+    },
+    {
+      "name": "ISSA Raleigh",
+      "url": "https://raleigh.issa.org/events/list/?ical=1",
+      "page": "https://raleigh.issa.org/events/",
+      "tags": [
+        "cyber"
+      ]
     }
   ],
   "confs_tech": {
@@ -1331,6 +1339,38 @@
       "name": "NY SRE Tech Talks (Google)",
       "tags": [
         "it"
+      ],
+      "home": "New York, NY"
+    },
+    {
+      "slug": "owasp-nashville-chapter",
+      "name": "OWASP Nashville",
+      "tags": [
+        "cyber"
+      ],
+      "home": "Nashville, TN"
+    },
+    {
+      "slug": "owasp-las-vegas-chapter",
+      "name": "OWASP Las Vegas",
+      "tags": [
+        "cyber"
+      ],
+      "home": "Las Vegas, NV"
+    },
+    {
+      "slug": "owasp-delaware-chapter",
+      "name": "OWASP Delaware",
+      "tags": [
+        "cyber"
+      ],
+      "home": "Wilmington, DE"
+    },
+    {
+      "slug": "secure-sips-nyc",
+      "name": "Secure Sips NYC",
+      "tags": [
+        "cyber"
       ],
       "home": "New York, NY"
     }

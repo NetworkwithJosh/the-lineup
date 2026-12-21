@@ -19,6 +19,10 @@ CHAPTERS = {
     "milwaukeechapter": "Milwaukee, WI", "madisonchapter": "Madison, WI", "birminghamchapter": "Birmingham, AL", "tulsachapter": "Tulsa, OK",
     "omahachapter": "Omaha, NE", "hawaiichapter": "Honolulu, HI", "newmexicochapter": "Albuquerque, NM", "rhodeislandchapter": "Providence, RI",
     "greaterwashingtondcchapter": "Washington, DC", "centralmarylandchapter": "Columbia, MD", "boisechapter": "Boise, ID",
+    "kentuckianachapter": "Louisville, KY", "middletennesseechapter": "Nashville, TN", "centralohiochapter": "Columbus, OH",
+    "greatercincinnatichapter": "Cincinnati, OH", "northeastohiochapter": "Cleveland, OH", "newenglandchapter": "Boston, MA",
+    "southcarolinamidlandschapter": "Columbia, SC", "huntsvillechapter": "Huntsville, AL", "greaterkansascitychapter": "Kansas City, MO",
+    "westernnewyorkchapter": "Buffalo, NY", "hudsonvalleychapter": "Poughkeepsie, NY", "centralnewyorkchapter": "Syracuse, NY",
 }
 SKIP = re.compile(r"review course|certification course|exam prep|bootcamp|call for (sponsors|speakers|volunteers)|board meeting|on hold", re.I)
 WHEN1 = re.compile(r"When:\s*\w+, (\w+ \d+, \d{4}) from (\d{1,2}:\d{2}) to (\d{1,2}:\d{2}) \((\w+)\)")
