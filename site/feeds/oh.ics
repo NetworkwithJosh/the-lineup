@@ -8,7 +8,7 @@ REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
 UID:9a8d4061f76a@the-lineup
-DTSTAMP:20261220T154407Z
+DTSTAMP:20261221T004633Z
 SEQUENCE:0
 DTSTART:20270121T233000Z
 DTEND:20270122T020000Z
@@ -20,7 +20,7 @@ URL:https://www.meetup.com/techlife-cincinnati/events/316997800/
 END:VEVENT
 BEGIN:VEVENT
 UID:0062a4124e66@the-lineup
-DTSTAMP:20261220T154407Z
+DTSTAMP:20261221T004633Z
 SEQUENCE:0
 DTSTART:20270203T233000Z
 DTEND:20270204T013000Z
@@ -31,8 +31,20 @@ STATUS:CONFIRMED
 URL:https://www.meetup.com/techlife-cincinnati/events/wtrrptykcdbfb/
 END:VEVENT
 BEGIN:VEVENT
+UID:isaca9e3a14f37@the-lineup
+DTSTAMP:20261221T004633Z
+SEQUENCE:0
+DTSTART:20270218T140000Z
+DTEND:20270218T220000Z
+SUMMARY:Annual All-Day Event at the Federal Reserve Bank
+LOCATION:Location on listing\, Cleveland\, United States
+DESCRIPTION:ISACA Northeast Ohio Chapter event. ISACA chapters are where GRC\, audit and risk people meet\; most offer CPEs. https://engage.isaca.org/northeastohiochapter/events/eventdescription?CalendarEventKey=4f22c8c5-8672-4b8e-8ea0-01a107ee8981&CommunityKey=e2bd4614-107c-4e74-9276-88f57898591f&Home=%2fnortheastohiochapter%2fevents%2fcalendar
+STATUS:CONFIRMED
+URL:https://engage.isaca.org/northeastohiochapter/events/eventdescription?CalendarEventKey=4f22c8c5-8672-4b8e-8ea0-01a107ee8981&CommunityKey=e2bd4614-107c-4e74-9276-88f57898591f&Home=%2fnortheastohiochapter%2fevents%2fcalendar
+END:VEVENT
+BEGIN:VEVENT
 UID:40ca1b7c9aa1@the-lineup
-DTSTAMP:20261220T154407Z
+DTSTAMP:20261221T004633Z
 SEQUENCE:0
 DTSTART:20270218T233000Z
 DTEND:20270219T020000Z

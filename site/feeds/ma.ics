@@ -7,8 +7,20 @@ X-WR-CALNAME:The Lineup: cyber, AI + IT meetups
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
+UID:133bc9896e2a@the-lineup
+DTSTAMP:20261221T004633Z
+SEQUENCE:0
+DTSTART:20270114T230000Z
+DTEND:20270115T010000Z
+SUMMARY:After the Guardrails\, Before the Breach: AI Security Meetup Boston
+LOCATION:Location on listing\, Boston\, United States
+DESCRIPTION:AI Security Engineers - Boston\, MA AI is changing how software gets built and how decisions get made. This month in Boston\, we look at two sides of the same problem: what happens when AI systems act on their own\, and… https://www.meetup.com/ai-security-engineers-boston/events/317858937/
+STATUS:CONFIRMED
+URL:https://www.meetup.com/ai-security-engineers-boston/events/317858937/
+END:VEVENT
+BEGIN:VEVENT
 UID:ebd30d3bc837@the-lineup
-DTSTAMP:20261220T154407Z
+DTSTAMP:20261221T004633Z
 SEQUENCE:2
 DTSTART:20270116T020000Z
 DTEND:20270116T070000Z
@@ -20,7 +32,7 @@ URL:https://www.eventbrite.com/e/noctis-presents-cyber-goth-night-at-powersurge-
 END:VEVENT
 BEGIN:VEVENT
 UID:5ace60f30edb@the-lineup
-DTSTAMP:20261220T154407Z
+DTSTAMP:20261221T004633Z
 SEQUENCE:0
 DTSTART:20270205T000000Z
 DTEND:20270205T020000Z

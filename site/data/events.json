@@ -1,13 +1,13 @@
 {
- "generatedAt": "2026-12-20T10:41-05:00",
+ "generatedAt": "2026-12-20T19:44-05:00",
  "baselineAt": "2026-11-25T12:56-05:00",
  "scraperVersion": "2.6",
  "windowDays": 180,
- "count": 553,
+ "count": 564,
  "changes": {
-  "new": 107,
-  "updated": 12,
-  "cancelled": 17
+  "updated": 13,
+  "new": 108,
+  "cancelled": 21
  },
  "sources": [
   {
@@ -40,6 +40,11 @@
    "source": "InfoSec Conferences (all)",
    "ok": true,
    "events": 0
+  },
+  {
+   "source": "ISSA Raleigh",
+   "ok": true,
+   "events": 4
   },
   {
    "source": "OWASP NYC",
@@ -424,7 +429,7 @@
   {
    "source": "We Protect PHX",
    "ok": true,
-   "events": 0
+   "events": 6
   },
   {
    "source": "AWS Boston",
@@ -832,6 +837,26 @@
    "events": 0
   },
   {
+   "source": "OWASP Nashville",
+   "ok": true,
+   "events": 0
+  },
+  {
+   "source": "OWASP Las Vegas",
+   "ok": true,
+   "events": 0
+  },
+  {
+   "source": "OWASP Delaware",
+   "ok": true,
+   "events": 0
+  },
+  {
+   "source": "Secure Sips NYC",
+   "ok": true,
+   "events": 0
+  },
+  {
    "source": "801 LABS",
    "ok": true,
    "events": 5
@@ -840,6 +865,11 @@
    "source": "AI for All Connecticut",
    "ok": true,
    "events": 0
+  },
+  {
+   "source": "AI Security Engineers - Boston, MA",
+   "ok": true,
+   "events": 1
   },
   {
    "source": "AI Security Engineers - Miami, FL",
@@ -898,6 +928,11 @@
   },
   {
    "source": "Chicago Startup Pitch & Networking Group",
+   "ok": true,
+   "events": 1
+  },
+  {
+   "source": "Charleston InfoSec Group",
    "ok": true,
    "events": 1
   },
@@ -1129,7 +1164,7 @@
   {
    "source": "Seattle JS",
    "ok": true,
-   "events": 7
+   "events": 6
   },
   {
    "source": "SeattleJS Hackers",
@@ -1239,7 +1274,7 @@
   {
    "source": "AI Collective Atlanta",
    "ok": true,
-   "events": 1
+   "events": 2
   },
   {
    "source": "North Jersey Tech Collective",
@@ -1284,13 +1319,13 @@
   {
    "source": "ISACA chapters",
    "ok": true,
-   "events": 27
+   "events": 28
   },
   {
    "source": "Eventbrite",
    "ok": true,
    "events": 22,
-   "note": "search failed for AK/Anchorage, AR/Little Rock, AR/Fayetteville, CA/San Francisco, CA/Los Angeles, CT/Hartford, CT/New Haven, DE/Wilmington, DE/Dover, GA/Atlanta, GA/Augusta, IA/Des Moines, IL/Chicago, KS/Wichita, KS/Kansas City, LA/New Orleans, LA/Baton Rouge, MD/Baltimore, MD/Columbia, MI/Detroit, MI/Grand Rapids, MO/St. Louis, MO/Kansas City, MT/Billings, MT/Missoula, ND/Fargo, NH/Manchester, NM/Albuquerque, NY/New York, NY/Albany, OK/Oklahoma City, OK/Tulsa, PA/Philadelphia, PA/Pittsburgh, SC/Columbia, SC/Charleston, TN/Nashville, TN/Knoxville, UT/Salt Lake City, VT/Burlington, WI/Milwaukee, WI/Madison, WY/Cheyenne"
+   "note": "search failed for AL/Huntsville, AL/Birmingham, AZ/Phoenix, AZ/Tucson, CO/Denver, CO/Colorado Springs, DC/Washington, FL/Miami, FL/Tampa, HI/Honolulu, ID/Boise, IN/Indianapolis, KY/Louisville, KY/Lexington, MA/Boston, ME/Portland, MN/Minneapolis, MS/Jackson, NC/Charlotte, NC/Raleigh, NE/Omaha, NE/Lincoln, NJ/Newark, NJ/Princeton, NV/Las Vegas, NV/Reno, OH/Columbus, OH/Cleveland, OR/Portland, RI/Providence, SD/Sioux Falls, TX/Austin, TX/Dallas, VA/Arlington, VA/Richmond, WA/Seattle, WV/Charleston"
   }
  ],
  "events": [
@@ -1382,8 +1417,8 @@
    "url": "https://www.meetup.com/atlanta-white-hat-hacking-the-acropolis-guard-meetup/events/317643751/",
    "about": "Atlanta White Hat Hacking, The Acropolis Guard Meetup Cafe Intermezzo off Ashford Dunwoody, across the street from Perimeter Mall, is accessible by MARTA (take the red-line to Dunwoody Station, walk through the mall…",
    "source": "Atlanta White Hat Hacking, The Acropolis Guard Meetup",
-   "status": "listed",
-   "cancelReason": null,
+   "status": "cancelled",
+   "cancelReason": "No longer listed by the organizer",
    "rsvp": {
     "going": 1,
     "max": 0,
@@ -1395,7 +1430,8 @@
    "lat": 33.946,
    "lng": -84.334,
    "firstSeen": "2026-11-30T18:26-05:00",
-   "seq": 0
+   "seq": 1,
+   "cancelledAt": "2026-12-20T19:44-05:00"
   },
   {
    "id": "89cdd1d10226",
@@ -1419,8 +1455,8 @@
    "url": "https://www.meetup.com/seattlejs/events/316724934/",
    "about": "Seattle JS Join us every other week for a Seattle JS Hackathon session stewarded through frg.earth . These sessions are for builders, researchers, designers, and technically curious people who want focused time to make…",
    "source": "Seattle JS",
-   "status": "listed",
-   "cancelReason": null,
+   "status": "cancelled",
+   "cancelReason": "No longer listed by the organizer",
    "rsvp": {
     "going": 1,
     "max": 0,
@@ -1432,7 +1468,8 @@
    ],
    "cpe": 2.0,
    "firstSeen": "2026-12-06T13:44-05:00",
-   "seq": 0
+   "seq": 1,
+   "cancelledAt": "2026-12-20T19:44-05:00"
   },
   {
    "id": "52c213a16fa7",
@@ -1456,8 +1493,8 @@
    "url": "https://www.meetup.com/hackersguild/events/317054246/",
    "about": "Hackers Guild New to 3D printing? This session walks through how the Guild's printers work, how a digital model becomes a physical object (slicing, materials, settings), and what to know before your first print.…",
    "source": "Hackers Guild",
-   "status": "listed",
-   "cancelReason": null,
+   "status": "cancelled",
+   "cancelReason": "No longer listed by the organizer",
    "rsvp": {
     "going": 1,
     "max": 0,
@@ -1472,7 +1509,8 @@
    "lat": 40.441,
    "lng": -80.003,
    "firstSeen": "2026-11-26T18:15-05:00",
-   "seq": 0
+   "seq": 1,
+   "cancelledAt": "2026-12-20T19:44-05:00"
   },
   {
    "id": "855935161f90",
@@ -1497,8 +1535,8 @@
    "url": "https://www.meetup.com/fubarlabs/events/317648500/",
    "about": "FUBAR Labs - Hackerspace in North Brunswick, NJ Curious tinkerers, code-slingers, hardware hackers, and first-timers are all welcome at our weekly Sunday Open Hack ! Swing by our space with areas for community, 3D…",
    "source": "FUBAR Labs (NJ hackerspace)",
-   "status": "listed",
-   "cancelReason": null,
+   "status": "cancelled",
+   "cancelReason": "No longer listed by the organizer",
    "rsvp": {
     "going": 6,
     "max": 0,
@@ -1513,7 +1551,8 @@
    "lat": 40.454,
    "lng": -74.477,
    "firstSeen": "2026-12-13T19:36-05:00",
-   "seq": 0
+   "seq": 1,
+   "cancelledAt": "2026-12-20T19:44-05:00"
   },
   {
    "id": "2bc1ef93d67f",
@@ -1537,8 +1576,8 @@
    "url": "https://www.meetup.com/noisebridge/events/317650862/",
    "about": "Noisebridge Hackerspace Learn how to be safe while using the laser cutter! We have a 150W, CO2 laser cutter with a 3 x 4 ft bed. This training is required to use the laser cutter because we don't want people setting our…",
    "source": "Noisebridge Hackerspace",
-   "status": "listed",
-   "cancelReason": null,
+   "status": "cancelled",
+   "cancelReason": "No longer listed by the organizer",
    "rsvp": {
     "going": 4,
     "max": 4,
@@ -1552,46 +1591,8 @@
    "lat": 37.788,
    "lng": -122.408,
    "firstSeen": "2026-12-08T02:18-05:00",
-   "seq": 2
-  },
-  {
-   "id": "fdd3e6228983",
-   "title": "Cellular Core on Kubernetes: Live Open5GS 5G Demo with Simulated and Real Phones",
-   "start": "2026-12-20T15:30-06:00",
-   "end": "2026-12-20T17:00-06:00",
-   "allDay": false,
-   "tz": "America/Chicago",
-   "venue": "Online",
-   "online": true,
-   "city": "Online",
-   "country": "Online",
-   "metro": "Online",
-   "state": "",
-   "format": "Online",
-   "cost": "Check listing",
-   "tags": [
-    "cyber",
-    "it"
-   ],
-   "kind": "Meetup",
-   "url": "https://www.meetup.com/stl-cyber-meetup/events/317890970/",
-   "about": "STL CYBER Meetup Can a full 5G core run as just another workload on Kubernetes? Join me online and watch one come up live, from Helm install to a phone browsing the internet through it. In this session I'll deploy the…",
-   "source": "STL Cyber (St. Louis)",
-   "status": "listed",
-   "cancelReason": null,
-   "rsvp": {
-    "going": 1,
-    "max": 0,
-    "waitlist": 0,
-    "full": false
-   },
-   "tracks": [
-    "cpe",
-    "cloud"
-   ],
-   "cpe": 1.5,
-   "firstSeen": "2026-12-19T19:01-05:00",
-   "seq": 0
+   "seq": 3,
+   "cancelledAt": "2026-12-20T19:44-05:00"
   },
   {
    "id": "6db6daa6463a",
@@ -1740,6 +1741,49 @@
    "lng": 58.181,
    "firstSeen": "2026-12-07T18:50-05:00",
    "seq": 1
+  },
+  {
+   "id": "fdd3e6228983",
+   "title": "Cellular Core on Kubernetes: Live Open5GS 5G Demo with Simulated and Real Phones",
+   "start": "2026-12-21T18:00-06:00",
+   "end": "2026-12-21T19:30-06:00",
+   "allDay": false,
+   "tz": "America/Chicago",
+   "venue": "Online",
+   "online": true,
+   "city": "Online",
+   "country": "Online",
+   "metro": "Online",
+   "state": "",
+   "format": "Online",
+   "cost": "Check listing",
+   "tags": [
+    "cyber",
+    "it"
+   ],
+   "kind": "Meetup",
+   "url": "https://www.meetup.com/stl-cyber-meetup/events/317890970/",
+   "about": "STL CYBER Meetup Can a full 5G core run as just another workload on Kubernetes? Join me online and watch one come up live, from Helm install to a phone browsing the internet through it. In this session I'll deploy the…",
+   "source": "STL Cyber (St. Louis)",
+   "status": "listed",
+   "cancelReason": null,
+   "rsvp": {
+    "going": 1,
+    "max": 0,
+    "waitlist": 0,
+    "full": false
+   },
+   "tracks": [
+    "cpe",
+    "cloud"
+   ],
+   "cpe": 1.5,
+   "firstSeen": "2026-12-19T19:01-05:00",
+   "seq": 1,
+   "changes": [
+    "Now Dec 21 at 6:00 PM (was Dec 20 at 3:30 PM)"
+   ],
+   "changedAt": "2026-12-20T19:44-05:00"
   },
   {
    "id": "6fda82aef13a",
@@ -1960,7 +2004,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 29,
+    "going": 30,
     "max": 0,
     "waitlist": 0,
     "full": false
@@ -2079,7 +2123,7 @@
     "max": 0,
     "waitlist": 0,
     "full": false,
-    "left": 58,
+    "left": 56,
     "near": false
    },
    "tracks": [],
@@ -3256,6 +3300,45 @@
    "seq": 0
   },
   {
+   "id": "1781f1242cde",
+   "title": "Gamebridge Game Development Meetup",
+   "start": "2026-12-30T19:00-08:00",
+   "end": "2026-12-30T21:00-08:00",
+   "allDay": false,
+   "tz": "America/Los_Angeles",
+   "venue": "272 Capp St",
+   "online": false,
+   "city": "San Francisco",
+   "country": "United States",
+   "metro": "San Francisco Bay Area",
+   "state": "CA",
+   "format": "In person",
+   "cost": "Free",
+   "tags": [
+    "cyber"
+   ],
+   "kind": "Meetup",
+   "url": "https://www.meetup.com/noisebridge/events/317784799/",
+   "about": "Noisebridge Hackerspace THE MEETUP IS HAPPENING IN PERSON AND ONLINE VIA STREAMING ON OUR DISCORD SERVER. ( IN THE \"Church Classroom\" CHANNEL. Learn to make games, music and art in free beginner-friendly class meetups…",
+   "source": "Noisebridge Hackerspace",
+   "status": "listed",
+   "cancelReason": null,
+   "rsvp": {
+    "going": 2,
+    "max": 0,
+    "waitlist": 0,
+    "full": false
+   },
+   "tracks": [
+    "beginner"
+   ],
+   "cpe": 0,
+   "lat": 37.788,
+   "lng": -122.408,
+   "firstSeen": "2026-12-20T19:44-05:00",
+   "seq": 0
+  },
+  {
    "id": "dc4f20661ece",
    "title": "Calendar link ends Dec 31: the calendar continues in the Smart Calendars app",
    "start": "2026-12-31",
@@ -3991,7 +4074,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 1,
+    "going": 2,
     "max": 0,
     "waitlist": 0,
     "full": false
@@ -4179,7 +4262,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 2,
+    "going": 3,
     "max": 10,
     "waitlist": 0,
     "full": false
@@ -4325,45 +4408,6 @@
    "lat": 30.265,
    "lng": -97.747,
    "firstSeen": "2026-11-26T18:15-05:00",
-   "seq": 0
-  },
-  {
-   "id": "b44ddb5740cf",
-   "title": "dc414 - Public Hacker Meetup",
-   "start": "2027-01-01T19:00-06:00",
-   "end": "2027-01-01T22:00-06:00",
-   "allDay": false,
-   "tz": "America/Chicago",
-   "venue": "Location on listing",
-   "online": false,
-   "city": "West Allis",
-   "country": "United States",
-   "metro": "West Allis",
-   "state": "WI",
-   "format": "In person",
-   "cost": "Check listing",
-   "tags": [
-    "cyber"
-   ],
-   "kind": "Meetup",
-   "url": "https://www.meetup.com/dc414group/events/317805608/",
-   "about": "dc414 Come join us and connect with your fellow hackers at our monthly dc414 meeting. Food and drink available at the bar, and is welcome in the meeting. For more details visit dc414.org ( or email info@dc414.org \\-\\…",
-   "source": "dc414",
-   "status": "listed",
-   "cancelReason": null,
-   "rsvp": {
-    "going": 1,
-    "max": 0,
-    "waitlist": 0,
-    "full": false
-   },
-   "tracks": [
-    "red"
-   ],
-   "cpe": 0,
-   "lat": 43.017,
-   "lng": -88.007,
-   "firstSeen": "2026-12-12T21:01-05:00",
    "seq": 0
   },
   {
@@ -5246,38 +5290,6 @@
    "changedAt": "2026-12-16T20:55-05:00"
   },
   {
-   "id": "8e091bc55b8b",
-   "title": "CINPA Monthly Meeting",
-   "start": "2027-01-06T18:30-05:00",
-   "end": "2027-01-06T20:30-05:00",
-   "allDay": false,
-   "tz": "America/New_York",
-   "venue": "Location on listing",
-   "online": false,
-   "city": "Cincinnati",
-   "country": "United States",
-   "metro": "Cincinnati",
-   "state": "OH",
-   "format": "In person",
-   "cost": "Check listing",
-   "tags": [
-    "cyber",
-    "it"
-   ],
-   "kind": "Meetup",
-   "url": "https://www.meetup.com/techlife-cincinnati/events/wtrrptykccbjb/",
-   "about": "TechLife Cincinnati DO NOT USE MEETUP RSVP - USE THE LINK in the text in the Comments N.B.: Check comments here (below) or each month for new meeting LINK. Cincinnati Networking Professionals Association - CINPA Monthly…",
-   "source": "TechLife Cincinnati",
-   "status": "cancelled",
-   "cancelReason": "No longer listed by the organizer",
-   "tracks": [],
-   "lat": 39.101,
-   "lng": -84.513,
-   "firstSeen": "2026-11-26T18:15-05:00",
-   "seq": 1,
-   "cancelledAt": "2026-12-06T13:44-05:00"
-  },
-  {
    "id": "eb773a54cbcd",
    "title": "Global Converged Intelligence & Security Summit",
    "start": "2027-01-07T10:00:00-07:00",
@@ -5410,6 +5422,39 @@
    "lat": 44.832,
    "lng": -93.32,
    "firstSeen": "2026-12-12T15:07-05:00",
+   "seq": 0
+  },
+  {
+   "id": "2413662a5fe0",
+   "title": "Chapter Meeting - January 2027",
+   "start": "2027-01-07T17:30-05:00",
+   "end": "2027-01-07T20:00-05:00",
+   "allDay": false,
+   "tz": "America/New_York",
+   "venue": "NC Biotech Center",
+   "online": false,
+   "city": "Durham",
+   "country": "United States",
+   "metro": "Durham",
+   "state": "NC",
+   "format": "In person",
+   "cost": "Check listing",
+   "tags": [
+    "cyber"
+   ],
+   "kind": "Meetup",
+   "url": "https://raleigh.issa.org/event/monthly-chapter-meeting-january-2027/",
+   "about": "Chapter Meeting THURSDAY, January 7 5:30 – 8:00 pm REGISTER TODAY (ALL ATTENDEES MUST REGISTER) Start the new year with the RTP security community at our January 2027 chapter meeting. Whether you are a seasoned…",
+   "source": "ISSA Raleigh",
+   "status": "listed",
+   "cancelReason": null,
+   "tracks": [
+    "cpe"
+   ],
+   "cpe": 2.5,
+   "lat": 35.997,
+   "lng": -78.902,
+   "firstSeen": "2026-12-20T19:44-05:00",
    "seq": 0
   },
   {
@@ -6017,6 +6062,49 @@
    "seq": 0
   },
   {
+   "id": "b44ddb5740cf",
+   "title": "dc414 - Public Hacker Meetup",
+   "start": "2027-01-08T19:00-06:00",
+   "end": "2027-01-08T22:00-06:00",
+   "allDay": false,
+   "tz": "America/Chicago",
+   "venue": "Location on listing",
+   "online": false,
+   "city": "West Allis",
+   "country": "United States",
+   "metro": "West Allis",
+   "state": "WI",
+   "format": "In person",
+   "cost": "Check listing",
+   "tags": [
+    "cyber"
+   ],
+   "kind": "Meetup",
+   "url": "https://www.meetup.com/dc414group/events/317805608/",
+   "about": "dc414 Come join us and connect with your fellow hackers at our monthly dc414 meeting. Food and drink available at the bar, and is welcome in the meeting. For more details visit dc414.org ( or email info@dc414.org \\-\\…",
+   "source": "dc414",
+   "status": "listed",
+   "cancelReason": null,
+   "rsvp": {
+    "going": 2,
+    "max": 0,
+    "waitlist": 0,
+    "full": false
+   },
+   "tracks": [
+    "red"
+   ],
+   "cpe": 0,
+   "lat": 43.017,
+   "lng": -88.007,
+   "firstSeen": "2026-12-12T21:01-05:00",
+   "seq": 1,
+   "changes": [
+    "Now Jan 8 at 7:00 PM (was Jan 1 at 7:00 PM)"
+   ],
+   "changedAt": "2026-12-20T19:44-05:00"
+  },
+  {
    "id": "9de7e769d0a5",
    "title": "AI Conf Asia",
    "start": "2027-01-09",
@@ -6197,6 +6285,47 @@
    "seq": 0
   },
   {
+   "id": "09bce01c4d57",
+   "title": "Open Hack Night",
+   "start": "2027-01-10T13:30-05:00",
+   "end": "2027-01-10T15:30-05:00",
+   "allDay": false,
+   "tz": "America/New_York",
+   "venue": "Location on listing",
+   "online": false,
+   "city": "North Brunswick",
+   "country": "United States",
+   "metro": "North Brunswick",
+   "state": "NJ",
+   "format": "In person",
+   "cost": "Check listing",
+   "tags": [
+    "ai",
+    "cyber"
+   ],
+   "kind": "Meetup",
+   "url": "https://www.meetup.com/fubarlabs/events/tpgzztykccbnb/",
+   "about": "FUBAR Labs - Hackerspace in North Brunswick, NJ Curious tinkerers, code-slingers, hardware hackers, and first-timers are all welcome at our weekly Sunday Open Hack ! Swing by our space with areas for community, 3D…",
+   "source": "FUBAR Labs (NJ hackerspace)",
+   "status": "listed",
+   "cancelReason": null,
+   "rsvp": {
+    "going": 2,
+    "max": 0,
+    "waitlist": 0,
+    "full": false
+   },
+   "tracks": [
+    "beginner",
+    "red"
+   ],
+   "cpe": 0,
+   "lat": 40.454,
+   "lng": -74.477,
+   "firstSeen": "2026-12-20T19:44-05:00",
+   "seq": 0
+  },
+  {
    "id": "a1d9412a9980",
    "title": "M365 Con",
    "start": "2027-01-11",
@@ -6255,6 +6384,37 @@
    "lat": 37.788,
    "lng": -122.408,
    "firstSeen": "2026-12-13T04:17-05:00",
+   "seq": 0
+  },
+  {
+   "id": "7c99e10980b6",
+   "title": "Tacos+Tech",
+   "start": "2027-01-11T18:00-07:00",
+   "end": "2027-01-11T19:30-07:00",
+   "allDay": false,
+   "tz": "America/Phoenix",
+   "venue": "Location on listing",
+   "online": false,
+   "city": "Phoenix",
+   "country": "United States",
+   "metro": "Phoenix",
+   "state": "AZ",
+   "format": "In person",
+   "cost": "Check listing",
+   "tags": [
+    "cyber"
+   ],
+   "kind": "Meetup",
+   "url": "https://www.meetup.com/protectphx/events/317897443/",
+   "about": "PROTECTPHX NO AGENDA JUST TACOS Mostly an excuse to eat tacos — and a good time to network. Don’t wait until you’re job‑hunting or graduating. Build connections early and often. This is cross‑group, multidisciplinary…",
+   "source": "We Protect PHX",
+   "status": "listed",
+   "cancelReason": null,
+   "tracks": [],
+   "cpe": 0,
+   "lat": 33.448,
+   "lng": -112.074,
+   "firstSeen": "2026-12-20T19:44-05:00",
    "seq": 0
   },
   {
@@ -6613,11 +6773,11 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 32,
+    "going": 35,
     "max": 0,
     "waitlist": 0,
     "full": false,
-    "left": 268,
+    "left": 265,
     "near": false
    },
    "tracks": [],
@@ -6822,11 +6982,11 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 52,
+    "going": 53,
     "max": 0,
     "waitlist": 0,
     "full": false,
-    "left": 548,
+    "left": 547,
     "near": false
    },
    "tracks": [],
@@ -7440,6 +7600,40 @@
    "lat": 36.167,
    "lng": -115.148,
    "firstSeen": "2026-11-26T18:15-05:00",
+   "seq": 0
+  },
+  {
+   "id": "133bc9896e2a",
+   "title": "After the Guardrails, Before the Breach: AI Security Meetup Boston",
+   "start": "2027-01-14T18:00-05:00",
+   "end": "2027-01-14T20:00-05:00",
+   "allDay": false,
+   "tz": "America/New_York",
+   "venue": "Location on listing",
+   "online": false,
+   "city": "Boston",
+   "country": "United States",
+   "metro": "Boston area",
+   "state": "MA",
+   "format": "In person",
+   "cost": "Check listing",
+   "tags": [
+    "ai",
+    "cyber"
+   ],
+   "kind": "Meetup",
+   "url": "https://www.meetup.com/ai-security-engineers-boston/events/317858937/",
+   "about": "AI Security Engineers - Boston, MA AI is changing how software gets built and how decisions get made. This month in Boston, we look at two sides of the same problem: what happens when AI systems act on their own, and…",
+   "source": "AI Security Engineers - Boston, MA",
+   "status": "listed",
+   "cancelReason": null,
+   "tracks": [
+    "ai"
+   ],
+   "cpe": 0,
+   "lat": 42.359,
+   "lng": -71.058,
+   "firstSeen": "2026-12-20T19:44-05:00",
    "seq": 0
   },
   {
@@ -8215,39 +8409,6 @@
    "cpe": 3.0,
    "firstSeen": "2026-11-29T00:38-05:00",
    "seq": 0
-  },
-  {
-   "id": "c7d5da4ba90f",
-   "title": "Code Katas",
-   "start": "2027-01-19T17:30-08:00",
-   "end": "2027-01-19T20:00-08:00",
-   "allDay": false,
-   "tz": "America/Los_Angeles",
-   "venue": "Location on listing",
-   "online": false,
-   "city": "Seattle",
-   "country": "United States",
-   "metro": "Seattle",
-   "state": "WA",
-   "format": "In person",
-   "cost": "Check listing",
-   "tags": [
-    "cyber"
-   ],
-   "kind": "Meetup",
-   "url": "https://www.meetup.com/seattlejshackers/events/lzwxvtykccbzb/",
-   "about": "SeattleJS Hackers Welcome to Code Katas with Seattle JS Hackers This event will be held in-person, participants will also need to join our Discord to post solutions and get links to Katas. Doors open at 5:30pm and event…",
-   "source": "SeattleJS Hackers",
-   "status": "cancelled",
-   "cancelReason": "No longer listed by the organizer",
-   "tracks": [
-    "red"
-   ],
-   "lat": 47.604,
-   "lng": -122.33,
-   "firstSeen": "2026-11-29T13:43-05:00",
-   "seq": 1,
-   "cancelledAt": "2026-12-06T13:44-05:00"
   },
   {
    "id": "b4448ca34e9d",
@@ -9659,7 +9820,7 @@
     "max": 0,
     "waitlist": 0,
     "full": false,
-    "left": 1008,
+    "left": 1006,
     "near": false
    },
    "tracks": [],
@@ -9737,7 +9898,7 @@
     "max": 0,
     "waitlist": 0,
     "full": false,
-    "left": null,
+    "left": 11,
     "near": false
    },
    "tracks": [],
@@ -10803,6 +10964,40 @@
    "seq": 0
   },
   {
+   "id": "5a2f38f5c84e",
+   "title": "Chapter Meeting - February 2027",
+   "start": "2027-02-04T17:30-05:00",
+   "end": "2027-02-04T20:00-05:00",
+   "allDay": false,
+   "tz": "America/New_York",
+   "venue": "NC Biotech Center",
+   "online": false,
+   "city": "Durham",
+   "country": "United States",
+   "metro": "Durham",
+   "state": "NC",
+   "format": "In person",
+   "cost": "Check listing",
+   "tags": [
+    "cyber",
+    "it"
+   ],
+   "kind": "Meetup",
+   "url": "https://raleigh.issa.org/event/monthly-chapter-meeting-february-2027-2/",
+   "about": "Chapter Meeting THURSDAY, February 4 5:30 – 8:00 pm REGISTER TODAY (ALL ATTENDEES MUST REGISTER) Join us for our February Chapter meeting to connect with IT security professionals and gain practical takeaways. GENERAL…",
+   "source": "ISSA Raleigh",
+   "status": "listed",
+   "cancelReason": null,
+   "tracks": [
+    "cpe"
+   ],
+   "cpe": 2.5,
+   "lat": 35.997,
+   "lng": -78.902,
+   "firstSeen": "2026-12-20T19:44-05:00",
+   "seq": 0
+  },
+  {
    "id": "7b15d7b0ffd6",
    "title": "SecDSM Monthly Meeting",
    "start": "2027-02-04T18:00-06:00",
@@ -11774,6 +11969,37 @@
    "seq": 0
   },
   {
+   "id": "f193a5397fd8",
+   "title": "Tacos+Tech",
+   "start": "2027-02-08T18:00-07:00",
+   "end": "2027-02-08T19:30-07:00",
+   "allDay": false,
+   "tz": "America/Phoenix",
+   "venue": "Location on listing",
+   "online": false,
+   "city": "Phoenix",
+   "country": "United States",
+   "metro": "Phoenix",
+   "state": "AZ",
+   "format": "In person",
+   "cost": "Check listing",
+   "tags": [
+    "cyber"
+   ],
+   "kind": "Meetup",
+   "url": "https://www.meetup.com/protectphx/events/kpjlcvykcdblb/",
+   "about": "PROTECTPHX NO AGENDA JUST TACOS Mostly an excuse to eat tacos — and a good time to network. Don’t wait until you’re job‑hunting or graduating. Build connections early and often. This is cross‑group, multidisciplinary…",
+   "source": "We Protect PHX",
+   "status": "listed",
+   "cancelReason": null,
+   "tracks": [],
+   "cpe": 0,
+   "lat": 33.448,
+   "lng": -112.074,
+   "firstSeen": "2026-12-20T19:44-05:00",
+   "seq": 0
+  },
+  {
    "id": "697a2d8567a3",
    "title": "NoVA Hackers February Meeting",
    "start": "2027-02-08T18:30-05:00",
@@ -11865,11 +12091,11 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 5,
+    "going": 6,
     "max": 0,
     "waitlist": 0,
     "full": false,
-    "left": 295,
+    "left": 294,
     "near": false
    },
    "tracks": [],
@@ -11938,11 +12164,11 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 6,
+    "going": 8,
     "max": 0,
     "waitlist": 0,
     "full": false,
-    "left": 594,
+    "left": 592,
     "near": false
    },
    "tracks": [],
@@ -12736,39 +12962,6 @@
    "seq": 0
   },
   {
-   "id": "da4a7df500ff",
-   "title": "Code Katas",
-   "start": "2027-02-16T17:30-08:00",
-   "end": "2027-02-16T20:00-08:00",
-   "allDay": false,
-   "tz": "America/Los_Angeles",
-   "venue": "Location on listing",
-   "online": false,
-   "city": "Seattle",
-   "country": "United States",
-   "metro": "Seattle",
-   "state": "WA",
-   "format": "In person",
-   "cost": "Check listing",
-   "tags": [
-    "cyber"
-   ],
-   "kind": "Meetup",
-   "url": "https://www.meetup.com/seattlejshackers/events/lzwxvtykcdbvb/",
-   "about": "SeattleJS Hackers Welcome to Code Katas with Seattle JS Hackers This event will be held in-person, participants will also need to join our Discord to post solutions and get links to Katas. Doors open at 5:30pm and event…",
-   "source": "SeattleJS Hackers",
-   "status": "cancelled",
-   "cancelReason": "No longer listed by the organizer",
-   "tracks": [
-    "red"
-   ],
-   "lat": 47.604,
-   "lng": -122.33,
-   "firstSeen": "2026-11-29T13:43-05:00",
-   "seq": 1,
-   "cancelledAt": "2026-12-06T13:44-05:00"
-  },
-  {
    "id": "ced5830e91fe",
    "title": "Code Katas with Seattle JS Hackers",
    "start": "2027-02-16T17:30-08:00",
@@ -13061,6 +13254,40 @@
    "seq": 2
   },
   {
+   "id": "isaca9e3a14f37",
+   "title": "Annual All-Day Event at the Federal Reserve Bank",
+   "start": "2027-02-18T09:00:00-05:00",
+   "end": "2027-02-18T17:00:00-05:00",
+   "allDay": false,
+   "tz": "America/New_York",
+   "venue": "Location on listing",
+   "online": false,
+   "city": "Cleveland",
+   "country": "United States",
+   "metro": "Cleveland",
+   "state": "OH",
+   "format": "In person",
+   "cost": "Check listing",
+   "tags": [
+    "cyber"
+   ],
+   "kind": "Meetup",
+   "url": "https://engage.isaca.org/northeastohiochapter/events/eventdescription?CalendarEventKey=4f22c8c5-8672-4b8e-8ea0-01a107ee8981&CommunityKey=e2bd4614-107c-4e74-9276-88f57898591f&Home=%2fnortheastohiochapter%2fevents%2fcalendar",
+   "about": "ISACA Northeast Ohio Chapter event. ISACA chapters are where GRC, audit and risk people meet; most offer CPEs.",
+   "source": "ISACA Northeast Ohio Chapter",
+   "status": "listed",
+   "cancelReason": null,
+   "tracks": [
+    "cpe",
+    "grc"
+   ],
+   "cpe": 8.0,
+   "lat": 41.5,
+   "lng": -81.694,
+   "firstSeen": "2026-12-20T19:44-05:00",
+   "seq": 0
+  },
+  {
    "id": "ebae9c279008",
    "title": "Digital Fight Club: Cyber Dallas 2027",
    "start": "2027-02-18T17:30:00-06:00",
@@ -13235,6 +13462,39 @@
    "seq": 0
   },
   {
+   "id": "b5e6356a4bf3",
+   "title": "Open Hack Night",
+   "start": "2027-02-18T18:30-05:00",
+   "end": "2027-02-18T21:00-05:00",
+   "allDay": false,
+   "tz": "America/New_York",
+   "venue": "Location on listing",
+   "online": false,
+   "city": "Pittsburgh",
+   "country": "United States",
+   "metro": "Pittsburgh",
+   "state": "PA",
+   "format": "In person",
+   "cost": "Check listing",
+   "tags": [
+    "cyber"
+   ],
+   "kind": "Meetup",
+   "url": "https://www.meetup.com/hackersguild/events/gvwzbvykcdbxb/",
+   "about": "Hackers Guild Join us to discover how Hackers Guild is the best place in SW PA for tech people to learn, work, and build community! Every Thursday from 6:30 to 9:00 PM, Hackers Guild hosts Open Hack Night, our standing…",
+   "source": "Hackers Guild",
+   "status": "listed",
+   "cancelReason": null,
+   "tracks": [
+    "red"
+   ],
+   "cpe": 0,
+   "lat": 40.441,
+   "lng": -80.003,
+   "firstSeen": "2026-12-20T19:44-05:00",
+   "seq": 0
+  },
+  {
    "id": "91021f1da338",
    "title": "AI Builders Miami - Feb 18",
    "start": "2027-02-18T23:00+00:00",
@@ -13302,7 +13562,7 @@
     "max": 0,
     "waitlist": 0,
     "full": false,
-    "left": 264,
+    "left": 263,
     "near": false
    },
    "tracks": [],
@@ -13844,6 +14104,37 @@
    "seq": 0
   },
   {
+   "id": "5f1e9e0a59ee",
+   "title": "First Discussion at Cafe Intermezzo (Dunwoody): The Apple FBI iPhone case",
+   "start": "2027-02-28T09:30-05:00",
+   "end": "2027-02-28T11:15-05:00",
+   "allDay": false,
+   "tz": "America/New_York",
+   "venue": "Location on listing",
+   "online": false,
+   "city": "Dunwoody",
+   "country": "United States",
+   "metro": "Dunwoody",
+   "state": "GA",
+   "format": "In person",
+   "cost": "Check listing",
+   "tags": [
+    "cyber"
+   ],
+   "kind": "Meetup",
+   "url": "https://www.meetup.com/atlanta-white-hat-hacking-the-acropolis-guard-meetup/events/mkrjslykcdblc/",
+   "about": "Atlanta White Hat Hacking, The Acropolis Guard Meetup Cafe Intermezzo off Ashford Dunwoody, across the street from Perimeter Mall, is accessible by MARTA (take the red-line to Dunwoody Station, walk through the mall…",
+   "source": "Atlanta White Hat Hacking, The Acropolis Guard Meetup",
+   "status": "listed",
+   "cancelReason": null,
+   "tracks": [],
+   "cpe": 0,
+   "lat": 33.946,
+   "lng": -84.334,
+   "firstSeen": "2026-12-20T19:44-05:00",
+   "seq": 0
+  },
+  {
    "id": "b1c7cb0fd228",
    "title": "BASTA! Spring",
    "start": "2027-03-01",
@@ -14068,6 +14359,40 @@
    "lat": 40.692,
    "lng": -75.21,
    "firstSeen": "2026-11-15T17:32-05:00",
+   "seq": 0
+  },
+  {
+   "id": "75ade00322a4",
+   "title": "Chapter Meeting - March 2027",
+   "start": "2027-03-04T17:30-05:00",
+   "end": "2027-03-04T20:00-05:00",
+   "allDay": false,
+   "tz": "America/New_York",
+   "venue": "NC Biotech Center",
+   "online": false,
+   "city": "Durham",
+   "country": "United States",
+   "metro": "Durham",
+   "state": "NC",
+   "format": "In person",
+   "cost": "Check listing",
+   "tags": [
+    "cyber",
+    "it"
+   ],
+   "kind": "Meetup",
+   "url": "https://raleigh.issa.org/event/monthly-chapter-meeting-march-2027/",
+   "about": "Chapter Meeting THURSDAY, March 4 5:30 – 8:00 pm REGISTER TODAY (ALL ATTENDEES MUST REGISTER) Join us for our February Chapter meeting to connect with IT security professionals, expand your network and gain practical…",
+   "source": "ISSA Raleigh",
+   "status": "listed",
+   "cancelReason": null,
+   "tracks": [
+    "cpe"
+   ],
+   "cpe": 2.5,
+   "lat": 35.997,
+   "lng": -78.902,
+   "firstSeen": "2026-12-20T19:44-05:00",
    "seq": 0
   },
   {
@@ -14710,11 +15035,11 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 2,
+    "going": 3,
     "max": 0,
     "waitlist": 0,
     "full": false,
-    "left": 598,
+    "left": 597,
     "near": false
    },
    "tracks": [],
@@ -14947,6 +15272,37 @@
    "lat": 41.383,
    "lng": 2.177,
    "firstSeen": "2026-11-15T12:04-05:00",
+   "seq": 0
+  },
+  {
+   "id": "7091549fea5c",
+   "title": "Tacos+Tech",
+   "start": "2027-03-08T18:00-07:00",
+   "end": "2027-03-08T19:30-07:00",
+   "allDay": false,
+   "tz": "America/Phoenix",
+   "venue": "Location on listing",
+   "online": false,
+   "city": "Phoenix",
+   "country": "United States",
+   "metro": "Phoenix",
+   "state": "AZ",
+   "format": "In person",
+   "cost": "Check listing",
+   "tags": [
+    "cyber"
+   ],
+   "kind": "Meetup",
+   "url": "https://www.meetup.com/protectphx/events/kpjlcvykcfblb/",
+   "about": "PROTECTPHX NO AGENDA JUST TACOS Mostly an excuse to eat tacos — and a good time to network. Don’t wait until you’re job‑hunting or graduating. Build connections early and often. This is cross‑group, multidisciplinary…",
+   "source": "We Protect PHX",
+   "status": "listed",
+   "cancelReason": null,
+   "tracks": [],
+   "cpe": 0,
+   "lat": 33.448,
+   "lng": -112.074,
+   "firstSeen": "2026-12-20T19:44-05:00",
    "seq": 0
   },
   {
@@ -15300,39 +15656,6 @@
    "lng": 13.395,
    "firstSeen": "2026-12-17T11:37-05:00",
    "seq": 0
-  },
-  {
-   "id": "9b666b9e3080",
-   "title": "Code Katas",
-   "start": "2027-03-16T17:30-07:00",
-   "end": "2027-03-16T20:00-07:00",
-   "allDay": false,
-   "tz": "America/Los_Angeles",
-   "venue": "Location on listing",
-   "online": false,
-   "city": "Seattle",
-   "country": "United States",
-   "metro": "Seattle",
-   "state": "WA",
-   "format": "In person",
-   "cost": "Check listing",
-   "tags": [
-    "cyber"
-   ],
-   "kind": "Meetup",
-   "url": "https://www.meetup.com/seattlejshackers/events/lzwxvtykcfbvb/",
-   "about": "SeattleJS Hackers Welcome to Code Katas with Seattle JS Hackers This event will be held in-person, participants will also need to join our Discord to post solutions and get links to Katas. Doors open at 5:30pm and event…",
-   "source": "SeattleJS Hackers",
-   "status": "cancelled",
-   "cancelReason": "No longer listed by the organizer",
-   "tracks": [
-    "red"
-   ],
-   "lat": 47.604,
-   "lng": -122.33,
-   "firstSeen": "2026-11-29T13:43-05:00",
-   "seq": 1,
-   "cancelledAt": "2026-12-06T13:44-05:00"
   },
   {
    "id": "ff4c71c98c9f",
@@ -16304,6 +16627,40 @@
    "lat": 34.148,
    "lng": -118.144,
    "firstSeen": "2026-11-15T12:04-05:00",
+   "seq": 0
+  },
+  {
+   "id": "a07af1dfaa92",
+   "title": "Chapter Meeting - April 2027",
+   "start": "2027-04-01T17:30-04:00",
+   "end": "2027-04-01T20:00-04:00",
+   "allDay": false,
+   "tz": "America/New_York",
+   "venue": "NC Biotech Center",
+   "online": false,
+   "city": "Durham",
+   "country": "United States",
+   "metro": "Durham",
+   "state": "NC",
+   "format": "In person",
+   "cost": "Check listing",
+   "tags": [
+    "cyber",
+    "it"
+   ],
+   "kind": "Meetup",
+   "url": "https://raleigh.issa.org/event/monthly-chapter-meeting-april-2027/",
+   "about": "Chapter Meeting THURSDAY, April 1 5:30 – 8:00 pm REGISTER TODAY (ALL ATTENDEES MUST REGISTER) Join us for our February Chapter meeting to connect with IT security professionals, expand your network and gain practical…",
+   "source": "ISSA Raleigh",
+   "status": "listed",
+   "cancelReason": null,
+   "tracks": [
+    "cpe"
+   ],
+   "cpe": 2.5,
+   "lat": 35.997,
+   "lng": -78.902,
+   "firstSeen": "2026-12-20T19:44-05:00",
    "seq": 0
   },
   {
@@ -17511,6 +17868,37 @@
    "seq": 0
   },
   {
+   "id": "8908e2599a9e",
+   "title": "Tacos+Tech",
+   "start": "2027-04-12T18:00-07:00",
+   "end": "2027-04-12T19:30-07:00",
+   "allDay": false,
+   "tz": "America/Phoenix",
+   "venue": "Location on listing",
+   "online": false,
+   "city": "Phoenix",
+   "country": "United States",
+   "metro": "Phoenix",
+   "state": "AZ",
+   "format": "In person",
+   "cost": "Check listing",
+   "tags": [
+    "cyber"
+   ],
+   "kind": "Meetup",
+   "url": "https://www.meetup.com/protectphx/events/kpjlcvykcgbqb/",
+   "about": "PROTECTPHX NO AGENDA JUST TACOS Mostly an excuse to eat tacos — and a good time to network. Don’t wait until you’re job‑hunting or graduating. Build connections early and often. This is cross‑group, multidisciplinary…",
+   "source": "We Protect PHX",
+   "status": "listed",
+   "cancelReason": null,
+   "tracks": [],
+   "cpe": 0,
+   "lat": 33.448,
+   "lng": -112.074,
+   "firstSeen": "2026-12-20T19:44-05:00",
+   "seq": 0
+  },
+  {
    "id": "848707c86f9f",
    "title": "AI Coding Summit Asia",
    "start": "2027-04-15",
@@ -17872,39 +18260,6 @@
    "lng": 13.395,
    "firstSeen": "2026-12-11T22:23-05:00",
    "seq": 0
-  },
-  {
-   "id": "457179ed71ef",
-   "title": "Code Katas",
-   "start": "2027-04-20T17:30-07:00",
-   "end": "2027-04-20T20:00-07:00",
-   "allDay": false,
-   "tz": "America/Los_Angeles",
-   "venue": "Location on listing",
-   "online": false,
-   "city": "Seattle",
-   "country": "United States",
-   "metro": "Seattle",
-   "state": "WA",
-   "format": "In person",
-   "cost": "Check listing",
-   "tags": [
-    "cyber"
-   ],
-   "kind": "Meetup",
-   "url": "https://www.meetup.com/seattlejshackers/events/lzwxvtykcgbbc/",
-   "about": "SeattleJS Hackers Welcome to Code Katas with Seattle JS Hackers This event will be held in-person, participants will also need to join our Discord to post solutions and get links to Katas. Doors open at 5:30pm and event…",
-   "source": "SeattleJS Hackers",
-   "status": "cancelled",
-   "cancelReason": "No longer listed by the organizer",
-   "tracks": [
-    "red"
-   ],
-   "lat": 47.604,
-   "lng": -122.33,
-   "firstSeen": "2026-11-29T13:43-05:00",
-   "seq": 1,
-   "cancelledAt": "2026-12-06T13:44-05:00"
   },
   {
    "id": "dacafabc2500",
@@ -19142,6 +19497,37 @@
    "seq": 0
   },
   {
+   "id": "e4d6c639db4a",
+   "title": "Tacos+Tech",
+   "start": "2027-05-10T18:00-07:00",
+   "end": "2027-05-10T19:30-07:00",
+   "allDay": false,
+   "tz": "America/Phoenix",
+   "venue": "Location on listing",
+   "online": false,
+   "city": "Phoenix",
+   "country": "United States",
+   "metro": "Phoenix",
+   "state": "AZ",
+   "format": "In person",
+   "cost": "Check listing",
+   "tags": [
+    "cyber"
+   ],
+   "kind": "Meetup",
+   "url": "https://www.meetup.com/protectphx/events/kpjlcvykchbnb/",
+   "about": "PROTECTPHX NO AGENDA JUST TACOS Mostly an excuse to eat tacos — and a good time to network. Don’t wait until you’re job‑hunting or graduating. Build connections early and often. This is cross‑group, multidisciplinary…",
+   "source": "We Protect PHX",
+   "status": "listed",
+   "cancelReason": null,
+   "tracks": [],
+   "cpe": 0,
+   "lat": 33.448,
+   "lng": -112.074,
+   "firstSeen": "2026-12-20T19:44-05:00",
+   "seq": 0
+  },
+  {
    "id": "isaca3194e63ae",
    "title": "May 2027 Membership Lunch",
    "start": "2027-05-12T11:30:00-05:00",
@@ -19302,39 +19688,6 @@
    "lng": 13.395,
    "firstSeen": "2026-12-11T22:23-05:00",
    "seq": 0
-  },
-  {
-   "id": "da71cbbb3f2e",
-   "title": "Code Katas",
-   "start": "2027-05-18T17:30-07:00",
-   "end": "2027-05-18T20:00-07:00",
-   "allDay": false,
-   "tz": "America/Los_Angeles",
-   "venue": "Location on listing",
-   "online": false,
-   "city": "Seattle",
-   "country": "United States",
-   "metro": "Seattle",
-   "state": "WA",
-   "format": "In person",
-   "cost": "Check listing",
-   "tags": [
-    "cyber"
-   ],
-   "kind": "Meetup",
-   "url": "https://www.meetup.com/seattlejshackers/events/lzwxvtykchbxb/",
-   "about": "SeattleJS Hackers Welcome to Code Katas with Seattle JS Hackers This event will be held in-person, participants will also need to join our Discord to post solutions and get links to Katas. Doors open at 5:30pm and event…",
-   "source": "SeattleJS Hackers",
-   "status": "cancelled",
-   "cancelReason": "No longer listed by the organizer",
-   "tracks": [
-    "red"
-   ],
-   "lat": 47.604,
-   "lng": -122.33,
-   "firstSeen": "2026-11-29T13:43-05:00",
-   "seq": 1,
-   "cancelledAt": "2026-12-06T13:44-05:00"
   },
   {
    "id": "0bb177099186",
@@ -20907,6 +21260,37 @@
    "lat": 52.517,
    "lng": 13.395,
    "firstSeen": "2026-12-16T04:38-05:00",
+   "seq": 0
+  },
+  {
+   "id": "595efbeab9a6",
+   "title": "Tacos+Tech",
+   "start": "2027-06-14T18:00-07:00",
+   "end": "2027-06-14T19:30-07:00",
+   "allDay": false,
+   "tz": "America/Phoenix",
+   "venue": "Location on listing",
+   "online": false,
+   "city": "Phoenix",
+   "country": "United States",
+   "metro": "Phoenix",
+   "state": "AZ",
+   "format": "In person",
+   "cost": "Check listing",
+   "tags": [
+    "cyber"
+   ],
+   "kind": "Meetup",
+   "url": "https://www.meetup.com/protectphx/events/kpjlcvykcjbsb/",
+   "about": "PROTECTPHX NO AGENDA JUST TACOS Mostly an excuse to eat tacos — and a good time to network. Don’t wait until you’re job‑hunting or graduating. Build connections early and often. This is cross‑group, multidisciplinary…",
+   "source": "We Protect PHX",
+   "status": "listed",
+   "cancelReason": null,
+   "tracks": [],
+   "cpe": 0,
+   "lat": 33.448,
+   "lng": -112.074,
+   "firstSeen": "2026-12-20T19:44-05:00",
    "seq": 0
   },
   {

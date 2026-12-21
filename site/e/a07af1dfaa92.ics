@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Lineup//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:a07af1dfaa92@the-lineup
+DTSTAMP:20261221T004632Z
+SEQUENCE:0
+DTSTART:20270401T213000Z
+DTEND:20270402T000000Z
+SUMMARY:Chapter Meeting - April 2027
+LOCATION:NC Biotech Center\, Durham\, United States
+DESCRIPTION:Chapter Meeting THURSDAY\, April 1 5:30 – 8:00 pm REGISTER TODAY (ALL ATTENDEES MUST REGISTER) Join us for our February Chapter meeting to connect with IT security professionals\, expand your network and gain practical… https://raleigh.issa.org/event/monthly-chapter-meeting-april-2027/
+STATUS:CONFIRMED
+URL:https://raleigh.issa.org/event/monthly-chapter-meeting-april-2027/
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Tomorrow
+END:VALARM
+END:VEVENT
+END:VCALENDAR

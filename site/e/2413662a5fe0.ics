@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Lineup//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2413662a5fe0@the-lineup
+DTSTAMP:20261221T004632Z
+SEQUENCE:0
+DTSTART:20270107T223000Z
+DTEND:20270108T010000Z
+SUMMARY:Chapter Meeting - January 2027
+LOCATION:NC Biotech Center\, Durham\, United States
+DESCRIPTION:Chapter Meeting THURSDAY\, January 7 5:30 – 8:00 pm REGISTER TODAY (ALL ATTENDEES MUST REGISTER) Start the new year with the RTP security community at our January 2027 chapter meeting. Whether you are a seasoned… https://raleigh.issa.org/event/monthly-chapter-meeting-january-2027/
+STATUS:CONFIRMED
+URL:https://raleigh.issa.org/event/monthly-chapter-meeting-january-2027/
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Tomorrow
+END:VALARM
+END:VEVENT
+END:VCALENDAR
