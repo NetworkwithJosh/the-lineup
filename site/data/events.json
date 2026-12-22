@@ -1,13 +1,13 @@
 {
- "generatedAt": "2026-12-21T14:49-05:00",
+ "generatedAt": "2026-12-21T21:52-05:00",
  "baselineAt": "2026-11-25T12:56-05:00",
  "scraperVersion": "2.6",
  "windowDays": 180,
- "count": 564,
+ "count": 563,
  "changes": {
   "updated": 13,
-  "new": 107,
-  "cancelled": 26
+  "new": 108,
+  "cancelled": 28
  },
  "sources": [
   {
@@ -114,7 +114,7 @@
   {
    "source": "NJ Business and Tech",
    "ok": true,
-   "events": 6
+   "events": 5
   },
   {
    "source": "DC215 (DEF CON Philly)",
@@ -1324,8 +1324,8 @@
   {
    "source": "Eventbrite",
    "ok": true,
-   "events": 27,
-   "note": "search failed for WA/Seattle, WV/Charleston"
+   "events": 26,
+   "note": "search failed for AL/Huntsville, AL/Birmingham, AZ/Phoenix, AZ/Tucson, CO/Denver, CO/Colorado Springs, DC/Washington, FL/Miami, FL/Tampa, HI/Honolulu, ID/Boise, IN/Indianapolis, KY/Louisville, KY/Lexington, MA/Boston, ME/Portland, MN/Minneapolis, MS/Jackson, NC/Charlotte, NC/Raleigh, NE/Omaha, NE/Lincoln, NJ/Newark, NJ/Princeton, NV/Las Vegas, NV/Reno, OH/Columbus, OH/Cleveland, OR/Portland, RI/Providence, SD/Sioux Falls, TX/Austin, TX/Dallas, VA/Arlington, VA/Richmond, WA/Seattle, WV/Charleston"
   }
  ],
  "events": [
@@ -1417,8 +1417,8 @@
    "url": "https://www.meetup.com/new-jersey-business-and-tech-meetup/events/317689242/",
    "about": "New Jersey Business and Tech Meetup 📊 Don't Just Analyze Data. Visualize It! Join our FREE Power BI Dashboard in a Day Workshop and gain practical, hands-on experience building interactive reports and dashboards with…",
    "source": "NJ Business and Tech",
-   "status": "listed",
-   "cancelReason": null,
+   "status": "cancelled",
+   "cancelReason": "No longer listed by the organizer",
    "rsvp": {
     "going": 1,
     "max": 0,
@@ -1428,7 +1428,8 @@
    "tracks": [],
    "cpe": 0,
    "firstSeen": "2026-12-03T16:11-05:00",
-   "seq": 0
+   "seq": 1,
+   "cancelledAt": "2026-12-21T21:52-05:00"
   },
   {
    "id": "97c1fe6f32e3",
@@ -1506,49 +1507,6 @@
    "seq": 1
   },
   {
-   "id": "fdd3e6228983",
-   "title": "Cellular Core on Kubernetes: Live Open5GS 5G Demo with Simulated and Real Phones",
-   "start": "2026-12-21T18:00-06:00",
-   "end": "2026-12-21T19:30-06:00",
-   "allDay": false,
-   "tz": "America/Chicago",
-   "venue": "Online",
-   "online": true,
-   "city": "Online",
-   "country": "Online",
-   "metro": "Online",
-   "state": "",
-   "format": "Online",
-   "cost": "Check listing",
-   "tags": [
-    "cyber",
-    "it"
-   ],
-   "kind": "Meetup",
-   "url": "https://www.meetup.com/stl-cyber-meetup/events/317890970/",
-   "about": "STL CYBER Meetup Can a full 5G core run as just another workload on Kubernetes? Join me online and watch one come up live, from Helm install to a phone browsing the internet through it. In this session I'll deploy the…",
-   "source": "STL Cyber (St. Louis)",
-   "status": "listed",
-   "cancelReason": null,
-   "rsvp": {
-    "going": 1,
-    "max": 0,
-    "waitlist": 0,
-    "full": false
-   },
-   "tracks": [
-    "cpe",
-    "cloud"
-   ],
-   "cpe": 1.5,
-   "firstSeen": "2026-12-19T19:01-05:00",
-   "seq": 1,
-   "changes": [
-    "Now Dec 21 at 6:00 PM (was Dec 20 at 3:30 PM)"
-   ],
-   "changedAt": "2026-12-20T19:44-05:00"
-  },
-  {
    "id": "6fda82aef13a",
    "title": "Woodworking Workshop",
    "start": "2026-12-21T18:00-08:00",
@@ -1607,8 +1565,8 @@
    "url": "https://www.meetup.com/hackmanhattan/events/317904047/",
    "about": "Hack Manhattan We will continue doing Oscar Wilde's 1895 play, \"The Importance of Being Earnest\". You can find the text, e.g., at Projcect Gutenberg: Here's a snippet to whet your appetite ... ALGERNON. ... Where have…",
    "source": "Hack Manhattan",
-   "status": "listed",
-   "cancelReason": null,
+   "status": "cancelled",
+   "cancelReason": "No longer listed by the organizer",
    "rsvp": {
     "going": 3,
     "max": 14,
@@ -1618,7 +1576,8 @@
    "tracks": [],
    "cpe": 0,
    "firstSeen": "2026-12-21T14:49-05:00",
-   "seq": 0
+   "seq": 1,
+   "cancelledAt": "2026-12-21T21:52-05:00"
   },
   {
    "id": "d551afdc01ef",
@@ -1646,7 +1605,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 5,
+    "going": 6,
     "max": 0,
     "waitlist": 0,
     "full": false
@@ -1680,8 +1639,8 @@
    "url": "https://www.meetup.com/dc608madison/events/317666352/",
    "about": "DC608 Join the event on our Discord! Attention coding enthusiasts and tech aficionados of all skill levels! Join us for a night of coding camaraderie at one of DC608's Coding Nights! Whether you're a seasoned programmer…",
    "source": "DCG Madison",
-   "status": "listed",
-   "cancelReason": null,
+   "status": "cancelled",
+   "cancelReason": "No longer listed by the organizer",
    "rsvp": {
     "going": 5,
     "max": 0,
@@ -1693,7 +1652,8 @@
    ],
    "cpe": 0,
    "firstSeen": "2026-12-02T03:00-05:00",
-   "seq": 0
+   "seq": 1,
+   "cancelledAt": "2026-12-21T21:52-05:00"
   },
   {
    "id": "3f189a53cbe2",
@@ -1720,7 +1680,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 19,
+    "going": 17,
     "max": 0,
     "waitlist": 0,
     "full": false
@@ -1802,7 +1762,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 39,
+    "going": 41,
     "max": 0,
     "waitlist": 0,
     "full": false
@@ -1959,7 +1919,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 4,
+    "going": 5,
     "max": 0,
     "waitlist": 0,
     "full": false
@@ -2004,6 +1964,49 @@
    "cpe": 0,
    "firstSeen": "2026-12-08T16:57-05:00",
    "seq": 0
+  },
+  {
+   "id": "fdd3e6228983",
+   "title": "Cellular Core on Kubernetes: Live Open5GS 5G Demo with Simulated and Real Phones",
+   "start": "2026-12-23T18:00-06:00",
+   "end": "2026-12-23T19:30-06:00",
+   "allDay": false,
+   "tz": "America/Chicago",
+   "venue": "Online",
+   "online": true,
+   "city": "Online",
+   "country": "Online",
+   "metro": "Online",
+   "state": "",
+   "format": "Online",
+   "cost": "Check listing",
+   "tags": [
+    "cyber",
+    "it"
+   ],
+   "kind": "Meetup",
+   "url": "https://www.meetup.com/stl-cyber-meetup/events/317890970/",
+   "about": "STL CYBER Meetup Can a full 5G core run as just another workload on Kubernetes? Join me online and watch one come up live, from Helm install to a phone browsing the internet through it. In this session I'll deploy the…",
+   "source": "STL Cyber (St. Louis)",
+   "status": "listed",
+   "cancelReason": null,
+   "rsvp": {
+    "going": 1,
+    "max": 0,
+    "waitlist": 0,
+    "full": false
+   },
+   "tracks": [
+    "cpe",
+    "cloud"
+   ],
+   "cpe": 1.5,
+   "firstSeen": "2026-12-19T19:01-05:00",
+   "seq": 2,
+   "changes": [
+    "Now Dec 23 at 6:00 PM (was Dec 21 at 6:00 PM)"
+   ],
+   "changedAt": "2026-12-21T21:52-05:00"
   },
   {
    "id": "f31da7f3d117",
@@ -2221,7 +2224,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 3,
+    "going": 5,
     "max": 0,
     "waitlist": 0,
     "full": false
@@ -2258,7 +2261,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 1,
+    "going": 2,
     "max": 0,
     "waitlist": 0,
     "full": false
@@ -2524,43 +2527,6 @@
    "seq": 0
   },
   {
-   "id": "e8b8c56626bb",
-   "title": "First Discussion at Cafe Intermezzo (Dunwoody): The Apple FBI iPhone case",
-   "start": "2026-12-27T09:30-05:00",
-   "end": "2026-12-27T11:15-05:00",
-   "allDay": false,
-   "tz": "America/New_York",
-   "venue": "Location on listing",
-   "online": false,
-   "city": "Dunwoody",
-   "country": "United States",
-   "metro": "Dunwoody",
-   "state": "GA",
-   "format": "In person",
-   "cost": "Check listing",
-   "tags": [
-    "cyber"
-   ],
-   "kind": "Meetup",
-   "url": "https://www.meetup.com/atlanta-white-hat-hacking-the-acropolis-guard-meetup/events/mkrjslyjcqbkc/",
-   "about": "Atlanta White Hat Hacking, The Acropolis Guard Meetup Cafe Intermezzo off Ashford Dunwoody, across the street from Perimeter Mall, is accessible by MARTA (take the red-line to Dunwoody Station, walk through the mall…",
-   "source": "Atlanta White Hat Hacking, The Acropolis Guard Meetup",
-   "status": "cancelled",
-   "cancelReason": "No longer listed by the organizer",
-   "rsvp": {
-    "going": 1,
-    "max": 0,
-    "waitlist": 0,
-    "full": false
-   },
-   "tracks": [],
-   "lat": 33.946,
-   "lng": -84.334,
-   "firstSeen": "2026-11-26T18:15-05:00",
-   "seq": 1,
-   "cancelledAt": "2026-12-07T18:50-05:00"
-  },
-  {
    "id": "5beeefa2b210",
    "title": "Open Hack Night",
    "start": "2026-12-27T13:30-05:00",
@@ -2615,14 +2581,15 @@
    "metro": "San Francisco Bay Area",
    "state": "CA",
    "format": "In person",
-   "cost": "Free",
+   "cost": "Check listing",
    "tags": [
     "ai",
-    "cyber"
+    "cyber",
+    "it"
    ],
    "kind": "Meetup",
    "url": "https://www.meetup.com/bay-area-ai-security-research/events/317729544/",
-   "about": "Breaking Models 🚨 AI Security Research Breaking Models 🚨 AI Security A free AI security meetup. Each session breaks down real attacks on AI models and agents: how they work, and what actually stops them. Many sessions…",
+   "about": "Breaking Models 🚨 AI Security Research 🚨 3 AI security talks 1\\. Banned by Claude\\. So Developers Banned Claude Back\\. Anthropic's next Opus will block your LLM pretraining research, but not its own. One day later…",
    "source": "Bay Area AI Security Research",
    "status": "listed",
    "cancelReason": null,
@@ -2633,9 +2600,10 @@
     "full": false
    },
    "tracks": [
+    "cpe",
     "ai"
    ],
-   "cpe": 0,
+   "cpe": 2.0,
    "lat": 37.788,
    "lng": -122.408,
    "firstSeen": "2026-12-06T21:53-05:00",
@@ -2672,7 +2640,7 @@
    "rsvp": {
     "going": 4,
     "max": 4,
-    "waitlist": 0,
+    "waitlist": 1,
     "full": true
    },
    "tracks": [
@@ -2902,7 +2870,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 7,
+    "going": 8,
     "max": 0,
     "waitlist": 0,
     "full": false
@@ -4810,7 +4778,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 12,
+    "going": 14,
     "max": 40,
     "waitlist": 0,
     "full": false
@@ -4906,39 +4874,6 @@
    "lng": -75.21,
    "firstSeen": "2026-12-07T18:50-05:00",
    "seq": 0
-  },
-  {
-   "id": "f70e5b345e2e",
-   "title": "DEF CON 610 Monthly Meetup",
-   "start": "2027-01-06T18:00-05:00",
-   "end": "2027-01-06T21:00-05:00",
-   "allDay": false,
-   "tz": "America/New_York",
-   "venue": "Location on listing",
-   "online": false,
-   "city": "Easton",
-   "country": "United States",
-   "metro": "Easton",
-   "state": "PA",
-   "format": "In person",
-   "cost": "Check listing",
-   "tags": [
-    "cyber"
-   ],
-   "kind": "Meetup",
-   "url": "https://www.meetup.com/defcon610/events/nqlpxtykccbjb/",
-   "about": "DEF CON 610 Welcome to DEF CON 610! Please join us the First Wednesday of the month at The Vault Brewing in Easton! Schedule: 6pm - 7pm Setup / Meet & Greet 7pm - Swap Starts General Stuff We Always Have: Lock picking…",
-   "source": "DC610 (Easton PA)",
-   "status": "cancelled",
-   "cancelReason": "No longer listed by the organizer",
-   "tracks": [
-    "red"
-   ],
-   "lat": 40.692,
-   "lng": -75.21,
-   "firstSeen": "2026-11-15T17:32-05:00",
-   "seq": 1,
-   "cancelledAt": "2026-12-07T18:50-05:00"
   },
   {
    "id": "bc5f74515e0e",
@@ -6329,6 +6264,12 @@
    "source": "We Protect PHX",
    "status": "listed",
    "cancelReason": null,
+   "rsvp": {
+    "going": 1,
+    "max": 0,
+    "waitlist": 0,
+    "full": false
+   },
    "tracks": [],
    "cpe": 0,
    "lat": 33.448,
@@ -6360,6 +6301,12 @@
    "source": "NoVA Hackers",
    "status": "listed",
    "cancelReason": null,
+   "rsvp": {
+    "going": 16,
+    "max": 85,
+    "waitlist": 0,
+    "full": false
+   },
    "tracks": [
     "cpe",
     "red"
@@ -6395,6 +6342,12 @@
    "source": "Chicago Startup Pitch & Networking Group",
    "status": "listed",
    "cancelReason": null,
+   "rsvp": {
+    "going": 6,
+    "max": 0,
+    "waitlist": 0,
+    "full": false
+   },
    "tracks": [],
    "cpe": 0,
    "lat": 41.876,
@@ -6427,6 +6380,12 @@
    "source": "Austin Startup Pitch and Networking Group",
    "status": "listed",
    "cancelReason": null,
+   "rsvp": {
+    "going": 4,
+    "max": 0,
+    "waitlist": 0,
+    "full": false
+   },
    "tracks": [],
    "cpe": 0,
    "lat": 30.265,
@@ -6459,6 +6418,12 @@
    "source": "Denver Startups Networking and Pitching Group",
    "status": "listed",
    "cancelReason": null,
+   "rsvp": {
+    "going": 9,
+    "max": 0,
+    "waitlist": 0,
+    "full": false
+   },
    "tracks": [],
    "cpe": 0,
    "lat": 39.739,
@@ -6505,13 +6470,13 @@
    "end": "2027-01-11T20:30-06:00",
    "allDay": false,
    "tz": "America/Chicago",
-   "venue": "Location on listing",
-   "online": false,
-   "city": "Madison",
-   "country": "United States",
-   "metro": "Madison",
-   "state": "WI",
-   "format": "In person",
+   "venue": "Online",
+   "online": true,
+   "city": "Online",
+   "country": "Online",
+   "metro": "Online",
+   "state": "",
+   "format": "Online",
    "cost": "Check listing",
    "tags": [
     "cyber"
@@ -6522,14 +6487,22 @@
    "source": "DCG Madison",
    "status": "listed",
    "cancelReason": null,
+   "rsvp": {
+    "going": 2,
+    "max": 0,
+    "waitlist": 0,
+    "full": false
+   },
    "tracks": [
     "red"
    ],
    "cpe": 0,
-   "lat": 43.075,
-   "lng": -89.384,
    "firstSeen": "2026-12-21T14:49-05:00",
-   "seq": 0
+   "seq": 1,
+   "changes": [
+    "New venue: Online"
+   ],
+   "changedAt": "2026-12-21T21:52-05:00"
   },
   {
    "id": "8dd1f53a9076",
@@ -6758,11 +6731,11 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 37,
+    "going": 38,
     "max": 0,
     "waitlist": 0,
     "full": false,
-    "left": 263,
+    "left": 262,
     "near": false
    },
    "tracks": [],
@@ -6967,11 +6940,11 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 55,
+    "going": 56,
     "max": 0,
     "waitlist": 0,
     "full": false,
-    "left": 545,
+    "left": 544,
     "near": false
    },
    "tracks": [],
@@ -7738,15 +7711,18 @@
    "url": "https://www.meetup.com/hackmanhattan/events/jzzxktykccbsb/",
    "about": "Hack Manhattan Bring your latest project and connect with local makers, creators, artists and more and learn about starting your own maker journey! Whether it's woodworking or electronics, programming or craftwork, Hack…",
    "source": "Hack Manhattan",
-   "status": "cancelled",
-   "cancelReason": "No longer listed by the organizer",
+   "status": "listed",
+   "cancelReason": null,
    "tracks": [],
    "cpe": 0,
    "lat": 40.713,
    "lng": -74.006,
    "firstSeen": "2026-12-18T11:15-05:00",
-   "seq": 1,
-   "cancelledAt": "2026-12-21T14:49-05:00"
+   "seq": 2,
+   "changes": [
+    "Back on after being cancelled"
+   ],
+   "changedAt": "2026-12-21T21:52-05:00"
   },
   {
    "id": "8a4ef0320536",
@@ -9952,8 +9928,8 @@
     "max": 0,
     "waitlist": 0,
     "full": false,
-    "left": 6,
-    "near": false
+    "left": 5,
+    "near": true
    },
    "tracks": [],
    "cpe": 0,
@@ -12250,11 +12226,11 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 11,
+    "going": 12,
     "max": 0,
     "waitlist": 0,
     "full": false,
-    "left": 589,
+    "left": 588,
     "near": false
    },
    "tracks": [],
@@ -13789,6 +13765,39 @@
    "seq": 0
   },
   {
+   "id": "61492b0a7db8",
+   "title": "DC608 Coding Night",
+   "start": "2027-02-22T19:30-06:00",
+   "end": "2027-02-22T20:30-06:00",
+   "allDay": false,
+   "tz": "America/Chicago",
+   "venue": "Location on listing",
+   "online": false,
+   "city": "Madison",
+   "country": "United States",
+   "metro": "Madison",
+   "state": "WI",
+   "format": "In person",
+   "cost": "Check listing",
+   "tags": [
+    "cyber"
+   ],
+   "kind": "Meetup",
+   "url": "https://www.meetup.com/dc608madison/events/hgpsttykcdbdc/",
+   "about": "DC608 Join the event on our Discord! Attention coding enthusiasts and tech aficionados of all skill levels! Join us for a night of coding camaraderie at one of DC608's Coding Nights! Whether you're a seasoned programmer…",
+   "source": "DCG Madison",
+   "status": "listed",
+   "cancelReason": null,
+   "tracks": [
+    "red"
+   ],
+   "cpe": 0,
+   "lat": 43.075,
+   "lng": -89.384,
+   "firstSeen": "2026-12-21T21:52-05:00",
+   "seq": 0
+  },
+  {
    "title": "The Official Cybersecurity Summit: New York (spring)",
    "venue": "Sheraton New York Times Square",
    "format": "In person",
@@ -15122,11 +15131,11 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 3,
+    "going": 4,
     "max": 0,
     "waitlist": 0,
     "full": false,
-    "left": 597,
+    "left": 596,
     "near": false
    },
    "tracks": [],
