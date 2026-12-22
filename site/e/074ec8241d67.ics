@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Lineup//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:074ec8241d67@the-lineup
+DTSTAMP:20261222T173911Z
+SEQUENCE:0
+DTSTART:20270121T230000Z
+DTEND:20270122T020000Z
+SUMMARY:WiCyS DFW Affiliate | AWS Security Jam Event
+LOCATION:Amazon Web Services\, Dallas\, United States
+DESCRIPTION:WiCyS DFW is excited to partner with Amazon Web Services (AWS) for a hands-on Cloud Security & AI: AWS JAM Challenge designed to bring together cybersecurity professionals and members of the DFW cyber community for an… https://www.wicys.org/event/wicys-dfw-affiliate-aws-security-jam-event/
+STATUS:CONFIRMED
+URL:https://www.wicys.org/event/wicys-dfw-affiliate-aws-security-jam-event/
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Tomorrow
+END:VALARM
+END:VEVENT
+END:VCALENDAR

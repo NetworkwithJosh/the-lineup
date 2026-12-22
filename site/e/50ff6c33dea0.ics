@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Lineup//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:50ff6c33dea0@the-lineup
+DTSTAMP:20261222T173911Z
+SEQUENCE:0
+DTSTART:20270113T170000Z
+DTEND:20270113T190000Z
+SUMMARY:Beyond AI Pilots: Building and Scaling Enterprise AI Agents with AWS
+LOCATION:Location on listing\, Seattle\, United States
+DESCRIPTION:Seattle Business and Technology Meetup Group Beyond AI Pilots: Scaling Enterprise AI Agents with AWS Join NetCom Learning for a 2-hour online masterclass on taking AI agents from proof of concept to enterprise scale… https://www.meetup.com/seattle-business-and-technology-meetup-group/events/317921261/
+STATUS:CONFIRMED
+URL:https://www.meetup.com/seattle-business-and-technology-meetup-group/events/317921261/
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Tomorrow
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Lineup//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:1226b71eb131@the-lineup
+DTSTAMP:20261222T173911Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270303
+DTEND;VALUE=DATE:20270305
+SUMMARY:WiCyS | The Women in Security Documentary 2 Conference & Exhibition 2027
+LOCATION:Horton Grand Hotel & Theatre\, San Diego\, United States
+DESCRIPTION:The first Women in Security Documentary told the stories of women who broke through in the industry. The second documentary and conference explore what comes next. How are you using the positions we’ve earned to open… https://www.wicys.org/event/wicys-the-women-in-security-documentary-2-conference-exhibition-2027/
+STATUS:CONFIRMED
+URL:https://www.wicys.org/event/wicys-the-women-in-security-documentary-2-conference-exhibition-2027/
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Tomorrow
+END:VALARM
+END:VEVENT
+END:VCALENDAR

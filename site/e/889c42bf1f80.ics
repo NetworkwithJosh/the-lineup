@@ -5,12 +5,12 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:889c42bf1f80@the-lineup
-DTSTAMP:20261222T025449Z
-SEQUENCE:0
+DTSTAMP:20261222T173911Z
+SEQUENCE:1
 DTSTART:20270112T133000Z
 DTEND:20270112T143000Z
 SUMMARY:Beyond the Prototype: Building Production-Ready Copilot Studio Agents
-LOCATION:Location on listing\, New York\, United States
+LOCATION:Online
 DESCRIPTION:Microsoft Reactor New York Building a Copilot Studio agent that works in a demo is easy. Building one that someone else can deploy\, secure\, upgrade and support is a different story. In this session\, we'll use CLARA… https://www.meetup.com/microsoft-reactor-new-york/events/317747517/
 STATUS:CONFIRMED
 URL:https://www.meetup.com/microsoft-reactor-new-york/events/317747517/

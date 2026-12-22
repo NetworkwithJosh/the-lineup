@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Lineup//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:02ba661235a9@the-lineup
+DTSTAMP:20261222T173911Z
+SEQUENCE:0
+DTSTART:20270113T170000Z
+DTEND:20270113T190000Z
+SUMMARY:Beyond AI Pilots: Building and Scaling Enterprise AI Agents with AWS
+LOCATION:Location on listing\, Iselin\, United States
+DESCRIPTION:New Jersey Business and Tech Meetup Beyond AI Pilots: Scaling Enterprise AI Agents with AWS Join NetCom Learning for a 2-hour online masterclass on taking AI agents from proof of concept to enterprise scale with Amazon… https://www.meetup.com/new-jersey-business-and-tech-meetup/events/317921260/
+STATUS:CONFIRMED
+URL:https://www.meetup.com/new-jersey-business-and-tech-meetup/events/317921260/
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Tomorrow
+END:VALARM
+END:VEVENT
+END:VCALENDAR

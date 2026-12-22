@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Lineup//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:7c79064048e2@the-lineup
+DTSTAMP:20261222T173911Z
+SEQUENCE:0
+DTSTART:20270127T130000Z
+DTEND:20270127T140000Z
+SUMMARY:Webinar | Your WiCyS Membership Unlocked: Get the most out of WiCyS today!
+LOCATION:Online
+DESCRIPTION:Your WiCyS membership is your strategic advantage\, your WiCyS Edge\, and we’re here to show you how to maximize its value. Join the WiCyS team for a fun\, fast-paced webinar to learn how to make the most of your WiCyS… https://www.wicys.org/event/webinar-your-wicys-membership-unlocked-get-the-most-out-of-wicys-today/
+STATUS:CONFIRMED
+URL:https://www.wicys.org/event/webinar-your-wicys-membership-unlocked-get-the-most-out-of-wicys-today/
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Tomorrow
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Lineup//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:eb7cf30ce915@the-lineup
+DTSTAMP:20261222T173911Z
+SEQUENCE:0
+DTSTART:20270405T160000Z
+DTEND:20270406T230000Z
+SUMMARY:Hack Northwest
+LOCATION:Washington State History Museum\, Tacoma\, United States
+DESCRIPTION:Four rooms run at once\, Postponed below to April in Tacoma. Drop in for an hour\, leave\, come back. No schedule to follow. https://www.eventbrite.com/e/hack-northwest-tickets-1993188407181
+STATUS:CONFIRMED
+URL:https://www.eventbrite.com/e/hack-northwest-tickets-1993188407181
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Tomorrow
+END:VALARM
+END:VEVENT
+END:VCALENDAR

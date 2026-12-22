@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Lineup//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:fd51a7016dd3@the-lineup
+DTSTAMP:20261222T173911Z
+SEQUENCE:0
+DTSTART:20270121T223000Z
+DTEND:20270122T010000Z
+SUMMARY:CSA Triangle January Meet-Up | Securing Autonomous AI Agents at Machine Speed
+LOCATION:Location on listing\, Raleigh\, United States
+DESCRIPTION:Cloud Security Alliance Triangle Chapter Beyond the Service Account: Securing Autonomous AI Agents at Machine Speed Summary of Presentation: Enterprise AI isn’t just answering questions in a chat window anymore. It’s an… https://www.meetup.com/cloud-security-alliance-triangle-chapter/events/317921730/
+STATUS:CONFIRMED
+URL:https://www.meetup.com/cloud-security-alliance-triangle-chapter/events/317921730/
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Tomorrow
+END:VALARM
+END:VEVENT
+END:VCALENDAR

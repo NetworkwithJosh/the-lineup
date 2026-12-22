@@ -63,6 +63,10 @@
 52.517,
 13.395
 ],
+"Betacowork||Belgium": [
+50.827,
+4.4
+],
 "Birmingham|AL|United States": [
 33.521,
 -86.802
@@ -222,6 +226,10 @@
 "Frankfurt am Main||Germany": [
 50.111,
 8.682
+],
+"Fridley|MN|United States": [
+45.084,
+-93.259
 ],
 "Ft. Lauderdale|FL|United States": [
 26.122,
@@ -686,6 +694,10 @@
 -46.633
 ],
 "TBD|PA|United States": null,
+"Tacoma|WA|United States": [
+47.246,
+-122.438
+],
 "Tampa|FL|United States": [
 27.945,
 -82.458
