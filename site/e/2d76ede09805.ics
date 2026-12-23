@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Lineup//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2d76ede09805@the-lineup
+DTSTAMP:20261223T172239Z
+SEQUENCE:0
+DTSTART:20270127T000000Z
+DTEND:20270127T030000Z
+SUMMARY:HTB Toronto Meetup #22
+LOCATION:Location on listing\, Toronto\, Canada
+DESCRIPTION:Hack The Box Meetup Toronto ON CA Join us for our first HTB Toronto meetup of 2027! 🚀 We'll kick off the new year with another community-focused learning session featuring practical cybersecurity topics\, hands-on… https://www.meetup.com/hack-the-box-meetup-toronto-on-ca/events/317930391/
+STATUS:CONFIRMED
+URL:https://www.meetup.com/hack-the-box-meetup-toronto-on-ca/events/317930391/
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Tomorrow
+END:VALARM
+END:VEVENT
+END:VCALENDAR
