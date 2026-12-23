@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Lineup//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:eb614e9787d5@the-lineup
+DTSTAMP:20261223T015016Z
+SEQUENCE:0
+DTSTART:20270114T220000Z
+DTEND:20270115T003000Z
+SUMMARY:2026 ISC2 Rhode Island Chapter - Live Cyberattack Walkthrough
+LOCATION:Institute for Cybersecurity and Emerging Technologies at Rhode Island College\, Providence\, United States
+DESCRIPTION:The ISC2 RI Chapter is delighted to extend an invitation to all members and potential members to attend our January workshop event! https://www.eventbrite.com/e/2026-isc2-rhode-island-chapter-live-cyberattack-walkthrough-tickets-2007245298722
+STATUS:CONFIRMED
+URL:https://www.eventbrite.com/e/2026-isc2-rhode-island-chapter-live-cyberattack-walkthrough-tickets-2007245298722
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Tomorrow
+END:VALARM
+END:VEVENT
+END:VCALENDAR

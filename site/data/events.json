@@ -1,13 +1,13 @@
 {
- "generatedAt": "2026-12-22T12:34-05:00",
+ "generatedAt": "2026-12-22T20:46-05:00",
  "baselineAt": "2026-11-25T12:56-05:00",
  "scraperVersion": "2.6",
  "windowDays": 180,
- "count": 567,
+ "count": 569,
  "changes": {
-  "updated": 14,
-  "new": 98,
-  "cancelled": 29
+  "updated": 15,
+  "new": 99,
+  "cancelled": 30
  },
  "sources": [
   {
@@ -979,7 +979,7 @@
   {
    "source": "DC401",
    "ok": true,
-   "events": 0
+   "events": 1
   },
   {
    "source": "Denver Startups Networking and Pitching Group",
@@ -1249,7 +1249,7 @@
   {
    "source": "The AI Collective",
    "ok": true,
-   "events": 6
+   "events": 5
   },
   {
    "source": "NY AI Engineers",
@@ -1324,7 +1324,7 @@
   {
    "source": "Eventbrite",
    "ok": true,
-   "events": 29
+   "events": 30
   }
  ],
  "events": [
@@ -1543,7 +1543,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 18,
+    "going": 19,
     "max": 0,
     "waitlist": 0,
     "full": false
@@ -1553,6 +1553,35 @@
    "lat": 40.713,
    "lng": -74.006,
    "firstSeen": "2026-12-03T07:38-05:00",
+   "seq": 0
+  },
+  {
+   "id": "e043da5566d4",
+   "title": "The Future We're Building: People, Community & Artificial Intelligence (w/ The AI Collective)",
+   "start": "2026-12-22T23:30+00:00",
+   "end": "2026-12-23T00:30+00:00",
+   "allDay": false,
+   "tz": null,
+   "venue": "Online",
+   "online": true,
+   "city": "Online",
+   "country": "Online",
+   "metro": "Online",
+   "state": "",
+   "format": "Online",
+   "cost": "Check listing",
+   "tags": [
+    "ai"
+   ],
+   "kind": "Meetup",
+   "url": "https://luma.com/aicatl",
+   "about": "Address: Muscle Shoals Public Library/Zoom",
+   "source": "AI Collective Atlanta",
+   "status": "listed",
+   "cancelReason": null,
+   "tracks": [],
+   "cpe": 0,
+   "firstSeen": "2026-12-22T20:46-05:00",
    "seq": 0
   },
   {
@@ -1577,8 +1606,8 @@
    "url": "https://luma.com/aic-mu-12-22",
    "about": "Address: Muscle Shoals Public Library/Zoom",
    "source": "The AI Collective",
-   "status": "listed",
-   "cancelReason": null,
+   "status": "cancelled",
+   "cancelReason": "No longer listed by the organizer",
    "rsvp": {
     "going": 0,
     "max": 0,
@@ -1590,11 +1619,12 @@
    "tracks": [],
    "cpe": 0,
    "firstSeen": "2026-12-19T10:28-05:00",
-   "seq": 1,
+   "seq": 2,
    "changes": [
     "Now Dec 22 at 11:30 PM (was Dec 22 at 11:30 PM)"
    ],
-   "changedAt": "2026-12-19T19:01-05:00"
+   "changedAt": "2026-12-19T19:01-05:00",
+   "cancelledAt": "2026-12-22T20:46-05:00"
   },
   {
    "id": "058241cdaa98",
@@ -1736,7 +1766,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 3,
+    "going": 4,
     "max": 0,
     "waitlist": 0,
     "full": false
@@ -1773,7 +1803,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 3,
+    "going": 4,
     "max": 0,
     "waitlist": 0,
     "full": false
@@ -1812,7 +1842,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 3,
+    "going": 5,
     "max": 0,
     "waitlist": 0,
     "full": false
@@ -2150,7 +2180,7 @@
    "rsvp": {
     "going": 15,
     "max": 15,
-    "waitlist": 0,
+    "waitlist": 1,
     "full": true
    },
    "tracks": [
@@ -2377,7 +2407,7 @@
    "rsvp": {
     "going": 4,
     "max": 4,
-    "waitlist": 1,
+    "waitlist": 2,
     "full": true
    },
    "tracks": [
@@ -2674,7 +2704,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 8,
+    "going": 9,
     "max": 0,
     "waitlist": 0,
     "full": false
@@ -2711,7 +2741,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 2,
+    "going": 5,
     "max": 0,
     "waitlist": 0,
     "full": false
@@ -3765,7 +3795,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 3,
+    "going": 4,
     "max": 10,
     "waitlist": 0,
     "full": false
@@ -4288,10 +4318,10 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 2,
+    "going": 4,
     "max": 4,
     "waitlist": 0,
-    "full": false
+    "full": true
    },
    "tracks": [
     "cpe"
@@ -4865,7 +4895,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 3,
+    "going": 4,
     "max": 0,
     "waitlist": 0,
     "full": false
@@ -4880,6 +4910,47 @@
     "New venue: Online"
    ],
    "changedAt": "2026-12-16T20:55-05:00"
+  },
+  {
+   "id": "fb58ba6b6d71",
+   "title": "January Presentation!",
+   "start": "2027-01-06T18:30-05:00",
+   "end": "2027-01-06T20:30-05:00",
+   "allDay": false,
+   "tz": "America/New_York",
+   "venue": "Location on listing",
+   "online": false,
+   "city": "Providence",
+   "country": "United States",
+   "metro": "Providence",
+   "state": "RI",
+   "format": "In person",
+   "cost": "Check listing",
+   "tags": [
+    "ai",
+    "cyber"
+   ],
+   "kind": "Meetup",
+   "url": "https://www.meetup.com/defcon401/events/317927070/",
+   "about": "DC401 This month SANS faculty Josh Wright will present his work on Agentic Offensive Frameworks (AOFs), the tools being widely used to exploit companies from Microsoft to WorkOS. We'll look at how these tools work, why…",
+   "source": "DC401",
+   "status": "listed",
+   "cancelReason": null,
+   "rsvp": {
+    "going": 1,
+    "max": 0,
+    "waitlist": 0,
+    "full": false
+   },
+   "tracks": [
+    "cpe",
+    "red"
+   ],
+   "cpe": 2.0,
+   "lat": 41.824,
+   "lng": -71.413,
+   "firstSeen": "2026-12-22T20:46-05:00",
+   "seq": 0
   },
   {
    "id": "eb773a54cbcd",
@@ -5524,7 +5595,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 3,
+    "going": 4,
     "max": 0,
     "waitlist": 0,
     "full": false
@@ -6345,7 +6416,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 2,
+    "going": 1,
     "max": 0,
     "waitlist": 0,
     "full": false
@@ -6460,7 +6531,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 12,
+    "going": 13,
     "max": 0,
     "waitlist": 0,
     "full": false
@@ -6723,6 +6794,12 @@
    "source": "OWASP Philadelphia",
    "status": "listed",
    "cancelReason": null,
+   "rsvp": {
+    "going": 6,
+    "max": 0,
+    "waitlist": 0,
+    "full": false
+   },
    "tracks": [
     "cpe",
     "appsec"
@@ -6757,6 +6834,12 @@
    "source": "Hack Manhattan",
    "status": "listed",
    "cancelReason": null,
+   "rsvp": {
+    "going": 1,
+    "max": 0,
+    "waitlist": 0,
+    "full": false
+   },
    "tracks": [],
    "cpe": 0,
    "lat": 40.713,
@@ -7445,6 +7528,39 @@
    "lat": 41.876,
    "lng": -87.624,
    "firstSeen": "2026-12-04T05:49-05:00",
+   "seq": 0
+  },
+  {
+   "id": "eb614e9787d5",
+   "title": "2026 ISC2 Rhode Island Chapter - Live Cyberattack Walkthrough",
+   "start": "2027-01-14T17:00:00-05:00",
+   "end": "2027-01-14T19:30:00-05:00",
+   "allDay": false,
+   "tz": "America/New_York",
+   "venue": "Institute for Cybersecurity and Emerging Technologies at Rhode Island College",
+   "online": false,
+   "city": "Providence",
+   "country": "United States",
+   "metro": "Providence",
+   "state": "RI",
+   "format": "In person",
+   "cost": "Check listing",
+   "tags": [
+    "cyber"
+   ],
+   "kind": "Event",
+   "url": "https://www.eventbrite.com/e/2026-isc2-rhode-island-chapter-live-cyberattack-walkthrough-tickets-2007245298722",
+   "about": "The ISC2 RI Chapter is delighted to extend an invitation to all members and potential members to attend our January workshop event!",
+   "source": "Eventbrite",
+   "status": "listed",
+   "cancelReason": null,
+   "tracks": [
+    "cpe"
+   ],
+   "cpe": 2.5,
+   "lat": 41.824,
+   "lng": -71.413,
+   "firstSeen": "2026-12-22T20:46-05:00",
    "seq": 0
   },
   {
@@ -8956,8 +9072,8 @@
    "url": "https://www.eventbrite.com/e/burbsec-mpls-infosec-meetup-tickets-2003775982905",
    "about": "BurbSec Mpls: Infosec networking with NO dues, NO presentations, NO sales! Geek out, make friends, share knowledge. All levels welcome!",
    "source": "Eventbrite",
-   "status": "listed",
-   "cancelReason": null,
+   "status": "cancelled",
+   "cancelReason": "No longer listed by the organizer",
    "tracks": [
     "cpe",
     "beginner"
@@ -8966,7 +9082,8 @@
    "lat": 45.084,
    "lng": -93.259,
    "firstSeen": "2026-12-22T12:34-05:00",
-   "seq": 0
+   "seq": 1,
+   "cancelledAt": "2026-12-22T20:46-05:00"
   },
   {
    "id": "365058b97122",
@@ -12812,8 +12929,8 @@
    "url": "https://www.eventbrite.com/e/issa-kentuckiana-february-2027-tickets-2003667068138",
    "about": "ISSA Kentuckiana Monthly Meeting",
    "source": "Eventbrite",
-   "status": "cancelled",
-   "cancelReason": "No longer listed by the organizer",
+   "status": "listed",
+   "cancelReason": null,
    "tracks": [
     "cpe"
    ],
@@ -12821,8 +12938,11 @@
    "lat": 38.194,
    "lng": -85.564,
    "firstSeen": "2026-12-12T15:07-05:00",
-   "seq": 1,
-   "cancelledAt": "2026-12-21T14:49-05:00"
+   "seq": 2,
+   "changes": [
+    "Back on after being cancelled"
+   ],
+   "changedAt": "2026-12-22T20:46-05:00"
   },
   {
    "id": "d5f30c042a31",

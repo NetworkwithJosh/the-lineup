@@ -4,16 +4,16 @@ PRODID:-//The Lineup//EN
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
-UID:dac5dda4fed8@the-lineup
-DTSTAMP:20261222T173911Z
-SEQUENCE:1
+UID:e043da5566d4@the-lineup
+DTSTAMP:20261223T015016Z
+SEQUENCE:0
 DTSTART:20261222T233000Z
 DTEND:20261223T003000Z
 SUMMARY:The Future We're Building: People\, Community & Artificial Intelligence (w/ The AI Collective)
 LOCATION:Online
-DESCRIPTION:Address: Muscle Shoals Public Library/Zoom https://luma.com/aic-mu-12-22
+DESCRIPTION:Address: Muscle Shoals Public Library/Zoom https://luma.com/aicatl
 STATUS:CONFIRMED
-URL:https://luma.com/aic-mu-12-22
+URL:https://luma.com/aicatl
 BEGIN:VALARM
 TRIGGER:-P1D
 ACTION:DISPLAY

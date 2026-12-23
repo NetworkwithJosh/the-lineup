@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Lineup//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:fb58ba6b6d71@the-lineup
+DTSTAMP:20261223T015016Z
+SEQUENCE:0
+DTSTART:20270106T233000Z
+DTEND:20270107T013000Z
+SUMMARY:January Presentation!
+LOCATION:Location on listing\, Providence\, United States
+DESCRIPTION:DC401 This month SANS faculty Josh Wright will present his work on Agentic Offensive Frameworks (AOFs)\, the tools being widely used to exploit companies from Microsoft to WorkOS. We'll look at how these tools work\, why… https://www.meetup.com/defcon401/events/317927070/
+STATUS:CONFIRMED
+URL:https://www.meetup.com/defcon401/events/317927070/
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Tomorrow
+END:VALARM
+END:VEVENT
+END:VCALENDAR
