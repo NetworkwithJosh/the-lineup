@@ -1,13 +1,13 @@
 {
- "generatedAt": "2026-12-23T20:55-05:00",
+ "generatedAt": "2026-12-24T12:17-05:00",
  "baselineAt": "2026-11-25T12:56-05:00",
  "scraperVersion": "2.6",
  "windowDays": 180,
- "count": 584,
+ "count": 581,
  "changes": {
-  "new": 101,
-  "updated": 18,
-  "cancelled": 30
+  "new": 90,
+  "updated": 17,
+  "cancelled": 27
  },
  "sources": [
   {
@@ -254,7 +254,8 @@
   {
    "source": "Code Her Rising",
    "ok": true,
-   "events": 0
+   "events": 0,
+   "note": "no upcoming events posted"
   },
   {
    "source": "MeetCyber Women",
@@ -409,7 +410,7 @@
   {
    "source": "Central FL CitySec (CitrusSec / CigarCitySec)",
    "ok": true,
-   "events": 6
+   "events": 5
   },
   {
    "source": "Tampa Bay Cybersecurity",
@@ -527,7 +528,7 @@
   {
    "source": "Seattle Data, AI & Security",
    "ok": true,
-   "events": 0
+   "events": 1
   },
   {
    "source": "WISPS (Women in InfoSec Puget Sound)",
@@ -538,7 +539,8 @@
   {
    "source": "Cascade STEAM Cyber (Bellingham)",
    "ok": true,
-   "events": 0
+   "events": 0,
+   "note": "no upcoming events posted"
   },
   {
    "source": "Seattle Business and Technology",
@@ -819,7 +821,7 @@
   {
    "source": "New Jersey Linux User Group",
    "ok": true,
-   "events": 8
+   "events": 7
   },
   {
    "source": "Central NJ Data Science & AI",
@@ -1139,7 +1141,7 @@
   {
    "source": "San Antonio Cyber Ops Training Academy Meetup Group",
    "ok": true,
-   "events": 6
+   "events": 5
   },
   {
    "source": "San Diego Cyber Group",
@@ -1249,7 +1251,7 @@
   {
    "source": "The AI Collective",
    "ok": true,
-   "events": 6
+   "events": 5
   },
   {
    "source": "NY AI Engineers",
@@ -1264,7 +1266,7 @@
   {
    "source": "AI Builders",
    "ok": true,
-   "events": 29
+   "events": 30
   },
   {
    "source": "TechEquity AI (Silicon Valley)",
@@ -1274,7 +1276,7 @@
   {
    "source": "AI Collective Atlanta",
    "ok": true,
-   "events": 1
+   "events": 0
   },
   {
    "source": "North Jersey Tech Collective",
@@ -1396,305 +1398,6 @@
    "seq": 0
   },
   {
-   "id": "e043da5566d4",
-   "title": "The Future We're Building: People, Community & Artificial Intelligence (w/ The AI Collective)",
-   "start": "2026-12-22T23:30+00:00",
-   "end": "2026-12-23T00:30+00:00",
-   "allDay": false,
-   "tz": null,
-   "venue": "Online",
-   "online": true,
-   "city": "Online",
-   "country": "Online",
-   "metro": "Online",
-   "state": "",
-   "format": "Online",
-   "cost": "Check listing",
-   "tags": [
-    "ai"
-   ],
-   "kind": "Meetup",
-   "url": "https://luma.com/aicatl",
-   "about": "Address: Muscle Shoals Public Library/Zoom",
-   "source": "AI Collective Atlanta",
-   "status": "listed",
-   "cancelReason": null,
-   "tracks": [],
-   "cpe": 0,
-   "firstSeen": "2026-12-22T20:46-05:00",
-   "seq": 0
-  },
-  {
-   "id": "058241cdaa98",
-   "title": "Microsoft Fabric IQ Masterclass: Unlock the Next Era of AI",
-   "start": "2026-12-23T09:00-08:00",
-   "end": "2026-12-23T11:00-08:00",
-   "allDay": false,
-   "tz": "America/Los_Angeles",
-   "venue": "Online",
-   "online": true,
-   "city": "Online",
-   "country": "Online",
-   "metro": "Online",
-   "state": "",
-   "format": "Online",
-   "cost": "Check listing",
-   "tags": [
-    "ai",
-    "it"
-   ],
-   "kind": "Meetup",
-   "url": "https://www.meetup.com/seattle-business-and-technology-meetup-group/events/317747266/",
-   "about": "Seattle Business and Technology Meetup Group Discover how Microsoft Fabric IQ is transforming enterprise data into intelligent, AI-powered business decisions. Explore how connected enterprise data, semantic models, and…",
-   "source": "Seattle Business and Technology",
-   "status": "cancelled",
-   "cancelReason": "No longer listed by the organizer",
-   "rsvp": {
-    "going": 5,
-    "max": 0,
-    "waitlist": 0,
-    "full": false
-   },
-   "tracks": [],
-   "cpe": 0,
-   "firstSeen": "2026-12-08T16:57-05:00",
-   "seq": 1,
-   "cancelledAt": "2026-12-23T20:55-05:00"
-  },
-  {
-   "id": "2cd54ff0eae1",
-   "title": "Microsoft Fabric IQ Masterclass: Unlock the Next Era of AI",
-   "start": "2026-12-23T12:00-05:00",
-   "end": "2026-12-23T14:00-05:00",
-   "allDay": false,
-   "tz": "America/New_York",
-   "venue": "Online",
-   "online": true,
-   "city": "Online",
-   "country": "Online",
-   "metro": "Online",
-   "state": "",
-   "format": "Online",
-   "cost": "Check listing",
-   "tags": [
-    "ai",
-    "it"
-   ],
-   "kind": "Meetup",
-   "url": "https://www.meetup.com/new-jersey-business-and-tech-meetup/events/317747297/",
-   "about": "New Jersey Business and Tech Meetup Discover how Microsoft Fabric IQ is transforming enterprise data into intelligent, AI-powered business decisions. Explore how connected enterprise data, semantic models, and business…",
-   "source": "NJ Business and Tech",
-   "status": "cancelled",
-   "cancelReason": "No longer listed by the organizer",
-   "rsvp": {
-    "going": 1,
-    "max": 0,
-    "waitlist": 0,
-    "full": false
-   },
-   "tracks": [],
-   "cpe": 0,
-   "firstSeen": "2026-12-08T16:57-05:00",
-   "seq": 1,
-   "cancelledAt": "2026-12-23T20:55-05:00"
-  },
-  {
-   "id": "fdd3e6228983",
-   "title": "Cellular Core on Kubernetes: Live Open5GS 5G Demo with Simulated and Real Phones",
-   "start": "2026-12-23T18:00-06:00",
-   "end": "2026-12-23T19:30-06:00",
-   "allDay": false,
-   "tz": "America/Chicago",
-   "venue": "Online",
-   "online": true,
-   "city": "Online",
-   "country": "Online",
-   "metro": "Online",
-   "state": "",
-   "format": "Online",
-   "cost": "Check listing",
-   "tags": [
-    "cyber",
-    "it"
-   ],
-   "kind": "Meetup",
-   "url": "https://www.meetup.com/stl-cyber-meetup/events/317890970/",
-   "about": "STL CYBER Meetup Can a full 5G core run as just another workload on Kubernetes? Join me online and watch one come up live, from Helm install to a phone browsing the internet through it. In this session I'll deploy the…",
-   "source": "STL Cyber (St. Louis)",
-   "status": "cancelled",
-   "cancelReason": "No longer listed by the organizer",
-   "rsvp": {
-    "going": 1,
-    "max": 0,
-    "waitlist": 0,
-    "full": false
-   },
-   "tracks": [
-    "cpe",
-    "cloud"
-   ],
-   "cpe": 1.5,
-   "firstSeen": "2026-12-19T19:01-05:00",
-   "seq": 3,
-   "changes": [
-    "Now Dec 23 at 6:00 PM (was Dec 21 at 6:00 PM)"
-   ],
-   "changedAt": "2026-12-21T21:52-05:00",
-   "cancelledAt": "2026-12-23T20:55-05:00"
-  },
-  {
-   "id": "f31da7f3d117",
-   "title": "CitrusSec Meetup",
-   "start": "2026-12-23T19:00-05:00",
-   "end": "2026-12-23T21:00-05:00",
-   "allDay": false,
-   "tz": "America/New_York",
-   "venue": "Location on listing",
-   "online": false,
-   "city": "Orlando",
-   "country": "United States",
-   "metro": "Orlando",
-   "state": "FL",
-   "format": "In person",
-   "cost": "Check listing",
-   "tags": [
-    "cyber"
-   ],
-   "kind": "Meetup",
-   "url": "https://www.meetup.com/centralflcitysec/events/317695191/",
-   "about": "Central Florida CitySec CitrusSec is a Central Florida CitySec group located in the Orlando area. CitrusSec's goal is to discuss topics of interest in a non-work, non-vendor setting; preferably while drinking.",
-   "source": "Central FL CitySec (CitrusSec / CigarCitySec)",
-   "status": "listed",
-   "cancelReason": null,
-   "rsvp": {
-    "going": 4,
-    "max": 0,
-    "waitlist": 0,
-    "full": false
-   },
-   "tracks": [],
-   "cpe": 0,
-   "lat": 28.542,
-   "lng": -81.379,
-   "firstSeen": "2026-12-04T05:49-05:00",
-   "seq": 0
-  },
-  {
-   "id": "12902e2e6cc5",
-   "title": "Cyber Ops - Meet Up",
-   "start": "2026-12-23T19:00-06:00",
-   "end": "2026-12-23T21:00-06:00",
-   "allDay": false,
-   "tz": "America/Chicago",
-   "venue": "Location on listing",
-   "online": false,
-   "city": "San Antonio",
-   "country": "United States",
-   "metro": "San Antonio",
-   "state": "TX",
-   "format": "In person",
-   "cost": "Check listing",
-   "tags": [
-    "cyber"
-   ],
-   "kind": "Meetup",
-   "url": "https://www.meetup.com/san-antonio-cyber-ops-academy-meetup-group/events/317666250/",
-   "about": "San Antonio Cyber Ops Training Academy Meetup Group Attention Cybersecurity Enthusiast! Are you an individual who is looking to learn, improve or apply your skills in cybersecurity? If you are motivated to obtain a role…",
-   "source": "San Antonio Cyber Ops Training Academy Meetup Group",
-   "status": "listed",
-   "cancelReason": null,
-   "rsvp": {
-    "going": 8,
-    "max": 0,
-    "waitlist": 0,
-    "full": false
-   },
-   "tracks": [
-    "cpe"
-   ],
-   "cpe": 2.0,
-   "lat": 29.425,
-   "lng": -98.495,
-   "firstSeen": "2026-12-06T13:44-05:00",
-   "seq": 0
-  },
-  {
-   "id": "f7cfe88ffbc7",
-   "title": "Gamebridge Game Development Meetup",
-   "start": "2026-12-23T19:00-08:00",
-   "end": "2026-12-23T21:00-08:00",
-   "allDay": false,
-   "tz": "America/Los_Angeles",
-   "venue": "272 Capp St",
-   "online": false,
-   "city": "San Francisco",
-   "country": "United States",
-   "metro": "San Francisco Bay Area",
-   "state": "CA",
-   "format": "In person",
-   "cost": "Free",
-   "tags": [
-    "cyber"
-   ],
-   "kind": "Meetup",
-   "url": "https://www.meetup.com/noisebridge/events/317697533/",
-   "about": "Noisebridge Hackerspace THE MEETUP IS HAPPENING IN PERSON AND ONLINE VIA STREAMING ON OUR DISCORD SERVER. ( IN THE \"Church Classroom\" CHANNEL. Learn to make games, music and art in free beginner-friendly class meetups…",
-   "source": "Noisebridge Hackerspace",
-   "status": "listed",
-   "cancelReason": null,
-   "rsvp": {
-    "going": 7,
-    "max": 0,
-    "waitlist": 0,
-    "full": false
-   },
-   "tracks": [
-    "beginner"
-   ],
-   "cpe": 0,
-   "lat": 37.788,
-   "lng": -122.408,
-   "firstSeen": "2026-12-15T02:41-05:00",
-   "seq": 0
-  },
-  {
-   "id": "2965db945c03",
-   "title": "Our monthly Linux User Group Meeting....",
-   "start": "2026-12-23T19:30-05:00",
-   "end": "2026-12-23T21:30-05:00",
-   "allDay": false,
-   "tz": "America/New_York",
-   "venue": "Location on listing",
-   "online": false,
-   "city": "Wall",
-   "country": "United States",
-   "metro": "Wall",
-   "state": "NJ",
-   "format": "In person",
-   "cost": "Check listing",
-   "tags": [
-    "it"
-   ],
-   "kind": "Meetup",
-   "url": "https://www.meetup.com/njlinux/events/317530677/",
-   "about": "New Jersey Linux User Group Please join us the last Wednesday of each month for our evening online meeting where our members help one another improve their enterprise, projects, computers etc..... Our agenda: 7:30 …",
-   "source": "New Jersey Linux User Group",
-   "status": "listed",
-   "cancelReason": null,
-   "rsvp": {
-    "going": 7,
-    "max": 46,
-    "waitlist": 0,
-    "full": false
-   },
-   "tracks": [],
-   "cpe": 0,
-   "lat": 40.174,
-   "lng": -74.09,
-   "firstSeen": "2026-12-13T19:36-05:00",
-   "seq": 0
-  },
-  {
    "id": "21702411ad60",
    "title": "Open Hack Night",
    "start": "2026-12-24T18:30-05:00",
@@ -1758,7 +1461,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 9,
+    "going": 11,
     "max": 0,
     "waitlist": 0,
     "full": false
@@ -1869,7 +1572,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 3,
+    "going": 4,
     "max": 0,
     "waitlist": 0,
     "full": false
@@ -2020,7 +1723,7 @@
    "rsvp": {
     "going": 15,
     "max": 15,
-    "waitlist": 3,
+    "waitlist": 4,
     "full": true
    },
    "tracks": [
@@ -2432,7 +2135,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 10,
+    "going": 11,
     "max": 0,
     "waitlist": 0,
     "full": false
@@ -3854,6 +3557,45 @@
    "seq": 0
   },
   {
+   "id": "78f4cc74d87b",
+   "title": "Designing Interfaces for Musical Devices!",
+   "start": "2027-01-02T13:00-08:00",
+   "end": "2027-01-02T15:00-08:00",
+   "allDay": false,
+   "tz": "America/Los_Angeles",
+   "venue": "Location on listing",
+   "online": false,
+   "city": "San Francisco",
+   "country": "United States",
+   "metro": "San Francisco Bay Area",
+   "state": "CA",
+   "format": "In person",
+   "cost": "Check listing",
+   "tags": [
+    "cyber"
+   ],
+   "kind": "Meetup",
+   "url": "https://www.meetup.com/noisebridge/events/317946275/",
+   "about": "Noisebridge Hackerspace Design and layout for musical electronic devices The topic is designing music electronics. Making your own guitar pedals, synth modules, or stand alone musical devices? Lets talk about where to…",
+   "source": "Noisebridge Hackerspace",
+   "status": "listed",
+   "cancelReason": null,
+   "rsvp": {
+    "going": 1,
+    "max": 20,
+    "waitlist": 0,
+    "full": false
+   },
+   "tracks": [
+    "cpe"
+   ],
+   "cpe": 2.0,
+   "lat": 37.788,
+   "lng": -122.408,
+   "firstSeen": "2026-12-24T12:17-05:00",
+   "seq": 0
+  },
+  {
    "id": "b5bfbe1064ba",
    "title": "Breaking Models 🚨AI Security",
    "start": "2027-01-02T14:30-08:00",
@@ -3915,8 +3657,8 @@
    "url": "https://luma.com/event/evt-8GuW4hmzAznxlpy",
    "about": "Address: Check event page for more details.",
    "source": "The AI Collective",
-   "status": "listed",
-   "cancelReason": null,
+   "status": "cancelled",
+   "cancelReason": "No longer listed by the organizer",
    "rsvp": {
     "going": 0,
     "max": 0,
@@ -3930,7 +3672,8 @@
    "lat": 28.666,
    "lng": 77.217,
    "firstSeen": "2026-12-06T13:44-05:00",
-   "seq": 0
+   "seq": 1,
+   "cancelledAt": "2026-12-24T12:17-05:00"
   },
   {
    "id": "75924fa356f0",
@@ -4696,11 +4439,7 @@
    ],
    "cpe": 2.0,
    "firstSeen": "2026-12-06T13:44-05:00",
-   "seq": 1,
-   "changes": [
-    "New venue: Online"
-   ],
-   "changedAt": "2026-12-16T20:55-05:00"
+   "seq": 1
   },
   {
    "id": "fb58ba6b6d71",
@@ -4768,7 +4507,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 10,
+    "going": 17,
     "max": 0,
     "waitlist": 0,
     "full": false
@@ -5361,7 +5100,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 4,
+    "going": 6,
     "max": 35,
     "waitlist": 0,
     "full": false
@@ -5513,11 +5252,7 @@
    "tracks": [],
    "cpe": 0,
    "firstSeen": "2026-11-26T17:15-05:00",
-   "seq": 1,
-   "changes": [
-    "New venue: Online"
-   ],
-   "changedAt": "2026-12-17T11:37-05:00"
+   "seq": 1
   },
   {
    "id": "eb88e1606694",
@@ -5799,7 +5534,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 5,
+    "going": 6,
     "max": 0,
     "waitlist": 0,
     "full": false
@@ -6134,7 +5869,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 17,
+    "going": 18,
     "max": 85,
     "waitlist": 0,
     "full": false
@@ -6289,7 +6024,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 13,
+    "going": 14,
     "max": 0,
     "waitlist": 0,
     "full": false
@@ -6705,7 +6440,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 6,
+    "going": 7,
     "max": 0,
     "waitlist": 0,
     "full": false
@@ -7203,6 +6938,12 @@
    "source": "Reno Tech and Cybersecurity Social Group",
    "status": "listed",
    "cancelReason": null,
+   "rsvp": {
+    "going": 8,
+    "max": 0,
+    "waitlist": 0,
+    "full": false
+   },
    "tracks": [],
    "cpe": 0,
    "lat": 39.526,
@@ -7367,7 +7108,7 @@
     "ai"
    ],
    "kind": "Meetup",
-   "url": "https://luma.com/q3gotfpy",
+   "url": "https://luma.com/genai-collective",
    "about": "Address: Shippan Landing, 262 Harbor Dr 1st Floor, Stamford, CT 06902",
    "source": "The AI Collective",
    "status": "listed",
@@ -8393,7 +8134,7 @@
     "max": 0,
     "waitlist": 0,
     "full": false,
-    "left": 91,
+    "left": 90,
     "near": false
    },
    "tracks": [],
@@ -8437,6 +8178,38 @@
    ],
    "cpe": 3.0,
    "firstSeen": "2026-11-29T00:38-05:00",
+   "seq": 0
+  },
+  {
+   "id": "2f7576be7189",
+   "title": "AI After Hours: Who Let the Agents In? | Register Link⬇️",
+   "start": "2027-01-19T17:30-08:00",
+   "end": "2027-01-19T18:30-08:00",
+   "allDay": false,
+   "tz": "America/Los_Angeles",
+   "venue": "Location on listing",
+   "online": false,
+   "city": "Seattle",
+   "country": "United States",
+   "metro": "Seattle",
+   "state": "WA",
+   "format": "In person",
+   "cost": "Check listing",
+   "tags": [
+    "ai",
+    "cyber"
+   ],
+   "kind": "Meetup",
+   "url": "https://www.meetup.com/seattledataaiandsecurity/events/317941255/",
+   "about": "Seattle Data, AI & Security ⚠️⚠️REGISTER HERE: Link⚠️⚠️ AI agents don't just answer questions. They can open files, send messages and take action for you. So who decides what they are allowed to do? Join Seattle Data…",
+   "source": "Seattle Data, AI & Security",
+   "status": "listed",
+   "cancelReason": null,
+   "tracks": [],
+   "cpe": 0,
+   "lat": 47.604,
+   "lng": -122.33,
+   "firstSeen": "2026-12-24T12:17-05:00",
    "seq": 0
   },
   {
@@ -8669,11 +8442,7 @@
    "lat": 40.713,
    "lng": -74.006,
    "firstSeen": "2026-12-15T23:45-05:00",
-   "seq": 2,
-   "changes": [
-    "Back on after being cancelled"
-   ],
-   "changedAt": "2026-12-16T20:55-05:00"
+   "seq": 2
   },
   {
    "id": "6cff600c8414",
@@ -10314,7 +10083,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 0,
+    "going": 1,
     "max": 0,
     "waitlist": 0,
     "full": false,
@@ -22679,6 +22448,37 @@
    "lat": 48.208,
    "lng": 16.373,
    "firstSeen": "2026-12-23T12:20-05:00",
+   "seq": 0
+  },
+  {
+   "id": "f24063440390",
+   "title": "AI Builders Berlin Meetup - Jun 22",
+   "start": "2027-06-22T15:30+00:00",
+   "end": "2027-06-22T19:30+00:00",
+   "allDay": false,
+   "tz": null,
+   "venue": "CIC Berlin",
+   "online": false,
+   "city": "Berlin",
+   "country": "Germany",
+   "metro": "Berlin",
+   "state": "",
+   "format": "In person",
+   "cost": "Check listing",
+   "tags": [
+    "ai"
+   ],
+   "kind": "Meetup",
+   "url": "https://luma.com/ai-builders",
+   "about": "Address: CIC Berlin Æthos Foundation, CIC Berlin Berlin, Germany",
+   "source": "AI Builders",
+   "status": "listed",
+   "cancelReason": null,
+   "tracks": [],
+   "cpe": 0,
+   "lat": 52.517,
+   "lng": 13.395,
+   "firstSeen": "2026-12-24T12:17-05:00",
    "seq": 0
   }
  ]
