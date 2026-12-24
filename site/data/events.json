@@ -1,13 +1,13 @@
 {
- "generatedAt": "2026-12-23T12:20-05:00",
+ "generatedAt": "2026-12-23T20:55-05:00",
  "baselineAt": "2026-11-25T12:56-05:00",
  "scraperVersion": "2.6",
  "windowDays": 180,
- "count": 573,
+ "count": 584,
  "changes": {
-  "new": 91,
-  "updated": 15,
-  "cancelled": 27
+  "new": 101,
+  "updated": 18,
+  "cancelled": 30
  },
  "sources": [
   {
@@ -114,7 +114,7 @@
   {
    "source": "NJ Business and Tech",
    "ok": true,
-   "events": 6
+   "events": 5
   },
   {
    "source": "DC215 (DEF CON Philly)",
@@ -404,7 +404,7 @@
   {
    "source": "STL Cyber (St. Louis)",
    "ok": true,
-   "events": 1
+   "events": 0
   },
   {
    "source": "Central FL CitySec (CitrusSec / CigarCitySec)",
@@ -543,7 +543,7 @@
   {
    "source": "Seattle Business and Technology",
    "ok": true,
-   "events": 6
+   "events": 5
   },
   {
    "source": "Veterans in Technology (Portland)",
@@ -964,7 +964,7 @@
   {
    "source": "Dallas Hackers Association",
    "ok": true,
-   "events": 0
+   "events": 1
   },
   {
    "source": "dc414",
@@ -994,7 +994,7 @@
   {
    "source": "EVSec",
    "ok": true,
-   "events": 0
+   "events": 6
   },
   {
    "source": "H4cK3Яs ❤️ Computer Social Club + DefCon 502 Louisville",
@@ -1134,7 +1134,7 @@
   {
    "source": "RVAsec Security Community",
    "ok": true,
-   "events": 0
+   "events": 6
   },
   {
    "source": "San Antonio Cyber Ops Training Academy Meetup Group",
@@ -1249,7 +1249,7 @@
   {
    "source": "The AI Collective",
    "ok": true,
-   "events": 5
+   "events": 6
   },
   {
    "source": "NY AI Engineers",
@@ -1447,8 +1447,8 @@
    "url": "https://www.meetup.com/seattle-business-and-technology-meetup-group/events/317747266/",
    "about": "Seattle Business and Technology Meetup Group Discover how Microsoft Fabric IQ is transforming enterprise data into intelligent, AI-powered business decisions. Explore how connected enterprise data, semantic models, and…",
    "source": "Seattle Business and Technology",
-   "status": "listed",
-   "cancelReason": null,
+   "status": "cancelled",
+   "cancelReason": "No longer listed by the organizer",
    "rsvp": {
     "going": 5,
     "max": 0,
@@ -1458,7 +1458,8 @@
    "tracks": [],
    "cpe": 0,
    "firstSeen": "2026-12-08T16:57-05:00",
-   "seq": 0
+   "seq": 1,
+   "cancelledAt": "2026-12-23T20:55-05:00"
   },
   {
    "id": "2cd54ff0eae1",
@@ -1483,8 +1484,8 @@
    "url": "https://www.meetup.com/new-jersey-business-and-tech-meetup/events/317747297/",
    "about": "New Jersey Business and Tech Meetup Discover how Microsoft Fabric IQ is transforming enterprise data into intelligent, AI-powered business decisions. Explore how connected enterprise data, semantic models, and business…",
    "source": "NJ Business and Tech",
-   "status": "listed",
-   "cancelReason": null,
+   "status": "cancelled",
+   "cancelReason": "No longer listed by the organizer",
    "rsvp": {
     "going": 1,
     "max": 0,
@@ -1494,7 +1495,8 @@
    "tracks": [],
    "cpe": 0,
    "firstSeen": "2026-12-08T16:57-05:00",
-   "seq": 0
+   "seq": 1,
+   "cancelledAt": "2026-12-23T20:55-05:00"
   },
   {
    "id": "fdd3e6228983",
@@ -1519,8 +1521,8 @@
    "url": "https://www.meetup.com/stl-cyber-meetup/events/317890970/",
    "about": "STL CYBER Meetup Can a full 5G core run as just another workload on Kubernetes? Join me online and watch one come up live, from Helm install to a phone browsing the internet through it. In this session I'll deploy the…",
    "source": "STL Cyber (St. Louis)",
-   "status": "listed",
-   "cancelReason": null,
+   "status": "cancelled",
+   "cancelReason": "No longer listed by the organizer",
    "rsvp": {
     "going": 1,
     "max": 0,
@@ -1533,11 +1535,12 @@
    ],
    "cpe": 1.5,
    "firstSeen": "2026-12-19T19:01-05:00",
-   "seq": 2,
+   "seq": 3,
    "changes": [
     "Now Dec 23 at 6:00 PM (was Dec 21 at 6:00 PM)"
    ],
-   "changedAt": "2026-12-21T21:52-05:00"
+   "changedAt": "2026-12-21T21:52-05:00",
+   "cancelledAt": "2026-12-23T20:55-05:00"
   },
   {
    "id": "f31da7f3d117",
@@ -1601,7 +1604,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 6,
+    "going": 8,
     "max": 0,
     "waitlist": 0,
     "full": false
@@ -1640,7 +1643,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 6,
+    "going": 7,
     "max": 0,
     "waitlist": 0,
     "full": false
@@ -1679,7 +1682,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 6,
+    "going": 7,
     "max": 46,
     "waitlist": 0,
     "full": false
@@ -1755,7 +1758,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 8,
+    "going": 9,
     "max": 0,
     "waitlist": 0,
     "full": false
@@ -1879,6 +1882,45 @@
    "seq": 0
   },
   {
+   "id": "d3c08f05eb3d",
+   "title": "How AI Is Transforming a 50-Year-Old Education System",
+   "start": "2026-12-25T09:30+00:00",
+   "end": "2026-12-25T12:00+00:00",
+   "allDay": false,
+   "tz": null,
+   "venue": "Town Municipal Committee",
+   "online": false,
+   "city": "Road",
+   "country": "Pakistan",
+   "metro": "Road",
+   "state": "",
+   "format": "In person",
+   "cost": "Check listing",
+   "tags": [
+    "ai"
+   ],
+   "kind": "Meetup",
+   "url": "https://luma.com/genai-wacm",
+   "about": "Address: Town Municipal Committee Chowk Azam, Pakistan",
+   "source": "The AI Collective",
+   "status": "listed",
+   "cancelReason": null,
+   "rsvp": {
+    "going": 0,
+    "max": 0,
+    "waitlist": 0,
+    "full": false,
+    "left": null,
+    "near": false
+   },
+   "tracks": [],
+   "cpe": 0,
+   "lat": 34.428,
+   "lng": 73.143,
+   "firstSeen": "2026-12-23T20:55-05:00",
+   "seq": 0
+  },
+  {
    "id": "eb87939cb353",
    "title": "️ NYC Cybersecurity & InfoSec Social Mixer – Every Friday @ 7PM",
    "start": "2026-12-25T19:00:00-05:00",
@@ -1978,7 +2020,7 @@
    "rsvp": {
     "going": 15,
     "max": 15,
-    "waitlist": 2,
+    "waitlist": 3,
     "full": true
    },
    "tracks": [
@@ -2238,10 +2280,10 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 8,
+    "going": 9,
     "max": 9,
     "waitlist": 0,
-    "full": false
+    "full": true
    },
    "tracks": [
     "cpe",
@@ -2390,7 +2432,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 9,
+    "going": 10,
     "max": 0,
     "waitlist": 0,
     "full": false
@@ -3548,7 +3590,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 5,
+    "going": 6,
     "max": 10,
     "waitlist": 0,
     "full": false
@@ -4412,7 +4454,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 15,
+    "going": 16,
     "max": 40,
     "waitlist": 0,
     "full": false
@@ -4463,11 +4505,7 @@
    "tracks": [],
    "cpe": 0,
    "firstSeen": "2026-12-10T22:31-05:00",
-   "seq": 1,
-   "changes": [
-    "New venue: Online"
-   ],
-   "changedAt": "2026-12-16T14:55-05:00"
+   "seq": 1
   },
   {
    "id": "a6329692236c",
@@ -4690,7 +4728,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 7,
+    "going": 9,
     "max": 0,
     "waitlist": 0,
     "full": false
@@ -4703,6 +4741,46 @@
    "lat": 41.824,
    "lng": -71.413,
    "firstSeen": "2026-12-22T20:46-05:00",
+   "seq": 0
+  },
+  {
+   "id": "6f465116168e",
+   "title": "2027.01.06/0x0092",
+   "start": "2027-01-06T19:00-06:00",
+   "end": "2027-01-06T21:00-06:00",
+   "allDay": false,
+   "tz": "America/Chicago",
+   "venue": "Location on listing",
+   "online": false,
+   "city": "Dallas",
+   "country": "United States",
+   "metro": "Dallas",
+   "state": "TX",
+   "format": "In person",
+   "cost": "Check listing",
+   "tags": [
+    "cyber"
+   ],
+   "kind": "Meetup",
+   "url": "https://www.meetup.com/dallas-hackers-association/events/317940780/",
+   "about": "Dallas Hackers Association DHA: We do not solicit vendors or speakers to present. This is a community driven event and you get out of it what you put into it. So what will you talk about this month? Firetalks: No more…",
+   "source": "Dallas Hackers Association",
+   "status": "listed",
+   "cancelReason": null,
+   "rsvp": {
+    "going": 10,
+    "max": 0,
+    "waitlist": 0,
+    "full": false
+   },
+   "tracks": [
+    "cpe",
+    "red"
+   ],
+   "cpe": 2.0,
+   "lat": 32.776,
+   "lng": -96.797,
+   "firstSeen": "2026-12-23T20:55-05:00",
    "seq": 0
   },
   {
@@ -4830,7 +4908,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 5,
+    "going": 7,
     "max": 0,
     "waitlist": 0,
     "full": false
@@ -4907,6 +4985,47 @@
    "seq": 0
   },
   {
+   "id": "3de46cae7c47",
+   "title": "Build a Browser Game with AI Agents - RVAsec Deep Dive - January",
+   "start": "2027-01-07T18:00-05:00",
+   "end": "2027-01-07T21:00-05:00",
+   "allDay": false,
+   "tz": "America/New_York",
+   "venue": "Location on listing",
+   "online": false,
+   "city": "Richmond",
+   "country": "United States",
+   "metro": "Richmond",
+   "state": "VA",
+   "format": "In person",
+   "cost": "Check listing",
+   "tags": [
+    "ai",
+    "cyber",
+    "it"
+   ],
+   "kind": "Meetup",
+   "url": "https://www.meetup.com/rvasec/events/317939724/",
+   "about": "RVAsec Security Community You must be registered to attend this event. Summary: Last month we looked at both sides, attackers and defenders. We're starting 2027 with a hands-on workshop: bring an idea about networking…",
+   "source": "RVAsec Security Community",
+   "status": "listed",
+   "cancelReason": null,
+   "rsvp": {
+    "going": 1,
+    "max": 40,
+    "waitlist": 0,
+    "full": false
+   },
+   "tracks": [
+    "cpe"
+   ],
+   "cpe": 3.0,
+   "lat": 37.539,
+   "lng": -77.434,
+   "firstSeen": "2026-12-23T20:55-05:00",
+   "seq": 0
+  },
+  {
    "id": "69196762b61d",
    "title": "Burbsec Prime - Sponsor Ops Available!",
    "start": "2027-01-07T18:00-06:00",
@@ -4931,7 +5050,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 5,
+    "going": 7,
     "max": 0,
     "waitlist": 0,
     "full": false
@@ -5214,6 +5333,44 @@
    "lat": 29.759,
    "lng": -95.368,
    "firstSeen": "2026-11-26T18:15-05:00",
+   "seq": 0
+  },
+  {
+   "id": "9902f22aae9b",
+   "title": "EVSec CitySec Meet-up: Security & Beer",
+   "start": "2027-01-07T19:00-07:00",
+   "end": "2027-01-07T22:00-07:00",
+   "allDay": false,
+   "tz": "America/Phoenix",
+   "venue": "Location on listing",
+   "online": false,
+   "city": "Scottsdale",
+   "country": "United States",
+   "metro": "Scottsdale",
+   "state": "AZ",
+   "format": "In person",
+   "cost": "Check listing",
+   "tags": [
+    "cyber",
+    "it"
+   ],
+   "kind": "Meetup",
+   "url": "https://www.meetup.com/evsecaz/events/317936264/",
+   "about": "EVSec Do you work in the IT Industry and harbor a great interest and passion for Information Security? Are you interested in learning more about Network Security, System hardening, Penetration Testing, Application…",
+   "source": "EVSec",
+   "status": "listed",
+   "cancelReason": null,
+   "rsvp": {
+    "going": 4,
+    "max": 35,
+    "waitlist": 0,
+    "full": false
+   },
+   "tracks": [],
+   "cpe": 0,
+   "lat": 33.597,
+   "lng": -111.891,
+   "firstSeen": "2026-12-23T20:55-05:00",
    "seq": 0
   },
   {
@@ -5940,7 +6097,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 1,
+    "going": 2,
     "max": 0,
     "waitlist": 0,
     "full": false
@@ -5977,7 +6134,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 16,
+    "going": 17,
     "max": 85,
     "waitlist": 0,
     "full": false
@@ -6094,7 +6251,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 9,
+    "going": 10,
     "max": 0,
     "waitlist": 0,
     "full": false
@@ -6917,13 +7074,13 @@
    "end": "2027-01-13T14:00-05:00",
    "allDay": false,
    "tz": "America/New_York",
-   "venue": "Location on listing",
-   "online": false,
-   "city": "New York",
-   "country": "United States",
-   "metro": "New York area",
-   "state": "NY",
-   "format": "In person",
+   "venue": "Online",
+   "online": true,
+   "city": "Online",
+   "country": "Online",
+   "metro": "Online",
+   "state": "",
+   "format": "Online",
    "cost": "Check listing",
    "tags": [
     "it"
@@ -6934,14 +7091,22 @@
    "source": "Microsoft Reactor New York",
    "status": "listed",
    "cancelReason": null,
+   "rsvp": {
+    "going": 7,
+    "max": 0,
+    "waitlist": 0,
+    "full": false
+   },
    "tracks": [
     "beginner"
    ],
    "cpe": 0,
-   "lat": 40.713,
-   "lng": -74.006,
    "firstSeen": "2026-12-15T10:44-05:00",
-   "seq": 0
+   "seq": 1,
+   "changes": [
+    "New venue: Online"
+   ],
+   "changedAt": "2026-12-23T20:55-05:00"
   },
   {
    "id": "eb2411603f78",
@@ -7069,6 +7234,12 @@
    "source": "Space Coast Sec (FL)",
    "status": "listed",
    "cancelReason": null,
+   "rsvp": {
+    "going": 5,
+    "max": 0,
+    "waitlist": 0,
+    "full": false
+   },
    "tracks": [],
    "cpe": 0,
    "lat": 28.079,
@@ -7196,11 +7367,19 @@
     "ai"
    ],
    "kind": "Meetup",
-   "url": "https://luma.com/genai-collective",
+   "url": "https://luma.com/q3gotfpy",
    "about": "Address: Shippan Landing, 262 Harbor Dr 1st Floor, Stamford, CT 06902",
    "source": "The AI Collective",
    "status": "listed",
    "cancelReason": null,
+   "rsvp": {
+    "going": 0,
+    "max": 0,
+    "waitlist": 0,
+    "full": false,
+    "left": 60,
+    "near": false
+   },
    "tracks": [],
    "cpe": 0,
    "lat": 41.053,
@@ -8187,12 +8366,12 @@
   },
   {
    "id": "89f296b903dd",
-   "title": "AI Builders Berlin",
+   "title": "AI Builders Berlin Meetup - Jan 19",
    "start": "2027-01-19T16:30+00:00",
    "end": "2027-01-19T20:30+00:00",
    "allDay": false,
    "tz": null,
-   "venue": "Aethos",
+   "venue": "CIC Berlin",
    "online": false,
    "city": "Berlin",
    "country": "Germany",
@@ -8205,7 +8384,7 @@
    ],
    "kind": "Meetup",
    "url": "https://luma.com/ber-jan19",
-   "about": "Address: Aethos, Lohmühlenstraße 65, 12435 Berlin, Germany",
+   "about": "Address: CIC Berlin Æthos Foundation, CIC Berlin Berlin, Germany",
    "source": "AI Builders",
    "status": "listed",
    "cancelReason": null,
@@ -8222,7 +8401,11 @@
    "lat": 52.517,
    "lng": 13.395,
    "firstSeen": "2026-11-18T13:52-05:00",
-   "seq": 0
+   "seq": 1,
+   "changes": [
+    "New venue: CIC Berlin"
+   ],
+   "changedAt": "2026-12-23T20:55-05:00"
   },
   {
    "id": "isaca353cfe2ce",
@@ -9547,7 +9730,7 @@
   },
   {
    "id": "171f7abafef1",
-   "title": "AI Builders Miami - Jan 22",
+   "title": "AI Builders Miami - Jan 22 - Massive (joinmassive.com)",
    "start": "2027-01-22T23:00+00:00",
    "end": "2027-01-23T02:00+00:00",
    "allDay": false,
@@ -10276,6 +10459,39 @@
    "cancelledAt": "2026-12-18T11:15-05:00"
   },
   {
+   "id": "c01fc97ef019",
+   "title": "Cyber Ops - Meet Up",
+   "start": "2027-01-27T19:00-06:00",
+   "end": "2027-01-27T21:00-06:00",
+   "allDay": false,
+   "tz": "America/Chicago",
+   "venue": "Location on listing",
+   "online": false,
+   "city": "San Antonio",
+   "country": "United States",
+   "metro": "San Antonio",
+   "state": "TX",
+   "format": "In person",
+   "cost": "Check listing",
+   "tags": [
+    "cyber"
+   ],
+   "kind": "Meetup",
+   "url": "https://www.meetup.com/san-antonio-cyber-ops-academy-meetup-group/events/317936154/",
+   "about": "San Antonio Cyber Ops Training Academy Meetup Group Attention Cybersecurity Enthusiast! Are you an individual who is looking to learn, improve or apply your skills in cybersecurity? If you are motivated to obtain a role…",
+   "source": "San Antonio Cyber Ops Training Academy Meetup Group",
+   "status": "listed",
+   "cancelReason": null,
+   "tracks": [
+    "cpe"
+   ],
+   "cpe": 2.0,
+   "lat": 29.425,
+   "lng": -98.495,
+   "firstSeen": "2026-12-23T20:55-05:00",
+   "seq": 0
+  },
+  {
    "id": "6e2a9ec6a9f8",
    "title": "Cyber Ops - Meet Up",
    "start": "2027-01-27T19:00-06:00",
@@ -10297,8 +10513,8 @@
    "url": "https://www.meetup.com/san-antonio-cyber-ops-academy-meetup-group/events/tsdcgtykccbkc/",
    "about": "San Antonio Cyber Ops Training Academy Meetup Group Attention Cybersecurity Enthusiast! Are you an individual who is looking to learn, improve or apply your skills in cybersecurity? If you are motivated to obtain a role…",
    "source": "San Antonio Cyber Ops Training Academy Meetup Group",
-   "status": "listed",
-   "cancelReason": null,
+   "status": "cancelled",
+   "cancelReason": "No longer listed by the organizer",
    "tracks": [
     "cpe"
    ],
@@ -10306,7 +10522,8 @@
    "lat": 29.425,
    "lng": -98.495,
    "firstSeen": "2026-12-06T13:44-05:00",
-   "seq": 0
+   "seq": 1,
+   "cancelledAt": "2026-12-23T20:55-05:00"
   },
   {
    "id": "032f358a5ea0",
@@ -11386,6 +11603,38 @@
    "lat": 29.759,
    "lng": -95.368,
    "firstSeen": "2026-11-26T18:15-05:00",
+   "seq": 0
+  },
+  {
+   "id": "fd258162b420",
+   "title": "EVSec CitySec Meet-up: Security & Beer",
+   "start": "2027-02-04T19:00-07:00",
+   "end": "2027-02-04T22:00-07:00",
+   "allDay": false,
+   "tz": "America/Phoenix",
+   "venue": "Location on listing",
+   "online": false,
+   "city": "Scottsdale",
+   "country": "United States",
+   "metro": "Scottsdale",
+   "state": "AZ",
+   "format": "In person",
+   "cost": "Check listing",
+   "tags": [
+    "cyber",
+    "it"
+   ],
+   "kind": "Meetup",
+   "url": "https://www.meetup.com/evsecaz/events/317936281/",
+   "about": "EVSec Do you work in the IT Industry and harbor a great interest and passion for Information Security? Are you interested in learning more about Network Security, System hardening, Penetration Testing, Application…",
+   "source": "EVSec",
+   "status": "listed",
+   "cancelReason": null,
+   "tracks": [],
+   "cpe": 0,
+   "lat": 33.597,
+   "lng": -111.891,
+   "firstSeen": "2026-12-23T20:55-05:00",
    "seq": 0
   },
   {
@@ -12812,6 +13061,39 @@
    "seq": 0
   },
   {
+   "id": "bc95fbc85d1a",
+   "title": "RVAsec Deep Dive",
+   "start": "2027-02-11T18:00-05:00",
+   "end": "2027-02-11T21:00-05:00",
+   "allDay": false,
+   "tz": "America/New_York",
+   "venue": "Location on listing",
+   "online": false,
+   "city": "Richmond",
+   "country": "United States",
+   "metro": "Richmond",
+   "state": "VA",
+   "format": "In person",
+   "cost": "Check listing",
+   "tags": [
+    "cyber"
+   ],
+   "kind": "Meetup",
+   "url": "https://www.meetup.com/rvasec/events/blbmcvykcdbpb/",
+   "about": "RVAsec Security Community TBA",
+   "source": "RVAsec Security Community",
+   "status": "listed",
+   "cancelReason": null,
+   "tracks": [
+    "cpe"
+   ],
+   "cpe": 3.0,
+   "lat": 37.539,
+   "lng": -77.434,
+   "firstSeen": "2026-12-23T20:55-05:00",
+   "seq": 0
+  },
+  {
    "id": "36a1bcf2640d",
    "title": "Open Hack Night",
    "start": "2027-02-11T18:30-05:00",
@@ -13220,12 +13502,12 @@
   },
   {
    "id": "7ff65b690101",
-   "title": "AI Builders Berlin - Feb 16",
+   "title": "AI Builders Berlin Meetup - Feb 16",
    "start": "2027-02-16T16:30+00:00",
    "end": "2027-02-16T20:30+00:00",
    "allDay": false,
    "tz": null,
-   "venue": "Aethos",
+   "venue": "CIC Berlin",
    "online": false,
    "city": "Berlin",
    "country": "Germany",
@@ -13238,7 +13520,7 @@
    ],
    "kind": "Meetup",
    "url": "https://luma.com/ber-feb16",
-   "about": "Address: Aethos, Lohmühlenstraße 65, 12435 Berlin, Germany",
+   "about": "Address: CIC Berlin Æthos Foundation, CIC Berlin Berlin, Germany",
    "source": "AI Builders",
    "status": "listed",
    "cancelReason": null,
@@ -13255,7 +13537,11 @@
    "lat": 52.517,
    "lng": 13.395,
    "firstSeen": "2026-12-17T11:37-05:00",
-   "seq": 0
+   "seq": 1,
+   "changes": [
+    "New venue: CIC Berlin"
+   ],
+   "changedAt": "2026-12-23T20:55-05:00"
   },
   {
    "id": "ced5830e91fe",
@@ -14857,6 +15143,38 @@
    "seq": 0
   },
   {
+   "id": "4463b53e052d",
+   "title": "EVSec CitySec Meet-up: Security & Beer",
+   "start": "2027-03-04T19:00-07:00",
+   "end": "2027-03-04T22:00-07:00",
+   "allDay": false,
+   "tz": "America/Phoenix",
+   "venue": "Location on listing",
+   "online": false,
+   "city": "Scottsdale",
+   "country": "United States",
+   "metro": "Scottsdale",
+   "state": "AZ",
+   "format": "In person",
+   "cost": "Check listing",
+   "tags": [
+    "cyber",
+    "it"
+   ],
+   "kind": "Meetup",
+   "url": "https://www.meetup.com/evsecaz/events/317936286/",
+   "about": "EVSec Do you work in the IT Industry and harbor a great interest and passion for Information Security? Are you interested in learning more about Network Security, System hardening, Penetration Testing, Application…",
+   "source": "EVSec",
+   "status": "listed",
+   "cancelReason": null,
+   "tracks": [],
+   "cpe": 0,
+   "lat": 33.597,
+   "lng": -111.891,
+   "firstSeen": "2026-12-23T20:55-05:00",
+   "seq": 0
+  },
+  {
    "id": "a33fdd6b66a8",
    "title": "Bangor 2600",
    "start": "2027-03-05T17:00-05:00",
@@ -15765,6 +16083,39 @@
    "seq": 0
   },
   {
+   "id": "a609ce30ff72",
+   "title": "RVAsec Deep Dive",
+   "start": "2027-03-11T18:00-05:00",
+   "end": "2027-03-11T21:00-05:00",
+   "allDay": false,
+   "tz": "America/New_York",
+   "venue": "Location on listing",
+   "online": false,
+   "city": "Richmond",
+   "country": "United States",
+   "metro": "Richmond",
+   "state": "VA",
+   "format": "In person",
+   "cost": "Check listing",
+   "tags": [
+    "cyber"
+   ],
+   "kind": "Meetup",
+   "url": "https://www.meetup.com/rvasec/events/blbmcvykcfbpb/",
+   "about": "RVAsec Security Community TBA",
+   "source": "RVAsec Security Community",
+   "status": "listed",
+   "cancelReason": null,
+   "tracks": [
+    "cpe"
+   ],
+   "cpe": 3.0,
+   "lat": 37.539,
+   "lng": -77.434,
+   "firstSeen": "2026-12-23T20:55-05:00",
+   "seq": 0
+  },
+  {
    "id": "b07e9c1e1b10",
    "title": "AI Demo Night #18 – Brought to you by TechUnited & BetterFutureLabs",
    "start": "2027-03-11T23:30+00:00",
@@ -16056,12 +16407,12 @@
   },
   {
    "id": "5c321232364c",
-   "title": "AI Builders Berlin - Mar 16",
+   "title": "AI Builders Berlin Meetup - Mar 16",
    "start": "2027-03-16T16:30+00:00",
    "end": "2027-03-16T20:30+00:00",
    "allDay": false,
    "tz": null,
-   "venue": "Aethos",
+   "venue": "CIC Berlin",
    "online": false,
    "city": "Berlin",
    "country": "Germany",
@@ -16074,7 +16425,7 @@
    ],
    "kind": "Meetup",
    "url": "https://luma.com/ai-builders",
-   "about": "Address: Aethos, Lohmühlenstraße 65, 12435 Berlin, Germany",
+   "about": "Address: CIC Berlin Æthos Foundation, CIC Berlin Berlin, Germany",
    "source": "AI Builders",
    "status": "listed",
    "cancelReason": null,
@@ -16083,7 +16434,11 @@
    "lat": 52.517,
    "lng": 13.395,
    "firstSeen": "2026-12-17T11:37-05:00",
-   "seq": 0
+   "seq": 1,
+   "changes": [
+    "New venue: CIC Berlin"
+   ],
+   "changedAt": "2026-12-23T20:55-05:00"
   },
   {
    "id": "ff4c71c98c9f",
@@ -17125,6 +17480,38 @@
    "lat": 29.759,
    "lng": -95.368,
    "firstSeen": "2026-11-26T18:15-05:00",
+   "seq": 0
+  },
+  {
+   "id": "c55da926b572",
+   "title": "EVSec CitySec Meet-up: Security & Beer",
+   "start": "2027-04-01T19:00-07:00",
+   "end": "2027-04-01T22:00-07:00",
+   "allDay": false,
+   "tz": "America/Phoenix",
+   "venue": "Location on listing",
+   "online": false,
+   "city": "Scottsdale",
+   "country": "United States",
+   "metro": "Scottsdale",
+   "state": "AZ",
+   "format": "In person",
+   "cost": "Check listing",
+   "tags": [
+    "cyber",
+    "it"
+   ],
+   "kind": "Meetup",
+   "url": "https://www.meetup.com/evsecaz/events/317936291/",
+   "about": "EVSec Do you work in the IT Industry and harbor a great interest and passion for Information Security? Are you interested in learning more about Network Security, System hardening, Penetration Testing, Application…",
+   "source": "EVSec",
+   "status": "listed",
+   "cancelReason": null,
+   "tracks": [],
+   "cpe": 0,
+   "lat": 33.597,
+   "lng": -111.891,
+   "firstSeen": "2026-12-23T20:55-05:00",
    "seq": 0
   },
   {
@@ -18334,6 +18721,39 @@
    "seq": 0
   },
   {
+   "id": "45621dbc40f6",
+   "title": "RVAsec Deep Dive",
+   "start": "2027-04-08T18:00-04:00",
+   "end": "2027-04-08T21:00-04:00",
+   "allDay": false,
+   "tz": "America/New_York",
+   "venue": "Location on listing",
+   "online": false,
+   "city": "Richmond",
+   "country": "United States",
+   "metro": "Richmond",
+   "state": "VA",
+   "format": "In person",
+   "cost": "Check listing",
+   "tags": [
+    "cyber"
+   ],
+   "kind": "Meetup",
+   "url": "https://www.meetup.com/rvasec/events/blbmcvykcgblb/",
+   "about": "RVAsec Security Community TBA",
+   "source": "RVAsec Security Community",
+   "status": "listed",
+   "cancelReason": null,
+   "tracks": [
+    "cpe"
+   ],
+   "cpe": 3.0,
+   "lat": 37.539,
+   "lng": -77.434,
+   "firstSeen": "2026-12-23T20:55-05:00",
+   "seq": 0
+  },
+  {
    "id": "52618ef8cb70",
    "title": "NJ Code & Coffee - April meetup",
    "start": "2027-04-10T14:00-04:00",
@@ -18797,12 +19217,12 @@
   },
   {
    "id": "00b84992bf7d",
-   "title": "AI Builders Berlin - Apr 20",
+   "title": "AI Builders Berlin Meetup - Apr 20",
    "start": "2027-04-20T15:30+00:00",
    "end": "2027-04-20T19:30+00:00",
    "allDay": false,
    "tz": null,
-   "venue": "Aethos",
+   "venue": "CIC Berlin",
    "online": false,
    "city": "Berlin",
    "country": "Germany",
@@ -18815,7 +19235,7 @@
    ],
    "kind": "Meetup",
    "url": "https://luma.com/ai-builders",
-   "about": "Address: Aethos, Lohmühlenstraße 65, 12435 Berlin, Germany",
+   "about": "Address: CIC Berlin Æthos Foundation, CIC Berlin Berlin, Germany",
    "source": "AI Builders",
    "status": "listed",
    "cancelReason": null,
@@ -18824,7 +19244,11 @@
    "lat": 52.517,
    "lng": 13.395,
    "firstSeen": "2026-12-11T22:23-05:00",
-   "seq": 0
+   "seq": 1,
+   "changes": [
+    "New venue: CIC Berlin"
+   ],
+   "changedAt": "2026-12-23T20:55-05:00"
   },
   {
    "id": "dacafabc2500",
@@ -19416,6 +19840,38 @@
    "lat": 29.759,
    "lng": -95.368,
    "firstSeen": "2026-11-26T18:15-05:00",
+   "seq": 0
+  },
+  {
+   "id": "3a92a26077f9",
+   "title": "EVSec CitySec Meet-up: Security & Beer",
+   "start": "2027-05-06T19:00-07:00",
+   "end": "2027-05-06T22:00-07:00",
+   "allDay": false,
+   "tz": "America/Phoenix",
+   "venue": "Location on listing",
+   "online": false,
+   "city": "Scottsdale",
+   "country": "United States",
+   "metro": "Scottsdale",
+   "state": "AZ",
+   "format": "In person",
+   "cost": "Check listing",
+   "tags": [
+    "cyber",
+    "it"
+   ],
+   "kind": "Meetup",
+   "url": "https://www.meetup.com/evsecaz/events/317936293/",
+   "about": "EVSec Do you work in the IT Industry and harbor a great interest and passion for Information Security? Are you interested in learning more about Network Security, System hardening, Penetration Testing, Application…",
+   "source": "EVSec",
+   "status": "listed",
+   "cancelReason": null,
+   "tracks": [],
+   "cpe": 0,
+   "lat": 33.597,
+   "lng": -111.891,
+   "firstSeen": "2026-12-23T20:55-05:00",
    "seq": 0
   },
   {
@@ -20127,6 +20583,39 @@
    "seq": 0
   },
   {
+   "id": "ca0f52702cf3",
+   "title": "RVAsec Deep Dive",
+   "start": "2027-05-13T18:00-04:00",
+   "end": "2027-05-13T21:00-04:00",
+   "allDay": false,
+   "tz": "America/New_York",
+   "venue": "Location on listing",
+   "online": false,
+   "city": "Richmond",
+   "country": "United States",
+   "metro": "Richmond",
+   "state": "VA",
+   "format": "In person",
+   "cost": "Check listing",
+   "tags": [
+    "cyber"
+   ],
+   "kind": "Meetup",
+   "url": "https://www.meetup.com/rvasec/events/blbmcvykchbrb/",
+   "about": "RVAsec Security Community TBA",
+   "source": "RVAsec Security Community",
+   "status": "listed",
+   "cancelReason": null,
+   "tracks": [
+    "cpe"
+   ],
+   "cpe": 3.0,
+   "lat": 37.539,
+   "lng": -77.434,
+   "firstSeen": "2026-12-23T20:55-05:00",
+   "seq": 0
+  },
+  {
    "id": "14c4aee97dda",
    "title": "WiCyS Austin Affiliate | Monthly Social",
    "start": "2027-05-15T09:00-05:00",
@@ -20226,12 +20715,12 @@
   },
   {
    "id": "68ff0826c436",
-   "title": "AI Builders Berlin - May 18",
+   "title": "AI Builders Berlin Meetup - May 18",
    "start": "2027-05-18T15:30+00:00",
    "end": "2027-05-18T19:30+00:00",
    "allDay": false,
    "tz": null,
-   "venue": "Aethos",
+   "venue": "CIC Berlin",
    "online": false,
    "city": "Berlin",
    "country": "Germany",
@@ -20244,7 +20733,7 @@
    ],
    "kind": "Meetup",
    "url": "https://luma.com/ai-builders",
-   "about": "Address: Aethos, Lohmühlenstraße 65, 12435 Berlin, Germany",
+   "about": "Address: CIC Berlin Æthos Foundation, CIC Berlin Berlin, Germany",
    "source": "AI Builders",
    "status": "listed",
    "cancelReason": null,
@@ -20253,7 +20742,11 @@
    "lat": 52.517,
    "lng": 13.395,
    "firstSeen": "2026-12-11T22:23-05:00",
-   "seq": 0
+   "seq": 1,
+   "changes": [
+    "New venue: CIC Berlin"
+   ],
+   "changedAt": "2026-12-23T20:55-05:00"
   },
   {
    "id": "0bb177099186",
@@ -20842,6 +21335,38 @@
    "lat": 29.759,
    "lng": -95.368,
    "firstSeen": "2026-12-05T13:47-05:00",
+   "seq": 0
+  },
+  {
+   "id": "ee2eb8145379",
+   "title": "EVSec CitySec Meet-up: Security & Beer",
+   "start": "2027-06-03T19:00-07:00",
+   "end": "2027-06-03T22:00-07:00",
+   "allDay": false,
+   "tz": "America/Phoenix",
+   "venue": "Location on listing",
+   "online": false,
+   "city": "Scottsdale",
+   "country": "United States",
+   "metro": "Scottsdale",
+   "state": "AZ",
+   "format": "In person",
+   "cost": "Check listing",
+   "tags": [
+    "cyber",
+    "it"
+   ],
+   "kind": "Meetup",
+   "url": "https://www.meetup.com/evsecaz/events/317936294/",
+   "about": "EVSec Do you work in the IT Industry and harbor a great interest and passion for Information Security? Are you interested in learning more about Network Security, System hardening, Penetration Testing, Application…",
+   "source": "EVSec",
+   "status": "listed",
+   "cancelReason": null,
+   "tracks": [],
+   "cpe": 0,
+   "lat": 33.597,
+   "lng": -111.891,
+   "firstSeen": "2026-12-23T20:55-05:00",
    "seq": 0
   },
   {
@@ -21669,6 +22194,39 @@
    "lat": 54.974,
    "lng": -1.613,
    "firstSeen": "2026-12-12T06:30-05:00",
+   "seq": 0
+  },
+  {
+   "id": "12e041efdbfd",
+   "title": "RVAsec Deep Dive",
+   "start": "2027-06-10T18:00-04:00",
+   "end": "2027-06-10T21:00-04:00",
+   "allDay": false,
+   "tz": "America/New_York",
+   "venue": "Location on listing",
+   "online": false,
+   "city": "Richmond",
+   "country": "United States",
+   "metro": "Richmond",
+   "state": "VA",
+   "format": "In person",
+   "cost": "Check listing",
+   "tags": [
+    "cyber"
+   ],
+   "kind": "Meetup",
+   "url": "https://www.meetup.com/rvasec/events/317939548/",
+   "about": "RVAsec Security Community TBA",
+   "source": "RVAsec Security Community",
+   "status": "listed",
+   "cancelReason": null,
+   "tracks": [
+    "cpe"
+   ],
+   "cpe": 3.0,
+   "lat": 37.539,
+   "lng": -77.434,
+   "firstSeen": "2026-12-23T20:55-05:00",
    "seq": 0
   },
   {

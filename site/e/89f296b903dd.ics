@@ -5,13 +5,13 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:89f296b903dd@the-lineup
-DTSTAMP:20261223T172239Z
-SEQUENCE:0
+DTSTAMP:20261224T015807Z
+SEQUENCE:1
 DTSTART:20270119T163000Z
 DTEND:20270119T203000Z
-SUMMARY:AI Builders Berlin
-LOCATION:Aethos\, Berlin\, Germany
-DESCRIPTION:Address: Aethos\, Lohmühlenstraße 65\, 12435 Berlin\, Germany https://luma.com/ber-jan19
+SUMMARY:AI Builders Berlin Meetup - Jan 19
+LOCATION:CIC Berlin\, Berlin\, Germany
+DESCRIPTION:Address: CIC Berlin Æthos Foundation\, CIC Berlin Berlin\, Germany https://luma.com/ber-jan19
 STATUS:CONFIRMED
 URL:https://luma.com/ber-jan19
 BEGIN:VALARM

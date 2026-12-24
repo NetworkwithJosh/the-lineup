@@ -5,11 +5,11 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:171f7abafef1@the-lineup
-DTSTAMP:20261223T172239Z
+DTSTAMP:20261224T015807Z
 SEQUENCE:1
 DTSTART:20270122T230000Z
 DTEND:20270123T020000Z
-SUMMARY:AI Builders Miami - Jan 22
+SUMMARY:AI Builders Miami - Jan 22 - Massive (joinmassive.com)
 LOCATION:Miami Dade College\, Miami\, United States
 DESCRIPTION:Address: Miami Dade College Miami\, FL United States https://luma.com/mia-jan22
 STATUS:CONFIRMED

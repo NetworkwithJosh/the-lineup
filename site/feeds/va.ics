@@ -8,7 +8,7 @@ REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
 UID:e5d8f12393f1@the-lineup
-DTSTAMP:20261223T172239Z
+DTSTAMP:20261224T015807Z
 SEQUENCE:0
 DTSTART:20270105T223000Z
 DTEND:20270106T003000Z
@@ -19,8 +19,20 @@ STATUS:CONFIRMED
 URL:https://www.meetup.com/issa-hampton-roads/events/317829733/
 END:VEVENT
 BEGIN:VEVENT
+UID:3de46cae7c47@the-lineup
+DTSTAMP:20261224T015807Z
+SEQUENCE:0
+DTSTART:20270107T230000Z
+DTEND:20270108T020000Z
+SUMMARY:Build a Browser Game with AI Agents - RVAsec Deep Dive - January
+LOCATION:Location on listing\, Richmond\, United States
+DESCRIPTION:RVAsec Security Community You must be registered to attend this event. Summary: Last month we looked at both sides\, attackers and defenders. We're starting 2027 with a hands-on workshop: bring an idea about networking… https://www.meetup.com/rvasec/events/317939724/
+STATUS:CONFIRMED
+URL:https://www.meetup.com/rvasec/events/317939724/
+END:VEVENT
+BEGIN:VEVENT
 UID:eb88e1606694@the-lineup
-DTSTAMP:20261223T172239Z
+DTSTAMP:20261224T015807Z
 SEQUENCE:0
 DTSTART:20270108T130000Z
 DTEND:20270108T203000Z
@@ -32,7 +44,7 @@ URL:https://www.eventbrite.com/e/critical-infrastructure-security-summit-tickets
 END:VEVENT
 BEGIN:VEVENT
 UID:08896ffe92be@the-lineup
-DTSTAMP:20261223T172239Z
+DTSTAMP:20261224T015807Z
 SEQUENCE:0
 DTSTART:20270111T233000Z
 DTEND:20270112T013000Z
@@ -44,7 +56,7 @@ URL:https://www.meetup.com/nova-hackers/events/317829699/
 END:VEVENT
 BEGIN:VEVENT
 UID:eb4b8a3315fb@the-lineup
-DTSTAMP:20261223T172239Z
+DTSTAMP:20261224T015807Z
 SEQUENCE:0
 DTSTART:20270121T230000Z
 DTEND:20270122T010000Z
@@ -56,7 +68,7 @@ URL:https://www.eventbrite.com/e/pull-up-a-chair-women-in-cyber-tech-social-tick
 END:VEVENT
 BEGIN:VEVENT
 UID:eb9da9c21fad@the-lineup
-DTSTAMP:20261223T172239Z
+DTSTAMP:20261224T015807Z
 SEQUENCE:0
 DTSTART:20270130T220000Z
 DTEND:20270131T030000Z
@@ -68,7 +80,7 @@ URL:https://www.eventbrite.com/e/esfp-9th-annual-dinner-gala-ai-cybersecurity-th
 END:VEVENT
 BEGIN:VEVENT
 UID:697a2d8567a3@the-lineup
-DTSTAMP:20261223T172239Z
+DTSTAMP:20261224T015807Z
 SEQUENCE:0
 DTSTART:20270208T233000Z
 DTEND:20270209T013000Z
@@ -77,5 +89,65 @@ LOCATION:2310 Colts Neck Rd\, Reston\, United States
 DESCRIPTION:NoVA Hackers Inflow 6:00 PM - Talks Start \\~6:30 PM Reston Community Center - 2310 Colts Neck Rd\, Reston\, VA 20191 NoVA Hackers is a group located in the Northern Virginia area and is made up of Information Security… https://www.meetup.com/nova-hackers/events/317829701/
 STATUS:CONFIRMED
 URL:https://www.meetup.com/nova-hackers/events/317829701/
+END:VEVENT
+BEGIN:VEVENT
+UID:bc95fbc85d1a@the-lineup
+DTSTAMP:20261224T015807Z
+SEQUENCE:0
+DTSTART:20270211T230000Z
+DTEND:20270212T020000Z
+SUMMARY:RVAsec Deep Dive
+LOCATION:Location on listing\, Richmond\, United States
+DESCRIPTION:RVAsec Security Community TBA https://www.meetup.com/rvasec/events/blbmcvykcdbpb/
+STATUS:CONFIRMED
+URL:https://www.meetup.com/rvasec/events/blbmcvykcdbpb/
+END:VEVENT
+BEGIN:VEVENT
+UID:a609ce30ff72@the-lineup
+DTSTAMP:20261224T015807Z
+SEQUENCE:0
+DTSTART:20270311T230000Z
+DTEND:20270312T020000Z
+SUMMARY:RVAsec Deep Dive
+LOCATION:Location on listing\, Richmond\, United States
+DESCRIPTION:RVAsec Security Community TBA https://www.meetup.com/rvasec/events/blbmcvykcfbpb/
+STATUS:CONFIRMED
+URL:https://www.meetup.com/rvasec/events/blbmcvykcfbpb/
+END:VEVENT
+BEGIN:VEVENT
+UID:45621dbc40f6@the-lineup
+DTSTAMP:20261224T015807Z
+SEQUENCE:0
+DTSTART:20270408T220000Z
+DTEND:20270409T010000Z
+SUMMARY:RVAsec Deep Dive
+LOCATION:Location on listing\, Richmond\, United States
+DESCRIPTION:RVAsec Security Community TBA https://www.meetup.com/rvasec/events/blbmcvykcgblb/
+STATUS:CONFIRMED
+URL:https://www.meetup.com/rvasec/events/blbmcvykcgblb/
+END:VEVENT
+BEGIN:VEVENT
+UID:ca0f52702cf3@the-lineup
+DTSTAMP:20261224T015807Z
+SEQUENCE:0
+DTSTART:20270513T220000Z
+DTEND:20270514T010000Z
+SUMMARY:RVAsec Deep Dive
+LOCATION:Location on listing\, Richmond\, United States
+DESCRIPTION:RVAsec Security Community TBA https://www.meetup.com/rvasec/events/blbmcvykchbrb/
+STATUS:CONFIRMED
+URL:https://www.meetup.com/rvasec/events/blbmcvykchbrb/
+END:VEVENT
+BEGIN:VEVENT
+UID:12e041efdbfd@the-lineup
+DTSTAMP:20261224T015807Z
+SEQUENCE:0
+DTSTART:20270610T220000Z
+DTEND:20270611T010000Z
+SUMMARY:RVAsec Deep Dive
+LOCATION:Location on listing\, Richmond\, United States
+DESCRIPTION:RVAsec Security Community TBA https://www.meetup.com/rvasec/events/317939548/
+STATUS:CONFIRMED
+URL:https://www.meetup.com/rvasec/events/317939548/
 END:VEVENT
 END:VCALENDAR

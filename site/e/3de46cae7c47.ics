@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Lineup//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:3de46cae7c47@the-lineup
+DTSTAMP:20261224T015807Z
+SEQUENCE:0
+DTSTART:20270107T230000Z
+DTEND:20270108T020000Z
+SUMMARY:Build a Browser Game with AI Agents - RVAsec Deep Dive - January
+LOCATION:Location on listing\, Richmond\, United States
+DESCRIPTION:RVAsec Security Community You must be registered to attend this event. Summary: Last month we looked at both sides\, attackers and defenders. We're starting 2027 with a hands-on workshop: bring an idea about networking… https://www.meetup.com/rvasec/events/317939724/
+STATUS:CONFIRMED
+URL:https://www.meetup.com/rvasec/events/317939724/
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Tomorrow
+END:VALARM
+END:VEVENT
+END:VCALENDAR

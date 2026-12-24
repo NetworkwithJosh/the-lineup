@@ -5,13 +5,13 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:00b84992bf7d@the-lineup
-DTSTAMP:20261223T172239Z
-SEQUENCE:0
+DTSTAMP:20261224T015807Z
+SEQUENCE:1
 DTSTART:20270420T153000Z
 DTEND:20270420T193000Z
-SUMMARY:AI Builders Berlin - Apr 20
-LOCATION:Aethos\, Berlin\, Germany
-DESCRIPTION:Address: Aethos\, Lohmühlenstraße 65\, 12435 Berlin\, Germany https://luma.com/ai-builders
+SUMMARY:AI Builders Berlin Meetup - Apr 20
+LOCATION:CIC Berlin\, Berlin\, Germany
+DESCRIPTION:Address: CIC Berlin Æthos Foundation\, CIC Berlin Berlin\, Germany https://luma.com/ai-builders
 STATUS:CONFIRMED
 URL:https://luma.com/ai-builders
 BEGIN:VALARM
