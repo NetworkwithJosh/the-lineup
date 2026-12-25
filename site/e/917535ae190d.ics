@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Lineup//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:917535ae190d@the-lineup
+DTSTAMP:20261225T015306Z
+SEQUENCE:0
+DTSTART:20270119T170000Z
+DTEND:20270119T180000Z
+SUMMARY:The Future of Networking: AI\, Automation & Cisco CCNA v2.0
+LOCATION:Location on listing\, Seattle\, United States
+DESCRIPTION:Seattle Business and Technology Meetup Group AI\, Automation and Cybersecurity Are Transforming IT. Are Your Skills Keeping Up? From cloud computing and cybersecurity to AI-driven infrastructure\, networking is at the… https://www.meetup.com/seattle-business-and-technology-meetup-group/events/317948170/
+STATUS:CONFIRMED
+URL:https://www.meetup.com/seattle-business-and-technology-meetup-group/events/317948170/
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Tomorrow
+END:VALARM
+END:VEVENT
+END:VCALENDAR
