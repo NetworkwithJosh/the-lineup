@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Lineup//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:eb01e6953fa8@the-lineup
+DTSTAMP:20261225T171857Z
+SEQUENCE:0
+DTSTART:20270107T170000Z
+DTEND:20270107T190000Z
+SUMMARY:CA-ISSA Chapter Meeting January
+LOCATION:Hoover Met Stadium\, Hoover\, United States
+DESCRIPTION:Please attend our monthly chapter meeting! https://www.eventbrite.com/e/ca-issa-chapter-meeting-january-tickets-2007784649936
+STATUS:CONFIRMED
+URL:https://www.eventbrite.com/e/ca-issa-chapter-meeting-january-tickets-2007784649936
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Tomorrow
+END:VALARM
+END:VEVENT
+END:VCALENDAR

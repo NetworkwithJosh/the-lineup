@@ -5,12 +5,12 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:38ee61ab7604@the-lineup
-DTSTAMP:20261225T015306Z
-SEQUENCE:0
+DTSTAMP:20261225T171857Z
+SEQUENCE:1
 DTSTART:20270115T170000Z
 DTEND:20270115T190000Z
 SUMMARY:Secure AI Agents with Microsoft Agent 365\, Entra & Purview
-LOCATION:Location on listing\, Iselin\, United States
+LOCATION:Online
 DESCRIPTION:New Jersey Business and Tech Meetup AI agents are opening new opportunities for businesses\, but are you prepared to control who they access\, what they do\, and how they handle sensitive data? Join our LIVE Masterclass to… https://www.meetup.com/new-jersey-business-and-tech-meetup/events/317823064/
 STATUS:CONFIRMED
 URL:https://www.meetup.com/new-jersey-business-and-tech-meetup/events/317823064/

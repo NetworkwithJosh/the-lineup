@@ -1,12 +1,12 @@
 {
- "generatedAt": "2026-12-24T20:50-05:00",
+ "generatedAt": "2026-12-25T12:15-05:00",
  "baselineAt": "2026-11-25T12:56-05:00",
  "scraperVersion": "2.6",
  "windowDays": 180,
- "count": 585,
+ "count": 588,
  "changes": {
-  "new": 92,
-  "updated": 16,
+  "new": 97,
+  "updated": 17,
   "cancelled": 27
  },
  "sources": [
@@ -365,7 +365,7 @@
   {
    "source": "Cover6 Community Atlanta",
    "ok": true,
-   "events": 1
+   "events": 2
   },
   {
    "source": "DC404 (DEF CON Atlanta)",
@@ -410,7 +410,7 @@
   {
    "source": "Central FL CitySec (CitrusSec / CigarCitySec)",
    "ok": true,
-   "events": 5
+   "events": 6
   },
   {
    "source": "Tampa Bay Cybersecurity",
@@ -821,7 +821,7 @@
   {
    "source": "New Jersey Linux User Group",
    "ok": true,
-   "events": 7
+   "events": 8
   },
   {
    "source": "Central NJ Data Science & AI",
@@ -1006,7 +1006,7 @@
   {
    "source": "HacDC",
    "ok": true,
-   "events": 2
+   "events": 1
   },
   {
    "source": "Hackers Guild",
@@ -1141,7 +1141,7 @@
   {
    "source": "San Antonio Cyber Ops Training Academy Meetup Group",
    "ok": true,
-   "events": 5
+   "events": 6
   },
   {
    "source": "San Diego Cyber Group",
@@ -1251,7 +1251,7 @@
   {
    "source": "The AI Collective",
    "ok": true,
-   "events": 5
+   "events": 4
   },
   {
    "source": "NY AI Engineers",
@@ -1326,8 +1326,8 @@
   {
    "source": "Eventbrite",
    "ok": true,
-   "events": 29,
-   "note": "search failed for AL/Huntsville, AL/Birmingham, AZ/Phoenix, AZ/Tucson, CO/Denver, CO/Colorado Springs, DC/Washington, FL/Miami, FL/Tampa, HI/Honolulu, ID/Boise, IN/Indianapolis, KY/Louisville, KY/Lexington, MA/Boston, ME/Portland, MN/Minneapolis, MS/Jackson, NC/Charlotte, NC/Raleigh, NE/Omaha, NE/Lincoln, NJ/Newark, NJ/Princeton, NV/Las Vegas, NV/Reno, OH/Columbus, OH/Cleveland, OR/Portland, RI/Providence, SD/Sioux Falls, TX/Austin, TX/Dallas, VA/Arlington, VA/Richmond, WA/Seattle, WV/Charleston"
+   "events": 30,
+   "note": "search failed for VA/Richmond, WA/Seattle, WV/Charleston"
   }
  ],
  "events": [
@@ -1431,193 +1431,6 @@
    "seq": 0
   },
   {
-   "id": "21702411ad60",
-   "title": "Open Hack Night",
-   "start": "2026-12-24T18:30-05:00",
-   "end": "2026-12-24T21:00-05:00",
-   "allDay": false,
-   "tz": "America/New_York",
-   "venue": "Location on listing",
-   "online": false,
-   "city": "Pittsburgh",
-   "country": "United States",
-   "metro": "Pittsburgh",
-   "state": "PA",
-   "format": "In person",
-   "cost": "Check listing",
-   "tags": [
-    "cyber"
-   ],
-   "kind": "Meetup",
-   "url": "https://www.meetup.com/hackersguild/events/317708308/",
-   "about": "Hackers Guild Join us to discover how Hackers Guild is the best place in SW PA for tech people to learn, work, and build community! Every Thursday from 6:30 to 9:00 PM, Hackers Guild hosts Open Hack Night, our standing…",
-   "source": "Hackers Guild",
-   "status": "listed",
-   "cancelReason": null,
-   "rsvp": {
-    "going": 2,
-    "max": 0,
-    "waitlist": 0,
-    "full": false
-   },
-   "tracks": [
-    "red"
-   ],
-   "cpe": 0,
-   "lat": 40.441,
-   "lng": -80.003,
-   "firstSeen": "2026-12-04T22:06-05:00",
-   "seq": 0
-  },
-  {
-   "id": "49067b701cf8",
-   "title": "Hack Manhattan Open House",
-   "start": "2026-12-24T19:00-05:00",
-   "end": "2026-12-24T22:00-05:00",
-   "allDay": false,
-   "tz": "America/New_York",
-   "venue": "Location on listing",
-   "online": false,
-   "city": "New York",
-   "country": "United States",
-   "metro": "New York area",
-   "state": "NY",
-   "format": "In person",
-   "cost": "Check listing",
-   "tags": [
-    "cyber"
-   ],
-   "kind": "Meetup",
-   "url": "https://www.meetup.com/hackmanhattan/events/317708515/",
-   "about": "Hack Manhattan Bring your latest project and connect with local makers, creators, artists and more and learn about starting your own maker journey! Whether it's woodworking or electronics, programming or craftwork, Hack…",
-   "source": "Hack Manhattan",
-   "status": "listed",
-   "cancelReason": null,
-   "rsvp": {
-    "going": 14,
-    "max": 0,
-    "waitlist": 0,
-    "full": false
-   },
-   "tracks": [],
-   "cpe": 0,
-   "lat": 40.713,
-   "lng": -74.006,
-   "firstSeen": "2026-12-04T22:06-05:00",
-   "seq": 0
-  },
-  {
-   "id": "1962781e3ee8",
-   "title": "Hardware Hacking Night",
-   "start": "2026-12-24T19:00-05:00",
-   "end": "2026-12-24T21:00-05:00",
-   "allDay": false,
-   "tz": "America/New_York",
-   "venue": "Location on listing",
-   "online": false,
-   "city": "Washington",
-   "country": "United States",
-   "metro": "Washington DC area",
-   "state": "DC",
-   "format": "In person",
-   "cost": "Free",
-   "tags": [
-    "cyber"
-   ],
-   "kind": "Meetup",
-   "url": "https://www.meetup.com/hac-dc/events/317708909/",
-   "about": "HacDC Want to mess with some electronics? Or perhaps contribute to HacDC's main group project? HacDC's latest event brings hardware projects to the community. We will focus primarily on the main project (Space Blimp!)…",
-   "source": "HacDC",
-   "status": "listed",
-   "cancelReason": null,
-   "rsvp": {
-    "going": 3,
-    "max": 0,
-    "waitlist": 0,
-    "full": false
-   },
-   "tracks": [],
-   "cpe": 0,
-   "lat": 38.895,
-   "lng": -77.036,
-   "firstSeen": "2026-12-04T22:06-05:00",
-   "seq": 0
-  },
-  {
-   "id": "8a88a055b7cf",
-   "title": "Open Hack Night",
-   "start": "2026-12-24T19:30-05:00",
-   "end": "2026-12-24T21:00-05:00",
-   "allDay": false,
-   "tz": "America/New_York",
-   "venue": "Location on listing",
-   "online": false,
-   "city": "North Brunswick",
-   "country": "United States",
-   "metro": "North Brunswick",
-   "state": "NJ",
-   "format": "In person",
-   "cost": "Check listing",
-   "tags": [
-    "cyber"
-   ],
-   "kind": "Meetup",
-   "url": "https://www.meetup.com/fubarlabs/events/317709220/",
-   "about": "FUBAR Labs - Hackerspace in North Brunswick, NJ We are now in our new space at 1510 Jersey Ave. Drop by to see the new space, help out or just to say hi. The first open hack of the month is our monthly member meeting.…",
-   "source": "FUBAR Labs (NJ hackerspace)",
-   "status": "listed",
-   "cancelReason": null,
-   "rsvp": {
-    "going": 3,
-    "max": 0,
-    "waitlist": 0,
-    "full": false
-   },
-   "tracks": [],
-   "cpe": 0,
-   "lat": 40.454,
-   "lng": -74.477,
-   "firstSeen": "2026-12-13T19:36-05:00",
-   "seq": 0
-  },
-  {
-   "id": "7056559b45a2",
-   "title": "Resident Electronics Monthly meetup!",
-   "start": "2026-12-24T20:00-08:00",
-   "end": "2026-12-24T22:00-08:00",
-   "allDay": false,
-   "tz": "America/Los_Angeles",
-   "venue": "Location on listing",
-   "online": false,
-   "city": "San Francisco",
-   "country": "United States",
-   "metro": "San Francisco Bay Area",
-   "state": "CA",
-   "format": "In person",
-   "cost": "Free",
-   "tags": [
-    "cyber"
-   ],
-   "kind": "Meetup",
-   "url": "https://www.meetup.com/noisebridge/events/317711059/",
-   "about": "Noisebridge Hackerspace A recurring electronic music open mic. Every 4th Thursday of the month at 8pm INSTAGRAM: YOUTUBE: Playlist and upcoming live FREE Hosts Franck Martin TanukiSpiderCat Sign up / further info at",
-   "source": "Noisebridge Hackerspace",
-   "status": "listed",
-   "cancelReason": null,
-   "rsvp": {
-    "going": 4,
-    "max": 0,
-    "waitlist": 0,
-    "full": false
-   },
-   "tracks": [],
-   "cpe": 0,
-   "lat": 37.788,
-   "lng": -122.408,
-   "firstSeen": "2026-12-15T02:41-05:00",
-   "seq": 0
-  },
-  {
    "id": "d3c08f05eb3d",
    "title": "How AI Is Transforming a 50-Year-Old Education System",
    "start": "2026-12-25T09:30+00:00",
@@ -1639,8 +1452,8 @@
    "url": "https://luma.com/genai-wacm",
    "about": "Address: Town Municipal Committee Chowk Azam, Pakistan",
    "source": "The AI Collective",
-   "status": "listed",
-   "cancelReason": null,
+   "status": "cancelled",
+   "cancelReason": "No longer listed by the organizer",
    "rsvp": {
     "going": 0,
     "max": 0,
@@ -1654,7 +1467,8 @@
    "lat": 34.428,
    "lng": 73.143,
    "firstSeen": "2026-12-23T20:55-05:00",
-   "seq": 0
+   "seq": 1,
+   "cancelledAt": "2026-12-25T12:15-05:00"
   },
   {
    "id": "eb87939cb353",
@@ -1756,7 +1570,7 @@
    "rsvp": {
     "going": 15,
     "max": 15,
-    "waitlist": 4,
+    "waitlist": 5,
     "full": true
    },
    "tracks": [
@@ -2168,7 +1982,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 11,
+    "going": 12,
     "max": 0,
     "waitlist": 0,
     "full": false
@@ -2272,7 +2086,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 6,
+    "going": 7,
     "max": 0,
     "waitlist": 0,
     "full": false
@@ -3067,7 +2881,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 1,
+    "going": 2,
     "max": 0,
     "waitlist": 0,
     "full": false
@@ -3138,7 +2952,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 2,
+    "going": 3,
     "max": 0,
     "waitlist": 0,
     "full": false
@@ -3614,7 +3428,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 5,
+    "going": 6,
     "max": 20,
     "waitlist": 0,
     "full": false
@@ -4117,7 +3931,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 2,
+    "going": 3,
     "max": 0,
     "waitlist": 0,
     "full": false
@@ -4273,7 +4087,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 12,
+    "going": 13,
     "max": 0,
     "waitlist": 0,
     "full": false
@@ -4540,7 +4354,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 19,
+    "going": 20,
     "max": 0,
     "waitlist": 0,
     "full": false
@@ -4553,6 +4367,45 @@
    "lat": 32.776,
    "lng": -96.797,
    "firstSeen": "2026-12-23T20:55-05:00",
+   "seq": 0
+  },
+  {
+   "id": "6eec0c7396ca",
+   "title": "Gamebridge Game Development Meetup",
+   "start": "2027-01-06T19:00-08:00",
+   "end": "2027-01-06T21:00-08:00",
+   "allDay": false,
+   "tz": "America/Los_Angeles",
+   "venue": "272 Capp St",
+   "online": false,
+   "city": "San Francisco",
+   "country": "United States",
+   "metro": "San Francisco Bay Area",
+   "state": "CA",
+   "format": "In person",
+   "cost": "Free",
+   "tags": [
+    "cyber"
+   ],
+   "kind": "Meetup",
+   "url": "https://www.meetup.com/noisebridge/events/317869409/",
+   "about": "Noisebridge Hackerspace THE MEETUP IS HAPPENING IN PERSON AND ONLINE VIA STREAMING ON OUR DISCORD SERVER. ( IN THE \"Church Classroom\" CHANNEL. Learn to make games, music and art in free beginner-friendly class meetups…",
+   "source": "Noisebridge Hackerspace",
+   "status": "listed",
+   "cancelReason": null,
+   "rsvp": {
+    "going": 3,
+    "max": 0,
+    "waitlist": 0,
+    "full": false
+   },
+   "tracks": [
+    "beginner"
+   ],
+   "cpe": 0,
+   "lat": 37.788,
+   "lng": -122.408,
+   "firstSeen": "2026-12-25T12:15-05:00",
    "seq": 0
   },
   {
@@ -4586,6 +4439,39 @@
    "lat": 33.597,
    "lng": -111.891,
    "firstSeen": "2026-11-26T18:39-05:00",
+   "seq": 0
+  },
+  {
+   "id": "eb01e6953fa8",
+   "title": "CA-ISSA Chapter Meeting January",
+   "start": "2027-01-07T11:00:00-06:00",
+   "end": "2027-01-07T13:00:00-06:00",
+   "allDay": false,
+   "tz": "America/Chicago",
+   "venue": "Hoover Met Stadium",
+   "online": false,
+   "city": "Hoover",
+   "country": "United States",
+   "metro": "Hoover",
+   "state": "AL",
+   "format": "In person",
+   "cost": "Check listing",
+   "tags": [
+    "cyber"
+   ],
+   "kind": "Event",
+   "url": "https://www.eventbrite.com/e/ca-issa-chapter-meeting-january-tickets-2007784649936",
+   "about": "Please attend our monthly chapter meeting!",
+   "source": "Eventbrite",
+   "status": "listed",
+   "cancelReason": null,
+   "tracks": [
+    "cpe"
+   ],
+   "cpe": 2.0,
+   "lat": 33.35,
+   "lng": -86.851,
+   "firstSeen": "2026-12-25T12:15-05:00",
    "seq": 0
   },
   {
@@ -4778,7 +4664,7 @@
    ],
    "kind": "Meetup",
    "url": "https://www.meetup.com/rvasec/events/317939724/",
-   "about": "RVAsec Security Community You must be registered to attend this event. Summary: Last month we looked at both sides, attackers and defenders. We're starting 2027 with a hands-on workshop: bring an idea about networking…",
+   "about": "RVAsec Security Community You must be registered to attend this event. Summary : Last month we looked at both sides, attackers and defenders. We're starting 2027 with a hands-on workshop: bring an idea about networking…",
    "source": "RVAsec Security Community",
    "status": "listed",
    "cancelReason": null,
@@ -4859,7 +4745,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 1,
+    "going": 3,
     "max": 0,
     "waitlist": 0,
     "full": false
@@ -5343,8 +5229,8 @@
    "url": "https://www.eventbrite.com/e/issa-kentuckiana-january-2027-tickets-2003666211576",
    "about": "ISSA Kentuckiana Monthly Meeting",
    "source": "Eventbrite",
-   "status": "listed",
-   "cancelReason": null,
+   "status": "cancelled",
+   "cancelReason": "No longer listed by the organizer",
    "tracks": [
     "cpe"
    ],
@@ -5352,7 +5238,8 @@
    "lat": 38.194,
    "lng": -85.564,
    "firstSeen": "2026-12-12T15:07-05:00",
-   "seq": 0
+   "seq": 1,
+   "cancelledAt": "2026-12-25T12:15-05:00"
   },
   {
    "id": "f0387e2ab40e",
@@ -7412,7 +7299,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 40,
+    "going": 42,
     "max": 0,
     "waitlist": 0,
     "full": false
@@ -7581,6 +7468,43 @@
    "changedAt": "2026-12-21T21:52-05:00"
   },
   {
+   "id": "307327249d8d",
+   "title": "Open Hack Night",
+   "start": "2027-01-14T19:30-05:00",
+   "end": "2027-01-14T21:00-05:00",
+   "allDay": false,
+   "tz": "America/New_York",
+   "venue": "Location on listing",
+   "online": false,
+   "city": "North Brunswick",
+   "country": "United States",
+   "metro": "North Brunswick",
+   "state": "NJ",
+   "format": "In person",
+   "cost": "Check listing",
+   "tags": [
+    "cyber"
+   ],
+   "kind": "Meetup",
+   "url": "https://www.meetup.com/fubarlabs/events/xmspltykccbsb/",
+   "about": "FUBAR Labs - Hackerspace in North Brunswick, NJ We are now in our new space at 1510 Jersey Ave. Drop by to see the new space, help out or just to say hi. The first open hack of the month is our monthly member meeting.…",
+   "source": "FUBAR Labs (NJ hackerspace)",
+   "status": "listed",
+   "cancelReason": null,
+   "rsvp": {
+    "going": 2,
+    "max": 0,
+    "waitlist": 0,
+    "full": false
+   },
+   "tracks": [],
+   "cpe": 0,
+   "lat": 40.454,
+   "lng": -74.477,
+   "firstSeen": "2026-12-25T12:15-05:00",
+   "seq": 0
+  },
+  {
    "id": "8a4ef0320536",
    "title": "AI Demo Night #16 – Brought to you by TechUnited & BetterFutureLabs",
    "start": "2027-01-14T23:30+00:00",
@@ -7618,11 +7542,7 @@
    "lat": 40.722,
    "lng": -74.047,
    "firstSeen": "2026-12-06T15:07-05:00",
-   "seq": 1,
-   "changes": [
-    "New venue: Apprentice"
-   ],
-   "changedAt": "2026-12-18T11:15-05:00"
+   "seq": 1
   },
   {
    "id": "9f2297f435ed",
@@ -7664,13 +7584,13 @@
    "end": "2027-01-15T13:00-05:00",
    "allDay": false,
    "tz": "America/New_York",
-   "venue": "Location on listing",
-   "online": false,
-   "city": "Tampa",
-   "country": "United States",
-   "metro": "Tampa",
-   "state": "FL",
-   "format": "In person",
+   "venue": "Online",
+   "online": true,
+   "city": "Online",
+   "country": "Online",
+   "metro": "Online",
+   "state": "",
+   "format": "Online",
    "cost": "Check listing",
    "tags": [
     "ai",
@@ -7682,14 +7602,22 @@
    "source": "Tampa Cybersecurity Training",
    "status": "listed",
    "cancelReason": null,
+   "rsvp": {
+    "going": 5,
+    "max": 0,
+    "waitlist": 0,
+    "full": false
+   },
    "tracks": [
     "cpe"
    ],
    "cpe": 1.0,
-   "lat": 27.945,
-   "lng": -82.458,
    "firstSeen": "2026-12-15T02:41-05:00",
-   "seq": 0
+   "seq": 1,
+   "changes": [
+    "New venue: Online"
+   ],
+   "changedAt": "2026-12-25T12:15-05:00"
   },
   {
    "id": "38ee61ab7604",
@@ -7698,13 +7626,13 @@
    "end": "2027-01-15T14:00-05:00",
    "allDay": false,
    "tz": "America/New_York",
-   "venue": "Location on listing",
-   "online": false,
-   "city": "Iselin",
-   "country": "United States",
-   "metro": "New York area",
-   "state": "NJ",
-   "format": "In person",
+   "venue": "Online",
+   "online": true,
+   "city": "Online",
+   "country": "Online",
+   "metro": "Online",
+   "state": "",
+   "format": "Online",
    "cost": "Check listing",
    "tags": [
     "ai",
@@ -7717,12 +7645,20 @@
    "source": "NJ Business and Tech",
    "status": "listed",
    "cancelReason": null,
+   "rsvp": {
+    "going": 1,
+    "max": 0,
+    "waitlist": 0,
+    "full": false
+   },
    "tracks": [],
    "cpe": 0,
-   "lat": 40.572,
-   "lng": -74.316,
    "firstSeen": "2026-12-15T02:41-05:00",
-   "seq": 0
+   "seq": 1,
+   "changes": [
+    "New venue: Online"
+   ],
+   "changedAt": "2026-12-25T12:15-05:00"
   },
   {
    "id": "b8b56d31435f",
@@ -8291,7 +8227,7 @@
     "max": 0,
     "waitlist": 0,
     "full": false,
-    "left": 90,
+    "left": 89,
     "near": false
    },
    "tracks": [],
@@ -8823,6 +8759,37 @@
    "seq": 0
   },
   {
+   "id": "5f3e0f15e91e",
+   "title": "Fixer's Collective Manhattan Fixing Session",
+   "start": "2027-01-20T19:00-05:00",
+   "end": "2027-01-20T22:00-05:00",
+   "allDay": false,
+   "tz": "America/New_York",
+   "venue": "Location on listing",
+   "online": false,
+   "city": "New York",
+   "country": "United States",
+   "metro": "New York area",
+   "state": "NY",
+   "format": "In person",
+   "cost": "Check listing",
+   "tags": [
+    "cyber"
+   ],
+   "kind": "Meetup",
+   "url": "https://www.meetup.com/hackmanhattan/events/317888380/",
+   "about": "Hack Manhattan Come bring your broken items in need of some TLC to Hack Manhattan for this month's session of the Fixers' Collective. All are welcome, whether you have something to fix or just want to observe and watch.…",
+   "source": "Hack Manhattan",
+   "status": "listed",
+   "cancelReason": null,
+   "tracks": [],
+   "cpe": 0,
+   "lat": 40.713,
+   "lng": -74.006,
+   "firstSeen": "2026-12-25T12:15-05:00",
+   "seq": 0
+  },
+  {
    "id": "88a2cbe185ec",
    "title": "WiCyS | Executive Leaders Network",
    "start": "2027-01-21",
@@ -8989,8 +8956,8 @@
    "url": "https://www.eventbrite.com/e/burbsec-mpls-infosec-meetup-tickets-2003775982905",
    "about": "BurbSec Mpls: Infosec networking with NO dues, NO presentations, NO sales! Geek out, make friends, share knowledge. All levels welcome!",
    "source": "Eventbrite",
-   "status": "cancelled",
-   "cancelReason": "No longer listed by the organizer",
+   "status": "listed",
+   "cancelReason": null,
    "tracks": [
     "cpe",
     "beginner"
@@ -8999,8 +8966,11 @@
    "lat": 45.084,
    "lng": -93.259,
    "firstSeen": "2026-12-22T12:34-05:00",
-   "seq": 1,
-   "cancelledAt": "2026-12-22T20:46-05:00"
+   "seq": 2,
+   "changes": [
+    "Back on after being cancelled"
+   ],
+   "changedAt": "2026-12-25T12:15-05:00"
   },
   {
    "id": "365058b97122",
@@ -11219,11 +11189,7 @@
    "lat": 30.265,
    "lng": -97.747,
    "firstSeen": "2026-11-17T22:08-05:00",
-   "seq": 1,
-   "changes": [
-    "Now Feb 3 at 5:00 PM (was Jan 27 at 5:00 PM)"
-   ],
-   "changedAt": "2026-12-18T11:15-05:00"
+   "seq": 1
   },
   {
    "id": "1d1dede922e4",
@@ -13149,14 +13115,14 @@
     "cpe"
    ],
    "cpe": 1.5,
-   "changes": [
-    "Back on after being cancelled"
-   ],
-   "changedAt": "2026-12-22T20:46-05:00",
    "lat": 38.194,
    "lng": -85.564,
    "firstSeen": "2026-12-12T15:07-05:00",
-   "seq": 2
+   "seq": 2,
+   "changes": [
+    "Back on after being cancelled"
+   ],
+   "changedAt": "2026-12-22T20:46-05:00"
   },
   {
    "id": "d5f30c042a31",
@@ -14236,6 +14202,40 @@
    "lat": 33.946,
    "lng": -84.334,
    "firstSeen": "2026-12-13T19:36-05:00",
+   "seq": 0
+  },
+  {
+   "id": "7d3dfc03f8dc",
+   "title": "Intro to 3D Printing",
+   "start": "2027-02-21T13:00-05:00",
+   "end": "2027-02-21T15:30-05:00",
+   "allDay": false,
+   "tz": "America/New_York",
+   "venue": "2247 Babcock Blvd",
+   "online": false,
+   "city": "Pittsburgh",
+   "country": "United States",
+   "metro": "Pittsburgh",
+   "state": "PA",
+   "format": "In person",
+   "cost": "Check listing",
+   "tags": [
+    "cyber"
+   ],
+   "kind": "Meetup",
+   "url": "https://www.meetup.com/hackersguild/events/jrtrbvykcdbcc/",
+   "about": "Hackers Guild New to 3D printing? This session walks through how the Guild's printers work, how a digital model becomes a physical object (slicing, materials, settings), and what to know before your first print.…",
+   "source": "Hackers Guild",
+   "status": "listed",
+   "cancelReason": null,
+   "tracks": [
+    "beginner",
+    "red"
+   ],
+   "cpe": 0,
+   "lat": 40.441,
+   "lng": -80.003,
+   "firstSeen": "2026-12-25T12:15-05:00",
    "seq": 0
   },
   {
@@ -22665,6 +22665,134 @@
    "lat": 52.517,
    "lng": 13.395,
    "firstSeen": "2026-12-24T12:17-05:00",
+   "seq": 0
+  },
+  {
+   "id": "227faf00e092",
+   "title": "First-Time Speaker Series: New Voices in Cyber",
+   "start": "2027-06-23T18:00-04:00",
+   "end": "2027-06-23T19:30-04:00",
+   "allDay": false,
+   "tz": "America/New_York",
+   "venue": "Location on listing",
+   "online": false,
+   "city": "Atlanta",
+   "country": "United States",
+   "metro": "Atlanta",
+   "state": "GA",
+   "format": "In person",
+   "cost": "Check listing",
+   "tags": [
+    "cyber"
+   ],
+   "kind": "Meetup",
+   "url": "https://www.meetup.com/cover6-community-atlanta/events/317486595/",
+   "about": "Cover6 Community - Atlanta Your first talk shouldn't be in front of 500 strangers. It should be here, with people who want you to do well. The First-Time Speaker Series hands the stage to three or four first-time…",
+   "source": "Cover6 Community Atlanta",
+   "status": "listed",
+   "cancelReason": null,
+   "tracks": [
+    "cpe"
+   ],
+   "cpe": 1.5,
+   "lat": 33.754,
+   "lng": -84.39,
+   "firstSeen": "2026-12-25T12:15-05:00",
+   "seq": 0
+  },
+  {
+   "id": "a8d5c7f05ff9",
+   "title": "CitrusSec Meetup",
+   "start": "2027-06-23T19:00-04:00",
+   "end": "2027-06-23T21:00-04:00",
+   "allDay": false,
+   "tz": "America/New_York",
+   "venue": "Location on listing",
+   "online": false,
+   "city": "Orlando",
+   "country": "United States",
+   "metro": "Orlando",
+   "state": "FL",
+   "format": "In person",
+   "cost": "Check listing",
+   "tags": [
+    "cyber"
+   ],
+   "kind": "Meetup",
+   "url": "https://www.meetup.com/centralflcitysec/events/mlhwctykcjbfc/",
+   "about": "Central Florida CitySec CitrusSec is a Central Florida CitySec group located in the Orlando area. CitrusSec's goal is to discuss topics of interest in a non-work, non-vendor setting; preferably while drinking.",
+   "source": "Central FL CitySec (CitrusSec / CigarCitySec)",
+   "status": "listed",
+   "cancelReason": null,
+   "tracks": [],
+   "cpe": 0,
+   "lat": 28.542,
+   "lng": -81.379,
+   "firstSeen": "2026-12-25T12:15-05:00",
+   "seq": 0
+  },
+  {
+   "id": "2d961ccf43d4",
+   "title": "Cyber Ops - Meet Up",
+   "start": "2027-06-23T19:00-05:00",
+   "end": "2027-06-23T21:00-05:00",
+   "allDay": false,
+   "tz": "America/Chicago",
+   "venue": "Location on listing",
+   "online": false,
+   "city": "San Antonio",
+   "country": "United States",
+   "metro": "San Antonio",
+   "state": "TX",
+   "format": "In person",
+   "cost": "Check listing",
+   "tags": [
+    "cyber"
+   ],
+   "kind": "Meetup",
+   "url": "https://www.meetup.com/san-antonio-cyber-ops-academy-meetup-group/events/tsdcgtykcjbfc/",
+   "about": "San Antonio Cyber Ops Training Academy Meetup Group Attention Cybersecurity Enthusiast! Are you an individual who is looking to learn, improve or apply your skills in cybersecurity? If you are motivated to obtain a role…",
+   "source": "San Antonio Cyber Ops Training Academy Meetup Group",
+   "status": "listed",
+   "cancelReason": null,
+   "tracks": [
+    "cpe"
+   ],
+   "cpe": 2.0,
+   "lat": 29.425,
+   "lng": -98.495,
+   "firstSeen": "2026-12-25T12:15-05:00",
+   "seq": 0
+  },
+  {
+   "id": "87e9f5438dbd",
+   "title": "Our monthly Linux User Group Meeting....",
+   "start": "2027-06-23T19:30-04:00",
+   "end": "2027-06-23T21:30-04:00",
+   "allDay": false,
+   "tz": "America/New_York",
+   "venue": "Location on listing",
+   "online": false,
+   "city": "Wall",
+   "country": "United States",
+   "metro": "Wall",
+   "state": "NJ",
+   "format": "In person",
+   "cost": "Check listing",
+   "tags": [
+    "it"
+   ],
+   "kind": "Meetup",
+   "url": "https://www.meetup.com/njlinux/events/gbchrtykcjbfc/",
+   "about": "New Jersey Linux User Group Please join us the last Wednesday of each month for our evening online meeting where our members help one another improve their enterprise, projects, computers etc..... Our agenda: 7:30 …",
+   "source": "New Jersey Linux User Group",
+   "status": "listed",
+   "cancelReason": null,
+   "tracks": [],
+   "cpe": 0,
+   "lat": 40.174,
+   "lng": -74.09,
+   "firstSeen": "2026-12-25T12:15-05:00",
    "seq": 0
   }
  ]

@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Lineup//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:eb30ad3084bb@the-lineup
+DTSTAMP:20261225T171857Z
+SEQUENCE:2
+DTSTART:20270121T220000Z
+DTEND:20270122T040000Z
+SUMMARY:BurbSec Mpls InfoSec Meetup
+LOCATION:Forgotten Star Brewing Co.\, Fridley\, United States
+DESCRIPTION:BurbSec Mpls: Infosec networking with NO dues\, NO presentations\, NO sales! Geek out\, make friends\, share knowledge. All levels welcome! https://www.eventbrite.com/e/burbsec-mpls-infosec-meetup-tickets-2003775982905
+STATUS:CONFIRMED
+URL:https://www.eventbrite.com/e/burbsec-mpls-infosec-meetup-tickets-2003775982905
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Tomorrow
+END:VALARM
+END:VEVENT
+END:VCALENDAR

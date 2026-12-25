@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Lineup//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:227faf00e092@the-lineup
+DTSTAMP:20261225T171857Z
+SEQUENCE:0
+DTSTART:20270623T220000Z
+DTEND:20270623T233000Z
+SUMMARY:First-Time Speaker Series: New Voices in Cyber
+LOCATION:Location on listing\, Atlanta\, United States
+DESCRIPTION:Cover6 Community - Atlanta Your first talk shouldn't be in front of 500 strangers. It should be here\, with people who want you to do well. The First-Time Speaker Series hands the stage to three or four first-time… https://www.meetup.com/cover6-community-atlanta/events/317486595/
+STATUS:CONFIRMED
+URL:https://www.meetup.com/cover6-community-atlanta/events/317486595/
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Tomorrow
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -5,12 +5,12 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:a5c7ce5d3006@the-lineup
-DTSTAMP:20261225T015306Z
-SEQUENCE:0
+DTSTAMP:20261225T171857Z
+SEQUENCE:1
 DTSTART:20270115T170000Z
 DTEND:20270115T180000Z
 SUMMARY:Front-End Development In The Age Of AI
-LOCATION:Location on listing\, Tampa\, United States
+LOCATION:Online
 DESCRIPTION:Tampa Cybersecurity Training What does front-end development look like when AI can turn a prompt or a design into a working interface? Join Suzanne Ricci and Liz Tiller for a fireside chat about where AI fits into the… https://www.meetup.com/tampa-cybersecurity-training/events/317826839/
 STATUS:CONFIRMED
 URL:https://www.meetup.com/tampa-cybersecurity-training/events/317826839/
