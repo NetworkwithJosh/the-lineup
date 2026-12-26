@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Lineup//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:eb8e0d00b0d8@the-lineup
+DTSTAMP:20261226T163217Z
+SEQUENCE:0
+DTSTART:20270120T150000Z
+DTEND:20270120T203000Z
+SUMMARY:Iowa Cyber Hub Workshop
+LOCATION:Memorial Union\, Room 3560\, Ames\, United States
+DESCRIPTION:Join Iowa leaders for a statewide workshop to shape cybersecurity education\, workforce development\, and community resilience. https://www.eventbrite.com/e/iowa-cyber-hub-workshop-tickets-2006751243991
+STATUS:CONFIRMED
+URL:https://www.eventbrite.com/e/iowa-cyber-hub-workshop-tickets-2006751243991
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Tomorrow
+END:VALARM
+END:VEVENT
+END:VCALENDAR

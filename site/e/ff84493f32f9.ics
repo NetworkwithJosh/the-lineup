@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Lineup//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ff84493f32f9@the-lineup
+DTSTAMP:20261226T163217Z
+SEQUENCE:0
+DTSTART:20270219T003000Z
+DTEND:20270219T040000Z
+SUMMARY:Taking AI Agents to Production | Register Link⬇️
+LOCATION:450 110th Ave NE\, Bellevue\, United States
+DESCRIPTION:Seattle Data\, AI & Security ⚠️⚠️Admission requires a confirmed ticket through the SDAIS website. A Meetup RSVP does not grant entry. ⚠️⚠️Get your ticket — Register Here⚠️⚠️ Your AI agent passed the tests. Would you give… https://www.meetup.com/seattledataaiandsecurity/events/317964305/
+STATUS:CONFIRMED
+URL:https://www.meetup.com/seattledataaiandsecurity/events/317964305/
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Tomorrow
+END:VALARM
+END:VEVENT
+END:VCALENDAR
