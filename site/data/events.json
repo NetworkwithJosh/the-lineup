@@ -1,13 +1,13 @@
 {
- "generatedAt": "2026-12-25T12:15-05:00",
+ "generatedAt": "2026-12-25T20:46-05:00",
  "baselineAt": "2026-11-25T12:56-05:00",
  "scraperVersion": "2.6",
  "windowDays": 180,
- "count": 588,
+ "count": 590,
  "changes": {
-  "new": 97,
+  "new": 92,
   "updated": 17,
-  "cancelled": 27
+  "cancelled": 20
  },
  "sources": [
   {
@@ -345,7 +345,7 @@
   {
    "source": "Austin AI Security",
    "ok": true,
-   "events": 0
+   "events": 1
   },
   {
    "source": "AI Sec Eng Austin",
@@ -1251,7 +1251,7 @@
   {
    "source": "The AI Collective",
    "ok": true,
-   "events": 4
+   "events": 5
   },
   {
    "source": "NY AI Engineers",
@@ -1327,7 +1327,7 @@
    "source": "Eventbrite",
    "ok": true,
    "events": 30,
-   "note": "search failed for VA/Richmond, WA/Seattle, WV/Charleston"
+   "note": "search failed for AL/Huntsville, AL/Birmingham, AZ/Phoenix, AZ/Tucson, CO/Denver, CO/Colorado Springs, DC/Washington, FL/Miami, FL/Tampa, HI/Honolulu, ID/Boise, IN/Indianapolis, KY/Louisville, KY/Lexington, MA/Boston, ME/Portland, MN/Minneapolis, MS/Jackson, NC/Charlotte, NC/Raleigh, NE/Omaha, NE/Lincoln, NJ/Newark, NJ/Princeton, NV/Las Vegas, NV/Reno, OH/Columbus, OH/Cleveland, OR/Portland, RI/Providence, SD/Sioux Falls, TX/Austin, TX/Dallas, VA/Arlington, VA/Richmond, WA/Seattle, WV/Charleston"
   }
  ],
  "events": [
@@ -1449,11 +1449,11 @@
     "ai"
    ],
    "kind": "Meetup",
-   "url": "https://luma.com/genai-wacm",
+   "url": "https://luma.com/genai-collective",
    "about": "Address: Town Municipal Committee Chowk Azam, Pakistan",
    "source": "The AI Collective",
-   "status": "cancelled",
-   "cancelReason": "No longer listed by the organizer",
+   "status": "listed",
+   "cancelReason": null,
    "rsvp": {
     "going": 0,
     "max": 0,
@@ -1467,8 +1467,11 @@
    "lat": 34.428,
    "lng": 73.143,
    "firstSeen": "2026-12-23T20:55-05:00",
-   "seq": 1,
-   "cancelledAt": "2026-12-25T12:15-05:00"
+   "seq": 2,
+   "changes": [
+    "Back on after being cancelled"
+   ],
+   "changedAt": "2026-12-25T20:46-05:00"
   },
   {
    "id": "eb87939cb353",
@@ -1529,7 +1532,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 2,
+    "going": 3,
     "max": 0,
     "waitlist": 0,
     "full": false
@@ -1709,7 +1712,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 2,
+    "going": 3,
     "max": 0,
     "waitlist": 0,
     "full": false
@@ -3622,7 +3625,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 2,
+    "going": 3,
     "max": 0,
     "waitlist": 0,
     "full": false
@@ -3931,7 +3934,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 3,
+    "going": 4,
     "max": 0,
     "waitlist": 0,
     "full": false
@@ -7388,6 +7391,45 @@
    "seq": 0
   },
   {
+   "id": "4d0465efe333",
+   "title": "Open Hack Night",
+   "start": "2027-01-14T18:30-05:00",
+   "end": "2027-01-14T21:00-05:00",
+   "allDay": false,
+   "tz": "America/New_York",
+   "venue": "Location on listing",
+   "online": false,
+   "city": "Pittsburgh",
+   "country": "United States",
+   "metro": "Pittsburgh",
+   "state": "PA",
+   "format": "In person",
+   "cost": "Check listing",
+   "tags": [
+    "cyber"
+   ],
+   "kind": "Meetup",
+   "url": "https://www.meetup.com/hackersguild/events/317960613/",
+   "about": "Hackers Guild Join us to discover how Hackers Guild is the best place in SW PA for tech people to learn, work, and build community! Every Thursday from 6:30 to 9:00 PM, Hackers Guild hosts Open Hack Night, our standing…",
+   "source": "Hackers Guild",
+   "status": "listed",
+   "cancelReason": null,
+   "rsvp": {
+    "going": 1,
+    "max": 0,
+    "waitlist": 0,
+    "full": false
+   },
+   "tracks": [
+    "red"
+   ],
+   "cpe": 0,
+   "lat": 40.441,
+   "lng": -80.003,
+   "firstSeen": "2026-12-25T20:46-05:00",
+   "seq": 0
+  },
+  {
    "id": "39838ac06178",
    "title": "Open Hack Night",
    "start": "2027-01-14T18:30-05:00",
@@ -7409,8 +7451,8 @@
    "url": "https://www.meetup.com/hackersguild/events/gvwzbvykccbsb/",
    "about": "Hackers Guild Join us to discover how Hackers Guild is the best place in SW PA for tech people to learn, work, and build community! Every Thursday from 6:30 to 9:00 PM, Hackers Guild hosts Open Hack Night, our standing…",
    "source": "Hackers Guild",
-   "status": "listed",
-   "cancelReason": null,
+   "status": "cancelled",
+   "cancelReason": "No longer listed by the organizer",
    "rsvp": {
     "going": 1,
     "max": 0,
@@ -7424,6 +7466,44 @@
    "lat": 40.441,
    "lng": -80.003,
    "firstSeen": "2026-11-26T18:15-05:00",
+   "seq": 1,
+   "cancelledAt": "2026-12-25T20:46-05:00"
+  },
+  {
+   "id": "1149adfbf2a9",
+   "title": "Hack Manhattan Open House",
+   "start": "2027-01-14T19:00-05:00",
+   "end": "2027-01-14T22:00-05:00",
+   "allDay": false,
+   "tz": "America/New_York",
+   "venue": "Location on listing",
+   "online": false,
+   "city": "New York",
+   "country": "United States",
+   "metro": "New York area",
+   "state": "NY",
+   "format": "In person",
+   "cost": "Check listing",
+   "tags": [
+    "cyber"
+   ],
+   "kind": "Meetup",
+   "url": "https://www.meetup.com/hackmanhattan/events/317960777/",
+   "about": "Hack Manhattan Bring your latest project and connect with local makers, creators, artists and more and learn about starting your own maker journey! Whether it's woodworking or electronics, programming or craftwork, Hack…",
+   "source": "Hack Manhattan",
+   "status": "listed",
+   "cancelReason": null,
+   "rsvp": {
+    "going": 1,
+    "max": 0,
+    "waitlist": 0,
+    "full": false
+   },
+   "tracks": [],
+   "cpe": 0,
+   "lat": 40.713,
+   "lng": -74.006,
+   "firstSeen": "2026-12-25T20:46-05:00",
    "seq": 0
   },
   {
@@ -7448,8 +7528,8 @@
    "url": "https://www.meetup.com/hackmanhattan/events/jzzxktykccbsb/",
    "about": "Hack Manhattan Bring your latest project and connect with local makers, creators, artists and more and learn about starting your own maker journey! Whether it's woodworking or electronics, programming or craftwork, Hack…",
    "source": "Hack Manhattan",
-   "status": "listed",
-   "cancelReason": null,
+   "status": "cancelled",
+   "cancelReason": "No longer listed by the organizer",
    "rsvp": {
     "going": 1,
     "max": 0,
@@ -7461,11 +7541,49 @@
    "lat": 40.713,
    "lng": -74.006,
    "firstSeen": "2026-12-18T11:15-05:00",
-   "seq": 2,
+   "seq": 3,
    "changes": [
     "Back on after being cancelled"
    ],
-   "changedAt": "2026-12-21T21:52-05:00"
+   "changedAt": "2026-12-21T21:52-05:00",
+   "cancelledAt": "2026-12-25T20:46-05:00"
+  },
+  {
+   "id": "44d488e0812e",
+   "title": "Open Hack Night",
+   "start": "2027-01-14T19:30-05:00",
+   "end": "2027-01-14T21:00-05:00",
+   "allDay": false,
+   "tz": "America/New_York",
+   "venue": "Location on listing",
+   "online": false,
+   "city": "North Brunswick",
+   "country": "United States",
+   "metro": "North Brunswick",
+   "state": "NJ",
+   "format": "In person",
+   "cost": "Check listing",
+   "tags": [
+    "cyber"
+   ],
+   "kind": "Meetup",
+   "url": "https://www.meetup.com/fubarlabs/events/317961491/",
+   "about": "FUBAR Labs - Hackerspace in North Brunswick, NJ We are now in our new space at 1510 Jersey Ave. Drop by to see the new space, help out or just to say hi. The first open hack of the month is our monthly member meeting.…",
+   "source": "FUBAR Labs (NJ hackerspace)",
+   "status": "listed",
+   "cancelReason": null,
+   "rsvp": {
+    "going": 2,
+    "max": 0,
+    "waitlist": 0,
+    "full": false
+   },
+   "tracks": [],
+   "cpe": 0,
+   "lat": 40.454,
+   "lng": -74.477,
+   "firstSeen": "2026-12-25T20:46-05:00",
+   "seq": 0
   },
   {
    "id": "307327249d8d",
@@ -7489,8 +7607,8 @@
    "url": "https://www.meetup.com/fubarlabs/events/xmspltykccbsb/",
    "about": "FUBAR Labs - Hackerspace in North Brunswick, NJ We are now in our new space at 1510 Jersey Ave. Drop by to see the new space, help out or just to say hi. The first open hack of the month is our monthly member meeting.…",
    "source": "FUBAR Labs (NJ hackerspace)",
-   "status": "listed",
-   "cancelReason": null,
+   "status": "cancelled",
+   "cancelReason": "No longer listed by the organizer",
    "rsvp": {
     "going": 2,
     "max": 0,
@@ -7502,7 +7620,8 @@
    "lat": 40.454,
    "lng": -74.477,
    "firstSeen": "2026-12-25T12:15-05:00",
-   "seq": 0
+   "seq": 1,
+   "cancelledAt": "2026-12-25T20:46-05:00"
   },
   {
    "id": "8a4ef0320536",
@@ -7551,13 +7670,13 @@
    "end": "2027-01-15T12:00-08:00",
    "allDay": false,
    "tz": "America/Los_Angeles",
-   "venue": "Location on listing",
-   "online": false,
-   "city": "Seattle",
-   "country": "United States",
-   "metro": "Seattle",
-   "state": "WA",
-   "format": "In person",
+   "venue": "Online",
+   "online": true,
+   "city": "Online",
+   "country": "Online",
+   "metro": "Online",
+   "state": "",
+   "format": "Online",
    "cost": "Check listing",
    "tags": [
     "ai",
@@ -7570,12 +7689,20 @@
    "source": "Seattle Business and Technology",
    "status": "listed",
    "cancelReason": null,
+   "rsvp": {
+    "going": 2,
+    "max": 0,
+    "waitlist": 0,
+    "full": false
+   },
    "tracks": [],
    "cpe": 0,
-   "lat": 47.604,
-   "lng": -122.33,
    "firstSeen": "2026-12-15T02:41-05:00",
-   "seq": 0
+   "seq": 1,
+   "changes": [
+    "New venue: Online"
+   ],
+   "changedAt": "2026-12-25T20:46-05:00"
   },
   {
    "id": "a5c7ce5d3006",
@@ -7684,6 +7811,12 @@
    "source": "DC215 (DEF CON Philly)",
    "status": "listed",
    "cancelReason": null,
+   "rsvp": {
+    "going": 2,
+    "max": 0,
+    "waitlist": 0,
+    "full": false
+   },
    "tracks": [
     "cpe",
     "red"
@@ -8227,7 +8360,7 @@
     "max": 0,
     "waitlist": 0,
     "full": false,
-    "left": 89,
+    "left": 87,
     "near": false
    },
    "tracks": [],
@@ -8963,14 +9096,14 @@
     "beginner"
    ],
    "cpe": 6.0,
-   "lat": 45.084,
-   "lng": -93.259,
-   "firstSeen": "2026-12-22T12:34-05:00",
-   "seq": 2,
    "changes": [
     "Back on after being cancelled"
    ],
-   "changedAt": "2026-12-25T12:15-05:00"
+   "changedAt": "2026-12-25T12:15-05:00",
+   "lat": 45.084,
+   "lng": -93.259,
+   "firstSeen": "2026-12-22T12:34-05:00",
+   "seq": 2
   },
   {
    "id": "365058b97122",
@@ -13115,14 +13248,14 @@
     "cpe"
    ],
    "cpe": 1.5,
-   "lat": 38.194,
-   "lng": -85.564,
-   "firstSeen": "2026-12-12T15:07-05:00",
-   "seq": 2,
    "changes": [
     "Back on after being cancelled"
    ],
-   "changedAt": "2026-12-22T20:46-05:00"
+   "changedAt": "2026-12-22T20:46-05:00",
+   "lat": 38.194,
+   "lng": -85.564,
+   "firstSeen": "2026-12-12T15:07-05:00",
+   "seq": 2
   },
   {
    "id": "d5f30c042a31",
@@ -16624,6 +16757,40 @@
    "firstSeen": "2026-12-10T22:31-05:00",
    "seq": 1,
    "cancelledAt": "2026-12-23T12:20-05:00"
+  },
+  {
+   "id": "a934dc182efe",
+   "title": "Securing the Future of AI",
+   "start": "2027-03-18T17:00-05:00",
+   "end": "2027-03-18T19:00-05:00",
+   "allDay": false,
+   "tz": "America/Chicago",
+   "venue": "Location on listing",
+   "online": false,
+   "city": "Austin",
+   "country": "United States",
+   "metro": "Austin",
+   "state": "TX",
+   "format": "In person",
+   "cost": "Check listing",
+   "tags": [
+    "ai",
+    "cyber"
+   ],
+   "kind": "Meetup",
+   "url": "https://www.meetup.com/austin-ai-security-meetup-group/events/317959399/",
+   "about": "Austin AI Security Meetup Group An AI security gathering during SXSW in Austin Join Austin’s AI, cybersecurity, and technology community for an engaging discussion on the latest AI security challenges and opportunities.…",
+   "source": "Austin AI Security",
+   "status": "listed",
+   "cancelReason": null,
+   "tracks": [
+    "ai"
+   ],
+   "cpe": 0,
+   "lat": 30.265,
+   "lng": -97.747,
+   "firstSeen": "2026-12-25T20:46-05:00",
+   "seq": 0
   },
   {
    "id": "71a2fb598e78",

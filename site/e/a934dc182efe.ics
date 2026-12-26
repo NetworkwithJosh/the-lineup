@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Lineup//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:a934dc182efe@the-lineup
+DTSTAMP:20261226T014906Z
+SEQUENCE:0
+DTSTART:20270318T220000Z
+DTEND:20270319T000000Z
+SUMMARY:Securing the Future of AI
+LOCATION:Location on listing\, Austin\, United States
+DESCRIPTION:Austin AI Security Meetup Group An AI security gathering during SXSW in Austin Join Austin’s AI\, cybersecurity\, and technology community for an engaging discussion on the latest AI security challenges and opportunities.… https://www.meetup.com/austin-ai-security-meetup-group/events/317959399/
+STATUS:CONFIRMED
+URL:https://www.meetup.com/austin-ai-security-meetup-group/events/317959399/
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Tomorrow
+END:VALARM
+END:VEVENT
+END:VCALENDAR
