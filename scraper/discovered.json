@@ -375,6 +375,16 @@
       "found": "2026-11-26"
     },
     {
+      "slug": "isc2-boulder-chapter-group",
+      "name": "ISC2 Boulder Chapter",
+      "tags": [
+        "cyber"
+      ],
+      "home": "Boulder, CO",
+      "require_keywords": true,
+      "found": "2026-12-27"
+    },
+    {
       "slug": "Jax2600",
       "name": "2600/DC904",
       "tags": [
@@ -575,6 +585,16 @@
       "found": "2026-11-26"
     },
     {
+      "slug": "sacramento-it-infrastructure-cyber-security-community",
+      "name": "Sacramento IT Infrastructure & Cybersecurity Community",
+      "tags": [
+        "cyber"
+      ],
+      "home": "Sacramento, CA",
+      "require_keywords": true,
+      "found": "2026-12-27"
+    },
+    {
       "slug": "san-antonio-cyber-ops-academy-meetup-group",
       "name": "San Antonio Cyber Ops Training Academy Meetup Group",
       "tags": [
@@ -615,6 +635,16 @@
       "found": "2026-11-26"
     },
     {
+      "slug": "seattle-data-ai-security-dallas",
+      "name": "Dallas | Seattle Data AI Security",
+      "tags": [
+        "cyber"
+      ],
+      "home": "Richardson, TX",
+      "require_keywords": true,
+      "found": "2026-12-27"
+    },
+    {
       "slug": "seattle-hackers-anonymous",
       "name": "Seattle Hackers Anonymous",
       "tags": [
@@ -643,6 +673,16 @@
       "home": "Seattle, Wa, WA",
       "require_keywords": true,
       "found": "2026-11-29"
+    },
+    {
+      "slug": "sflegalhackers",
+      "name": "Bay Area Legal Hackers (fka SF Legal Hackers)",
+      "tags": [
+        "cyber"
+      ],
+      "home": "San Francisco, CA",
+      "require_keywords": true,
+      "found": "2026-12-27"
     },
     {
       "slug": "startup-pitch-networking-nyc",
@@ -703,6 +743,16 @@
       "home": "Charlotte, NC",
       "require_keywords": true,
       "found": "2026-12-14"
+    },
+    {
+      "slug": "triangle-startup-collective",
+      "name": "Triangle Startup Collective",
+      "tags": [
+        "cyber"
+      ],
+      "home": "Raleigh, NC",
+      "require_keywords": true,
+      "found": "2026-12-27"
     },
     {
       "slug": "unallocated-space",
