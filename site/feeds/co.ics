@@ -8,7 +8,7 @@ REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
 UID:88d9b9a87942@the-lineup
-DTSTAMP:20261227T010405Z
+DTSTAMP:20261227T170056Z
 SEQUENCE:0
 DTSTART:20270112T020000Z
 DTEND:20270112T040000Z
@@ -20,7 +20,7 @@ URL:https://www.meetup.com/denver-startups-networking-and-pitching-group/events/
 END:VEVENT
 BEGIN:VEVENT
 UID:isaca67cf72bba@the-lineup
-DTSTAMP:20261227T010405Z
+DTSTAMP:20261227T170056Z
 SEQUENCE:1
 DTSTART:20270113T180000Z
 DTEND:20270114T000000Z
@@ -32,7 +32,7 @@ URL:https://engage.isaca.org/denverchapter/events/eventdescription?CalendarEvent
 END:VEVENT
 BEGIN:VEVENT
 UID:isaca5a2a7db0c@the-lineup
-DTSTAMP:20261227T010405Z
+DTSTAMP:20261227T170056Z
 SEQUENCE:1
 DTSTART:20270122T150000Z
 DTEND:20270123T010000Z
@@ -44,7 +44,7 @@ URL:https://engage.isaca.org/denverchapter/events/eventdescription?CalendarEvent
 END:VEVENT
 BEGIN:VEVENT
 UID:246958c26de6@the-lineup
-DTSTAMP:20261227T010405Z
+DTSTAMP:20261227T170056Z
 SEQUENCE:0
 DTSTART:20270202T020000Z
 DTEND:20270202T040000Z
@@ -56,7 +56,7 @@ URL:https://www.meetup.com/denver-startups-networking-and-pitching-group/events/
 END:VEVENT
 BEGIN:VEVENT
 UID:isaca7c1b41787@the-lineup
-DTSTAMP:20261227T010405Z
+DTSTAMP:20261227T170056Z
 SEQUENCE:0
 DTSTART:20270210T180000Z
 DTEND:20270210T210000Z
@@ -67,8 +67,20 @@ STATUS:CONFIRMED
 URL:https://engage.isaca.org/denverchapter/events/eventdescription?CalendarEventKey=8e7b26c8-42e5-47a4-86c8-01a276393411&CommunityKey=9809e7d6-9c42-4cbb-ae66-87d804f3eb48&Home=%2fdenverchapter%2fevents%2fcalendar
 END:VEVENT
 BEGIN:VEVENT
+UID:e3339e669fc1@the-lineup
+DTSTAMP:20261227T170056Z
+SEQUENCE:0
+DTSTART:20270217T013000Z
+DTEND:20270217T023000Z
+SUMMARY:February Chapter Meeting - Webinar
+LOCATION:**\, Boulder\, United States
+DESCRIPTION:ISC2 Boulder Chapter Description: Join the ISC2 Boulder Chapter for networking\, learning\, and community. Each meeting brings together cybersecurity professionals\, students\, career changers\, and anyone curious about the… https://www.meetup.com/isc2-boulder-chapter-group/events/317921653/
+STATUS:CONFIRMED
+URL:https://www.meetup.com/isc2-boulder-chapter-group/events/317921653/
+END:VEVENT
+BEGIN:VEVENT
 UID:91a659f5ea11@the-lineup
-DTSTAMP:20261227T010405Z
+DTSTAMP:20261227T170056Z
 SEQUENCE:0
 DTSTART;VALUE=DATE:20270217
 DTEND;VALUE=DATE:20270220
@@ -80,7 +92,7 @@ URL:https://wildwesthackinfest.com/wp-content/uploads/2026/05/WWHF-Denver-2027-P
 END:VEVENT
 BEGIN:VEVENT
 UID:ebdf8e61015f@the-lineup
-DTSTAMP:20261227T010405Z
+DTSTAMP:20261227T170056Z
 SEQUENCE:0
 DTSTART:20270225T150000Z
 DTEND:20270225T173000Z
@@ -92,7 +104,7 @@ URL:https://www.eventbrite.com/e/danger-at-the-door-a-cybersecurity-power-breakf
 END:VEVENT
 BEGIN:VEVENT
 UID:281517524142@the-lineup
-DTSTAMP:20261227T010405Z
+DTSTAMP:20261227T170056Z
 SEQUENCE:0
 DTSTART;VALUE=DATE:20270317
 DTEND;VALUE=DATE:20270320
@@ -101,5 +113,29 @@ LOCATION:Gaylord Rockies Resort and Convention Center\, Aurora\, United States
 DESCRIPTION:The 13th annual Women in CyberSecurity (WiCyS) Conference is March 17-19\, 2027\, in Aurora\, CO. The WiCyS conference is the premier event to RECRUIT\, RETAIN and ADVANCE women in cybersecurity. WiCyS brings together women… https://www.wicys.org/event/wicys-2027-annual-conference/
 STATUS:CONFIRMED
 URL:https://www.wicys.org/event/wicys-2027-annual-conference/
+END:VEVENT
+BEGIN:VEVENT
+UID:e4aa69ede01e@the-lineup
+DTSTAMP:20261227T170056Z
+SEQUENCE:0
+DTSTART:20270319T003000Z
+DTEND:20270319T013000Z
+SUMMARY:Workshopping Session
+LOCATION:** [Parkway Food Hall](https://maps.app.goo.gl/JT8FFtNne4RyAkRf9)\, Boulder\, United States
+DESCRIPTION:ISC2 Boulder Chapter Bring a challenge\, leave with ideas. Workshopping Sessions are an informal\, member-driven space to work through the real problems we face in security\, whether technical\, career-related\, or… https://www.meetup.com/isc2-boulder-chapter-group/events/317721127/
+STATUS:CONFIRMED
+URL:https://www.meetup.com/isc2-boulder-chapter-group/events/317721127/
+END:VEVENT
+BEGIN:VEVENT
+UID:761573ad0271@the-lineup
+DTSTAMP:20261227T170056Z
+SEQUENCE:0
+DTSTART:20270413T233000Z
+DTEND:20270414T023000Z
+SUMMARY:Capture the Flag
+LOCATION:** Front Range Community College\, Longmont\, United States
+DESCRIPTION:ISC2 Boulder Chapter Test your skills\, or learn how penetration testing works\, in a hands-on Capture the Flag hosted by the ISC2 Boulder Chapter. Use the classroom's systems or bring your own laptop to hunt for flags on… https://www.meetup.com/isc2-boulder-chapter-group/events/317727693/
+STATUS:CONFIRMED
+URL:https://www.meetup.com/isc2-boulder-chapter-group/events/317727693/
 END:VEVENT
 END:VCALENDAR

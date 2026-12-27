@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Lineup//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:e3339e669fc1@the-lineup
+DTSTAMP:20261227T170056Z
+SEQUENCE:0
+DTSTART:20270217T013000Z
+DTEND:20270217T023000Z
+SUMMARY:February Chapter Meeting - Webinar
+LOCATION:**\, Boulder\, United States
+DESCRIPTION:ISC2 Boulder Chapter Description: Join the ISC2 Boulder Chapter for networking\, learning\, and community. Each meeting brings together cybersecurity professionals\, students\, career changers\, and anyone curious about the… https://www.meetup.com/isc2-boulder-chapter-group/events/317921653/
+STATUS:CONFIRMED
+URL:https://www.meetup.com/isc2-boulder-chapter-group/events/317921653/
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Tomorrow
+END:VALARM
+END:VEVENT
+END:VCALENDAR

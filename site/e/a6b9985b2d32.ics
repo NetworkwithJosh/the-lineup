@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Lineup//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:a6b9985b2d32@the-lineup
+DTSTAMP:20261227T170056Z
+SEQUENCE:0
+DTSTART:20270111T230000Z
+DTEND:20270112T010000Z
+SUMMARY:Security in the AI World with Andrew Parker
+LOCATION:Location on listing\, Raleigh\, United States
+DESCRIPTION:Triangle Startup Collective AI has made it faster and cheaper to build software than ever\, and it has also changed what it takes to keep the products and applications we ship secure. This month we're excited to feature… https://www.meetup.com/triangle-startup-collective/events/317319900/
+STATUS:CONFIRMED
+URL:https://www.meetup.com/triangle-startup-collective/events/317319900/
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Tomorrow
+END:VALARM
+END:VEVENT
+END:VCALENDAR

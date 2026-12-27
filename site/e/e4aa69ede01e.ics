@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Lineup//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:e4aa69ede01e@the-lineup
+DTSTAMP:20261227T170056Z
+SEQUENCE:0
+DTSTART:20270319T003000Z
+DTEND:20270319T013000Z
+SUMMARY:Workshopping Session
+LOCATION:** [Parkway Food Hall](https://maps.app.goo.gl/JT8FFtNne4RyAkRf9)\, Boulder\, United States
+DESCRIPTION:ISC2 Boulder Chapter Bring a challenge\, leave with ideas. Workshopping Sessions are an informal\, member-driven space to work through the real problems we face in security\, whether technical\, career-related\, or… https://www.meetup.com/isc2-boulder-chapter-group/events/317721127/
+STATUS:CONFIRMED
+URL:https://www.meetup.com/isc2-boulder-chapter-group/events/317721127/
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Tomorrow
+END:VALARM
+END:VEVENT
+END:VCALENDAR

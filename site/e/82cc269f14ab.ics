@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Lineup//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:82cc269f14ab@the-lineup
+DTSTAMP:20261227T170056Z
+SEQUENCE:0
+DTSTART:20270120T223000Z
+DTEND:20270121T020000Z
+SUMMARY:Can You Trust Your AI’s Answers?
+LOCATION:Location on listing\, Richardson\, United States
+DESCRIPTION:Dallas Seattle Data AI Security The Data\, Governance and Security Behind Trustworthy Enterprise AI An AI answer is about to drive a business decision. What evidence would you need before acting on it? Join Seattle Data… https://www.meetup.com/seattle-data-ai-security-dallas/events/317882423/
+STATUS:CONFIRMED
+URL:https://www.meetup.com/seattle-data-ai-security-dallas/events/317882423/
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Tomorrow
+END:VALARM
+END:VEVENT
+END:VCALENDAR

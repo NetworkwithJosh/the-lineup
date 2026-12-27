@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Lineup//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:761573ad0271@the-lineup
+DTSTAMP:20261227T170056Z
+SEQUENCE:0
+DTSTART:20270413T233000Z
+DTEND:20270414T023000Z
+SUMMARY:Capture the Flag
+LOCATION:** Front Range Community College\, Longmont\, United States
+DESCRIPTION:ISC2 Boulder Chapter Test your skills\, or learn how penetration testing works\, in a hands-on Capture the Flag hosted by the ISC2 Boulder Chapter. Use the classroom's systems or bring your own laptop to hunt for flags on… https://www.meetup.com/isc2-boulder-chapter-group/events/317727693/
+STATUS:CONFIRMED
+URL:https://www.meetup.com/isc2-boulder-chapter-group/events/317727693/
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Tomorrow
+END:VALARM
+END:VEVENT
+END:VCALENDAR

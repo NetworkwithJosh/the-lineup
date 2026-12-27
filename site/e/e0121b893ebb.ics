@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Lineup//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:e0121b893ebb@the-lineup
+DTSTAMP:20261227T170056Z
+SEQUENCE:0
+DTSTART:20270122T020000Z
+DTEND:20270122T033000Z
+SUMMARY:Let's Plan 2027 Cyber Security - January 2027
+LOCATION:Location on listing\, Sacramento\, United States
+DESCRIPTION:Sacramento IT Infrastructure & Cybersecurity Community Phishing that got through. A vendor account that got compromised. The backup that didn't restore. Every IT person in Sacramento has a story from this year\, and most… https://www.meetup.com/sacramento-it-infrastructure-cyber-security-community/events/317917270/
+STATUS:CONFIRMED
+URL:https://www.meetup.com/sacramento-it-infrastructure-cyber-security-community/events/317917270/
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Tomorrow
+END:VALARM
+END:VEVENT
+END:VCALENDAR

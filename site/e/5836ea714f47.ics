@@ -5,15 +5,15 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:5836ea714f47@the-lineup
-DTSTAMP:20261227T010404Z
+DTSTAMP:20261227T170056Z
 SEQUENCE:0
 DTSTART:20270121T230000Z
 DTEND:20270122T013000Z
 SUMMARY:AI x Philosophy Series Session 1: Being Human in the Age of Intelligent Machines (w/ Johns Hopkins Human Capital Development Lab)
 LOCATION:Johns Hopkins University Bloomberg Center\, Washington\, United States
-DESCRIPTION:Address: Johns Hopkins University Bloomberg Center Washington\, DC United States https://luma.com/genai-collective
+DESCRIPTION:Address: Johns Hopkins University Bloomberg Center Washington\, DC United States https://luma.com/aic-dc-1-21
 STATUS:CONFIRMED
-URL:https://luma.com/genai-collective
+URL:https://luma.com/aic-dc-1-21
 BEGIN:VALARM
 TRIGGER:-P1D
 ACTION:DISPLAY

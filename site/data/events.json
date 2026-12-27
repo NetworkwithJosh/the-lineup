@@ -1,13 +1,13 @@
 {
- "generatedAt": "2026-12-26T20:01-05:00",
+ "generatedAt": "2026-12-27T11:58-05:00",
  "baselineAt": "2026-11-25T12:56-05:00",
  "scraperVersion": "2.6",
  "windowDays": 180,
- "count": 593,
+ "count": 602,
  "changes": {
-  "new": 95,
+  "new": 110,
   "updated": 16,
-  "cancelled": 24
+  "cancelled": 29
  },
  "sources": [
   {
@@ -18,8 +18,8 @@
   },
   {
    "source": "WiCyS events",
-   "ok": false,
-   "error": "HTTP Error 504: Gateway Timeout"
+   "ok": true,
+   "events": 30
   },
   {
    "source": "OpenSSF events",
@@ -1039,6 +1039,11 @@
    "events": 0
   },
   {
+   "source": "ISC2 Boulder Chapter",
+   "ok": true,
+   "events": 4
+  },
+  {
    "source": "2600/DC904",
    "ok": true,
    "events": 0
@@ -1139,6 +1144,11 @@
    "events": 6
   },
   {
+   "source": "Sacramento IT Infrastructure & Cybersecurity Community",
+   "ok": true,
+   "events": 1
+  },
+  {
    "source": "San Antonio Cyber Ops Training Academy Meetup Group",
    "ok": true,
    "events": 6
@@ -1159,6 +1169,11 @@
    "events": 1
   },
   {
+   "source": "Dallas | Seattle Data AI Security",
+   "ok": true,
+   "events": 1
+  },
+  {
    "source": "Seattle Hackers Anonymous",
    "ok": true,
    "events": 1
@@ -1172,6 +1187,11 @@
    "source": "SeattleJS Hackers",
    "ok": true,
    "events": 6
+  },
+  {
+   "source": "Bay Area Legal Hackers (fka SF Legal Hackers)",
+   "ok": true,
+   "events": 1
   },
   {
    "source": "Startup Pitch & Networking – NYC",
@@ -1200,6 +1220,11 @@
   },
   {
    "source": "The Cash-Flow Breakfast Club – Charlotte NC REI",
+   "ok": true,
+   "events": 1
+  },
+  {
+   "source": "Triangle Startup Collective",
    "ok": true,
    "events": 1
   },
@@ -1326,11 +1351,77 @@
   {
    "source": "Eventbrite",
    "ok": true,
-   "events": 30,
-   "note": "search failed for AL/Huntsville, AL/Birmingham, AZ/Phoenix, AZ/Tucson, CO/Denver, CO/Colorado Springs, DC/Washington, FL/Miami, FL/Tampa, HI/Honolulu, ID/Boise, IN/Indianapolis, KY/Louisville, KY/Lexington, MA/Boston, ME/Portland, MN/Minneapolis, MS/Jackson, NC/Charlotte, NC/Raleigh, NE/Omaha, NE/Lincoln, NJ/Newark, NJ/Princeton, NV/Las Vegas, NV/Reno, OH/Columbus, OH/Cleveland, OR/Portland, RI/Providence, SD/Sioux Falls, TX/Austin, TX/Dallas, VA/Arlington, VA/Richmond, WA/Seattle, WV/Charleston"
+   "events": 29,
+   "note": "search failed for AK/Anchorage, AR/Little Rock, AR/Fayetteville, CA/San Francisco, CA/Los Angeles, CT/Hartford, CT/New Haven, DE/Wilmington, DE/Dover, GA/Atlanta, GA/Augusta, IA/Des Moines, IL/Chicago, KS/Wichita, KS/Kansas City, LA/New Orleans, LA/Baton Rouge, MD/Baltimore, MD/Columbia, MI/Detroit, MI/Grand Rapids, MO/St. Louis, MO/Kansas City, MT/Billings, MT/Missoula, ND/Fargo, NH/Manchester, NM/Albuquerque, NY/New York, NY/Albany, OK/Oklahoma City, OK/Tulsa, PA/Philadelphia, PA/Pittsburgh, SC/Columbia, SC/Charleston, TN/Nashville, TN/Knoxville, UT/Salt Lake City, VT/Burlington, WI/Milwaukee, WI/Madison, WY/Cheyenne"
   }
  ],
  "events": [
+  {
+   "id": "7660748c2fa0",
+   "title": "WiCyS | Your Experience Can Help Shape Cybersecurity Standards with ISC2",
+   "start": "2026-11-03",
+   "end": "2026-12-31",
+   "allDay": true,
+   "tz": null,
+   "venue": "Online",
+   "online": true,
+   "city": "Online",
+   "country": "Online",
+   "metro": "Online",
+   "state": "",
+   "format": "Online",
+   "cost": "Check listing",
+   "tags": [
+    "cyber"
+   ],
+   "kind": "Conference",
+   "url": "https://www.wicys.org/event/wicys-your-experience-can-help-shape-cybersecurity-standards-with-isc2/",
+   "about": "Cybersecurity professionals don’t just implement standards. They help shape them. WiCyS has partnered with the ISC2 Standards Development Group to bring together practitioners and stakeholders to contribute to…",
+   "source": "WiCyS events",
+   "status": "listed",
+   "cancelReason": null,
+   "tracks": [
+    "cpe",
+    "women"
+   ],
+   "cpe": 1.0,
+   "firstSeen": "2026-12-27T11:58-05:00",
+   "seq": 0
+  },
+  {
+   "id": "43f0e1123ba9",
+   "title": "WiCyS | Share your Experience to Build a Global Benchmark for Workforce Planning with SANS Survey",
+   "start": "2026-11-17",
+   "end": "2027-01-19",
+   "allDay": true,
+   "tz": null,
+   "venue": "Online",
+   "online": true,
+   "city": "Online",
+   "country": "Online",
+   "metro": "Online",
+   "state": "",
+   "format": "Online",
+   "cost": "$100",
+   "tags": [
+    "ai",
+    "cyber"
+   ],
+   "kind": "Conference",
+   "url": "https://www.wicys.org/event/wicys-share-your-experience-to-build-a-global-benchmark-for-workforce-planning-with-sans-survey/",
+   "about": "What’s helping organizations build and retain capable cybersecurity teams? Where are the challenges? HR and cybersecurity managers and senior leaders: contribute your experience to the 2027 Cybersecurity Workforce…",
+   "source": "WiCyS events",
+   "status": "listed",
+   "cancelReason": null,
+   "tracks": [
+    "cpe",
+    "women",
+    "leaders"
+   ],
+   "cpe": 1.0,
+   "firstSeen": "2026-12-27T11:58-05:00",
+   "seq": 0
+  },
   {
    "id": "c61df8bc55cd",
    "title": "The 8th Annual Houston Official Cybersecurity Summit - Payment for Sponsorship",
@@ -1362,117 +1453,6 @@
    "lat": 29.759,
    "lng": -95.368,
    "firstSeen": "2026-12-24T20:50-05:00",
-   "seq": 0
-  },
-  {
-   "id": "ce66e22ff3d7",
-   "title": "Study Hall / Work on CTFs",
-   "start": "2026-12-26T11:00-05:00",
-   "end": "2026-12-26T13:00-05:00",
-   "allDay": false,
-   "tz": "America/New_York",
-   "venue": "Location on listing",
-   "online": false,
-   "city": "Philadelphia",
-   "country": "United States",
-   "metro": "Philadelphia area",
-   "state": "PA",
-   "format": "In person",
-   "cost": "Check listing",
-   "tags": [
-    "cyber"
-   ],
-   "kind": "Meetup",
-   "url": "https://www.meetup.com/dc_215/events/317714025/",
-   "about": "DC215 Time to get together and work on or just discuss the CTF.",
-   "source": "DC215 (DEF CON Philly)",
-   "status": "cancelled",
-   "cancelReason": "No longer listed by the organizer",
-   "rsvp": {
-    "going": 3,
-    "max": 0,
-    "waitlist": 0,
-    "full": false
-   },
-   "tracks": [
-    "red"
-   ],
-   "cpe": 0,
-   "lat": 39.953,
-   "lng": -75.164,
-   "firstSeen": "2026-12-05T13:47-05:00",
-   "seq": 1,
-   "cancelledAt": "2026-12-26T20:01-05:00"
-  },
-  {
-   "id": "2b7293562c04",
-   "title": "NYC Red Team Study Group!",
-   "start": "2026-12-26T18:00-05:00",
-   "end": "2026-12-26T19:00-05:00",
-   "allDay": false,
-   "tz": "America/New_York",
-   "venue": "Location on listing",
-   "online": false,
-   "city": "New York",
-   "country": "United States",
-   "metro": "New York area",
-   "state": "NY",
-   "format": "In person",
-   "cost": "Check listing",
-   "tags": [
-    "cyber"
-   ],
-   "kind": "Meetup",
-   "url": "https://www.meetup.com/hackmanhattan/events/316229060/",
-   "about": "Hack Manhattan Hey there! We're kicking off a bi-weekly Ethical Red Team Study Group every Saturday for anyone stoked about diving into the world of cybersecurity and red teaming. This is a chill, collaborative space…",
-   "source": "Hack Manhattan",
-   "status": "cancelled",
-   "cancelReason": "No longer listed by the organizer",
-   "rsvp": {
-    "going": 15,
-    "max": 15,
-    "waitlist": 7,
-    "full": true
-   },
-   "tracks": [
-    "red"
-   ],
-   "cpe": 0,
-   "lat": 40.713,
-   "lng": -74.006,
-   "firstSeen": "2026-12-06T21:53-05:00",
-   "seq": 3,
-   "cancelledAt": "2026-12-26T20:01-05:00"
-  },
-  {
-   "id": "eb2e4927ce64",
-   "title": "TERROR [CYBER RAVE] AFTER XMAS PARTY - Door sales only",
-   "start": "2026-12-26T21:00:00-07:00",
-   "end": "2026-12-27T02:00:00-07:00",
-   "allDay": false,
-   "tz": "America/Phoenix",
-   "venue": "CENTRAL RECORDS",
-   "online": false,
-   "city": "Phoenix",
-   "country": "United States",
-   "metro": "Phoenix",
-   "state": "AZ",
-   "format": "In person",
-   "cost": "Check listing",
-   "tags": [
-    "cyber"
-   ],
-   "kind": "Conference",
-   "url": "https://www.eventbrite.com/e/terror-cyber-rave-after-xmas-party-door-sales-only-tickets-2006036122042",
-   "about": "./t3rr0r Cybergoth Night - A night of Industrial, Aggrotech, EBM, Dark Electro, Acid Techno, Hard Dance & more -- Door sales only",
-   "source": "Eventbrite",
-   "status": "listed",
-   "cancelReason": null,
-   "tracks": [],
-   "cpe": 0,
-   "lat": 33.448,
-   "lng": -112.074,
-   "firstSeen": "2026-12-12T15:07-05:00",
    "seq": 0
   },
   {
@@ -1530,8 +1510,8 @@
    "url": "https://www.meetup.com/atlanta-white-hat-hacking-the-acropolis-guard-meetup/events/317735502/",
    "about": "Atlanta White Hat Hacking, The Acropolis Guard Meetup Cafe Intermezzo off Ashford Dunwoody, across the street from Perimeter Mall, is accessible by MARTA (take the red-line to Dunwoody Station, walk through the mall…",
    "source": "Atlanta White Hat Hacking, The Acropolis Guard Meetup",
-   "status": "listed",
-   "cancelReason": null,
+   "status": "cancelled",
+   "cancelReason": "No longer listed by the organizer",
    "rsvp": {
     "going": 2,
     "max": 0,
@@ -1543,7 +1523,8 @@
    "lat": 33.946,
    "lng": -84.334,
    "firstSeen": "2026-12-07T18:50-05:00",
-   "seq": 0
+   "seq": 1,
+   "cancelledAt": "2026-12-27T11:58-05:00"
   },
   {
    "id": "5beeefa2b210",
@@ -1571,7 +1552,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 3,
+    "going": 6,
     "max": 0,
     "waitlist": 0,
     "full": false
@@ -1613,7 +1594,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 8,
+    "going": 9,
     "max": 0,
     "waitlist": 0,
     "full": false
@@ -1655,7 +1636,7 @@
    "rsvp": {
     "going": 4,
     "max": 4,
-    "waitlist": 4,
+    "waitlist": 3,
     "full": true
    },
    "tracks": [
@@ -1844,7 +1825,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 12,
+    "going": 13,
     "max": 0,
     "waitlist": 0,
     "full": false
@@ -1948,7 +1929,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 11,
+    "going": 18,
     "max": 0,
     "waitlist": 0,
     "full": false
@@ -2172,7 +2153,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 1,
+    "going": 2,
     "max": 0,
     "waitlist": 0,
     "full": false
@@ -2738,7 +2719,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 3,
+    "going": 4,
     "max": 0,
     "waitlist": 0,
     "full": false
@@ -2822,45 +2803,6 @@
    "lng": -111.887,
    "firstSeen": "2026-12-12T21:01-05:00",
    "seq": 0
-  },
-  {
-   "id": "44825b9742cd",
-   "title": "#2600 Meetup",
-   "start": "2027-01-01T18:00-07:00",
-   "end": "2027-01-01T21:00-07:00",
-   "allDay": false,
-   "tz": "America/Denver",
-   "venue": "Location on listing",
-   "online": false,
-   "city": "Salt Lake City",
-   "country": "United States",
-   "metro": "Salt Lake City",
-   "state": "UT",
-   "format": "In person",
-   "cost": "Check listing",
-   "tags": [
-    "cyber"
-   ],
-   "kind": "Meetup",
-   "url": "https://www.meetup.com/801labs/events/mphzbvykccbcb/",
-   "about": "801 LABS 2600 is an old-school hacker 'zine that is released quarterly and has awesome in-depth content for the enthusiast among us. is the site, and you can find 2600 rooms in many places online. 2600 is one of the…",
-   "source": "801 LABS",
-   "status": "cancelled",
-   "cancelReason": "No longer listed by the organizer",
-   "rsvp": {
-    "going": 1,
-    "max": 0,
-    "waitlist": 0,
-    "full": false
-   },
-   "tracks": [
-    "red"
-   ],
-   "lat": 40.76,
-   "lng": -111.887,
-   "firstSeen": "2026-11-26T18:15-05:00",
-   "seq": 1,
-   "cancelledAt": "2026-12-12T21:01-05:00"
   },
   {
    "id": "16aa7881d3dd",
@@ -3073,45 +3015,6 @@
    "lng": -97.747,
    "firstSeen": "2026-11-26T18:15-05:00",
    "seq": 0
-  },
-  {
-   "id": "5f3fa5587eba",
-   "title": "dc414 - Public Hacker Meetup",
-   "start": "2027-01-01T19:00-06:00",
-   "end": "2027-01-01T22:00-06:00",
-   "allDay": false,
-   "tz": "America/Chicago",
-   "venue": "Location on listing",
-   "online": false,
-   "city": "West Allis",
-   "country": "United States",
-   "metro": "West Allis",
-   "state": "WI",
-   "format": "In person",
-   "cost": "Check listing",
-   "tags": [
-    "cyber"
-   ],
-   "kind": "Meetup",
-   "url": "https://www.meetup.com/dc414group/events/cpdkbvykccbcb/",
-   "about": "dc414 Come join us and connect with your fellow hackers at our monthly dc414 meeting. Food and drink available at the bar, and is welcome in the meeting. For more details visit dc414.org ( or email info@dc414.org \\-\\…",
-   "source": "dc414",
-   "status": "cancelled",
-   "cancelReason": "No longer listed by the organizer",
-   "rsvp": {
-    "going": 1,
-    "max": 0,
-    "waitlist": 0,
-    "full": false
-   },
-   "tracks": [
-    "red"
-   ],
-   "lat": 43.017,
-   "lng": -88.007,
-   "firstSeen": "2026-11-26T18:15-05:00",
-   "seq": 1,
-   "cancelledAt": "2026-12-12T21:01-05:00"
   },
   {
    "id": "3c0469a3e529",
@@ -4489,7 +4392,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 3,
+    "going": 7,
     "max": 40,
     "waitlist": 0,
     "full": false
@@ -5548,6 +5451,44 @@
    "seq": 0
   },
   {
+   "id": "a6b9985b2d32",
+   "title": "Security in the AI World with Andrew Parker",
+   "start": "2027-01-11T18:00-05:00",
+   "end": "2027-01-11T20:00-05:00",
+   "allDay": false,
+   "tz": "America/New_York",
+   "venue": "Location on listing",
+   "online": false,
+   "city": "Raleigh",
+   "country": "United States",
+   "metro": "Raleigh",
+   "state": "NC",
+   "format": "In person",
+   "cost": "$819",
+   "tags": [
+    "ai",
+    "cyber"
+   ],
+   "kind": "Meetup",
+   "url": "https://www.meetup.com/triangle-startup-collective/events/317319900/",
+   "about": "Triangle Startup Collective AI has made it faster and cheaper to build software than ever, and it has also changed what it takes to keep the products and applications we ship secure. This month we're excited to feature…",
+   "source": "Triangle Startup Collective",
+   "status": "listed",
+   "cancelReason": null,
+   "rsvp": {
+    "going": 42,
+    "max": 200,
+    "waitlist": 0,
+    "full": false
+   },
+   "tracks": [],
+   "cpe": 0,
+   "lat": 35.78,
+   "lng": -78.639,
+   "firstSeen": "2026-12-27T11:58-05:00",
+   "seq": 0
+  },
+  {
    "id": "7c99e10980b6",
    "title": "Tacos+Tech",
    "start": "2027-01-11T18:00-07:00",
@@ -5916,7 +5857,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 13,
+    "going": 14,
     "max": 0,
     "waitlist": 0,
     "full": false
@@ -6854,7 +6795,7 @@
     "ai"
    ],
    "kind": "Meetup",
-   "url": "https://luma.com/genai-collective",
+   "url": "https://luma.com/q3gotfpy",
    "about": "Address: Shippan Landing, 262 Harbor Dr 1st Floor, Stamford, CT 06902",
    "source": "The AI Collective",
    "status": "listed",
@@ -7119,7 +7060,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 42,
+    "going": 44,
     "max": 0,
     "waitlist": 0,
     "full": false
@@ -7285,6 +7226,46 @@
    "firstSeen": "2026-11-26T18:15-05:00",
    "seq": 1,
    "cancelledAt": "2026-12-25T20:46-05:00"
+  },
+  {
+   "id": "649937325269",
+   "title": "Legal Hackers’ Happy Hour",
+   "start": "2027-01-14T18:30-08:00",
+   "end": "2027-01-14T20:30-08:00",
+   "allDay": false,
+   "tz": "America/Los_Angeles",
+   "venue": "Location on listing",
+   "online": false,
+   "city": "San Francisco",
+   "country": "United States",
+   "metro": "San Francisco Bay Area",
+   "state": "CA",
+   "format": "In person",
+   "cost": "Free",
+   "tags": [
+    "ai",
+    "cyber"
+   ],
+   "kind": "Meetup",
+   "url": "https://www.meetup.com/sflegalhackers/events/317922897/",
+   "about": "Bay Area Legal Hackers (fka SF Legal Hackers) Join us for the next Bay Area Legal Hackers' Happy Hour! Come out to our monthly gathering and enjoy the intersection of law and generative AI in a relaxed social setting.…",
+   "source": "Bay Area Legal Hackers (fka SF Legal Hackers)",
+   "status": "listed",
+   "cancelReason": null,
+   "rsvp": {
+    "going": 7,
+    "max": 120,
+    "waitlist": 0,
+    "full": false
+   },
+   "tracks": [
+    "red"
+   ],
+   "cpe": 0,
+   "lat": 37.788,
+   "lng": -122.408,
+   "firstSeen": "2026-12-27T11:58-05:00",
+   "seq": 0
   },
   {
    "id": "1149adfbf2a9",
@@ -7773,7 +7754,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 29,
+    "going": 31,
     "max": 0,
     "waitlist": 0,
     "full": false
@@ -7809,6 +7790,12 @@
    "source": "Atlanta White Hat Hacking, The Acropolis Guard Meetup",
    "status": "listed",
    "cancelReason": null,
+   "rsvp": {
+    "going": 1,
+    "max": 0,
+    "waitlist": 0,
+    "full": false
+   },
    "tracks": [],
    "cpe": 0,
    "lat": 33.946,
@@ -8218,7 +8205,7 @@
     "max": 0,
     "waitlist": 0,
     "full": false,
-    "left": 87,
+    "left": 86,
     "near": false
    },
    "tracks": [],
@@ -8631,6 +8618,41 @@
    "lat": 52.373,
    "lng": 4.892,
    "firstSeen": "2026-11-15T17:32-05:00",
+   "seq": 0
+  },
+  {
+   "id": "82cc269f14ab",
+   "title": "Can You Trust Your AI’s Answers?",
+   "start": "2027-01-20T16:30-06:00",
+   "end": "2027-01-20T20:00-06:00",
+   "allDay": false,
+   "tz": "America/Chicago",
+   "venue": "Location on listing",
+   "online": false,
+   "city": "Richardson",
+   "country": "United States",
+   "metro": "Richardson",
+   "state": "TX",
+   "format": "In person",
+   "cost": "Check listing",
+   "tags": [
+    "ai",
+    "cyber"
+   ],
+   "kind": "Meetup",
+   "url": "https://www.meetup.com/seattle-data-ai-security-dallas/events/317882423/",
+   "about": "Dallas Seattle Data AI Security The Data, Governance and Security Behind Trustworthy Enterprise AI An AI answer is about to drive a business decision. What evidence would you need before acting on it? Join Seattle Data…",
+   "source": "Dallas | Seattle Data AI Security",
+   "status": "listed",
+   "cancelReason": null,
+   "tracks": [
+    "grc",
+    "ai"
+   ],
+   "cpe": 0,
+   "lat": 32.948,
+   "lng": -96.73,
+   "firstSeen": "2026-12-27T11:58-05:00",
    "seq": 0
   },
   {
@@ -9241,6 +9263,41 @@
    "cancelledAt": "2026-12-16T14:55-05:00"
   },
   {
+   "id": "6f52c9fe7821",
+   "title": "Hardware Hacking Hands-On Workshop",
+   "start": "2027-01-21T18:00-08:00",
+   "end": "2027-01-21T20:00-08:00",
+   "allDay": false,
+   "tz": "America/Los_Angeles",
+   "venue": "Location on listing",
+   "online": false,
+   "city": "Seattle",
+   "country": "United States",
+   "metro": "Seattle",
+   "state": "WA",
+   "format": "In person",
+   "cost": "Check listing",
+   "tags": [
+    "cyber",
+    "it"
+   ],
+   "kind": "Meetup",
+   "url": "https://www.meetup.com/symbol-crash-proper-hacker-training/events/317974925/",
+   "about": "Symbol Crash: Proper Hacker Training IMPORTANT: This event has moved! It is at Seattle Makers' new location: 3012 16th Ave W Use this Discord invite to join our chatroom! --- Join us as we start actually hacking on some…",
+   "source": "Symbol Crash: Proper Hacker Training",
+   "status": "listed",
+   "cancelReason": null,
+   "tracks": [
+    "cpe",
+    "red"
+   ],
+   "cpe": 2.0,
+   "lat": 47.604,
+   "lng": -122.33,
+   "firstSeen": "2026-12-27T11:58-05:00",
+   "seq": 0
+  },
+  {
    "id": "08fc85f3bbaf",
    "title": "Hardware Hacking Hands-On Workshop",
    "start": "2027-01-21T18:00-08:00",
@@ -9263,8 +9320,8 @@
    "url": "https://www.meetup.com/symbol-crash-proper-hacker-training/events/tpdkktykccbcc/",
    "about": "Symbol Crash: Proper Hacker Training IMPORTANT: This event has moved! It is at Seattle Makers' new location: 3012 16th Ave W Use this Discord invite to join our chatroom! --- Join us as we start actually hacking on some…",
    "source": "Symbol Crash: Proper Hacker Training",
-   "status": "listed",
-   "cancelReason": null,
+   "status": "cancelled",
+   "cancelReason": "No longer listed by the organizer",
    "tracks": [
     "cpe",
     "red"
@@ -9273,6 +9330,39 @@
    "lat": 47.604,
    "lng": -122.33,
    "firstSeen": "2026-11-26T18:15-05:00",
+   "seq": 1,
+   "cancelledAt": "2026-12-27T11:58-05:00"
+  },
+  {
+   "id": "e0121b893ebb",
+   "title": "Let's Plan 2027 Cyber Security - January 2027",
+   "start": "2027-01-21T18:00-08:00",
+   "end": "2027-01-21T19:30-08:00",
+   "allDay": false,
+   "tz": "America/Los_Angeles",
+   "venue": "Location on listing",
+   "online": false,
+   "city": "Sacramento",
+   "country": "United States",
+   "metro": "Sacramento",
+   "state": "CA",
+   "format": "In person",
+   "cost": "Check listing",
+   "tags": [
+    "cyber",
+    "it"
+   ],
+   "kind": "Meetup",
+   "url": "https://www.meetup.com/sacramento-it-infrastructure-cyber-security-community/events/317917270/",
+   "about": "Sacramento IT Infrastructure & Cybersecurity Community Phishing that got through. A vendor account that got compromised. The backup that didn't restore. Every IT person in Sacramento has a story from this year, and most…",
+   "source": "Sacramento IT Infrastructure & Cybersecurity Community",
+   "status": "listed",
+   "cancelReason": null,
+   "tracks": [],
+   "cpe": 0,
+   "lat": 38.581,
+   "lng": -121.494,
+   "firstSeen": "2026-12-27T11:58-05:00",
    "seq": 0
   },
   {
@@ -9406,6 +9496,38 @@
    "lat": 40.441,
    "lng": -80.003,
    "firstSeen": "2026-11-26T22:47-05:00",
+   "seq": 0
+  },
+  {
+   "id": "3b72fa5aab12",
+   "title": "January Chapter Meeting - Webinar",
+   "start": "2027-01-21T18:30-07:00",
+   "end": "2027-01-21T19:30-07:00",
+   "allDay": false,
+   "tz": "America/Denver",
+   "venue": "Online",
+   "online": true,
+   "city": "Online",
+   "country": "Online",
+   "metro": "Online",
+   "state": "",
+   "format": "Online",
+   "cost": "Check listing",
+   "tags": [
+    "cyber"
+   ],
+   "kind": "Meetup",
+   "url": "https://www.meetup.com/isc2-boulder-chapter-group/events/317544750/",
+   "about": "ISC2 Boulder Chapter Description: Join the ISC2 Boulder Chapter for networking, learning, and community. Each meeting brings together cybersecurity professionals, students, career changers, and anyone curious about the…",
+   "source": "ISC2 Boulder Chapter",
+   "status": "listed",
+   "cancelReason": null,
+   "tracks": [
+    "cpe",
+    "beginner"
+   ],
+   "cpe": 1.0,
+   "firstSeen": "2026-12-27T11:58-05:00",
    "seq": 0
   },
   {
@@ -9562,11 +9684,19 @@
     "ai"
    ],
    "kind": "Meetup",
-   "url": "https://luma.com/genai-collective",
+   "url": "https://luma.com/aic-dc-1-21",
    "about": "Address: Johns Hopkins University Bloomberg Center Washington, DC United States",
    "source": "The AI Collective",
    "status": "listed",
    "cancelReason": null,
+   "rsvp": {
+    "going": 0,
+    "max": 0,
+    "waitlist": 0,
+    "full": false,
+    "left": 5,
+    "near": true
+   },
    "tracks": [],
    "cpe": 0,
    "lat": 38.895,
@@ -12679,6 +12809,14 @@
    "source": "The AI Collective",
    "status": "listed",
    "cancelReason": null,
+   "rsvp": {
+    "going": 0,
+    "max": 0,
+    "waitlist": 0,
+    "full": false,
+    "left": 190,
+    "near": false
+   },
    "tracks": [],
    "cpe": 0,
    "firstSeen": "2026-12-03T07:38-05:00",
@@ -13649,6 +13787,40 @@
    "seq": 0
   },
   {
+   "id": "e3339e669fc1",
+   "title": "February Chapter Meeting - Webinar",
+   "start": "2027-02-16T18:30-07:00",
+   "end": "2027-02-16T19:30-07:00",
+   "allDay": false,
+   "tz": "America/Denver",
+   "venue": "**",
+   "online": false,
+   "city": "Boulder",
+   "country": "United States",
+   "metro": "Boulder",
+   "state": "CO",
+   "format": "In person",
+   "cost": "Check listing",
+   "tags": [
+    "cyber"
+   ],
+   "kind": "Meetup",
+   "url": "https://www.meetup.com/isc2-boulder-chapter-group/events/317921653/",
+   "about": "ISC2 Boulder Chapter Description: Join the ISC2 Boulder Chapter for networking, learning, and community. Each meeting brings together cybersecurity professionals, students, career changers, and anyone curious about the…",
+   "source": "ISC2 Boulder Chapter",
+   "status": "listed",
+   "cancelReason": null,
+   "tracks": [
+    "cpe",
+    "beginner"
+   ],
+   "cpe": 1.0,
+   "lat": 40.015,
+   "lng": -105.271,
+   "firstSeen": "2026-12-27T11:58-05:00",
+   "seq": 0
+  },
+  {
    "title": "Wild West Hackin' Fest @ Mile High",
    "venue": "Sheraton Denver Downtown",
    "format": "Hybrid",
@@ -13949,6 +14121,41 @@
    "seq": 0
   },
   {
+   "id": "4bcedbfad7d6",
+   "title": "Hardware Hacking Hands-On Workshop",
+   "start": "2027-02-18T18:00-08:00",
+   "end": "2027-02-18T20:00-08:00",
+   "allDay": false,
+   "tz": "America/Los_Angeles",
+   "venue": "Location on listing",
+   "online": false,
+   "city": "Seattle",
+   "country": "United States",
+   "metro": "Seattle",
+   "state": "WA",
+   "format": "In person",
+   "cost": "Check listing",
+   "tags": [
+    "cyber",
+    "it"
+   ],
+   "kind": "Meetup",
+   "url": "https://www.meetup.com/symbol-crash-proper-hacker-training/events/317974935/",
+   "about": "Symbol Crash: Proper Hacker Training IMPORTANT: This event has moved! It is at Seattle Makers' new location: 3012 16th Ave W Use this Discord invite to join our chatroom! --- Join us as we start actually hacking on some…",
+   "source": "Symbol Crash: Proper Hacker Training",
+   "status": "listed",
+   "cancelReason": null,
+   "tracks": [
+    "cpe",
+    "red"
+   ],
+   "cpe": 2.0,
+   "lat": 47.604,
+   "lng": -122.33,
+   "firstSeen": "2026-12-27T11:58-05:00",
+   "seq": 0
+  },
+  {
    "id": "4d7a48b8dd2b",
    "title": "Hardware Hacking Hands-On Workshop",
    "start": "2027-02-18T18:00-08:00",
@@ -13971,8 +14178,8 @@
    "url": "https://www.meetup.com/symbol-crash-proper-hacker-training/events/tpdkktykcdbxb/",
    "about": "Symbol Crash: Proper Hacker Training IMPORTANT: This event has moved! It is at Seattle Makers' new location: 3012 16th Ave W Use this Discord invite to join our chatroom! --- Join us as we start actually hacking on some…",
    "source": "Symbol Crash: Proper Hacker Training",
-   "status": "listed",
-   "cancelReason": null,
+   "status": "cancelled",
+   "cancelReason": "No longer listed by the organizer",
    "tracks": [
     "cpe",
     "red"
@@ -13981,7 +14188,8 @@
    "lat": 47.604,
    "lng": -122.33,
    "firstSeen": "2026-11-26T18:15-05:00",
-   "seq": 0
+   "seq": 1,
+   "cancelledAt": "2026-12-27T11:58-05:00"
   },
   {
    "id": "295aef17a917",
@@ -16031,6 +16239,37 @@
    "seq": 0
   },
   {
+   "id": "3a9934f8e068",
+   "title": "First Discussion at Cafe Intermezzo (Dunwoody): The Apple FBI iPhone case",
+   "start": "2027-03-07T09:30-05:00",
+   "end": "2027-03-07T11:15-05:00",
+   "allDay": false,
+   "tz": "America/New_York",
+   "venue": "Location on listing",
+   "online": false,
+   "city": "Dunwoody",
+   "country": "United States",
+   "metro": "Dunwoody",
+   "state": "GA",
+   "format": "In person",
+   "cost": "Check listing",
+   "tags": [
+    "cyber"
+   ],
+   "kind": "Meetup",
+   "url": "https://www.meetup.com/atlanta-white-hat-hacking-the-acropolis-guard-meetup/events/mkrjslykcfbkb/",
+   "about": "Atlanta White Hat Hacking, The Acropolis Guard Meetup Cafe Intermezzo off Ashford Dunwoody, across the street from Perimeter Mall, is accessible by MARTA (take the red-line to Dunwoody Station, walk through the mall…",
+   "source": "Atlanta White Hat Hacking, The Acropolis Guard Meetup",
+   "status": "listed",
+   "cancelReason": null,
+   "tracks": [],
+   "cpe": 0,
+   "lat": 33.946,
+   "lng": -84.334,
+   "firstSeen": "2026-12-27T11:58-05:00",
+   "seq": 0
+  },
+  {
    "id": "80955d65b065",
    "title": "Annual Global Summit on Artificial Intelligence and Machine Learning",
    "start": "2027-03-08",
@@ -16812,6 +17051,41 @@
    "seq": 0
   },
   {
+   "id": "264f69d2b518",
+   "title": "Hardware Hacking Hands-On Workshop",
+   "start": "2027-03-18T18:00-07:00",
+   "end": "2027-03-18T20:00-07:00",
+   "allDay": false,
+   "tz": "America/Los_Angeles",
+   "venue": "Location on listing",
+   "online": false,
+   "city": "Seattle",
+   "country": "United States",
+   "metro": "Seattle",
+   "state": "WA",
+   "format": "In person",
+   "cost": "Check listing",
+   "tags": [
+    "cyber",
+    "it"
+   ],
+   "kind": "Meetup",
+   "url": "https://www.meetup.com/symbol-crash-proper-hacker-training/events/317974937/",
+   "about": "Symbol Crash: Proper Hacker Training IMPORTANT: This event has moved! It is at Seattle Makers' new location: 3012 16th Ave W Use this Discord invite to join our chatroom! --- Join us as we start actually hacking on some…",
+   "source": "Symbol Crash: Proper Hacker Training",
+   "status": "listed",
+   "cancelReason": null,
+   "tracks": [
+    "cpe",
+    "red"
+   ],
+   "cpe": 2.0,
+   "lat": 47.604,
+   "lng": -122.33,
+   "firstSeen": "2026-12-27T11:58-05:00",
+   "seq": 0
+  },
+  {
    "id": "71a2fb598e78",
    "title": "Hardware Hacking Hands-On Workshop",
    "start": "2027-03-18T18:00-07:00",
@@ -16834,8 +17108,8 @@
    "url": "https://www.meetup.com/symbol-crash-proper-hacker-training/events/tpdkktykcfbxb/",
    "about": "Symbol Crash: Proper Hacker Training IMPORTANT: This event has moved! It is at Seattle Makers' new location: 3012 16th Ave W Use this Discord invite to join our chatroom! --- Join us as we start actually hacking on some…",
    "source": "Symbol Crash: Proper Hacker Training",
-   "status": "listed",
-   "cancelReason": null,
+   "status": "cancelled",
+   "cancelReason": "No longer listed by the organizer",
    "tracks": [
     "cpe",
     "red"
@@ -16844,7 +17118,8 @@
    "lat": 47.604,
    "lng": -122.33,
    "firstSeen": "2026-11-26T18:15-05:00",
-   "seq": 0
+   "seq": 1,
+   "cancelledAt": "2026-12-27T11:58-05:00"
   },
   {
    "id": "8f6e109afd94",
@@ -16878,6 +17153,39 @@
    "lat": 32.716,
    "lng": -117.164,
    "firstSeen": "2026-11-26T18:15-05:00",
+   "seq": 0
+  },
+  {
+   "id": "e4aa69ede01e",
+   "title": "Workshopping Session",
+   "start": "2027-03-18T18:30-06:00",
+   "end": "2027-03-18T19:30-06:00",
+   "allDay": false,
+   "tz": "America/Denver",
+   "venue": "** [Parkway Food Hall](https://maps.app.goo.gl/JT8FFtNne4RyAkRf9)",
+   "online": false,
+   "city": "Boulder",
+   "country": "United States",
+   "metro": "Boulder",
+   "state": "CO",
+   "format": "In person",
+   "cost": "Check listing",
+   "tags": [
+    "cyber"
+   ],
+   "kind": "Meetup",
+   "url": "https://www.meetup.com/isc2-boulder-chapter-group/events/317721127/",
+   "about": "ISC2 Boulder Chapter Bring a challenge, leave with ideas. Workshopping Sessions are an informal, member-driven space to work through the real problems we face in security, whether technical, career-related, or…",
+   "source": "ISC2 Boulder Chapter",
+   "status": "listed",
+   "cancelReason": null,
+   "tracks": [
+    "cpe"
+   ],
+   "cpe": 1.0,
+   "lat": 40.015,
+   "lng": -105.271,
+   "firstSeen": "2026-12-27T11:58-05:00",
    "seq": 0
   },
   {
@@ -18991,6 +19299,40 @@
    "seq": 0
   },
   {
+   "id": "761573ad0271",
+   "title": "Capture the Flag",
+   "start": "2027-04-13T17:30-06:00",
+   "end": "2027-04-13T20:30-06:00",
+   "allDay": false,
+   "tz": "America/Denver",
+   "venue": "** Front Range Community College",
+   "online": false,
+   "city": "Longmont",
+   "country": "United States",
+   "metro": "Longmont",
+   "state": "CO",
+   "format": "In person",
+   "cost": "Check listing",
+   "tags": [
+    "cyber"
+   ],
+   "kind": "Meetup",
+   "url": "https://www.meetup.com/isc2-boulder-chapter-group/events/317727693/",
+   "about": "ISC2 Boulder Chapter Test your skills, or learn how penetration testing works, in a hands-on Capture the Flag hosted by the ISC2 Boulder Chapter. Use the classroom's systems or bring your own laptop to hunt for flags on…",
+   "source": "ISC2 Boulder Chapter",
+   "status": "listed",
+   "cancelReason": null,
+   "tracks": [
+    "cpe",
+    "red"
+   ],
+   "cpe": 3.0,
+   "lat": 40.167,
+   "lng": -105.102,
+   "firstSeen": "2026-12-27T11:58-05:00",
+   "seq": 0
+  },
+  {
    "id": "848707c86f9f",
    "title": "AI Coding Summit Asia",
    "start": "2027-04-15",
@@ -19119,6 +19461,41 @@
    "seq": 0
   },
   {
+   "id": "ca360093b6c5",
+   "title": "Hardware Hacking Hands-On Workshop",
+   "start": "2027-04-15T18:00-07:00",
+   "end": "2027-04-15T20:00-07:00",
+   "allDay": false,
+   "tz": "America/Los_Angeles",
+   "venue": "Location on listing",
+   "online": false,
+   "city": "Seattle",
+   "country": "United States",
+   "metro": "Seattle",
+   "state": "WA",
+   "format": "In person",
+   "cost": "Check listing",
+   "tags": [
+    "cyber",
+    "it"
+   ],
+   "kind": "Meetup",
+   "url": "https://www.meetup.com/symbol-crash-proper-hacker-training/events/317974938/",
+   "about": "Symbol Crash: Proper Hacker Training IMPORTANT: This event has moved! It is at Seattle Makers' new location: 3012 16th Ave W Use this Discord invite to join our chatroom! --- Join us as we start actually hacking on some…",
+   "source": "Symbol Crash: Proper Hacker Training",
+   "status": "listed",
+   "cancelReason": null,
+   "tracks": [
+    "cpe",
+    "red"
+   ],
+   "cpe": 2.0,
+   "lat": 47.604,
+   "lng": -122.33,
+   "firstSeen": "2026-12-27T11:58-05:00",
+   "seq": 0
+  },
+  {
    "id": "f3434dd78c2d",
    "title": "Hardware Hacking Hands-On Workshop",
    "start": "2027-04-15T18:00-07:00",
@@ -19141,8 +19518,8 @@
    "url": "https://www.meetup.com/symbol-crash-proper-hacker-training/events/tpdkktykcgbtb/",
    "about": "Symbol Crash: Proper Hacker Training IMPORTANT: This event has moved! It is at Seattle Makers' new location: 3012 16th Ave W Use this Discord invite to join our chatroom! --- Join us as we start actually hacking on some…",
    "source": "Symbol Crash: Proper Hacker Training",
-   "status": "listed",
-   "cancelReason": null,
+   "status": "cancelled",
+   "cancelReason": "No longer listed by the organizer",
    "tracks": [
     "cpe",
     "red"
@@ -19151,7 +19528,8 @@
    "lat": 47.604,
    "lng": -122.33,
    "firstSeen": "2026-11-26T18:15-05:00",
-   "seq": 0
+   "seq": 1,
+   "cancelledAt": "2026-12-27T11:58-05:00"
   },
   {
    "id": "0e8bcbd2f6f0",
@@ -21056,6 +21434,41 @@
    "seq": 0
   },
   {
+   "id": "cfb6724ca455",
+   "title": "Hardware Hacking Hands-On Workshop",
+   "start": "2027-05-20T18:00-07:00",
+   "end": "2027-05-20T20:00-07:00",
+   "allDay": false,
+   "tz": "America/Los_Angeles",
+   "venue": "Location on listing",
+   "online": false,
+   "city": "Seattle",
+   "country": "United States",
+   "metro": "Seattle",
+   "state": "WA",
+   "format": "In person",
+   "cost": "Check listing",
+   "tags": [
+    "cyber",
+    "it"
+   ],
+   "kind": "Meetup",
+   "url": "https://www.meetup.com/symbol-crash-proper-hacker-training/events/317974941/",
+   "about": "Symbol Crash: Proper Hacker Training IMPORTANT: This event has moved! It is at Seattle Makers' new location: 3012 16th Ave W Use this Discord invite to join our chatroom! --- Join us as we start actually hacking on some…",
+   "source": "Symbol Crash: Proper Hacker Training",
+   "status": "listed",
+   "cancelReason": null,
+   "tracks": [
+    "cpe",
+    "red"
+   ],
+   "cpe": 2.0,
+   "lat": 47.604,
+   "lng": -122.33,
+   "firstSeen": "2026-12-27T11:58-05:00",
+   "seq": 0
+  },
+  {
    "id": "31350b5a1c65",
    "title": "Hardware Hacking Hands-On Workshop",
    "start": "2027-05-20T18:00-07:00",
@@ -21078,8 +21491,8 @@
    "url": "https://www.meetup.com/symbol-crash-proper-hacker-training/events/tpdkktykchbbc/",
    "about": "Symbol Crash: Proper Hacker Training IMPORTANT: This event has moved! It is at Seattle Makers' new location: 3012 16th Ave W Use this Discord invite to join our chatroom! --- Join us as we start actually hacking on some…",
    "source": "Symbol Crash: Proper Hacker Training",
-   "status": "listed",
-   "cancelReason": null,
+   "status": "cancelled",
+   "cancelReason": "No longer listed by the organizer",
    "tracks": [
     "cpe",
     "red"
@@ -21088,7 +21501,8 @@
    "lat": 47.604,
    "lng": -122.33,
    "firstSeen": "2026-11-26T18:15-05:00",
-   "seq": 0
+   "seq": 1,
+   "cancelledAt": "2026-12-27T11:58-05:00"
   },
   {
    "id": "eb8d0513d75a",
@@ -22821,6 +23235,41 @@
    "cancelledAt": "2026-12-21T14:49-05:00"
   },
   {
+   "id": "fc4cfadc371b",
+   "title": "Hardware Hacking Hands-On Workshop",
+   "start": "2027-06-17T18:00-07:00",
+   "end": "2027-06-17T20:00-07:00",
+   "allDay": false,
+   "tz": "America/Los_Angeles",
+   "venue": "Location on listing",
+   "online": false,
+   "city": "Seattle",
+   "country": "United States",
+   "metro": "Seattle",
+   "state": "WA",
+   "format": "In person",
+   "cost": "Check listing",
+   "tags": [
+    "cyber",
+    "it"
+   ],
+   "kind": "Meetup",
+   "url": "https://www.meetup.com/symbol-crash-proper-hacker-training/events/317974942/",
+   "about": "Symbol Crash: Proper Hacker Training IMPORTANT: This event has moved! It is at Seattle Makers' new location: 3012 16th Ave W Use this Discord invite to join our chatroom! --- Join us as we start actually hacking on some…",
+   "source": "Symbol Crash: Proper Hacker Training",
+   "status": "listed",
+   "cancelReason": null,
+   "tracks": [
+    "cpe",
+    "red"
+   ],
+   "cpe": 2.0,
+   "lat": 47.604,
+   "lng": -122.33,
+   "firstSeen": "2026-12-27T11:58-05:00",
+   "seq": 0
+  },
+  {
    "id": "b6b51f828417",
    "title": "Hardware Hacking Hands-On Workshop",
    "start": "2027-06-17T18:00-07:00",
@@ -22843,8 +23292,8 @@
    "url": "https://www.meetup.com/symbol-crash-proper-hacker-training/events/tpdkktykcjbwb/",
    "about": "Symbol Crash: Proper Hacker Training IMPORTANT: This event has moved! It is at Seattle Makers' new location: 3012 16th Ave W Use this Discord invite to join our chatroom! --- Join us as we start actually hacking on some…",
    "source": "Symbol Crash: Proper Hacker Training",
-   "status": "listed",
-   "cancelReason": null,
+   "status": "cancelled",
+   "cancelReason": "No longer listed by the organizer",
    "tracks": [
     "cpe",
     "red"
@@ -22853,7 +23302,8 @@
    "lat": 47.604,
    "lng": -122.33,
    "firstSeen": "2026-12-19T10:28-05:00",
-   "seq": 0
+   "seq": 1,
+   "cancelledAt": "2026-12-27T11:58-05:00"
   },
   {
    "id": "1c2bb32b7aa4",

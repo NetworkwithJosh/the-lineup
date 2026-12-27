@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Lineup//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:649937325269@the-lineup
+DTSTAMP:20261227T170056Z
+SEQUENCE:0
+DTSTART:20270115T023000Z
+DTEND:20270115T043000Z
+SUMMARY:Legal Hackers’ Happy Hour
+LOCATION:Location on listing\, San Francisco\, United States
+DESCRIPTION:Bay Area Legal Hackers (fka SF Legal Hackers) Join us for the next Bay Area Legal Hackers' Happy Hour! Come out to our monthly gathering and enjoy the intersection of law and generative AI in a relaxed social setting.… https://www.meetup.com/sflegalhackers/events/317922897/
+STATUS:CONFIRMED
+URL:https://www.meetup.com/sflegalhackers/events/317922897/
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Tomorrow
+END:VALARM
+END:VEVENT
+END:VCALENDAR
