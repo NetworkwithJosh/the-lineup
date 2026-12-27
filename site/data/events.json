@@ -1,13 +1,13 @@
 {
- "generatedAt": "2026-12-26T11:27-05:00",
+ "generatedAt": "2026-12-26T20:01-05:00",
  "baselineAt": "2026-11-25T12:56-05:00",
  "scraperVersion": "2.6",
  "windowDays": 180,
- "count": 590,
+ "count": 593,
  "changes": {
-  "new": 90,
-  "updated": 17,
-  "cancelled": 22
+  "new": 95,
+  "updated": 16,
+  "cancelled": 24
  },
  "sources": [
   {
@@ -18,8 +18,8 @@
   },
   {
    "source": "WiCyS events",
-   "ok": true,
-   "events": 30
+   "ok": false,
+   "error": "HTTP Error 504: Gateway Timeout"
   },
   {
    "source": "OpenSSF events",
@@ -44,7 +44,7 @@
   {
    "source": "ISSA Raleigh",
    "ok": true,
-   "events": 5
+   "events": 9
   },
   {
    "source": "OWASP NYC",
@@ -816,7 +816,7 @@
   {
    "source": "FUBAR Labs (NJ hackerspace)",
    "ok": true,
-   "events": 6
+   "events": 7
   },
   {
    "source": "New Jersey Linux User Group",
@@ -1327,76 +1327,10 @@
    "source": "Eventbrite",
    "ok": true,
    "events": 30,
-   "note": "search failed for VT/Burlington, WI/Milwaukee, WI/Madison, WY/Cheyenne"
+   "note": "search failed for AL/Huntsville, AL/Birmingham, AZ/Phoenix, AZ/Tucson, CO/Denver, CO/Colorado Springs, DC/Washington, FL/Miami, FL/Tampa, HI/Honolulu, ID/Boise, IN/Indianapolis, KY/Louisville, KY/Lexington, MA/Boston, ME/Portland, MN/Minneapolis, MS/Jackson, NC/Charlotte, NC/Raleigh, NE/Omaha, NE/Lincoln, NJ/Newark, NJ/Princeton, NV/Las Vegas, NV/Reno, OH/Columbus, OH/Cleveland, OR/Portland, RI/Providence, SD/Sioux Falls, TX/Austin, TX/Dallas, VA/Arlington, VA/Richmond, WA/Seattle, WV/Charleston"
   }
  ],
  "events": [
-  {
-   "id": "7660748c2fa0",
-   "title": "WiCyS | Your Experience Can Help Shape Cybersecurity Standards with ISC2",
-   "start": "2026-11-03",
-   "end": "2026-12-31",
-   "allDay": true,
-   "tz": null,
-   "venue": "Online",
-   "online": true,
-   "city": "Online",
-   "country": "Online",
-   "metro": "Online",
-   "state": "",
-   "format": "Online",
-   "cost": "Check listing",
-   "tags": [
-    "cyber"
-   ],
-   "kind": "Conference",
-   "url": "https://www.wicys.org/event/wicys-your-experience-can-help-shape-cybersecurity-standards-with-isc2/",
-   "about": "Cybersecurity professionals don’t just implement standards. They help shape them. WiCyS has partnered with the ISC2 Standards Development Group to bring together practitioners and stakeholders to contribute to…",
-   "source": "WiCyS events",
-   "status": "listed",
-   "cancelReason": null,
-   "tracks": [
-    "cpe",
-    "women"
-   ],
-   "cpe": 1.0,
-   "firstSeen": "2026-12-17T20:00-05:00",
-   "seq": 0
-  },
-  {
-   "id": "43f0e1123ba9",
-   "title": "WiCyS | Share your Experience to Build a Global Benchmark for Workforce Planning with SANS Survey",
-   "start": "2026-11-17",
-   "end": "2027-01-19",
-   "allDay": true,
-   "tz": null,
-   "venue": "Online",
-   "online": true,
-   "city": "Online",
-   "country": "Online",
-   "metro": "Online",
-   "state": "",
-   "format": "Online",
-   "cost": "$100",
-   "tags": [
-    "ai",
-    "cyber"
-   ],
-   "kind": "Conference",
-   "url": "https://www.wicys.org/event/wicys-share-your-experience-to-build-a-global-benchmark-for-workforce-planning-with-sans-survey/",
-   "about": "What’s helping organizations build and retain capable cybersecurity teams? Where are the challenges? HR and cybersecurity managers and senior leaders: contribute your experience to the 2027 Cybersecurity Workforce…",
-   "source": "WiCyS events",
-   "status": "listed",
-   "cancelReason": null,
-   "tracks": [
-    "cpe",
-    "women",
-    "leaders"
-   ],
-   "cpe": 1.0,
-   "firstSeen": "2026-12-21T14:49-05:00",
-   "seq": 0
-  },
   {
    "id": "c61df8bc55cd",
    "title": "The 8th Annual Houston Official Cybersecurity Summit - Payment for Sponsorship",
@@ -1452,8 +1386,8 @@
    "url": "https://www.meetup.com/dc_215/events/317714025/",
    "about": "DC215 Time to get together and work on or just discuss the CTF.",
    "source": "DC215 (DEF CON Philly)",
-   "status": "listed",
-   "cancelReason": null,
+   "status": "cancelled",
+   "cancelReason": "No longer listed by the organizer",
    "rsvp": {
     "going": 3,
     "max": 0,
@@ -1467,7 +1401,8 @@
    "lat": 39.953,
    "lng": -75.164,
    "firstSeen": "2026-12-05T13:47-05:00",
-   "seq": 0
+   "seq": 1,
+   "cancelledAt": "2026-12-26T20:01-05:00"
   },
   {
    "id": "2b7293562c04",
@@ -1491,8 +1426,8 @@
    "url": "https://www.meetup.com/hackmanhattan/events/316229060/",
    "about": "Hack Manhattan Hey there! We're kicking off a bi-weekly Ethical Red Team Study Group every Saturday for anyone stoked about diving into the world of cybersecurity and red teaming. This is a chill, collaborative space…",
    "source": "Hack Manhattan",
-   "status": "listed",
-   "cancelReason": null,
+   "status": "cancelled",
+   "cancelReason": "No longer listed by the organizer",
    "rsvp": {
     "going": 15,
     "max": 15,
@@ -1506,7 +1441,8 @@
    "lat": 40.713,
    "lng": -74.006,
    "firstSeen": "2026-12-06T21:53-05:00",
-   "seq": 2
+   "seq": 3,
+   "cancelledAt": "2026-12-26T20:01-05:00"
   },
   {
    "id": "eb2e4927ce64",
@@ -2049,7 +1985,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 6,
+    "going": 7,
     "max": 10,
     "waitlist": 0,
     "full": false
@@ -4085,7 +4021,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 3,
+    "going": 4,
     "max": 0,
     "waitlist": 0,
     "full": false
@@ -4238,7 +4174,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 20,
+    "going": 21,
     "max": 0,
     "waitlist": 0,
     "full": false
@@ -4553,7 +4489,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 1,
+    "going": 3,
     "max": 40,
     "waitlist": 0,
     "full": false
@@ -4903,7 +4839,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 8,
+    "going": 9,
     "max": 35,
     "waitlist": 0,
     "full": false
@@ -5673,7 +5609,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 18,
+    "going": 19,
     "max": 85,
     "waitlist": 0,
     "full": false
@@ -7222,7 +7158,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 4,
+    "going": 5,
     "max": 0,
     "waitlist": 0,
     "full": false
@@ -7836,6 +7772,12 @@
    "source": "NJ Code & Coffee",
    "status": "listed",
    "cancelReason": null,
+   "rsvp": {
+    "going": 29,
+    "max": 0,
+    "waitlist": 0,
+    "full": false
+   },
    "tracks": [],
    "cpe": 0,
    "lat": 40.736,
@@ -7941,6 +7883,41 @@
    "firstSeen": "2026-11-26T18:15-05:00",
    "seq": 1,
    "cancelledAt": "2026-12-13T19:36-05:00"
+  },
+  {
+   "id": "c877241c8e4f",
+   "title": "Open Hack Night",
+   "start": "2027-01-17T13:30-05:00",
+   "end": "2027-01-17T15:30-05:00",
+   "allDay": false,
+   "tz": "America/New_York",
+   "venue": "Location on listing",
+   "online": false,
+   "city": "North Brunswick",
+   "country": "United States",
+   "metro": "North Brunswick",
+   "state": "NJ",
+   "format": "In person",
+   "cost": "Check listing",
+   "tags": [
+    "ai",
+    "cyber"
+   ],
+   "kind": "Meetup",
+   "url": "https://www.meetup.com/fubarlabs/events/tpgzztykccbwb/",
+   "about": "FUBAR Labs - Hackerspace in North Brunswick, NJ Curious tinkerers, code-slingers, hardware hackers, and first-timers are all welcome at our weekly Sunday Open Hack ! Swing by our space with areas for community, 3D…",
+   "source": "FUBAR Labs (NJ hackerspace)",
+   "status": "listed",
+   "cancelReason": null,
+   "tracks": [
+    "beginner",
+    "red"
+   ],
+   "cpe": 0,
+   "lat": 40.454,
+   "lng": -74.477,
+   "firstSeen": "2026-12-26T20:01-05:00",
+   "seq": 0
   },
   {
    "id": "04e89be4ec99",
@@ -9429,6 +9406,37 @@
    "lat": 40.441,
    "lng": -80.003,
    "firstSeen": "2026-11-26T22:47-05:00",
+   "seq": 0
+  },
+  {
+   "id": "f67cd0c6495f",
+   "title": "Hack Manhattan Open House",
+   "start": "2027-01-21T19:00-05:00",
+   "end": "2027-01-21T22:00-05:00",
+   "allDay": false,
+   "tz": "America/New_York",
+   "venue": "Location on listing",
+   "online": false,
+   "city": "New York",
+   "country": "United States",
+   "metro": "New York area",
+   "state": "NY",
+   "format": "In person",
+   "cost": "Check listing",
+   "tags": [
+    "cyber"
+   ],
+   "kind": "Meetup",
+   "url": "https://www.meetup.com/hackmanhattan/events/jzzxktykccbcc/",
+   "about": "Hack Manhattan Bring your latest project and connect with local makers, creators, artists and more and learn about starting your own maker journey! Whether it's woodworking or electronics, programming or craftwork, Hack…",
+   "source": "Hack Manhattan",
+   "status": "listed",
+   "cancelReason": null,
+   "tracks": [],
+   "cpe": 0,
+   "lat": 40.713,
+   "lng": -74.006,
+   "firstSeen": "2026-12-26T20:01-05:00",
    "seq": 0
   },
   {
@@ -12448,7 +12456,7 @@
   },
   {
    "id": "7d12ab341ef7",
-   "title": "Python Training Series",
+   "title": "Python Training Series - Session 1",
    "start": "2027-02-06T09:00-05:00",
    "end": "2027-02-06T14:00-05:00",
    "allDay": false,
@@ -12674,11 +12682,7 @@
    "tracks": [],
    "cpe": 0,
    "firstSeen": "2026-12-03T07:38-05:00",
-   "seq": 1,
-   "changes": [
-    "Now Feb 9 at 6:00 PM (was Jan 27 at 6:00 PM)"
-   ],
-   "changedAt": "2026-12-19T19:01-05:00"
+   "seq": 1
   },
   {
    "id": "311904f6be3d",
@@ -13774,37 +13778,6 @@
    "seq": 0
   },
   {
-   "id": "f6ee438112c5",
-   "title": "NashSec",
-   "start": "2027-02-17T18:30-06:00",
-   "end": "2027-02-17T20:30-06:00",
-   "allDay": false,
-   "tz": "America/Chicago",
-   "venue": "Location on listing",
-   "online": false,
-   "city": "Nashville",
-   "country": "United States",
-   "metro": "Nashville",
-   "state": "TN",
-   "format": "In person",
-   "cost": "Check listing",
-   "tags": [
-    "cyber"
-   ],
-   "kind": "Meetup",
-   "url": "https://www.meetup.com/nashsec/events/gtbdbvykcdbwb/",
-   "about": "NashSec 📍 Meetup Location: TBD We’re currently moving the meetup around Nashville and trying out some new venues. There are a lot of fun spots around town, so we want to switch things up and check them out! We’ll update…",
-   "source": "NashSec (Nashville)",
-   "status": "cancelled",
-   "cancelReason": "No longer listed by the organizer",
-   "tracks": [],
-   "lat": 36.162,
-   "lng": -86.774,
-   "firstSeen": "2026-11-15T18:41-05:00",
-   "seq": 1,
-   "cancelledAt": "2026-12-12T14:57-05:00"
-  },
-  {
    "id": "1b4111aa626f",
    "title": "WiCyS | Executive Leaders Network",
    "start": "2027-02-18",
@@ -14818,6 +14791,39 @@
    "seq": 0
   },
   {
+   "id": "dfe5cb2087d0",
+   "title": "Python Training Series - Session 2",
+   "start": "2027-02-27T09:00-05:00",
+   "end": "2027-02-27T14:00-05:00",
+   "allDay": false,
+   "tz": "America/New_York",
+   "venue": "ECPI University",
+   "online": false,
+   "city": "Raleigh",
+   "country": "United States",
+   "metro": "Raleigh",
+   "state": "NC",
+   "format": "In person",
+   "cost": "Check listing",
+   "tags": [
+    "cyber"
+   ],
+   "kind": "Meetup",
+   "url": "https://raleigh.issa.org/event/python-training-february-27-2027/",
+   "about": "Guided Python Training Saturday, February 27 9:00 am – 2 pm Session 2: Building on Python Fundamentals Continue developing your Python skills in Session 2 of this three-part, hands-on series based on Harvard’s Python…",
+   "source": "ISSA Raleigh",
+   "status": "listed",
+   "cancelReason": null,
+   "tracks": [
+    "cpe"
+   ],
+   "cpe": 5.0,
+   "lat": 35.78,
+   "lng": -78.639,
+   "firstSeen": "2026-12-26T20:01-05:00",
+   "seq": 0
+  },
+  {
    "id": "5f1e9e0a59ee",
    "title": "First Discussion at Cafe Intermezzo (Dunwoody): The Apple FBI iPhone case",
    "start": "2027-02-28T09:30-05:00",
@@ -15130,7 +15136,7 @@
    ],
    "kind": "Meetup",
    "url": "https://raleigh.issa.org/event/monthly-chapter-meeting-march-2027/",
-   "about": "Chapter Meeting THURSDAY, March 4 5:30 – 8:00 pm REGISTER TODAY (ALL ATTENDEES MUST REGISTER) Join us for our February Chapter meeting to connect with IT security professionals, expand your network and gain practical…",
+   "about": "Chapter Meeting THURSDAY, March 4 5:30 – 8:00 pm REGISTER TODAY (ALL ATTENDEES MUST REGISTER) Be part of the conversation! Connect with local IT security professionals, share experiences, exchange ideas, and stay…",
    "source": "ISSA Raleigh",
    "status": "listed",
    "cancelReason": null,
@@ -16256,6 +16262,39 @@
    "lat": 30.509,
    "lng": -97.679,
    "firstSeen": "2026-11-26T18:15-05:00",
+   "seq": 0
+  },
+  {
+   "id": "eb849a11a3af",
+   "title": "Python Training Series - Session 3",
+   "start": "2027-03-13T09:00-05:00",
+   "end": "2027-03-13T14:00-05:00",
+   "allDay": false,
+   "tz": "America/New_York",
+   "venue": "ECPI University",
+   "online": false,
+   "city": "Raleigh",
+   "country": "United States",
+   "metro": "Raleigh",
+   "state": "NC",
+   "format": "In person",
+   "cost": "Check listing",
+   "tags": [
+    "cyber"
+   ],
+   "kind": "Meetup",
+   "url": "https://raleigh.issa.org/event/python-training-march-13-2027/",
+   "about": "Guided Python Training Saturday, March 13 9:00 am – 2 pm Session 3: Putting Python into Practice The final session of this three-part series will build on the skills developed in Sessions 1 and 2. Participants will…",
+   "source": "ISSA Raleigh",
+   "status": "listed",
+   "cancelReason": null,
+   "tracks": [
+    "cpe"
+   ],
+   "cpe": 5.0,
+   "lat": 35.78,
+   "lng": -78.639,
+   "firstSeen": "2026-12-26T20:01-05:00",
    "seq": 0
   },
   {
@@ -17537,7 +17576,7 @@
    ],
    "kind": "Meetup",
    "url": "https://raleigh.issa.org/event/monthly-chapter-meeting-april-2027/",
-   "about": "Chapter Meeting THURSDAY, April 1 5:30 – 8:00 pm REGISTER TODAY (ALL ATTENDEES MUST REGISTER) Join us for our February Chapter meeting to connect with IT security professionals, expand your network and gain practical…",
+   "about": "Chapter Meeting THURSDAY, April 1 5:30 – 8:00 pm REGISTER TODAY (ALL ATTENDEES MUST REGISTER) Be part of the conversation! Connect with local IT security professionals, share experiences, exchange ideas, and stay…",
    "source": "ISSA Raleigh",
    "status": "listed",
    "cancelReason": null,
@@ -19911,6 +19950,40 @@
    "seq": 0
   },
   {
+   "id": "ab1cf6ef0bef",
+   "title": "Chapter Meeting - May 2027",
+   "start": "2027-05-06T17:30-04:00",
+   "end": "2027-05-06T20:00-04:00",
+   "allDay": false,
+   "tz": "America/New_York",
+   "venue": "NC Biotech Center",
+   "online": false,
+   "city": "Durham",
+   "country": "United States",
+   "metro": "Durham",
+   "state": "NC",
+   "format": "In person",
+   "cost": "Check listing",
+   "tags": [
+    "cyber",
+    "it"
+   ],
+   "kind": "Meetup",
+   "url": "https://raleigh.issa.org/event/monthly-chapter-meeting-may6-2027-2/",
+   "about": "Chapter Meeting THURSDAY, May 6, 2027 5:30 – 8:00 pm REGISTER TODAY (ALL ATTENDEES MUST REGISTER) Be part of the conversation! Connect with local IT security professionals, share experiences, exchange ideas, and stay…",
+   "source": "ISSA Raleigh",
+   "status": "listed",
+   "cancelReason": null,
+   "tracks": [
+    "cpe"
+   ],
+   "cpe": 2.5,
+   "lat": 35.997,
+   "lng": -78.902,
+   "firstSeen": "2026-12-26T20:01-05:00",
+   "seq": 0
+  },
+  {
    "id": "b45de1f87cb7",
    "title": "HAHA - Meeting",
    "start": "2027-05-06T19:00-05:00",
@@ -20390,6 +20463,39 @@
    "lat": 35.473,
    "lng": -97.517,
    "firstSeen": "2026-11-26T13:24-05:00",
+   "seq": 0
+  },
+  {
+   "id": "4b0687278f0b",
+   "title": "Open House",
+   "start": "2027-05-07T18:00-04:00",
+   "end": "2027-05-07T21:00-04:00",
+   "allDay": false,
+   "tz": "America/New_York",
+   "venue": "Location on listing",
+   "online": false,
+   "city": "Philadelphia",
+   "country": "United States",
+   "metro": "Philadelphia area",
+   "state": "PA",
+   "format": "In person",
+   "cost": "Check listing",
+   "tags": [
+    "cyber"
+   ],
+   "kind": "Meetup",
+   "url": "https://www.meetup.com/dc_215/events/wjbqztykchbkb/",
+   "about": "DC215 Join us at Ex Machina Parlor and Reclaimers Hall as we celebrate the hacker spirit! Show off your latest toy or project. Whether it's your war driving rig or your shiny new Flipper Zero we want to see what you're…",
+   "source": "DC215 (DEF CON Philly)",
+   "status": "listed",
+   "cancelReason": null,
+   "tracks": [
+    "red"
+   ],
+   "cpe": 0,
+   "lat": 39.953,
+   "lng": -75.164,
+   "firstSeen": "2026-12-26T20:01-05:00",
    "seq": 0
   },
   {
@@ -21403,6 +21509,40 @@
    "lat": 40.692,
    "lng": -75.21,
    "firstSeen": "2026-12-04T05:49-05:00",
+   "seq": 0
+  },
+  {
+   "id": "41669d9aa5f3",
+   "title": "Chapter Meeting - June 2027",
+   "start": "2027-06-03T17:30-04:00",
+   "end": "2027-06-03T20:00-04:00",
+   "allDay": false,
+   "tz": "America/New_York",
+   "venue": "NC Biotech Center",
+   "online": false,
+   "city": "Durham",
+   "country": "United States",
+   "metro": "Durham",
+   "state": "NC",
+   "format": "In person",
+   "cost": "Check listing",
+   "tags": [
+    "cyber",
+    "it"
+   ],
+   "kind": "Meetup",
+   "url": "https://raleigh.issa.org/event/monthly-chapter-meeting-june-2027/",
+   "about": "Chapter Meeting THURSDAY, June 3 5:30 – 8:00 pm REGISTER TODAY (ALL ATTENDEES MUST REGISTER) Be part of the conversation! Connect with local IT security professionals, share experiences, exchange ideas, and stay engaged…",
+   "source": "ISSA Raleigh",
+   "status": "listed",
+   "cancelReason": null,
+   "tracks": [
+    "cpe"
+   ],
+   "cpe": 2.5,
+   "lat": 35.997,
+   "lng": -78.902,
+   "firstSeen": "2026-12-26T20:01-05:00",
    "seq": 0
   },
   {

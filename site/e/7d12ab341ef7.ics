@@ -5,11 +5,11 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:7d12ab341ef7@the-lineup
-DTSTAMP:20261226T163217Z
+DTSTAMP:20261227T010404Z
 SEQUENCE:0
 DTSTART:20270206T140000Z
 DTEND:20270206T190000Z
-SUMMARY:Python Training Series
+SUMMARY:Python Training Series - Session 1
 LOCATION:ECPI University\, Raleigh\, United States
 DESCRIPTION:Guided Python Training Saturday\, February 6 9:00 am – 2 pm REGISTER TODAY (ALL ATTENDEES MUST REGISTER) Join us for an instructor-led\, hands-on Python training\, a three-part series\, based on Harvard’s Python programming… https://raleigh.issa.org/event/python-training-february-6-2027/
 STATUS:CONFIRMED

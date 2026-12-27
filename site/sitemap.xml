@@ -6,15 +6,15 @@
   <url><loc>https://thelineup.dev/squads/</loc><lastmod>2026-12-26</lastmod><changefreq>daily</changefreq></url>
   <url><loc>https://thelineup.dev/us/</loc><lastmod>2026-12-26</lastmod><changefreq>daily</changefreq></url>
   <url><loc>https://thelineup.dev/us/texas/</loc><lastmod>2026-12-26</lastmod><changefreq>daily</changefreq></url>
-  <url><loc>https://thelineup.dev/us/pennsylvania/</loc><lastmod>2026-12-26</lastmod><changefreq>daily</changefreq></url>
-  <url><loc>https://thelineup.dev/us/new-york/</loc><lastmod>2026-12-26</lastmod><changefreq>daily</changefreq></url>
   <url><loc>https://thelineup.dev/us/arizona/</loc><lastmod>2026-12-26</lastmod><changefreq>daily</changefreq></url>
   <url><loc>https://thelineup.dev/us/georgia/</loc><lastmod>2026-12-26</lastmod><changefreq>daily</changefreq></url>
   <url><loc>https://thelineup.dev/us/new-jersey/</loc><lastmod>2026-12-26</lastmod><changefreq>daily</changefreq></url>
   <url><loc>https://thelineup.dev/us/california/</loc><lastmod>2026-12-26</lastmod><changefreq>daily</changefreq></url>
+  <url><loc>https://thelineup.dev/us/new-york/</loc><lastmod>2026-12-26</lastmod><changefreq>daily</changefreq></url>
   <url><loc>https://thelineup.dev/us/oregon/</loc><lastmod>2026-12-26</lastmod><changefreq>daily</changefreq></url>
   <url><loc>https://thelineup.dev/us/washington/</loc><lastmod>2026-12-26</lastmod><changefreq>daily</changefreq></url>
   <url><loc>https://thelineup.dev/us/south-carolina/</loc><lastmod>2026-12-26</lastmod><changefreq>daily</changefreq></url>
+  <url><loc>https://thelineup.dev/us/pennsylvania/</loc><lastmod>2026-12-26</lastmod><changefreq>daily</changefreq></url>
   <url><loc>https://thelineup.dev/us/washington-dc/</loc><lastmod>2026-12-26</lastmod><changefreq>daily</changefreq></url>
   <url><loc>https://thelineup.dev/us/maine/</loc><lastmod>2026-12-26</lastmod><changefreq>daily</changefreq></url>
   <url><loc>https://thelineup.dev/us/idaho/</loc><lastmod>2026-12-26</lastmod><changefreq>daily</changefreq></url>
@@ -48,11 +48,7 @@
   <url><loc>https://thelineup.dev/us/tennessee/</loc><lastmod>2026-12-26</lastmod><changefreq>daily</changefreq></url>
   <url><loc>https://thelineup.dev/us/ohio/</loc><lastmod>2026-12-26</lastmod><changefreq>daily</changefreq></url>
   <url><loc>https://thelineup.dev/us/kentucky/</loc><lastmod>2026-12-26</lastmod><changefreq>daily</changefreq></url>
-  <url><loc>https://thelineup.dev/event/wicys-your-experience-can-help-shape-cybersecurity-standards-7660748c/</loc><lastmod>2026-12-26</lastmod><changefreq>daily</changefreq></url>
-  <url><loc>https://thelineup.dev/event/wicys-share-your-experience-to-build-a-global-benchmark-for-43f0e112/</loc><lastmod>2026-12-26</lastmod><changefreq>daily</changefreq></url>
   <url><loc>https://thelineup.dev/event/the-8th-annual-houston-official-cybersecurity-summit-payment-c61df8bc/</loc><lastmod>2026-12-26</lastmod><changefreq>daily</changefreq></url>
-  <url><loc>https://thelineup.dev/event/study-hall-work-on-ctfs-ce66e22f/</loc><lastmod>2026-12-26</lastmod><changefreq>daily</changefreq></url>
-  <url><loc>https://thelineup.dev/event/nyc-red-team-study-group-2b729356/</loc><lastmod>2026-12-26</lastmod><changefreq>daily</changefreq></url>
   <url><loc>https://thelineup.dev/event/terror-cyber-rave-after-xmas-party-door-sales-only-eb2e4927/</loc><lastmod>2026-12-26</lastmod><changefreq>daily</changefreq></url>
   <url><loc>https://thelineup.dev/event/40c3-chaos-communication-congress-72e1a454/</loc><lastmod>2026-12-26</lastmod><changefreq>daily</changefreq></url>
   <url><loc>https://thelineup.dev/event/first-discussion-at-cafe-intermezzo-dunwoody-the-apple-fbi-i-fc2bd879/</loc><lastmod>2026-12-26</lastmod><changefreq>daily</changefreq></url>
@@ -205,6 +201,7 @@
   <url><loc>https://thelineup.dev/event/nj-code-coffee-january-meetup-36e6cbc7/</loc><lastmod>2026-12-26</lastmod><changefreq>daily</changefreq></url>
   <url><loc>https://thelineup.dev/event/first-discussion-at-cafe-intermezzo-dunwoody-the-apple-fbi-i-54596921/</loc><lastmod>2026-12-26</lastmod><changefreq>daily</changefreq></url>
   <url><loc>https://thelineup.dev/event/intro-to-3d-printing-28629b45/</loc><lastmod>2026-12-26</lastmod><changefreq>daily</changefreq></url>
+  <url><loc>https://thelineup.dev/event/open-hack-night-c877241c/</loc><lastmod>2026-12-26</lastmod><changefreq>daily</changefreq></url>
   <url><loc>https://thelineup.dev/event/dc608-coding-night-04e89be4/</loc><lastmod>2026-12-26</lastmod><changefreq>daily</changefreq></url>
   <url><loc>https://thelineup.dev/event/the-future-of-networking-ai-automation-cisco-ccna-v2-0-917535ae/</loc><lastmod>2026-12-26</lastmod><changefreq>daily</changefreq></url>
   <url><loc>https://thelineup.dev/event/resumes-in-the-age-of-ai-6b47907c/</loc><lastmod>2026-12-26</lastmod><changefreq>daily</changefreq></url>
@@ -246,6 +243,7 @@
   <url><loc>https://thelineup.dev/event/pull-up-a-chair-women-in-cyber-tech-social-eb4b8a33/</loc><lastmod>2026-12-26</lastmod><changefreq>daily</changefreq></url>
   <url><loc>https://thelineup.dev/event/cinpa-security-sig-9a8d4061/</loc><lastmod>2026-12-26</lastmod><changefreq>daily</changefreq></url>
   <url><loc>https://thelineup.dev/event/open-hack-night-23904593/</loc><lastmod>2026-12-26</lastmod><changefreq>daily</changefreq></url>
+  <url><loc>https://thelineup.dev/event/hack-manhattan-open-house-f67cd0c6/</loc><lastmod>2026-12-26</lastmod><changefreq>daily</changefreq></url>
   <url><loc>https://thelineup.dev/event/hack-the-box-meetup-945c05eb/</loc><lastmod>2026-12-26</lastmod><changefreq>daily</changefreq></url>
   <url><loc>https://thelineup.dev/event/where-should-your-next-dollar-go-ai-budget-allocation-across-b385a5eb/</loc><lastmod>2026-12-26</lastmod><changefreq>daily</changefreq></url>
   <url><loc>https://thelineup.dev/event/ai-builders-new-york-8fc7122f/</loc><lastmod>2026-12-26</lastmod><changefreq>daily</changefreq></url>
@@ -333,7 +331,7 @@
   <url><loc>https://thelineup.dev/event/dc414-public-hacker-meetup-6a24518a/</loc><lastmod>2026-12-26</lastmod><changefreq>daily</changefreq></url>
   <url><loc>https://thelineup.dev/event/oc2600-hacker-social-c1e81067/</loc><lastmod>2026-12-26</lastmod><changefreq>daily</changefreq></url>
   <url><loc>https://thelineup.dev/event/districtcon-year-2-2f754465/</loc><lastmod>2026-12-26</lastmod><changefreq>daily</changefreq></url>
-  <url><loc>https://thelineup.dev/event/python-training-series-7d12ab34/</loc><lastmod>2026-12-26</lastmod><changefreq>daily</changefreq></url>
+  <url><loc>https://thelineup.dev/event/python-training-series-session-1-7d12ab34/</loc><lastmod>2026-12-26</lastmod><changefreq>daily</changefreq></url>
   <url><loc>https://thelineup.dev/event/first-discussion-at-cafe-intermezzo-dunwoody-the-apple-fbi-i-a18837f5/</loc><lastmod>2026-12-26</lastmod><changefreq>daily</changefreq></url>
   <url><loc>https://thelineup.dev/event/tacos-tech-f193a539/</loc><lastmod>2026-12-26</lastmod><changefreq>daily</changefreq></url>
   <url><loc>https://thelineup.dev/event/nova-hackers-february-meeting-697a2d85/</loc><lastmod>2026-12-26</lastmod><changefreq>daily</changefreq></url>
@@ -401,6 +399,7 @@
   <url><loc>https://thelineup.dev/event/danger-at-the-door-a-cybersecurity-power-breakfast-ebdf8e61/</loc><lastmod>2026-12-26</lastmod><changefreq>daily</changefreq></url>
   <url><loc>https://thelineup.dev/event/wicys-student-chapter-leaders-only-meeting-5cf9ffa5/</loc><lastmod>2026-12-26</lastmod><changefreq>daily</changefreq></url>
   <url><loc>https://thelineup.dev/event/6th-annual-north-carolina-cybersecurity-symposium-ebef5a73/</loc><lastmod>2026-12-26</lastmod><changefreq>daily</changefreq></url>
+  <url><loc>https://thelineup.dev/event/python-training-series-session-2-dfe5cb20/</loc><lastmod>2026-12-26</lastmod><changefreq>daily</changefreq></url>
   <url><loc>https://thelineup.dev/event/first-discussion-at-cafe-intermezzo-dunwoody-the-apple-fbi-i-5f1e9e0a/</loc><lastmod>2026-12-26</lastmod><changefreq>daily</changefreq></url>
   <url><loc>https://thelineup.dev/event/basta-spring-b1c7cb0f/</loc><lastmod>2026-12-26</lastmod><changefreq>daily</changefreq></url>
   <url><loc>https://thelineup.dev/event/javaland-c38f27e2/</loc><lastmod>2026-12-26</lastmod><changefreq>daily</changefreq></url>
@@ -445,6 +444,7 @@
   <url><loc>https://thelineup.dev/event/rvasec-deep-dive-a609ce30/</loc><lastmod>2026-12-26</lastmod><changefreq>daily</changefreq></url>
   <url><loc>https://thelineup.dev/event/ai-demo-night-18-brought-to-you-by-techunited-betterfuturela-b07e9c1e/</loc><lastmod>2026-12-26</lastmod><changefreq>daily</changefreq></url>
   <url><loc>https://thelineup.dev/event/cyberlunch-march-2027-7a2a7c86/</loc><lastmod>2026-12-26</lastmod><changefreq>daily</changefreq></url>
+  <url><loc>https://thelineup.dev/event/python-training-series-session-3-eb849a11/</loc><lastmod>2026-12-26</lastmod><changefreq>daily</changefreq></url>
   <url><loc>https://thelineup.dev/event/nj-code-coffee-march-meetup-be475394/</loc><lastmod>2026-12-26</lastmod><changefreq>daily</changefreq></url>
   <url><loc>https://thelineup.dev/event/kubecon-cloudnativecon-europe-759d0a3c/</loc><lastmod>2026-12-26</lastmod><changefreq>daily</changefreq></url>
   <url><loc>https://thelineup.dev/event/nvidia-gtc-2027-97085202/</loc><lastmod>2026-12-26</lastmod><changefreq>daily</changefreq></url>
@@ -547,6 +547,7 @@
   <url><loc>https://thelineup.dev/event/defcon-north-atlanta-dc770-54fc8db1/</loc><lastmod>2026-12-26</lastmod><changefreq>daily</changefreq></url>
   <url><loc>https://thelineup.dev/event/enterprise-ai-summit-be4ab165/</loc><lastmod>2026-12-26</lastmod><changefreq>daily</changefreq></url>
   <url><loc>https://thelineup.dev/event/def-con-610-monthly-meetup-35d83f58/</loc><lastmod>2026-12-26</lastmod><changefreq>daily</changefreq></url>
+  <url><loc>https://thelineup.dev/event/chapter-meeting-may-2027-ab1cf6ef/</loc><lastmod>2026-12-26</lastmod><changefreq>daily</changefreq></url>
   <url><loc>https://thelineup.dev/event/haha-meeting-b45de1f8/</loc><lastmod>2026-12-26</lastmod><changefreq>daily</changefreq></url>
   <url><loc>https://thelineup.dev/event/evsec-citysec-meet-up-security-beer-3a92a260/</loc><lastmod>2026-12-26</lastmod><changefreq>daily</changefreq></url>
   <url><loc>https://thelineup.dev/event/bangor-2600-80547f20/</loc><lastmod>2026-12-26</lastmod><changefreq>daily</changefreq></url>
@@ -562,6 +563,7 @@
   <url><loc>https://thelineup.dev/event/cheshire-2600-f9feb273/</loc><lastmod>2026-12-26</lastmod><changefreq>daily</changefreq></url>
   <url><loc>https://thelineup.dev/event/lansing-2600-ab95521b/</loc><lastmod>2026-12-26</lastmod><changefreq>daily</changefreq></url>
   <url><loc>https://thelineup.dev/event/oklahoma-city-2600-8f038740/</loc><lastmod>2026-12-26</lastmod><changefreq>daily</changefreq></url>
+  <url><loc>https://thelineup.dev/event/open-house-4b068727/</loc><lastmod>2026-12-26</lastmod><changefreq>daily</changefreq></url>
   <url><loc>https://thelineup.dev/event/salt-lake-city-2600-b9d2b6a1/</loc><lastmod>2026-12-26</lastmod><changefreq>daily</changefreq></url>
   <url><loc>https://thelineup.dev/event/fort-smith-2600-69ca9469/</loc><lastmod>2026-12-26</lastmod><changefreq>daily</changefreq></url>
   <url><loc>https://thelineup.dev/event/peterborough-2600-a8919313/</loc><lastmod>2026-12-26</lastmod><changefreq>daily</changefreq></url>
@@ -591,6 +593,7 @@
   <url><loc>https://thelineup.dev/event/microsoft-reactor-mvp-feature-series-fb63282e/</loc><lastmod>2026-12-26</lastmod><changefreq>daily</changefreq></url>
   <url><loc>https://thelineup.dev/event/defcon-north-atlanta-dc770-a6cdbe4d/</loc><lastmod>2026-12-26</lastmod><changefreq>daily</changefreq></url>
   <url><loc>https://thelineup.dev/event/def-con-610-monthly-meetup-f7473c6a/</loc><lastmod>2026-12-26</lastmod><changefreq>daily</changefreq></url>
+  <url><loc>https://thelineup.dev/event/chapter-meeting-june-2027-41669d9a/</loc><lastmod>2026-12-26</lastmod><changefreq>daily</changefreq></url>
   <url><loc>https://thelineup.dev/event/haha-meeting-9020abe1/</loc><lastmod>2026-12-26</lastmod><changefreq>daily</changefreq></url>
   <url><loc>https://thelineup.dev/event/evsec-citysec-meet-up-security-beer-ee2eb814/</loc><lastmod>2026-12-26</lastmod><changefreq>daily</changefreq></url>
   <url><loc>https://thelineup.dev/event/bangor-2600-fdfab04d/</loc><lastmod>2026-12-26</lastmod><changefreq>daily</changefreq></url>

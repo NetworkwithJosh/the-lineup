@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Lineup//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:41669d9aa5f3@the-lineup
+DTSTAMP:20261227T010405Z
+SEQUENCE:0
+DTSTART:20270603T213000Z
+DTEND:20270604T000000Z
+SUMMARY:Chapter Meeting - June 2027
+LOCATION:NC Biotech Center\, Durham\, United States
+DESCRIPTION:Chapter Meeting THURSDAY\, June 3 5:30 – 8:00 pm REGISTER TODAY (ALL ATTENDEES MUST REGISTER) Be part of the conversation! Connect with local IT security professionals\, share experiences\, exchange ideas\, and stay engaged… https://raleigh.issa.org/event/monthly-chapter-meeting-june-2027/
+STATUS:CONFIRMED
+URL:https://raleigh.issa.org/event/monthly-chapter-meeting-june-2027/
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Tomorrow
+END:VALARM
+END:VEVENT
+END:VCALENDAR

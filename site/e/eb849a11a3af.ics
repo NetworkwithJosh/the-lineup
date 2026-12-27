@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Lineup//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:eb849a11a3af@the-lineup
+DTSTAMP:20261227T010404Z
+SEQUENCE:0
+DTSTART:20270313T140000Z
+DTEND:20270313T190000Z
+SUMMARY:Python Training Series - Session 3
+LOCATION:ECPI University\, Raleigh\, United States
+DESCRIPTION:Guided Python Training Saturday\, March 13 9:00 am – 2 pm Session 3: Putting Python into Practice The final session of this three-part series will build on the skills developed in Sessions 1 and 2. Participants will… https://raleigh.issa.org/event/python-training-march-13-2027/
+STATUS:CONFIRMED
+URL:https://raleigh.issa.org/event/python-training-march-13-2027/
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Tomorrow
+END:VALARM
+END:VEVENT
+END:VCALENDAR
