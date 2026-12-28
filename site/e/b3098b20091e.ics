@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Lineup//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:b3098b20091e@the-lineup
+DTSTAMP:20261228T205504Z
+SEQUENCE:0
+DTSTART:20270112T103000Z
+DTEND:20270112T133000Z
+SUMMARY:Meetup — One Hour Ahead of the Attacker: Narrowing the AI Autonomous Attack Gap
+LOCATION:Location on listing\, Singapore\, Singapore
+DESCRIPTION:Division Zero (Div0) – Singapore Cybersecurity Community RSVP (Approval required) mandatory . Please sign up via Successful RSVPs will receive a second confirmation email with details of the event from… https://www.meetup.com/div0_sg/events/317987181/
+STATUS:CONFIRMED
+URL:https://www.meetup.com/div0_sg/events/317987181/
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Tomorrow
+END:VALARM
+END:VEVENT
+END:VCALENDAR

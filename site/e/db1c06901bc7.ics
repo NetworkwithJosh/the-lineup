@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Lineup//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:db1c06901bc7@the-lineup
+DTSTAMP:20261228T205504Z
+SEQUENCE:0
+DTSTART:20270105T010000Z
+DTEND:20270105T040000Z
+SUMMARY:DC512 January Meetup
+LOCATION:Location on listing\, Austin\, United States
+DESCRIPTION:DC512 January meetup for DC512: Monday \, January 4th\, 2027 7pm-10pm @ Celis Brewery Beer Garden Meetup Details: -Attendees are welcome to present a firetalk (5-10 minutes) on a topic of their choosing. Sign-ups will be… https://www.meetup.com/dc512atx/events/317992484/
+STATUS:CONFIRMED
+URL:https://www.meetup.com/dc512atx/events/317992484/
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Tomorrow
+END:VALARM
+END:VEVENT
+END:VCALENDAR

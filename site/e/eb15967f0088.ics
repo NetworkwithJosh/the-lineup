@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Lineup//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:eb15967f0088@the-lineup
+DTSTAMP:20261228T205504Z
+SEQUENCE:0
+DTSTART:20270209T003000Z
+DTEND:20270209T013000Z
+SUMMARY:Small Business Cybersecurity: Reduce Risk and Build Resilience
+LOCATION:Parr Library\, Plano\, United States
+DESCRIPTION:Protect your business from cyber threats with affordable tools and cybersecurity guidance from North Texas SBDC. https://www.eventbrite.com/e/small-business-cybersecurity-reduce-risk-and-build-resilience-tickets-2004491978467
+STATUS:CONFIRMED
+URL:https://www.eventbrite.com/e/small-business-cybersecurity-reduce-risk-and-build-resilience-tickets-2004491978467
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Tomorrow
+END:VALARM
+END:VEVENT
+END:VCALENDAR

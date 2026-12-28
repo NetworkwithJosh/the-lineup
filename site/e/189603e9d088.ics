@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Lineup//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:189603e9d088@the-lineup
+DTSTAMP:20261228T205504Z
+SEQUENCE:0
+DTSTART:20270316T160000Z
+DTEND:20270316T180000Z
+SUMMARY:Build an Agentic SOC with Microsoft Defender\, Sentinel & Security Copilot
+LOCATION:Location on listing\, Iselin\, United States
+DESCRIPTION:New Jersey Business and Tech Meetup Cyber threats are evolving rapidly\, making it harder for security teams to detect attacks and respond effectively. Organizations need smarter\, faster security operations to stay ahead… https://www.meetup.com/new-jersey-business-and-tech-meetup/events/317990088/
+STATUS:CONFIRMED
+URL:https://www.meetup.com/new-jersey-business-and-tech-meetup/events/317990088/
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Tomorrow
+END:VALARM
+END:VEVENT
+END:VCALENDAR

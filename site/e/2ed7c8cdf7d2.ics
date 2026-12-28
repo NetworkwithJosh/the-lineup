@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Lineup//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2ed7c8cdf7d2@the-lineup
+DTSTAMP:20261228T205504Z
+SEQUENCE:0
+DTSTART:20270302T020000Z
+DTEND:20270303T090000Z
+SUMMARY:Div0 at Black Hat Asia 2027 Singapore
+LOCATION:Location on listing\, Singapore\, Singapore
+DESCRIPTION:Division Zero (Div0) – Singapore Cybersecurity Community Black Hat Asia 2027 is returning to Marina Bay Sands\, Singapore\, from 2nd to 3rd March\, bringing together global security leaders\, researchers\, and practitioners… https://www.meetup.com/div0_sg/events/317987868/
+STATUS:CONFIRMED
+URL:https://www.meetup.com/div0_sg/events/317987868/
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Tomorrow
+END:VALARM
+END:VEVENT
+END:VCALENDAR
