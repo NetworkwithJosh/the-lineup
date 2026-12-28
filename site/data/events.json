@@ -1,13 +1,13 @@
 {
- "generatedAt": "2026-12-27T11:58-05:00",
+ "generatedAt": "2026-12-27T20:42-05:00",
  "baselineAt": "2026-11-25T12:56-05:00",
  "scraperVersion": "2.6",
  "windowDays": 180,
- "count": 602,
+ "count": 601,
  "changes": {
-  "new": 110,
-  "updated": 16,
-  "cancelled": 29
+  "new": 97,
+  "updated": 15,
+  "cancelled": 32
  },
  "sources": [
   {
@@ -174,7 +174,7 @@
   {
    "source": "Bay Area AI Security Research",
    "ok": true,
-   "events": 3
+   "events": 2
   },
   {
    "source": "AI Security Community",
@@ -816,7 +816,7 @@
   {
    "source": "FUBAR Labs (NJ hackerspace)",
    "ok": true,
-   "events": 7
+   "events": 6
   },
   {
    "source": "New Jersey Linux User Group",
@@ -1301,7 +1301,7 @@
   {
    "source": "AI Collective Atlanta",
    "ok": true,
-   "events": 0
+   "events": 1
   },
   {
    "source": "North Jersey Tech Collective",
@@ -1352,7 +1352,7 @@
    "source": "Eventbrite",
    "ok": true,
    "events": 29,
-   "note": "search failed for AK/Anchorage, AR/Little Rock, AR/Fayetteville, CA/San Francisco, CA/Los Angeles, CT/Hartford, CT/New Haven, DE/Wilmington, DE/Dover, GA/Atlanta, GA/Augusta, IA/Des Moines, IL/Chicago, KS/Wichita, KS/Kansas City, LA/New Orleans, LA/Baton Rouge, MD/Baltimore, MD/Columbia, MI/Detroit, MI/Grand Rapids, MO/St. Louis, MO/Kansas City, MT/Billings, MT/Missoula, ND/Fargo, NH/Manchester, NM/Albuquerque, NY/New York, NY/Albany, OK/Oklahoma City, OK/Tulsa, PA/Philadelphia, PA/Pittsburgh, SC/Columbia, SC/Charleston, TN/Nashville, TN/Knoxville, UT/Salt Lake City, VT/Burlington, WI/Milwaukee, WI/Madison, WY/Cheyenne"
+   "note": "search failed for AL/Huntsville, AL/Birmingham, AZ/Phoenix, AZ/Tucson, CO/Denver, CO/Colorado Springs, DC/Washington, FL/Miami, FL/Tampa, HI/Honolulu, ID/Boise, IN/Indianapolis, KY/Louisville, KY/Lexington, MA/Boston, ME/Portland, MN/Minneapolis, MS/Jackson, NC/Charlotte, NC/Raleigh, NE/Omaha, NE/Lincoln, NJ/Newark, NJ/Princeton, NV/Las Vegas, NV/Reno, OH/Columbus, OH/Cleveland, OR/Portland, RI/Providence, SD/Sioux Falls, TX/Austin, TX/Dallas, VA/Arlington, VA/Richmond, WA/Seattle, WV/Charleston"
   }
  ],
  "events": [
@@ -1549,8 +1549,8 @@
    "url": "https://www.meetup.com/fubarlabs/events/317739485/",
    "about": "FUBAR Labs - Hackerspace in North Brunswick, NJ Curious tinkerers, code-slingers, hardware hackers, and first-timers are all welcome at our weekly Sunday Open Hack ! Swing by our space with areas for community, 3D…",
    "source": "FUBAR Labs (NJ hackerspace)",
-   "status": "listed",
-   "cancelReason": null,
+   "status": "cancelled",
+   "cancelReason": "No longer listed by the organizer",
    "rsvp": {
     "going": 6,
     "max": 0,
@@ -1565,7 +1565,8 @@
    "lat": 40.454,
    "lng": -74.477,
    "firstSeen": "2026-12-13T19:36-05:00",
-   "seq": 0
+   "seq": 1,
+   "cancelledAt": "2026-12-27T20:42-05:00"
   },
   {
    "id": "472f4569d964",
@@ -1591,8 +1592,8 @@
    "url": "https://www.meetup.com/bay-area-ai-security-research/events/317729544/",
    "about": "Breaking Models 🚨 AI Security Research 🚨 3 AI security talks 1\\. Banned by Claude\\. So Developers Banned Claude Back\\. Anthropic's newest Opus blocks LLM pretraining research for users, but its own internal models have…",
    "source": "Bay Area AI Security Research",
-   "status": "listed",
-   "cancelReason": null,
+   "status": "cancelled",
+   "cancelReason": "No longer listed by the organizer",
    "rsvp": {
     "going": 9,
     "max": 0,
@@ -1607,7 +1608,8 @@
    "lat": 37.788,
    "lng": -122.408,
    "firstSeen": "2026-12-06T21:53-05:00",
-   "seq": 1
+   "seq": 2,
+   "cancelledAt": "2026-12-27T20:42-05:00"
   },
   {
    "id": "75e0c86104ad",
@@ -1631,8 +1633,8 @@
    "url": "https://www.meetup.com/noisebridge/events/317741420/",
    "about": "Noisebridge Hackerspace Learn how to be safe while using the laser cutter! We have a 150W, CO2 laser cutter with a 3 x 4 ft bed. This training is required to use the laser cutter because we don't want people setting our…",
    "source": "Noisebridge Hackerspace",
-   "status": "listed",
-   "cancelReason": null,
+   "status": "cancelled",
+   "cancelReason": "No longer listed by the organizer",
    "rsvp": {
     "going": 4,
     "max": 4,
@@ -1646,7 +1648,8 @@
    "lat": 37.788,
    "lng": -122.408,
    "firstSeen": "2026-12-17T11:37-05:00",
-   "seq": 0
+   "seq": 1,
+   "cancelledAt": "2026-12-27T20:42-05:00"
   },
   {
    "id": "0529212c8e1f",
@@ -1751,7 +1754,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 6,
+    "going": 7,
     "max": 0,
     "waitlist": 0,
     "full": false
@@ -1825,7 +1828,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 13,
+    "going": 14,
     "max": 0,
     "waitlist": 0,
     "full": false
@@ -1929,7 +1932,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 18,
+    "going": 20,
     "max": 0,
     "waitlist": 0,
     "full": false
@@ -1966,7 +1969,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 7,
+    "going": 8,
     "max": 10,
     "waitlist": 0,
     "full": false
@@ -2868,7 +2871,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 6,
+    "going": 7,
     "max": 10,
     "waitlist": 0,
     "full": false
@@ -3693,7 +3696,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 1,
+    "going": 2,
     "max": 0,
     "waitlist": 0,
     "full": false
@@ -3781,6 +3784,45 @@
    "lat": 33.415,
    "lng": -111.831,
    "firstSeen": "2026-12-16T20:55-05:00",
+   "seq": 0
+  },
+  {
+   "id": "2fc3a3409fa3",
+   "title": "Vibe Night in Sandy Springs (w/ The AI Collective)",
+   "start": "2027-01-05T22:30+00:00",
+   "end": "2027-01-06T01:00+00:00",
+   "allDay": false,
+   "tz": null,
+   "venue": "Hudson Grille Sandy Springs",
+   "online": false,
+   "city": "Sandy Springs",
+   "country": "United States",
+   "metro": "Sandy Springs",
+   "state": "GA",
+   "format": "In person",
+   "cost": "Check listing",
+   "tags": [
+    "ai"
+   ],
+   "kind": "Meetup",
+   "url": "https://luma.com/pu8czxro",
+   "about": "Address: Hudson Grille Sandy Springs Sandy Springs, GA United States",
+   "source": "AI Collective Atlanta",
+   "status": "listed",
+   "cancelReason": null,
+   "rsvp": {
+    "going": 0,
+    "max": 0,
+    "waitlist": 0,
+    "full": false,
+    "left": 60,
+    "near": false
+   },
+   "tracks": [],
+   "cpe": 0,
+   "lat": 33.924,
+   "lng": -84.379,
+   "firstSeen": "2026-12-27T20:42-05:00",
    "seq": 0
   },
   {
@@ -4037,7 +4079,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 9,
+    "going": 10,
     "max": 0,
     "waitlist": 0,
     "full": false
@@ -5082,11 +5124,7 @@
    "lat": 43.017,
    "lng": -88.007,
    "firstSeen": "2026-12-12T21:01-05:00",
-   "seq": 1,
-   "changes": [
-    "Now Jan 8 at 7:00 PM (was Jan 1 at 7:00 PM)"
-   ],
-   "changedAt": "2026-12-20T19:44-05:00"
+   "seq": 1
   },
   {
    "id": "9de7e769d0a5",
@@ -5388,6 +5426,45 @@
    "firstSeen": "2026-12-20T19:44-05:00",
    "seq": 1,
    "cancelledAt": "2026-12-21T14:49-05:00"
+  },
+  {
+   "id": "407f32b13b45",
+   "title": "Laser Cutter Safety Training",
+   "start": "2027-01-10T14:00-08:00",
+   "end": "2027-01-10T16:00-08:00",
+   "allDay": false,
+   "tz": "America/Los_Angeles",
+   "venue": "Location on listing",
+   "online": false,
+   "city": "San Francisco",
+   "country": "United States",
+   "metro": "San Francisco Bay Area",
+   "state": "CA",
+   "format": "In person",
+   "cost": "Check listing",
+   "tags": [
+    "cyber"
+   ],
+   "kind": "Meetup",
+   "url": "https://www.meetup.com/noisebridge/events/317914270/",
+   "about": "Noisebridge Hackerspace Learn how to be safe while using the laser cutter! We have a 150W, CO2 laser cutter with a 3 x 4 ft bed. This training is required to use the laser cutter because we don't want people setting our…",
+   "source": "Noisebridge Hackerspace",
+   "status": "listed",
+   "cancelReason": null,
+   "rsvp": {
+    "going": 3,
+    "max": 4,
+    "waitlist": 0,
+    "full": false
+   },
+   "tracks": [
+    "cpe"
+   ],
+   "cpe": 2.0,
+   "lat": 37.788,
+   "lng": -122.408,
+   "firstSeen": "2026-12-27T20:42-05:00",
+   "seq": 0
   },
   {
    "id": "a1d9412a9980",
@@ -6199,7 +6276,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 53,
+    "going": 54,
     "max": 0,
     "waitlist": 0,
     "full": false,
@@ -7020,7 +7097,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 11,
+    "going": 12,
     "max": 0,
     "waitlist": 0,
     "full": false
@@ -7060,7 +7137,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 44,
+    "going": 45,
     "max": 0,
     "waitlist": 0,
     "full": false
@@ -7253,7 +7330,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 7,
+    "going": 8,
     "max": 120,
     "waitlist": 0,
     "full": false
@@ -7754,7 +7831,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 31,
+    "going": 34,
     "max": 0,
     "waitlist": 0,
     "full": false
@@ -7827,6 +7904,12 @@
    "source": "Hackers Guild",
    "status": "listed",
    "cancelReason": null,
+   "rsvp": {
+    "going": 3,
+    "max": 0,
+    "waitlist": 0,
+    "full": false
+   },
    "tracks": [
     "beginner",
     "red"
@@ -7836,40 +7919,6 @@
    "lng": -80.003,
    "firstSeen": "2026-12-13T19:36-05:00",
    "seq": 0
-  },
-  {
-   "id": "8ba612eb3137",
-   "title": "Intro to 3D Printing",
-   "start": "2027-01-17T13:00-05:00",
-   "end": "2027-01-17T15:30-05:00",
-   "allDay": false,
-   "tz": "America/New_York",
-   "venue": "2247 Babcock Blvd",
-   "online": false,
-   "city": "Pittsburgh",
-   "country": "United States",
-   "metro": "Pittsburgh",
-   "state": "PA",
-   "format": "In person",
-   "cost": "Check listing",
-   "tags": [
-    "cyber"
-   ],
-   "kind": "Meetup",
-   "url": "https://www.meetup.com/hackersguild/events/jrtrbvykccbwb/",
-   "about": "Hackers Guild New to 3D printing? This session walks through how the Guild's printers work, how a digital model becomes a physical object (slicing, materials, settings), and what to know before your first print.…",
-   "source": "Hackers Guild",
-   "status": "cancelled",
-   "cancelReason": "No longer listed by the organizer",
-   "tracks": [
-    "beginner",
-    "red"
-   ],
-   "lat": 40.441,
-   "lng": -80.003,
-   "firstSeen": "2026-11-26T18:15-05:00",
-   "seq": 1,
-   "cancelledAt": "2026-12-13T19:36-05:00"
   },
   {
    "id": "c877241c8e4f",
@@ -7896,6 +7945,12 @@
    "source": "FUBAR Labs (NJ hackerspace)",
    "status": "listed",
    "cancelReason": null,
+   "rsvp": {
+    "going": 2,
+    "max": 0,
+    "waitlist": 0,
+    "full": false
+   },
    "tracks": [
     "beginner",
     "red"
@@ -8205,7 +8260,7 @@
     "max": 0,
     "waitlist": 0,
     "full": false,
-    "left": 86,
+    "left": 85,
     "near": false
    },
    "tracks": [],
