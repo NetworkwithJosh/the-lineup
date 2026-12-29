@@ -5,12 +5,12 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:03d541b04294@the-lineup
-DTSTAMP:20261229T040336Z
-SEQUENCE:0
+DTSTAMP:20261229T180609Z
+SEQUENCE:1
 DTSTART:20270119T170000Z
 DTEND:20270119T180000Z
 SUMMARY:The Future of Networking: AI\, Automation & Cisco CCNA v2.0
-LOCATION:Location on listing\, Iselin\, United States
+LOCATION:Online
 DESCRIPTION:New Jersey Business and Tech Meetup AI\, Automation and Cybersecurity Are Transforming IT. Are Your Skills Keeping Up? From cloud computing and cybersecurity to AI-driven infrastructure\, networking is at the core of… https://www.meetup.com/new-jersey-business-and-tech-meetup/events/317948233/
 STATUS:CONFIRMED
 URL:https://www.meetup.com/new-jersey-business-and-tech-meetup/events/317948233/

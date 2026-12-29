@@ -5,12 +5,12 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:6b47907c2677@the-lineup
-DTSTAMP:20261229T040336Z
-SEQUENCE:0
+DTSTAMP:20261229T180609Z
+SEQUENCE:1
 DTSTART:20270119T150000Z
 DTEND:20270119T160000Z
 SUMMARY:Resumes In The Age Of AI
-LOCATION:Location on listing\, Tampa\, United States
+LOCATION:Online
 DESCRIPTION:Tampa Cybersecurity Training Get the scoop on crafting resumes that stand out even when AI is in the hiring mix. For years\, resume advice has centered around templates\, buzzwords\, and fitting everything onto a single… https://www.meetup.com/tampa-cybersecurity-training/events/317764214/
 STATUS:CONFIRMED
 URL:https://www.meetup.com/tampa-cybersecurity-training/events/317764214/

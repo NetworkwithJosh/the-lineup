@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Lineup//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:isacaba170b45a@the-lineup
+DTSTAMP:20261229T180609Z
+SEQUENCE:0
+DTSTART:20270121T170000Z
+DTEND:20270121T190000Z
+SUMMARY:January Chapter Meeting
+LOCATION:Location on listing\, Cleveland\, United States
+DESCRIPTION:ISACA Northeast Ohio Chapter event. ISACA chapters are where GRC\, audit and risk people meet\; most offer CPEs. https://engage.isaca.org/northeastohiochapter/events/eventdescription?CalendarEventKey=866abed2-cc1d-4a2a-98e5-01a2c1e8ff2d&CommunityKey=e2bd4614-107c-4e74-9276-88f57898591f&Home=%2fnortheastohiochapter%2fevents%2fcalendar
+STATUS:CONFIRMED
+URL:https://engage.isaca.org/northeastohiochapter/events/eventdescription?CalendarEventKey=866abed2-cc1d-4a2a-98e5-01a2c1e8ff2d&CommunityKey=e2bd4614-107c-4e74-9276-88f57898591f&Home=%2fnortheastohiochapter%2fevents%2fcalendar
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Tomorrow
+END:VALARM
+END:VEVENT
+END:VCALENDAR

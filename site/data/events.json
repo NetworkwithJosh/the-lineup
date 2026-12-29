@@ -1,13 +1,13 @@
 {
- "generatedAt": "2026-12-28T23:01-05:00",
+ "generatedAt": "2026-12-29T13:03-05:00",
  "baselineAt": "2026-11-25T12:56-05:00",
  "scraperVersion": "2.6",
  "windowDays": 180,
  "count": 619,
  "changes": {
-  "new": 107,
-  "updated": 17,
-  "cancelled": 28
+  "new": 98,
+  "updated": 18,
+  "cancelled": 22
  },
  "sources": [
   {
@@ -1276,7 +1276,7 @@
   {
    "source": "The AI Collective",
    "ok": true,
-   "events": 7
+   "events": 6
   },
   {
    "source": "NY AI Engineers",
@@ -1301,7 +1301,7 @@
   {
    "source": "AI Collective Atlanta",
    "ok": true,
-   "events": 1
+   "events": 3
   },
   {
    "source": "North Jersey Tech Collective",
@@ -1346,7 +1346,7 @@
   {
    "source": "ISACA chapters",
    "ok": true,
-   "events": 25
+   "events": 26
   },
   {
    "source": "Eventbrite",
@@ -1489,192 +1489,6 @@
    "seq": 0
   },
   {
-   "id": "ae3b63708734",
-   "title": "Woodworking Workshop",
-   "start": "2026-12-28T18:00-08:00",
-   "end": "2026-12-28T21:00-08:00",
-   "allDay": false,
-   "tz": "America/Los_Angeles",
-   "venue": "Location on listing",
-   "online": false,
-   "city": "San Francisco",
-   "country": "United States",
-   "metro": "San Francisco Bay Area",
-   "state": "CA",
-   "format": "In person",
-   "cost": "Check listing",
-   "tags": [
-    "cyber"
-   ],
-   "kind": "Meetup",
-   "url": "https://www.meetup.com/noisebridge/events/317756686/",
-   "about": "Noisebridge Hackerspace -please read the whole updated description!- Come to work on your own projects and get some feedback from your fellow woodchucks. We have a planer, drill presses, hand tools, a table saw, and…",
-   "source": "Noisebridge Hackerspace",
-   "status": "listed",
-   "cancelReason": null,
-   "rsvp": {
-    "going": 8,
-    "max": 10,
-    "waitlist": 0,
-    "full": false
-   },
-   "tracks": [],
-   "cpe": 0,
-   "lat": 37.788,
-   "lng": -122.408,
-   "firstSeen": "2026-12-19T10:28-05:00",
-   "seq": 0
-  },
-  {
-   "id": "6446fe7b683a",
-   "title": "Shakespeare Night Continues With: \"Three Men in a Boat\"",
-   "start": "2026-12-28T19:00-05:00",
-   "end": "2026-12-28T21:00-05:00",
-   "allDay": false,
-   "tz": "America/New_York",
-   "venue": "Online",
-   "online": true,
-   "city": "Online",
-   "country": "Online",
-   "metro": "Online",
-   "state": "",
-   "format": "Online",
-   "cost": "Check listing",
-   "tags": [
-    "cyber"
-   ],
-   "kind": "Meetup",
-   "url": "https://www.meetup.com/hackmanhattan/events/317985381/",
-   "about": "Hack Manhattan THIS READING On Monday, December 28, 2026, we will continue reading Three Men In A Boat (not to mention the dog) , by Jerome K, Jerome. It is a comic novel first published in 1889. It has never been out…",
-   "source": "Hack Manhattan",
-   "status": "cancelled",
-   "cancelReason": "No longer listed by the organizer",
-   "rsvp": {
-    "going": 3,
-    "max": 14,
-    "waitlist": 0,
-    "full": false
-   },
-   "tracks": [],
-   "cpe": 0,
-   "firstSeen": "2026-12-28T15:50-05:00",
-   "seq": 1,
-   "cancelledAt": "2026-12-28T23:01-05:00"
-  },
-  {
-   "id": "7e14674872d7",
-   "title": "All things software infrastructure",
-   "start": "2026-12-28T19:00-08:00",
-   "end": "2026-12-28T20:30-08:00",
-   "allDay": false,
-   "tz": "America/Los_Angeles",
-   "venue": "Location on listing",
-   "online": false,
-   "city": "San Francisco",
-   "country": "United States",
-   "metro": "San Francisco Bay Area",
-   "state": "CA",
-   "format": "In person",
-   "cost": "Check listing",
-   "tags": [
-    "cyber",
-    "it"
-   ],
-   "kind": "Meetup",
-   "url": "https://www.meetup.com/noisebridge/events/317735144/",
-   "about": "Noisebridge Hackerspace Bring a laptop if you can. Meeting format: Introductions. Background & goals/interests for the meeting. Lesson or Demo Questions & Discussion Readings & Exercises, for future meetings Find past…",
-   "source": "Noisebridge Hackerspace",
-   "status": "listed",
-   "cancelReason": null,
-   "rsvp": {
-    "going": 10,
-    "max": 0,
-    "waitlist": 0,
-    "full": false
-   },
-   "tracks": [],
-   "cpe": 0,
-   "lat": 37.788,
-   "lng": -122.408,
-   "firstSeen": "2026-12-19T19:01-05:00",
-   "seq": 0
-  },
-  {
-   "id": "e189e1394fee",
-   "title": "DC608 Coding Night",
-   "start": "2026-12-28T19:30-06:00",
-   "end": "2026-12-28T20:30-06:00",
-   "allDay": false,
-   "tz": "America/Chicago",
-   "venue": "Online",
-   "online": true,
-   "city": "Online",
-   "country": "Online",
-   "metro": "Online",
-   "state": "",
-   "format": "Online",
-   "cost": "Check listing",
-   "tags": [
-    "cyber"
-   ],
-   "kind": "Meetup",
-   "url": "https://www.meetup.com/dc608madison/events/317756490/",
-   "about": "DC608 Join the event on our Discord! Attention coding enthusiasts and tech aficionados of all skill levels! Join us for a night of coding camaraderie at one of DC608's Coding Nights! Whether you're a seasoned programmer…",
-   "source": "DCG Madison",
-   "status": "cancelled",
-   "cancelReason": "No longer listed by the organizer",
-   "rsvp": {
-    "going": 3,
-    "max": 0,
-    "waitlist": 0,
-    "full": false
-   },
-   "tracks": [
-    "red"
-   ],
-   "cpe": 0,
-   "firstSeen": "2026-12-09T01:10-05:00",
-   "seq": 1,
-   "cancelledAt": "2026-12-28T23:01-05:00"
-  },
-  {
-   "id": "eac5720733c6",
-   "title": "Soldering & Electronics Free Day",
-   "start": "2026-12-28T19:30-08:00",
-   "end": "2026-12-28T21:30-08:00",
-   "allDay": false,
-   "tz": "America/Los_Angeles",
-   "venue": "Location on listing",
-   "online": false,
-   "city": "San Francisco",
-   "country": "United States",
-   "metro": "San Francisco Bay Area",
-   "state": "CA",
-   "format": "In person",
-   "cost": "Free",
-   "tags": [
-    "cyber"
-   ],
-   "kind": "Meetup",
-   "url": "https://www.meetup.com/noisebridge/events/317172035/",
-   "about": "Noisebridge Hackerspace This is a free. We'll have soldering kits for you to do. Or you can finish up your kits from previous classes or work on your own projects. This will be a lot of fun. See you there!",
-   "source": "Noisebridge Hackerspace",
-   "status": "listed",
-   "cancelReason": null,
-   "rsvp": {
-    "going": 16,
-    "max": 0,
-    "waitlist": 0,
-    "full": false
-   },
-   "tracks": [],
-   "cpe": 0,
-   "lat": 37.788,
-   "lng": -122.408,
-   "firstSeen": "2026-12-20T10:41-05:00",
-   "seq": 0
-  },
-  {
    "id": "456e7a66eb2d",
    "title": "Brooklyn NYSEC",
    "start": "2026-12-29T18:00-05:00",
@@ -1729,7 +1543,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 12,
+    "going": 13,
     "max": 0,
     "waitlist": 0,
     "full": false
@@ -1766,7 +1580,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 24,
+    "going": 26,
     "max": 0,
     "waitlist": 0,
     "full": false
@@ -1882,7 +1696,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 3,
+    "going": 4,
     "max": 0,
     "waitlist": 0,
     "full": false
@@ -1990,7 +1804,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 5,
+    "going": 6,
     "max": 0,
     "waitlist": 0,
     "full": false
@@ -2705,7 +2519,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 7,
+    "going": 9,
     "max": 10,
     "waitlist": 0,
     "full": false
@@ -2878,7 +2692,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 2,
+    "going": 3,
     "max": 0,
     "waitlist": 0,
     "full": false
@@ -3004,7 +2818,7 @@
   },
   {
    "id": "b5bfbe1064ba",
-   "title": "Breaking Models 🚨AI Security",
+   "title": "Breaking Models 🚨 How Hackers Steal an AI's System Prompt",
    "start": "2027-01-02T14:30-08:00",
    "end": "2027-01-02T16:30-08:00",
    "allDay": false,
@@ -3023,17 +2837,18 @@
    ],
    "kind": "Meetup",
    "url": "https://www.meetup.com/bay-area-ai-security-research/events/317729549/",
-   "about": "Breaking Models 🚨 AI Security Research Breaking Models 🚨 AI Security A free AI security meetup. Each session breaks down real attacks on AI models and agents: how they work, and what actually stops them. Many sessions…",
+   "about": "Breaking Models 🚨 AI Security Research Breaking Models 🚨 AI Security A free weekly AI security meetup. Each session breaks down real attacks on AI models and agents: how they work, and what actually stops them. Many…",
    "source": "Bay Area AI Security Research",
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 1,
+    "going": 2,
     "max": 0,
     "waitlist": 0,
     "full": false
    },
    "tracks": [
+    "red",
     "ai"
    ],
    "cpe": 0,
@@ -3161,47 +2976,6 @@
    "seq": 0
   },
   {
-   "id": "f26293c73641",
-   "title": "Open Hack Night",
-   "start": "2027-01-03T13:30-05:00",
-   "end": "2027-01-03T15:30-05:00",
-   "allDay": false,
-   "tz": "America/New_York",
-   "venue": "Location on listing",
-   "online": false,
-   "city": "North Brunswick",
-   "country": "United States",
-   "metro": "North Brunswick",
-   "state": "NJ",
-   "format": "In person",
-   "cost": "Check listing",
-   "tags": [
-    "ai",
-    "cyber"
-   ],
-   "kind": "Meetup",
-   "url": "https://www.meetup.com/fubarlabs/events/tpgzztykccbfb/",
-   "about": "FUBAR Labs - Hackerspace in North Brunswick, NJ Curious tinkerers, code-slingers, hardware hackers, and first-timers are all welcome at our weekly Sunday Open Hack ! Swing by our space with areas for community, 3D…",
-   "source": "FUBAR Labs (NJ hackerspace)",
-   "status": "cancelled",
-   "cancelReason": "No longer listed by the organizer",
-   "rsvp": {
-    "going": 2,
-    "max": 0,
-    "waitlist": 0,
-    "full": false
-   },
-   "tracks": [
-    "beginner",
-    "red"
-   ],
-   "lat": 40.454,
-   "lng": -74.477,
-   "firstSeen": "2026-12-13T19:36-05:00",
-   "seq": 1,
-   "cancelledAt": "2026-12-15T02:41-05:00"
-  },
-  {
    "id": "be8ba839e1e2",
    "title": "Laser Cutter Safety Training",
    "start": "2027-01-03T14:00-08:00",
@@ -3228,7 +3002,7 @@
    "rsvp": {
     "going": 4,
     "max": 4,
-    "waitlist": 3,
+    "waitlist": 4,
     "full": true
    },
    "tracks": [
@@ -3265,7 +3039,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 2,
+    "going": 3,
     "max": 0,
     "waitlist": 0,
     "full": false
@@ -3651,7 +3425,7 @@
     "max": 0,
     "waitlist": 0,
     "full": false,
-    "left": 59,
+    "left": 30,
     "near": false
    },
    "tracks": [],
@@ -3804,7 +3578,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 9,
+    "going": 10,
     "max": 100,
     "waitlist": 0,
     "full": false
@@ -3995,7 +3769,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 24,
+    "going": 25,
     "max": 0,
     "waitlist": 0,
     "full": false
@@ -4317,7 +4091,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 12,
+    "going": 13,
     "max": 40,
     "waitlist": 0,
     "full": false
@@ -4551,7 +4325,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 7,
+    "going": 8,
     "max": 0,
     "waitlist": 0,
     "full": false
@@ -4707,7 +4481,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 10,
+    "going": 11,
     "max": 35,
     "waitlist": 0,
     "full": false
@@ -5259,7 +5033,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 1,
+    "going": 2,
     "max": 20,
     "waitlist": 0,
     "full": false
@@ -5597,7 +5371,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 43,
+    "going": 45,
     "max": 200,
     "waitlist": 0,
     "full": false
@@ -5634,7 +5408,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 3,
+    "going": 5,
     "max": 0,
     "waitlist": 0,
     "full": false
@@ -5798,6 +5572,44 @@
    "lat": 39.739,
    "lng": -104.985,
    "firstSeen": "2026-11-29T13:43-05:00",
+   "seq": 0
+  },
+  {
+   "id": "e44fb5d25e4c",
+   "title": "All things software infrastructure",
+   "start": "2027-01-11T19:00-08:00",
+   "end": "2027-01-11T20:30-08:00",
+   "allDay": false,
+   "tz": "America/Los_Angeles",
+   "venue": "Location on listing",
+   "online": false,
+   "city": "San Francisco",
+   "country": "United States",
+   "metro": "San Francisco Bay Area",
+   "state": "CA",
+   "format": "In person",
+   "cost": "Check listing",
+   "tags": [
+    "cyber",
+    "it"
+   ],
+   "kind": "Meetup",
+   "url": "https://www.meetup.com/noisebridge/events/317735148/",
+   "about": "Noisebridge Hackerspace Bring a laptop if you can. Meeting format: Introductions. Background & goals/interests for the meeting. Lesson or Demo Questions & Discussion Readings & Exercises, for future meetings Find past…",
+   "source": "Noisebridge Hackerspace",
+   "status": "listed",
+   "cancelReason": null,
+   "rsvp": {
+    "going": 4,
+    "max": 0,
+    "waitlist": 0,
+    "full": false
+   },
+   "tracks": [],
+   "cpe": 0,
+   "lat": 37.788,
+   "lng": -122.408,
+   "firstSeen": "2026-12-29T13:03-05:00",
    "seq": 0
   },
   {
@@ -5982,11 +5794,7 @@
    "tracks": [],
    "cpe": 0,
    "firstSeen": "2026-12-21T14:49-05:00",
-   "seq": 1,
-   "changes": [
-    "New venue: Online"
-   ],
-   "changedAt": "2026-12-22T12:34-05:00"
+   "seq": 1
   },
   {
    "id": "cf61b0b22302",
@@ -6022,11 +5830,7 @@
    "tracks": [],
    "cpe": 0,
    "firstSeen": "2026-12-09T19:55-05:00",
-   "seq": 1,
-   "changes": [
-    "New venue: Online"
-   ],
-   "changedAt": "2026-12-22T12:34-05:00"
+   "seq": 1
   },
   {
    "id": "8af3309d1391",
@@ -6053,7 +5857,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 7,
+    "going": 8,
     "max": 0,
     "waitlist": 0,
     "full": false
@@ -6063,11 +5867,7 @@
    ],
    "cpe": 1.0,
    "firstSeen": "2026-12-09T19:55-05:00",
-   "seq": 1,
-   "changes": [
-    "New venue: Online"
-   ],
-   "changedAt": "2026-12-22T12:34-05:00"
+   "seq": 1
   },
   {
    "id": "8f98c4099d94",
@@ -6103,11 +5903,7 @@
    "tracks": [],
    "cpe": 0,
    "firstSeen": "2026-12-09T19:55-05:00",
-   "seq": 1,
-   "changes": [
-    "New venue: Online"
-   ],
-   "changedAt": "2026-12-22T12:34-05:00"
+   "seq": 1
   },
   {
    "id": "defbedd277c7",
@@ -6134,11 +5930,11 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 65,
+    "going": 68,
     "max": 0,
     "waitlist": 0,
     "full": false,
-    "left": 235,
+    "left": 232,
     "near": false
    },
    "tracks": [],
@@ -6394,11 +6190,11 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 94,
+    "going": 96,
     "max": 0,
     "waitlist": 0,
     "full": false,
-    "left": 506,
+    "left": 504,
     "near": false
    },
    "tracks": [],
@@ -6774,7 +6570,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 7,
+    "going": 8,
     "max": 0,
     "waitlist": 0,
     "full": false
@@ -6859,6 +6655,45 @@
    "lat": 28.079,
    "lng": -80.608,
    "firstSeen": "2026-12-09T19:55-05:00",
+   "seq": 0
+  },
+  {
+   "id": "68dedf6de283",
+   "title": "Gamebridge Game Development Meetup",
+   "start": "2027-01-13T19:00-08:00",
+   "end": "2027-01-13T21:00-08:00",
+   "allDay": false,
+   "tz": "America/Los_Angeles",
+   "venue": "272 Capp St",
+   "online": false,
+   "city": "San Francisco",
+   "country": "United States",
+   "metro": "San Francisco Bay Area",
+   "state": "CA",
+   "format": "In person",
+   "cost": "Free",
+   "tags": [
+    "cyber"
+   ],
+   "kind": "Meetup",
+   "url": "https://www.meetup.com/noisebridge/events/317888322/",
+   "about": "Noisebridge Hackerspace THE MEETUP IS HAPPENING IN PERSON AND ONLINE VIA STREAMING ON OUR DISCORD SERVER. ( IN THE \"Church Classroom\" CHANNEL. Learn to make games, music and art in free beginner-friendly class meetups…",
+   "source": "Noisebridge Hackerspace",
+   "status": "listed",
+   "cancelReason": null,
+   "rsvp": {
+    "going": 3,
+    "max": 0,
+    "waitlist": 0,
+    "full": false
+   },
+   "tracks": [
+    "beginner"
+   ],
+   "cpe": 0,
+   "lat": 37.788,
+   "lng": -122.408,
+   "firstSeen": "2026-12-29T13:03-05:00",
    "seq": 0
   },
   {
@@ -7212,7 +7047,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 12,
+    "going": 13,
     "max": 0,
     "waitlist": 0,
     "full": false
@@ -7252,7 +7087,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 55,
+    "going": 56,
     "max": 0,
     "waitlist": 0,
     "full": false
@@ -7946,7 +7781,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 39,
+    "going": 42,
     "max": 0,
     "waitlist": 0,
     "full": false
@@ -7980,8 +7815,8 @@
    "url": "https://www.meetup.com/hackmanhattan/events/gnbncvykccbvb/",
    "about": "Hack Manhattan Hey there! We're kicking off a bi-weekly Ethical Red Team Study Group every Saturday for anyone stoked about diving into the world of cybersecurity and red teaming. This is a chill, collaborative space…",
    "source": "Hack Manhattan",
-   "status": "listed",
-   "cancelReason": null,
+   "status": "cancelled",
+   "cancelReason": "No longer listed by the organizer",
    "rsvp": {
     "going": 1,
     "max": 20,
@@ -7995,7 +7830,8 @@
    "lat": 40.713,
    "lng": -74.006,
    "firstSeen": "2026-12-28T23:01-05:00",
-   "seq": 0
+   "seq": 1,
+   "cancelledAt": "2026-12-29T13:03-05:00"
   },
   {
    "id": "72e8c687c0e2",
@@ -8196,6 +8032,45 @@
    "cancelledAt": "2026-12-28T15:50-05:00"
   },
   {
+   "id": "816e50eedf7f",
+   "title": "Laser Cutter Safety Training",
+   "start": "2027-01-17T14:00-08:00",
+   "end": "2027-01-17T16:00-08:00",
+   "allDay": false,
+   "tz": "America/Los_Angeles",
+   "venue": "Location on listing",
+   "online": false,
+   "city": "San Francisco",
+   "country": "United States",
+   "metro": "San Francisco Bay Area",
+   "state": "CA",
+   "format": "In person",
+   "cost": "Check listing",
+   "tags": [
+    "cyber"
+   ],
+   "kind": "Meetup",
+   "url": "https://www.meetup.com/noisebridge/events/317984109/",
+   "about": "Noisebridge Hackerspace Learn how to be safe while using the laser cutter! We have a 150W, CO2 laser cutter with a 3 x 4 ft bed. This training is required to use the laser cutter because we don't want people setting our…",
+   "source": "Noisebridge Hackerspace",
+   "status": "listed",
+   "cancelReason": null,
+   "rsvp": {
+    "going": 3,
+    "max": 4,
+    "waitlist": 0,
+    "full": false
+   },
+   "tracks": [
+    "cpe"
+   ],
+   "cpe": 2.0,
+   "lat": 37.788,
+   "lng": -122.408,
+   "firstSeen": "2026-12-29T13:03-05:00",
+   "seq": 0
+  },
+  {
    "id": "04e89be4ec99",
    "title": "DC608 Coding Night",
    "start": "2027-01-18T19:30-06:00",
@@ -8277,13 +8152,13 @@
    "end": "2027-01-19T10:00-08:00",
    "allDay": false,
    "tz": "America/Los_Angeles",
-   "venue": "Location on listing",
-   "online": false,
-   "city": "Seattle",
-   "country": "United States",
-   "metro": "Seattle",
-   "state": "WA",
-   "format": "In person",
+   "venue": "Online",
+   "online": true,
+   "city": "Online",
+   "country": "Online",
+   "metro": "Online",
+   "state": "",
+   "format": "Online",
    "cost": "Free",
    "tags": [
     "ai",
@@ -8296,14 +8171,22 @@
    "source": "Seattle Business and Technology",
    "status": "listed",
    "cancelReason": null,
+   "rsvp": {
+    "going": 2,
+    "max": 0,
+    "waitlist": 0,
+    "full": false
+   },
    "tracks": [
     "cloud"
    ],
    "cpe": 0,
-   "lat": 47.604,
-   "lng": -122.33,
    "firstSeen": "2026-12-24T20:50-05:00",
-   "seq": 0
+   "seq": 1,
+   "changes": [
+    "New venue: Online"
+   ],
+   "changedAt": "2026-12-29T13:03-05:00"
   },
   {
    "id": "6b47907c2677",
@@ -8312,13 +8195,13 @@
    "end": "2027-01-19T11:00-05:00",
    "allDay": false,
    "tz": "America/New_York",
-   "venue": "Location on listing",
-   "online": false,
-   "city": "Tampa",
-   "country": "United States",
-   "metro": "Tampa",
-   "state": "FL",
-   "format": "In person",
+   "venue": "Online",
+   "online": true,
+   "city": "Online",
+   "country": "Online",
+   "metro": "Online",
+   "state": "",
+   "format": "Online",
    "cost": "Check listing",
    "tags": [
     "ai",
@@ -8330,15 +8213,23 @@
    "source": "Tampa Cybersecurity Training",
    "status": "listed",
    "cancelReason": null,
+   "rsvp": {
+    "going": 8,
+    "max": 0,
+    "waitlist": 0,
+    "full": false
+   },
    "tracks": [
     "cpe",
     "beginner"
    ],
    "cpe": 1.0,
-   "lat": 27.945,
-   "lng": -82.458,
    "firstSeen": "2026-12-09T19:55-05:00",
-   "seq": 0
+   "seq": 1,
+   "changes": [
+    "New venue: Online"
+   ],
+   "changedAt": "2026-12-29T13:03-05:00"
   },
   {
    "id": "cacd43185bd9",
@@ -8347,13 +8238,13 @@
    "end": "2027-01-19T13:00-05:00",
    "allDay": false,
    "tz": "America/New_York",
-   "venue": "Location on listing",
-   "online": false,
-   "city": "New York",
-   "country": "United States",
-   "metro": "New York area",
-   "state": "NY",
-   "format": "In person",
+   "venue": "Online",
+   "online": true,
+   "city": "Online",
+   "country": "Online",
+   "metro": "Online",
+   "state": "",
+   "format": "Online",
    "cost": "Check listing",
    "tags": [
     "ai",
@@ -8365,12 +8256,20 @@
    "source": "Microsoft Reactor New York",
    "status": "listed",
    "cancelReason": null,
+   "rsvp": {
+    "going": 6,
+    "max": 0,
+    "waitlist": 0,
+    "full": false
+   },
    "tracks": [],
    "cpe": 0,
-   "lat": 40.713,
-   "lng": -74.006,
    "firstSeen": "2026-12-15T23:45-05:00",
-   "seq": 0
+   "seq": 1,
+   "changes": [
+    "New venue: Online"
+   ],
+   "changedAt": "2026-12-29T13:03-05:00"
   },
   {
    "id": "03d541b04294",
@@ -8379,13 +8278,13 @@
    "end": "2027-01-19T13:00-05:00",
    "allDay": false,
    "tz": "America/New_York",
-   "venue": "Location on listing",
-   "online": false,
-   "city": "Iselin",
-   "country": "United States",
-   "metro": "New York area",
-   "state": "NJ",
-   "format": "In person",
+   "venue": "Online",
+   "online": true,
+   "city": "Online",
+   "country": "Online",
+   "metro": "Online",
+   "state": "",
+   "format": "Online",
    "cost": "Free",
    "tags": [
     "ai",
@@ -8398,14 +8297,22 @@
    "source": "NJ Business and Tech",
    "status": "listed",
    "cancelReason": null,
+   "rsvp": {
+    "going": 1,
+    "max": 0,
+    "waitlist": 0,
+    "full": false
+   },
    "tracks": [
     "cloud"
    ],
    "cpe": 0,
-   "lat": 40.572,
-   "lng": -74.316,
    "firstSeen": "2026-12-24T20:50-05:00",
-   "seq": 0
+   "seq": 1,
+   "changes": [
+    "New venue: Online"
+   ],
+   "changedAt": "2026-12-29T13:03-05:00"
   },
   {
    "id": "b169ed15e856",
@@ -8448,13 +8355,13 @@
    "end": "2027-01-19T14:30-05:00",
    "allDay": false,
    "tz": "America/New_York",
-   "venue": "Location on listing",
-   "online": false,
-   "city": "New York",
-   "country": "United States",
-   "metro": "New York area",
-   "state": "NY",
-   "format": "In person",
+   "venue": "Online",
+   "online": true,
+   "city": "Online",
+   "country": "Online",
+   "metro": "Online",
+   "state": "",
+   "format": "Online",
    "cost": "Check listing",
    "tags": [
     "ai",
@@ -8466,12 +8373,20 @@
    "source": "Microsoft Reactor New York",
    "status": "listed",
    "cancelReason": null,
+   "rsvp": {
+    "going": 11,
+    "max": 0,
+    "waitlist": 0,
+    "full": false
+   },
    "tracks": [],
    "cpe": 0,
-   "lat": 40.713,
-   "lng": -74.006,
    "firstSeen": "2026-12-15T23:45-05:00",
-   "seq": 0
+   "seq": 1,
+   "changes": [
+    "New venue: Online"
+   ],
+   "changedAt": "2026-12-29T13:03-05:00"
   },
   {
    "id": "89f296b903dd",
@@ -8989,11 +8904,7 @@
    "lat": 50.827,
    "lng": 4.4,
    "firstSeen": "2026-12-09T19:55-05:00",
-   "seq": 1,
-   "changes": [
-    "New venue: Betacowork"
-   ],
-   "changedAt": "2026-12-22T12:34-05:00"
+   "seq": 1
   },
   {
    "id": "d5f51ba8d997",
@@ -9124,15 +9035,18 @@
    "url": "https://www.meetup.com/hackmanhattan/events/317888380/",
    "about": "Hack Manhattan Come bring your broken items in need of some TLC to Hack Manhattan for this month's session of the Fixers' Collective. All are welcome, whether you have something to fix or just want to observe and watch.…",
    "source": "Hack Manhattan",
-   "status": "cancelled",
-   "cancelReason": "No longer listed by the organizer",
+   "status": "listed",
+   "cancelReason": null,
    "tracks": [],
    "cpe": 0,
    "lat": 40.713,
    "lng": -74.006,
    "firstSeen": "2026-12-25T12:15-05:00",
-   "seq": 1,
-   "cancelledAt": "2026-12-28T23:01-05:00"
+   "seq": 2,
+   "changes": [
+    "Back on after being cancelled"
+   ],
+   "changedAt": "2026-12-29T13:03-05:00"
   },
   {
    "id": "88a2cbe185ec",
@@ -9238,6 +9152,40 @@
    "lat": -1.289,
    "lng": 36.817,
    "firstSeen": "2026-12-08T16:57-05:00",
+   "seq": 0
+  },
+  {
+   "id": "isacaba170b45a",
+   "title": "January Chapter Meeting",
+   "start": "2027-01-21T12:00:00-05:00",
+   "end": "2027-01-21T14:00:00-05:00",
+   "allDay": false,
+   "tz": "America/New_York",
+   "venue": "Location on listing",
+   "online": false,
+   "city": "Cleveland",
+   "country": "United States",
+   "metro": "Cleveland",
+   "state": "OH",
+   "format": "In person",
+   "cost": "Check listing",
+   "tags": [
+    "cyber"
+   ],
+   "kind": "Meetup",
+   "url": "https://engage.isaca.org/northeastohiochapter/events/eventdescription?CalendarEventKey=866abed2-cc1d-4a2a-98e5-01a2c1e8ff2d&CommunityKey=e2bd4614-107c-4e74-9276-88f57898591f&Home=%2fnortheastohiochapter%2fevents%2fcalendar",
+   "about": "ISACA Northeast Ohio Chapter event. ISACA chapters are where GRC, audit and risk people meet; most offer CPEs.",
+   "source": "ISACA Northeast Ohio Chapter",
+   "status": "listed",
+   "cancelReason": null,
+   "tracks": [
+    "cpe",
+    "grc"
+   ],
+   "cpe": 2.0,
+   "lat": 41.5,
+   "lng": -81.694,
+   "firstSeen": "2026-12-29T13:03-05:00",
    "seq": 0
   },
   {
@@ -10014,7 +9962,7 @@
     "ai"
    ],
    "kind": "Meetup",
-   "url": "https://luma.com/aic-dc-1-21",
+   "url": "https://luma.com/genai-collective",
    "about": "Address: Johns Hopkins University Bloomberg Center Washington, DC United States",
    "source": "The AI Collective",
    "status": "listed",
@@ -10501,7 +10449,7 @@
     "max": 0,
     "waitlist": 0,
     "full": false,
-    "left": 993,
+    "left": 991,
     "near": false
    },
    "tracks": [],
@@ -11296,14 +11244,15 @@
    "url": "https://luma.com/genai-collective",
    "about": "Address: Atlassian Mountain View, California United States",
    "source": "The AI Collective",
-   "status": "listed",
-   "cancelReason": null,
+   "status": "cancelled",
+   "cancelReason": "No longer listed by the organizer",
    "tracks": [],
    "cpe": 0,
    "lat": 37.389,
    "lng": -122.083,
    "firstSeen": "2026-12-28T23:01-05:00",
-   "seq": 0
+   "seq": 1,
+   "cancelledAt": "2026-12-29T13:03-05:00"
   },
   {
    "id": "isaca6cfdfaf15",
@@ -13345,11 +13294,11 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 23,
+    "going": 25,
     "max": 0,
     "waitlist": 0,
     "full": false,
-    "left": 577,
+    "left": 575,
     "near": false
    },
    "tracks": [],
