@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Lineup//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:bbb5f9764f45@the-lineup
+DTSTAMP:20261229T040336Z
+SEQUENCE:0
+DTSTART:20270108T003000Z
+DTEND:20270108T023000Z
+SUMMARY:Safety in Numbers
+LOCATION:Location on listing\, Madison\, United States
+DESCRIPTION:DC608 Join us for our monthly meetup! This month's speaker is Evelyn and she will presenting her talk Safety in numbers - resilient communities through peer to peer networks and cryptography. How can we reimagine the… https://www.meetup.com/dc608madison/events/317992581/
+STATUS:CONFIRMED
+URL:https://www.meetup.com/dc608madison/events/317992581/
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Tomorrow
+END:VALARM
+END:VEVENT
+END:VCALENDAR

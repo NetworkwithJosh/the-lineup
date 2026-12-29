@@ -5,13 +5,13 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:e95c56124a91@the-lineup
-DTSTAMP:20261228T205504Z
+DTSTAMP:20261229T040336Z
 SEQUENCE:0
 DTSTART:20270113T000000Z
 DTEND:20270113T020000Z
-SUMMARY:2027 Kickoff!
+SUMMARY:AI Ate My Encyption (maybe)
 LOCATION:Location on listing\, Philadelphia\, United States
-DESCRIPTION:OWASP Philadelphia Chapter After a little hiatus. we're coming back for 2027. Our first meeting will be Tuesday\, January 12\, 2027 at Reclaimer's Hall and will feature an exciting talk from one of our local members.… https://www.meetup.com/owasp-philadelphia-chapter/events/317787824/
+DESCRIPTION:OWASP Philadelphia Chapter After a little hiatus. we're coming back for 2027. Our first meeting will be Tuesday\, January 12\, 2027 at Reclaimer's Hall and will feature an exciting talk from one of our local members… https://www.meetup.com/owasp-philadelphia-chapter/events/317787824/
 STATUS:CONFIRMED
 URL:https://www.meetup.com/owasp-philadelphia-chapter/events/317787824/
 BEGIN:VALARM

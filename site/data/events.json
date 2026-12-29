@@ -1,13 +1,13 @@
 {
- "generatedAt": "2026-12-28T15:50-05:00",
+ "generatedAt": "2026-12-28T23:01-05:00",
  "baselineAt": "2026-11-25T12:56-05:00",
  "scraperVersion": "2.6",
  "windowDays": 180,
- "count": 608,
+ "count": 619,
  "changes": {
-  "new": 96,
+  "new": 107,
   "updated": 17,
-  "cancelled": 24
+  "cancelled": 28
  },
  "sources": [
   {
@@ -816,7 +816,7 @@
   {
    "source": "FUBAR Labs (NJ hackerspace)",
    "ok": true,
-   "events": 6
+   "events": 7
   },
   {
    "source": "New Jersey Linux User Group",
@@ -1156,7 +1156,7 @@
   {
    "source": "San Diego Cyber Group",
    "ok": true,
-   "events": 0
+   "events": 1
   },
   {
    "source": "San Francisco Startup Pitch and Networking",
@@ -1276,17 +1276,17 @@
   {
    "source": "The AI Collective",
    "ok": true,
-   "events": 6
+   "events": 7
   },
   {
    "source": "NY AI Engineers",
    "ok": true,
-   "events": 0
+   "events": 4
   },
   {
    "source": "SF AI Engineers",
    "ok": true,
-   "events": 0
+   "events": 4
   },
   {
    "source": "AI Builders",
@@ -1351,7 +1351,8 @@
   {
    "source": "Eventbrite",
    "ok": true,
-   "events": 30
+   "events": 29,
+   "note": "search failed for AL/Huntsville, AL/Birmingham, AZ/Phoenix, AZ/Tucson, CO/Denver, CO/Colorado Springs, DC/Washington, FL/Miami, FL/Tampa, HI/Honolulu, ID/Boise, IN/Indianapolis, KY/Louisville, KY/Lexington, MA/Boston, ME/Portland, MN/Minneapolis, MS/Jackson, NC/Charlotte, NC/Raleigh, NE/Omaha, NE/Lincoln, NJ/Newark, NJ/Princeton, NV/Las Vegas, NV/Reno, OH/Columbus, OH/Cleveland, OR/Portland, RI/Providence, SD/Sioux Falls, TX/Austin, TX/Dallas, VA/Arlington, VA/Richmond, WA/Seattle, WV/Charleston"
   }
  ],
  "events": [
@@ -1546,8 +1547,8 @@
    "url": "https://www.meetup.com/hackmanhattan/events/317985381/",
    "about": "Hack Manhattan THIS READING On Monday, December 28, 2026, we will continue reading Three Men In A Boat (not to mention the dog) , by Jerome K, Jerome. It is a comic novel first published in 1889. It has never been out…",
    "source": "Hack Manhattan",
-   "status": "listed",
-   "cancelReason": null,
+   "status": "cancelled",
+   "cancelReason": "No longer listed by the organizer",
    "rsvp": {
     "going": 3,
     "max": 14,
@@ -1557,7 +1558,8 @@
    "tracks": [],
    "cpe": 0,
    "firstSeen": "2026-12-28T15:50-05:00",
-   "seq": 0
+   "seq": 1,
+   "cancelledAt": "2026-12-28T23:01-05:00"
   },
   {
    "id": "7e14674872d7",
@@ -1585,7 +1587,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 8,
+    "going": 10,
     "max": 0,
     "waitlist": 0,
     "full": false
@@ -1619,8 +1621,8 @@
    "url": "https://www.meetup.com/dc608madison/events/317756490/",
    "about": "DC608 Join the event on our Discord! Attention coding enthusiasts and tech aficionados of all skill levels! Join us for a night of coding camaraderie at one of DC608's Coding Nights! Whether you're a seasoned programmer…",
    "source": "DCG Madison",
-   "status": "listed",
-   "cancelReason": null,
+   "status": "cancelled",
+   "cancelReason": "No longer listed by the organizer",
    "rsvp": {
     "going": 3,
     "max": 0,
@@ -1632,7 +1634,8 @@
    ],
    "cpe": 0,
    "firstSeen": "2026-12-09T01:10-05:00",
-   "seq": 0
+   "seq": 1,
+   "cancelledAt": "2026-12-28T23:01-05:00"
   },
   {
    "id": "eac5720733c6",
@@ -1659,7 +1662,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 15,
+    "going": 16,
     "max": 0,
     "waitlist": 0,
     "full": false
@@ -1726,7 +1729,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 11,
+    "going": 12,
     "max": 0,
     "waitlist": 0,
     "full": false
@@ -1763,7 +1766,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 22,
+    "going": 24,
     "max": 0,
     "waitlist": 0,
     "full": false
@@ -1800,10 +1803,10 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 9,
+    "going": 10,
     "max": 10,
     "waitlist": 0,
-    "full": false
+    "full": true
    },
    "tracks": [
     "cpe",
@@ -1987,7 +1990,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 2,
+    "going": 5,
     "max": 0,
     "waitlist": 0,
     "full": false
@@ -3760,7 +3763,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 5,
+    "going": 6,
     "max": 0,
     "waitlist": 0,
     "full": false
@@ -3992,7 +3995,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 22,
+    "going": 24,
     "max": 0,
     "waitlist": 0,
     "full": false
@@ -4314,7 +4317,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 11,
+    "going": 12,
     "max": 40,
     "waitlist": 0,
     "full": false
@@ -4524,6 +4527,46 @@
    "cancelledAt": "2026-12-18T19:54-05:00"
   },
   {
+   "id": "bbb5f9764f45",
+   "title": "Safety in Numbers",
+   "start": "2027-01-07T18:30-06:00",
+   "end": "2027-01-07T20:30-06:00",
+   "allDay": false,
+   "tz": "America/Chicago",
+   "venue": "Location on listing",
+   "online": false,
+   "city": "Madison",
+   "country": "United States",
+   "metro": "Madison",
+   "state": "WI",
+   "format": "In person",
+   "cost": "Check listing",
+   "tags": [
+    "cyber"
+   ],
+   "kind": "Meetup",
+   "url": "https://www.meetup.com/dc608madison/events/317992581/",
+   "about": "DC608 Join us for our monthly meetup! This month's speaker is Evelyn and she will presenting her talk Safety in numbers - resilient communities through peer to peer networks and cryptography. How can we reimagine the…",
+   "source": "DCG Madison",
+   "status": "listed",
+   "cancelReason": null,
+   "rsvp": {
+    "going": 7,
+    "max": 0,
+    "waitlist": 0,
+    "full": false
+   },
+   "tracks": [
+    "cpe",
+    "red"
+   ],
+   "cpe": 2.0,
+   "lat": 43.075,
+   "lng": -89.384,
+   "firstSeen": "2026-12-28T23:01-05:00",
+   "seq": 0
+  },
+  {
    "id": "03a42904edad",
    "title": "Hack Manhattan Open House",
    "start": "2027-01-07T19:00-05:00",
@@ -4664,7 +4707,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 9,
+    "going": 10,
     "max": 35,
     "waitlist": 0,
     "full": false
@@ -4880,14 +4923,14 @@
     "cpe"
    ],
    "cpe": 1.5,
-   "lat": 38.194,
-   "lng": -85.564,
-   "firstSeen": "2026-12-12T15:07-05:00",
-   "seq": 2,
    "changes": [
     "Back on after being cancelled"
    ],
-   "changedAt": "2026-12-28T15:50-05:00"
+   "changedAt": "2026-12-28T15:50-05:00",
+   "lat": 38.194,
+   "lng": -85.564,
+   "firstSeen": "2026-12-12T15:07-05:00",
+   "seq": 2
   },
   {
    "id": "f0387e2ab40e",
@@ -4916,7 +4959,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 7,
+    "going": 8,
     "max": 0,
     "waitlist": 0,
     "full": false
@@ -5192,6 +5235,45 @@
    "seq": 0
   },
   {
+   "id": "4ae1c9768fc2",
+   "title": "NYC Red Team Study Group!",
+   "start": "2027-01-09T18:00-05:00",
+   "end": "2027-01-09T19:00-05:00",
+   "allDay": false,
+   "tz": "America/New_York",
+   "venue": "Location on listing",
+   "online": false,
+   "city": "New York",
+   "country": "United States",
+   "metro": "New York area",
+   "state": "NY",
+   "format": "In person",
+   "cost": "Check listing",
+   "tags": [
+    "cyber"
+   ],
+   "kind": "Meetup",
+   "url": "https://www.meetup.com/hackmanhattan/events/318001055/",
+   "about": "Hack Manhattan Hey there! We're kicking off a bi-weekly Ethical Red Team Study Group every Saturday for anyone stoked about diving into the world of cybersecurity and red teaming. This is a chill, collaborative space…",
+   "source": "Hack Manhattan",
+   "status": "listed",
+   "cancelReason": null,
+   "rsvp": {
+    "going": 1,
+    "max": 20,
+    "waitlist": 0,
+    "full": false
+   },
+   "tracks": [
+    "red"
+   ],
+   "cpe": 0,
+   "lat": 40.713,
+   "lng": -74.006,
+   "firstSeen": "2026-12-28T23:01-05:00",
+   "seq": 0
+  },
+  {
    "id": "cd3973aafdb9",
    "title": "First Discussion at Cafe Intermezzo (Dunwoody): The Apple FBI iPhone case",
    "start": "2027-01-10T09:30-05:00",
@@ -5389,6 +5471,46 @@
    "seq": 0
   },
   {
+   "id": "8b523f1173f7",
+   "title": "Locksport Workshop",
+   "start": "2027-01-10T19:00-05:00",
+   "end": "2027-01-10T20:30-05:00",
+   "allDay": false,
+   "tz": "America/New_York",
+   "venue": "Location on listing",
+   "online": false,
+   "city": "New York",
+   "country": "United States",
+   "metro": "New York area",
+   "state": "NY",
+   "format": "In person",
+   "cost": "Check listing",
+   "tags": [
+    "cyber"
+   ],
+   "kind": "Meetup",
+   "url": "https://www.meetup.com/hackmanhattan/events/318000742/",
+   "about": "Hack Manhattan A lockpicking workshop with tools provided from The Open Organisation Of Lockpickers, or TOOOL. Taught by a member at Hack Manhattan.",
+   "source": "Hack Manhattan",
+   "status": "listed",
+   "cancelReason": null,
+   "rsvp": {
+    "going": 2,
+    "max": 9,
+    "waitlist": 0,
+    "full": false
+   },
+   "tracks": [
+    "cpe",
+    "red"
+   ],
+   "cpe": 1.5,
+   "lat": 40.713,
+   "lng": -74.006,
+   "firstSeen": "2026-12-28T23:01-05:00",
+   "seq": 0
+  },
+  {
    "id": "a1d9412a9980",
    "title": "M365 Con",
    "start": "2027-01-11",
@@ -5475,7 +5597,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 42,
+    "going": 43,
     "max": 200,
     "waitlist": 0,
     "full": false
@@ -5512,7 +5634,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 2,
+    "going": 3,
     "max": 0,
     "waitlist": 0,
     "full": false
@@ -5549,7 +5671,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 21,
+    "going": 23,
     "max": 85,
     "waitlist": 0,
     "full": false
@@ -5704,7 +5826,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 15,
+    "going": 16,
     "max": 0,
     "waitlist": 0,
     "full": false
@@ -5751,11 +5873,7 @@
    ],
    "cpe": 0,
    "firstSeen": "2026-12-21T14:49-05:00",
-   "seq": 1,
-   "changes": [
-    "New venue: Online"
-   ],
-   "changedAt": "2026-12-21T21:52-05:00"
+   "seq": 1
   },
   {
    "id": "8dd1f53a9076",
@@ -6016,11 +6134,11 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 64,
+    "going": 65,
     "max": 0,
     "waitlist": 0,
     "full": false,
-    "left": 236,
+    "left": 235,
     "near": false
    },
    "tracks": [],
@@ -6134,7 +6252,7 @@
   },
   {
    "id": "e95c56124a91",
-   "title": "2027 Kickoff!",
+   "title": "AI Ate My Encyption (maybe)",
    "start": "2027-01-12T19:00-05:00",
    "end": "2027-01-12T21:00-05:00",
    "allDay": false,
@@ -6153,7 +6271,7 @@
    ],
    "kind": "Meetup",
    "url": "https://www.meetup.com/owasp-philadelphia-chapter/events/317787824/",
-   "about": "OWASP Philadelphia Chapter After a little hiatus. we're coming back for 2027. Our first meeting will be Tuesday, January 12, 2027 at Reclaimer's Hall and will feature an exciting talk from one of our local members.…",
+   "about": "OWASP Philadelphia Chapter After a little hiatus. we're coming back for 2027. Our first meeting will be Tuesday, January 12, 2027 at Reclaimer's Hall and will feature an exciting talk from one of our local members…",
    "source": "OWASP Philadelphia",
    "status": "listed",
    "cancelReason": null,
@@ -6276,11 +6394,11 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 92,
+    "going": 94,
     "max": 0,
     "waitlist": 0,
     "full": false,
-    "left": 508,
+    "left": 506,
     "near": false
    },
    "tracks": [],
@@ -6632,6 +6750,43 @@
    "seq": 0
   },
   {
+   "id": "449cbe2cda5b",
+   "title": "San Diego NORTH COUNTY Cyber Meetup (NEW LOCATION-January 2027)",
+   "start": "2027-01-13T17:00-08:00",
+   "end": "2027-01-13T19:00-08:00",
+   "allDay": false,
+   "tz": "America/Los_Angeles",
+   "venue": "Location on listing",
+   "online": false,
+   "city": "San Diego",
+   "country": "United States",
+   "metro": "San Diego",
+   "state": "CA",
+   "format": "In person",
+   "cost": "Check listing",
+   "tags": [
+    "cyber"
+   ],
+   "kind": "Meetup",
+   "url": "https://www.meetup.com/san-diego-cyber-meetup/events/317998374/",
+   "about": "San Diego Cyber Group This is a satellite meetup in North County. NOTE, we have MOVED to Pure Project in Vista. We'll meet outside (if the weather is clear). If you live in North County San Diego and you work in cyber…",
+   "source": "San Diego Cyber Group",
+   "status": "listed",
+   "cancelReason": null,
+   "rsvp": {
+    "going": 7,
+    "max": 0,
+    "waitlist": 0,
+    "full": false
+   },
+   "tracks": [],
+   "cpe": 0,
+   "lat": 32.716,
+   "lng": -117.164,
+   "firstSeen": "2026-12-28T23:01-05:00",
+   "seq": 0
+  },
+  {
    "id": "1407b2a17057",
    "title": "IT And Cyber Meetup- Sponsored by NICE & Bridgepointe",
    "start": "2027-01-13T18:00-08:00",
@@ -6694,7 +6849,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 5,
+    "going": 6,
     "max": 0,
     "waitlist": 0,
     "full": false
@@ -7097,7 +7252,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 51,
+    "going": 55,
     "max": 0,
     "waitlist": 0,
     "full": false
@@ -7329,7 +7484,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 1,
+    "going": 2,
     "max": 0,
     "waitlist": 0,
     "full": false
@@ -7791,7 +7946,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 36,
+    "going": 39,
     "max": 0,
     "waitlist": 0,
     "full": false
@@ -7801,6 +7956,45 @@
    "lat": 40.736,
    "lng": -74.172,
    "firstSeen": "2026-12-13T04:17-05:00",
+   "seq": 0
+  },
+  {
+   "id": "c2fa20a760d7",
+   "title": "NYC Red Team Study Group!",
+   "start": "2027-01-16T18:00-05:00",
+   "end": "2027-01-16T19:00-05:00",
+   "allDay": false,
+   "tz": "America/New_York",
+   "venue": "Location on listing",
+   "online": false,
+   "city": "New York",
+   "country": "United States",
+   "metro": "New York area",
+   "state": "NY",
+   "format": "In person",
+   "cost": "Check listing",
+   "tags": [
+    "cyber"
+   ],
+   "kind": "Meetup",
+   "url": "https://www.meetup.com/hackmanhattan/events/gnbncvykccbvb/",
+   "about": "Hack Manhattan Hey there! We're kicking off a bi-weekly Ethical Red Team Study Group every Saturday for anyone stoked about diving into the world of cybersecurity and red teaming. This is a chill, collaborative space…",
+   "source": "Hack Manhattan",
+   "status": "listed",
+   "cancelReason": null,
+   "rsvp": {
+    "going": 1,
+    "max": 20,
+    "waitlist": 0,
+    "full": false
+   },
+   "tracks": [
+    "red"
+   ],
+   "cpe": 0,
+   "lat": 40.713,
+   "lng": -74.006,
+   "firstSeen": "2026-12-28T23:01-05:00",
    "seq": 0
   },
   {
@@ -8008,13 +8202,13 @@
    "end": "2027-01-18T20:30-06:00",
    "allDay": false,
    "tz": "America/Chicago",
-   "venue": "Location on listing",
-   "online": false,
-   "city": "Madison",
-   "country": "United States",
-   "metro": "Madison",
-   "state": "WI",
-   "format": "In person",
+   "venue": "Online",
+   "online": true,
+   "city": "Online",
+   "country": "Online",
+   "metro": "Online",
+   "state": "",
+   "format": "Online",
    "cost": "Check listing",
    "tags": [
     "cyber"
@@ -8025,14 +8219,22 @@
    "source": "DCG Madison",
    "status": "listed",
    "cancelReason": null,
+   "rsvp": {
+    "going": 2,
+    "max": 0,
+    "waitlist": 0,
+    "full": false
+   },
    "tracks": [
     "red"
    ],
    "cpe": 0,
-   "lat": 43.075,
-   "lng": -89.384,
    "firstSeen": "2026-12-21T14:49-05:00",
-   "seq": 0
+   "seq": 1,
+   "changes": [
+    "New venue: Online"
+   ],
+   "changedAt": "2026-12-28T23:01-05:00"
   },
   {
    "id": "4ec284774b5e",
@@ -8922,14 +9124,15 @@
    "url": "https://www.meetup.com/hackmanhattan/events/317888380/",
    "about": "Hack Manhattan Come bring your broken items in need of some TLC to Hack Manhattan for this month's session of the Fixers' Collective. All are welcome, whether you have something to fix or just want to observe and watch.…",
    "source": "Hack Manhattan",
-   "status": "listed",
-   "cancelReason": null,
+   "status": "cancelled",
+   "cancelReason": "No longer listed by the organizer",
    "tracks": [],
    "cpe": 0,
    "lat": 40.713,
    "lng": -74.006,
    "firstSeen": "2026-12-25T12:15-05:00",
-   "seq": 0
+   "seq": 1,
+   "cancelledAt": "2026-12-28T23:01-05:00"
   },
   {
    "id": "88a2cbe185ec",
@@ -9105,14 +9308,14 @@
     "beginner"
    ],
    "cpe": 6.0,
-   "lat": 45.084,
-   "lng": -93.259,
-   "firstSeen": "2026-12-22T12:34-05:00",
-   "seq": 2,
    "changes": [
     "Back on after being cancelled"
    ],
-   "changedAt": "2026-12-25T12:15-05:00"
+   "changedAt": "2026-12-25T12:15-05:00",
+   "lat": 45.084,
+   "lng": -93.259,
+   "firstSeen": "2026-12-22T12:34-05:00",
+   "seq": 2
   },
   {
    "id": "365058b97122",
@@ -9647,14 +9850,15 @@
    "url": "https://www.meetup.com/hackmanhattan/events/jzzxktykccbcc/",
    "about": "Hack Manhattan Bring your latest project and connect with local makers, creators, artists and more and learn about starting your own maker journey! Whether it's woodworking or electronics, programming or craftwork, Hack…",
    "source": "Hack Manhattan",
-   "status": "listed",
-   "cancelReason": null,
+   "status": "cancelled",
+   "cancelReason": "No longer listed by the organizer",
    "tracks": [],
    "cpe": 0,
    "lat": 40.713,
    "lng": -74.006,
    "firstSeen": "2026-12-26T20:01-05:00",
-   "seq": 0
+   "seq": 1,
+   "cancelledAt": "2026-12-28T23:01-05:00"
   },
   {
    "id": "945c05eb20c8",
@@ -9687,6 +9891,37 @@
    "lat": 40.76,
    "lng": -111.887,
    "firstSeen": "2026-11-26T18:15-05:00",
+   "seq": 0
+  },
+  {
+   "id": "ae48adf23ee5",
+   "title": "Open Hack Night",
+   "start": "2027-01-21T19:30-05:00",
+   "end": "2027-01-21T21:00-05:00",
+   "allDay": false,
+   "tz": "America/New_York",
+   "venue": "Location on listing",
+   "online": false,
+   "city": "North Brunswick",
+   "country": "United States",
+   "metro": "North Brunswick",
+   "state": "NJ",
+   "format": "In person",
+   "cost": "Check listing",
+   "tags": [
+    "cyber"
+   ],
+   "kind": "Meetup",
+   "url": "https://www.meetup.com/fubarlabs/events/xmspltykccbcc/",
+   "about": "FUBAR Labs - Hackerspace in North Brunswick, NJ We are now in our new space at 1510 Jersey Ave. Drop by to see the new space, help out or just to say hi. The first open hack of the month is our monthly member meeting.…",
+   "source": "FUBAR Labs (NJ hackerspace)",
+   "status": "listed",
+   "cancelReason": null,
+   "tracks": [],
+   "cpe": 0,
+   "lat": 40.454,
+   "lng": -74.477,
+   "firstSeen": "2026-12-28T23:01-05:00",
    "seq": 0
   },
   {
@@ -10266,7 +10501,7 @@
     "max": 0,
     "waitlist": 0,
     "full": false,
-    "left": 994,
+    "left": 993,
     "near": false
    },
    "tracks": [],
@@ -10795,6 +11030,43 @@
    "cancelledAt": "2026-12-26T11:27-05:00"
   },
   {
+   "id": "31f07beb8414",
+   "title": "Fonzi's Dev Bowl",
+   "start": "2027-01-28T02:30+00:00",
+   "end": "2027-01-28T04:30+00:00",
+   "allDay": false,
+   "tz": null,
+   "venue": "Location on listing",
+   "online": false,
+   "city": "Location on listing",
+   "country": "Unknown",
+   "metro": "",
+   "state": "",
+   "format": "In person",
+   "cost": "Check listing",
+   "tags": [
+    "ai"
+   ],
+   "kind": "Meetup",
+   "url": "https://luma.com/event/evt-MN4y9OPigex8UrD",
+   "about": "Address: Check event page for more details.",
+   "source": "SF AI Engineers",
+   "status": "listed",
+   "cancelReason": null,
+   "rsvp": {
+    "going": 0,
+    "max": 0,
+    "waitlist": 0,
+    "full": false,
+    "left": null,
+    "near": false
+   },
+   "tracks": [],
+   "cpe": 0,
+   "firstSeen": "2026-12-28T23:01-05:00",
+   "seq": 0
+  },
+  {
    "id": "022102667fa9",
    "title": "Webinar | Near Real-Time Entity Risk Alerting at Scale in Google SecOps",
    "start": "2027-01-28T13:00+00:00",
@@ -10963,6 +11235,74 @@
    "lat": 40.441,
    "lng": -80.003,
    "firstSeen": "2026-12-04T05:49-05:00",
+   "seq": 0
+  },
+  {
+   "id": "ede5c4fa7c9a",
+   "title": "Fonzi's Game Night",
+   "start": "2027-01-29T00:00+00:00",
+   "end": "2027-01-29T04:00+00:00",
+   "allDay": false,
+   "tz": null,
+   "venue": "Location on listing",
+   "online": false,
+   "city": "Location on listing",
+   "country": "Unknown",
+   "metro": "",
+   "state": "",
+   "format": "In person",
+   "cost": "Check listing",
+   "tags": [
+    "ai"
+   ],
+   "kind": "Meetup",
+   "url": "https://luma.com/event/evt-Y9uvGPmmtgUtIQG",
+   "about": "Address: Check event page for more details.",
+   "source": "NY AI Engineers",
+   "status": "listed",
+   "cancelReason": null,
+   "rsvp": {
+    "going": 0,
+    "max": 0,
+    "waitlist": 0,
+    "full": false,
+    "left": null,
+    "near": false
+   },
+   "tracks": [],
+   "cpe": 0,
+   "firstSeen": "2026-12-28T23:01-05:00",
+   "seq": 0
+  },
+  {
+   "id": "6b39e59b16fa",
+   "title": "SF Demo Night 🚀 (w. The AI Collective & Atlassian)",
+   "start": "2027-01-29T01:30+00:00",
+   "end": "2027-01-29T04:30+00:00",
+   "allDay": false,
+   "tz": null,
+   "venue": "Atlassian",
+   "online": false,
+   "city": "Mountain View",
+   "country": "United States",
+   "metro": "San Francisco Bay Area",
+   "state": "CA",
+   "format": "In person",
+   "cost": "Check listing",
+   "tags": [
+    "ai"
+   ],
+   "kind": "Meetup",
+   "url": "https://luma.com/genai-collective",
+   "about": "Address: Atlassian Mountain View, California United States",
+   "source": "The AI Collective",
+   "status": "listed",
+   "cancelReason": null,
+   "tracks": [],
+   "cpe": 0,
+   "lat": 37.389,
+   "lng": -122.083,
+   "firstSeen": "2026-12-28T23:01-05:00",
    "seq": 0
   },
   {
@@ -12928,11 +13268,11 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 13,
+    "going": 14,
     "max": 0,
     "waitlist": 0,
     "full": false,
-    "left": 287,
+    "left": 286,
     "near": false
    },
    "tracks": [],
@@ -15125,6 +15465,80 @@
    "seq": 0
   },
   {
+   "id": "049be9b3637a",
+   "title": "Fonzi's Devs & Drinks",
+   "start": "2027-02-25T23:30+00:00",
+   "end": "2027-02-26T01:30+00:00",
+   "allDay": false,
+   "tz": null,
+   "venue": "Location on listing",
+   "online": false,
+   "city": "Location on listing",
+   "country": "Unknown",
+   "metro": "",
+   "state": "",
+   "format": "In person",
+   "cost": "Check listing",
+   "tags": [
+    "ai"
+   ],
+   "kind": "Meetup",
+   "url": "https://luma.com/event/evt-jowNrA5VrZk868e",
+   "about": "Address: Check event page for more details.",
+   "source": "NY AI Engineers",
+   "status": "listed",
+   "cancelReason": null,
+   "rsvp": {
+    "going": 0,
+    "max": 0,
+    "waitlist": 0,
+    "full": false,
+    "left": null,
+    "near": false
+   },
+   "tracks": [],
+   "cpe": 0,
+   "firstSeen": "2026-12-28T23:01-05:00",
+   "seq": 0
+  },
+  {
+   "id": "89a1c19fa20c",
+   "title": "Fonzi's Devs & Drinks",
+   "start": "2027-02-26T02:30+00:00",
+   "end": "2027-02-26T04:30+00:00",
+   "allDay": false,
+   "tz": null,
+   "venue": "Location on listing",
+   "online": false,
+   "city": "Location on listing",
+   "country": "Unknown",
+   "metro": "",
+   "state": "",
+   "format": "In person",
+   "cost": "Check listing",
+   "tags": [
+    "ai"
+   ],
+   "kind": "Meetup",
+   "url": "https://luma.com/event/evt-FYva27subemMvLW",
+   "about": "Address: Check event page for more details.",
+   "source": "SF AI Engineers",
+   "status": "listed",
+   "cancelReason": null,
+   "rsvp": {
+    "going": 0,
+    "max": 0,
+    "waitlist": 0,
+    "full": false,
+    "left": null,
+    "near": false
+   },
+   "tracks": [],
+   "cpe": 0,
+   "firstSeen": "2026-12-28T23:01-05:00",
+   "seq": 0
+  },
+  {
    "id": "ebef5a739627",
    "title": "6th Annual North Carolina Cybersecurity Symposium",
    "start": "2027-02-26T08:00:00-05:00",
@@ -15516,6 +15930,43 @@
    "seq": 0
   },
   {
+   "id": "498129f20cdf",
+   "title": "Fonzi's Startup Spotlight",
+   "start": "2027-03-03T23:00+00:00",
+   "end": "2027-03-04T01:30+00:00",
+   "allDay": false,
+   "tz": null,
+   "venue": "Location on listing",
+   "online": false,
+   "city": "Location on listing",
+   "country": "Unknown",
+   "metro": "",
+   "state": "",
+   "format": "In person",
+   "cost": "Check listing",
+   "tags": [
+    "ai"
+   ],
+   "kind": "Meetup",
+   "url": "https://luma.com/event/evt-NEFWBRQ9oOWaj0a",
+   "about": "Address: Check event page for more details.",
+   "source": "NY AI Engineers",
+   "status": "listed",
+   "cancelReason": null,
+   "rsvp": {
+    "going": 0,
+    "max": 0,
+    "waitlist": 0,
+    "full": false,
+    "left": null,
+    "near": false
+   },
+   "tracks": [],
+   "cpe": 0,
+   "firstSeen": "2026-12-28T23:01-05:00",
+   "seq": 0
+  },
+  {
    "id": "75ade00322a4",
    "title": "Chapter Meeting - March 2027",
    "start": "2027-03-04T17:30-05:00",
@@ -15646,6 +16097,43 @@
    "lat": 33.597,
    "lng": -111.891,
    "firstSeen": "2026-12-23T20:55-05:00",
+   "seq": 0
+  },
+  {
+   "id": "b7170d0bace3",
+   "title": "Fonzi's Startup Spotlight",
+   "start": "2027-03-05T02:00+00:00",
+   "end": "2027-03-05T04:30+00:00",
+   "allDay": false,
+   "tz": null,
+   "venue": "Location on listing",
+   "online": false,
+   "city": "Location on listing",
+   "country": "Unknown",
+   "metro": "",
+   "state": "",
+   "format": "In person",
+   "cost": "Check listing",
+   "tags": [
+    "ai"
+   ],
+   "kind": "Meetup",
+   "url": "https://luma.com/event/evt-p51j3YMJGkm4aC2",
+   "about": "Address: Check event page for more details.",
+   "source": "SF AI Engineers",
+   "status": "listed",
+   "cancelReason": null,
+   "rsvp": {
+    "going": 0,
+    "max": 0,
+    "waitlist": 0,
+    "full": false,
+    "left": null,
+    "near": false
+   },
+   "tracks": [],
+   "cpe": 0,
+   "firstSeen": "2026-12-28T23:01-05:00",
    "seq": 0
   },
   {
@@ -16221,11 +16709,11 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 5,
+    "going": 6,
     "max": 0,
     "waitlist": 0,
     "full": false,
-    "left": 595,
+    "left": 594,
     "near": false
    },
    "tracks": [],
@@ -17864,6 +18352,80 @@
    "lat": 40.174,
    "lng": -74.09,
    "firstSeen": "2026-12-13T19:36-05:00",
+   "seq": 0
+  },
+  {
+   "id": "2023b43d79d2",
+   "title": "Fonzi's Tech Talk",
+   "start": "2027-03-24T22:00+00:00",
+   "end": "2027-03-25T00:30+00:00",
+   "allDay": false,
+   "tz": null,
+   "venue": "Location on listing",
+   "online": false,
+   "city": "Location on listing",
+   "country": "Unknown",
+   "metro": "",
+   "state": "",
+   "format": "In person",
+   "cost": "Check listing",
+   "tags": [
+    "ai"
+   ],
+   "kind": "Meetup",
+   "url": "https://luma.com/event/evt-IzGEZn90CWrXLBq",
+   "about": "Address: Check event page for more details.",
+   "source": "NY AI Engineers",
+   "status": "listed",
+   "cancelReason": null,
+   "rsvp": {
+    "going": 0,
+    "max": 0,
+    "waitlist": 0,
+    "full": false,
+    "left": null,
+    "near": false
+   },
+   "tracks": [],
+   "cpe": 0,
+   "firstSeen": "2026-12-28T23:01-05:00",
+   "seq": 0
+  },
+  {
+   "id": "a12e654bcf41",
+   "title": "Fonzi's Tech Talk",
+   "start": "2027-03-25T01:00+00:00",
+   "end": "2027-03-25T03:30+00:00",
+   "allDay": false,
+   "tz": null,
+   "venue": "Location on listing",
+   "online": false,
+   "city": "Location on listing",
+   "country": "Unknown",
+   "metro": "",
+   "state": "",
+   "format": "In person",
+   "cost": "Check listing",
+   "tags": [
+    "ai"
+   ],
+   "kind": "Meetup",
+   "url": "https://luma.com/event/evt-GvEJu2T9pBA93gi",
+   "about": "Address: Check event page for more details.",
+   "source": "SF AI Engineers",
+   "status": "listed",
+   "cancelReason": null,
+   "rsvp": {
+    "going": 0,
+    "max": 0,
+    "waitlist": 0,
+    "full": false,
+    "left": null,
+    "near": false
+   },
+   "tracks": [],
+   "cpe": 0,
+   "firstSeen": "2026-12-28T23:01-05:00",
    "seq": 0
   },
   {
