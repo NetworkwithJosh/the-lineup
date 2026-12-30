@@ -1,13 +1,13 @@
 {
- "generatedAt": "2026-12-29T21:15-05:00",
+ "generatedAt": "2026-12-30T12:41-05:00",
  "baselineAt": "2026-11-25T12:56-05:00",
  "scraperVersion": "2.6",
  "windowDays": 180,
- "count": 619,
+ "count": 617,
  "changes": {
-  "new": 96,
-  "updated": 18,
-  "cancelled": 22
+  "new": 90,
+  "updated": 17,
+  "cancelled": 19
  },
  "sources": [
   {
@@ -1126,7 +1126,7 @@
   {
    "source": "RainSec - PDX Information Security Meetup",
    "ok": true,
-   "events": 6
+   "events": 5
   },
   {
    "source": "Reno Tech and Cybersecurity Social Group",
@@ -1176,7 +1176,7 @@
   {
    "source": "Seattle Hackers Anonymous",
    "ok": true,
-   "events": 1
+   "events": 0
   },
   {
    "source": "Seattle JS",
@@ -1276,7 +1276,7 @@
   {
    "source": "The AI Collective",
    "ok": true,
-   "events": 6
+   "events": 7
   },
   {
    "source": "NY AI Engineers",
@@ -1486,150 +1486,6 @@
    "lat": 53.55,
    "lng": 10.001,
    "firstSeen": "2026-11-15T12:04-05:00",
-   "seq": 0
-  },
-  {
-   "id": "456e7a66eb2d",
-   "title": "Brooklyn NYSEC",
-   "start": "2026-12-29T18:00-05:00",
-   "end": "2026-12-29T21:00-05:00",
-   "allDay": false,
-   "tz": "America/New_York",
-   "venue": "Someday Bar, 364 Atlantic Ave",
-   "online": false,
-   "city": "Brooklyn",
-   "country": "United States",
-   "metro": "New York area",
-   "state": "NY",
-   "format": "In person",
-   "cost": "Free",
-   "tags": [
-    "cyber"
-   ],
-   "kind": "Meetup",
-   "url": "https://securitycalendar.com/jersey-city-nj.html",
-   "about": "The Brooklyn edition of NYSEC, only on fifth Tuesdays.",
-   "source": "Standing meetup",
-   "status": "recurring",
-   "tracks": [],
-   "cpe": 0,
-   "lat": 40.653,
-   "lng": -73.95,
-   "firstSeen": "2026-11-15T12:04-05:00",
-   "seq": 0
-  },
-  {
-   "id": "5807f7ff20c9",
-   "title": "RainSec - PDX Information Security Meetup",
-   "start": "2026-12-29T18:30-08:00",
-   "end": "2026-12-29T22:00-08:00",
-   "allDay": false,
-   "tz": "America/Los_Angeles",
-   "venue": "Location on listing",
-   "online": false,
-   "city": "Portland",
-   "country": "United States",
-   "metro": "Portland",
-   "state": "OR",
-   "format": "In person",
-   "cost": "Check listing",
-   "tags": [
-    "cyber"
-   ],
-   "kind": "Meetup",
-   "url": "https://www.meetup.com/rainsec/events/317288344/",
-   "about": "RainSec - PDX Information Security Meetup RainSec is an informal group of like-minded security professionals who meet to network and discuss topics of interest in a non-work, non-vendor setting. While our target…",
-   "source": "RainSec - PDX Information Security Meetup",
-   "status": "listed",
-   "cancelReason": null,
-   "rsvp": {
-    "going": 13,
-    "max": 0,
-    "waitlist": 0,
-    "full": false
-   },
-   "tracks": [],
-   "cpe": 0,
-   "lat": 45.52,
-   "lng": -122.674,
-   "firstSeen": "2026-11-26T18:15-05:00",
-   "seq": 0
-  },
-  {
-   "id": "3f73951c3f59",
-   "title": "Hack Manhattan Open House",
-   "start": "2026-12-29T19:00-05:00",
-   "end": "2026-12-29T22:00-05:00",
-   "allDay": false,
-   "tz": "America/New_York",
-   "venue": "Location on listing",
-   "online": false,
-   "city": "New York",
-   "country": "United States",
-   "metro": "New York area",
-   "state": "NY",
-   "format": "In person",
-   "cost": "Check listing",
-   "tags": [
-    "cyber"
-   ],
-   "kind": "Meetup",
-   "url": "https://www.meetup.com/hackmanhattan/events/317627418/",
-   "about": "Hack Manhattan Bring your latest project and connect with local makers, creators, artists and more and learn about starting your own maker journey! Whether it's woodworking or electronics, programming or craftwork, Hack…",
-   "source": "Hack Manhattan",
-   "status": "listed",
-   "cancelReason": null,
-   "rsvp": {
-    "going": 30,
-    "max": 0,
-    "waitlist": 0,
-    "full": false
-   },
-   "tracks": [],
-   "cpe": 0,
-   "lat": 40.713,
-   "lng": -74.006,
-   "firstSeen": "2026-12-10T22:31-05:00",
-   "seq": 0
-  },
-  {
-   "id": "ae8c12653d0b",
-   "title": "SHA 0x05",
-   "start": "2026-12-29T19:00-08:00",
-   "end": "2026-12-29T21:00-08:00",
-   "allDay": false,
-   "tz": "America/Los_Angeles",
-   "venue": "Location on listing",
-   "online": false,
-   "city": "Seattle",
-   "country": "United States",
-   "metro": "Seattle",
-   "state": "WA",
-   "format": "In person",
-   "cost": "Check listing",
-   "tags": [
-    "cyber"
-   ],
-   "kind": "Meetup",
-   "url": "https://www.meetup.com/seattle-hackers-anonymous/events/317695732/",
-   "about": "Seattle Hackers Anonymous Our meetings are almost always the last Tuesday of the month from 7pm to 9pm that offer short 5-10 minute presentations about a large range of topics including computer security, physical…",
-   "source": "Seattle Hackers Anonymous",
-   "status": "listed",
-   "cancelReason": null,
-   "rsvp": {
-    "going": 10,
-    "max": 10,
-    "waitlist": 2,
-    "full": true
-   },
-   "tracks": [
-    "cpe",
-    "red"
-   ],
-   "cpe": 2.0,
-   "lat": 47.604,
-   "lng": -122.33,
-   "firstSeen": "2026-12-06T13:44-05:00",
    "seq": 0
   },
   {
@@ -2519,10 +2375,10 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 9,
+    "going": 10,
     "max": 10,
     "waitlist": 0,
-    "full": false
+    "full": true
    },
    "tracks": [
     "grc",
@@ -3002,7 +2858,7 @@
    "rsvp": {
     "going": 4,
     "max": 4,
-    "waitlist": 4,
+    "waitlist": 5,
     "full": true
    },
    "tracks": [
@@ -3127,47 +2983,6 @@
    "cpe": 0,
    "firstSeen": "2026-12-15T23:45-05:00",
    "seq": 0
-  },
-  {
-   "id": "f3af3340ec01",
-   "title": "DC608 Coding Night",
-   "start": "2027-01-04T19:30-06:00",
-   "end": "2027-01-04T20:30-06:00",
-   "allDay": false,
-   "tz": "America/Chicago",
-   "venue": "Online",
-   "online": true,
-   "city": "Online",
-   "country": "Online",
-   "metro": "Online",
-   "state": "",
-   "format": "Online",
-   "cost": "Check listing",
-   "tags": [
-    "cyber"
-   ],
-   "kind": "Meetup",
-   "url": "https://www.meetup.com/dc608madison/events/hgpsttykccbgb/",
-   "about": "DC608 Join the event on our Discord! Attention coding enthusiasts and tech aficionados of all skill levels! Join us for a night of coding camaraderie at one of DC608's Coding Nights! Whether you're a seasoned programmer…",
-   "source": "DCG Madison",
-   "status": "cancelled",
-   "cancelReason": "No longer listed by the organizer",
-   "rsvp": {
-    "going": 1,
-    "max": 0,
-    "waitlist": 0,
-    "full": false
-   },
-   "tracks": [
-    "red"
-   ],
-   "firstSeen": "2026-11-15T17:32-05:00",
-   "seq": 2,
-   "changes": [
-    "New venue: Online"
-   ],
-   "changedAt": "2026-12-15T02:41-05:00",
-   "cancelledAt": "2026-12-15T23:45-05:00"
   },
   {
    "id": "e5d8f12393f1",
@@ -3306,7 +3121,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 4,
+    "going": 5,
     "max": 0,
     "waitlist": 0,
     "full": false
@@ -3380,7 +3195,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 17,
+    "going": 18,
     "max": 40,
     "waitlist": 0,
     "full": false
@@ -3425,7 +3240,7 @@
     "max": 0,
     "waitlist": 0,
     "full": false,
-    "left": 14,
+    "left": 9,
     "near": false
    },
    "tracks": [],
@@ -3578,7 +3393,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 10,
+    "going": 11,
     "max": 100,
     "waitlist": 0,
     "full": false
@@ -3729,7 +3544,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 13,
+    "going": 14,
     "max": 0,
     "waitlist": 0,
     "full": false
@@ -3769,7 +3584,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 25,
+    "going": 27,
     "max": 0,
     "waitlist": 0,
     "full": false
@@ -4325,7 +4140,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 9,
+    "going": 10,
     "max": 0,
     "waitlist": 0,
     "full": false
@@ -4441,7 +4256,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 10,
+    "going": 11,
     "max": 0,
     "waitlist": 0,
     "full": false
@@ -4733,7 +4548,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 9,
+    "going": 10,
     "max": 0,
     "waitlist": 0,
     "full": false
@@ -5371,7 +5186,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 45,
+    "going": 46,
     "max": 200,
     "waitlist": 0,
     "full": false
@@ -5445,7 +5260,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 26,
+    "going": 29,
     "max": 85,
     "waitlist": 0,
     "full": false
@@ -5930,11 +5745,11 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 70,
+    "going": 72,
     "max": 0,
     "waitlist": 0,
     "full": false,
-    "left": 230,
+    "left": 228,
     "near": false
    },
    "tracks": [],
@@ -6034,7 +5849,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 14,
+    "going": 15,
     "max": 0,
     "waitlist": 0,
     "full": false
@@ -6112,7 +5927,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 1,
+    "going": 3,
     "max": 0,
     "waitlist": 0,
     "full": false
@@ -6311,11 +6126,7 @@
    ],
    "cpe": 0,
    "firstSeen": "2026-12-22T12:34-05:00",
-   "seq": 1,
-   "changes": [
-    "New venue: Online"
-   ],
-   "changedAt": "2026-12-23T12:20-05:00"
+   "seq": 1
   },
   {
    "id": "73181bd4a005",
@@ -6351,11 +6162,7 @@
    "tracks": [],
    "cpe": 0,
    "firstSeen": "2026-12-10T22:31-05:00",
-   "seq": 1,
-   "changes": [
-    "New venue: Online"
-   ],
-   "changedAt": "2026-12-23T12:20-05:00"
+   "seq": 1
   },
   {
    "id": "isaca67cf72bba",
@@ -6428,11 +6235,7 @@
    ],
    "cpe": 0,
    "firstSeen": "2026-12-22T12:34-05:00",
-   "seq": 1,
-   "changes": [
-    "New venue: Online"
-   ],
-   "changedAt": "2026-12-23T12:20-05:00"
+   "seq": 1
   },
   {
    "id": "8b7aa09a25a6",
@@ -6570,7 +6373,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 11,
+    "going": 14,
     "max": 0,
     "waitlist": 0,
     "full": false
@@ -7087,7 +6890,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 56,
+    "going": 55,
     "max": 0,
     "waitlist": 0,
     "full": false
@@ -7280,7 +7083,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 8,
+    "going": 9,
     "max": 120,
     "waitlist": 0,
     "full": false
@@ -7651,39 +7454,6 @@
    "lng": -75.164,
    "firstSeen": "2026-12-15T23:45-05:00",
    "seq": 0
-  },
-  {
-   "id": "501c3397609d",
-   "title": "Third Friday Lockpicking Workshop",
-   "start": "2027-01-15T18:00-05:00",
-   "end": "2027-01-15T21:00-05:00",
-   "allDay": false,
-   "tz": "America/New_York",
-   "venue": "Location on listing",
-   "online": false,
-   "city": "Philadelphia",
-   "country": "United States",
-   "metro": "Philadelphia area",
-   "state": "PA",
-   "format": "In person",
-   "cost": "Check listing",
-   "tags": [
-    "cyber"
-   ],
-   "kind": "Meetup",
-   "url": "https://www.meetup.com/dc_215/events/tgsrztykccbtb/",
-   "about": "DC215 Come join us for our monthly Third Friday Lockpicking Workshop at Wooden Shoe Books! Whether you're a novice who just stumbled upon LockpickingLawyer, a seasoned safecracker, or somewhere in between, come join us…",
-   "source": "DC215 (DEF CON Philly)",
-   "status": "cancelled",
-   "cancelReason": "No longer listed by the organizer",
-   "tracks": [
-    "red"
-   ],
-   "lat": 39.953,
-   "lng": -75.164,
-   "firstSeen": "2026-11-28T13:15-05:00",
-   "seq": 1,
-   "cancelledAt": "2026-12-15T23:45-05:00"
   },
   {
    "id": "ebd30d3bc837",
@@ -8768,13 +8538,13 @@
    "end": "2027-01-20T12:00-05:00",
    "allDay": false,
    "tz": "America/New_York",
-   "venue": "Location on listing",
-   "online": false,
-   "city": "New York",
-   "country": "United States",
-   "metro": "New York area",
-   "state": "NY",
-   "format": "In person",
+   "venue": "Online",
+   "online": true,
+   "city": "Online",
+   "country": "Online",
+   "metro": "Online",
+   "state": "",
+   "format": "Online",
    "cost": "Check listing",
    "tags": [
     "ai",
@@ -8786,12 +8556,20 @@
    "source": "Microsoft Reactor New York",
    "status": "listed",
    "cancelReason": null,
+   "rsvp": {
+    "going": 3,
+    "max": 0,
+    "waitlist": 0,
+    "full": false
+   },
    "tracks": [],
    "cpe": 0,
-   "lat": 40.713,
-   "lng": -74.006,
    "firstSeen": "2026-12-15T23:45-05:00",
-   "seq": 2
+   "seq": 3,
+   "changes": [
+    "New venue: Online"
+   ],
+   "changedAt": "2026-12-30T12:41-05:00"
   },
   {
    "id": "6cff600c8414",
@@ -8800,13 +8578,13 @@
    "end": "2027-01-20T13:30-05:00",
    "allDay": false,
    "tz": "America/New_York",
-   "venue": "Location on listing",
-   "online": false,
-   "city": "New York",
-   "country": "United States",
-   "metro": "New York area",
-   "state": "NY",
-   "format": "In person",
+   "venue": "Online",
+   "online": true,
+   "city": "Online",
+   "country": "Online",
+   "metro": "Online",
+   "state": "",
+   "format": "Online",
    "cost": "Check listing",
    "tags": [
     "ai",
@@ -8818,12 +8596,20 @@
    "source": "Microsoft Reactor New York",
    "status": "listed",
    "cancelReason": null,
+   "rsvp": {
+    "going": 27,
+    "max": 0,
+    "waitlist": 0,
+    "full": false
+   },
    "tracks": [],
    "cpe": 0,
-   "lat": 40.713,
-   "lng": -74.006,
    "firstSeen": "2026-12-16T20:55-05:00",
-   "seq": 0
+   "seq": 1,
+   "changes": [
+    "New venue: Online"
+   ],
+   "changedAt": "2026-12-30T12:41-05:00"
   },
   {
    "id": "64e2e822c839",
@@ -9249,7 +9035,7 @@
     "max": 0,
     "waitlist": 0,
     "full": false,
-    "left": null,
+    "left": 34,
     "near": false
    },
    "tracks": [],
@@ -9830,15 +9616,18 @@
    "url": "https://www.meetup.com/hackmanhattan/events/jzzxktykccbcc/",
    "about": "Hack Manhattan Bring your latest project and connect with local makers, creators, artists and more and learn about starting your own maker journey! Whether it's woodworking or electronics, programming or craftwork, Hack…",
    "source": "Hack Manhattan",
-   "status": "cancelled",
-   "cancelReason": "No longer listed by the organizer",
+   "status": "listed",
+   "cancelReason": null,
    "tracks": [],
    "cpe": 0,
    "lat": 40.713,
    "lng": -74.006,
    "firstSeen": "2026-12-26T20:01-05:00",
-   "seq": 1,
-   "cancelledAt": "2026-12-28T23:01-05:00"
+   "seq": 2,
+   "changes": [
+    "Back on after being cancelled"
+   ],
+   "changedAt": "2026-12-30T12:41-05:00"
   },
   {
    "id": "945c05eb20c8",
@@ -10481,7 +10270,7 @@
     "max": 0,
     "waitlist": 0,
     "full": false,
-    "left": 988,
+    "left": 987,
     "near": false
    },
    "tracks": [],
@@ -11256,7 +11045,7 @@
   },
   {
    "id": "6b39e59b16fa",
-   "title": "SF Demo Night 🚀 (w. The AI Collective & Atlassian)",
+   "title": "SF Pitch Night 🚀 (w. The AI Collective & Atlassian)",
    "start": "2027-01-29T01:30+00:00",
    "end": "2027-01-29T04:30+00:00",
    "allDay": false,
@@ -11276,15 +11065,18 @@
    "url": "https://luma.com/genai-collective",
    "about": "Address: Atlassian Mountain View, California United States",
    "source": "The AI Collective",
-   "status": "cancelled",
-   "cancelReason": "No longer listed by the organizer",
+   "status": "listed",
+   "cancelReason": null,
    "tracks": [],
    "cpe": 0,
    "lat": 37.389,
    "lng": -122.083,
    "firstSeen": "2026-12-28T23:01-05:00",
-   "seq": 1,
-   "cancelledAt": "2026-12-29T13:03-05:00"
+   "seq": 2,
+   "changes": [
+    "Back on after being cancelled"
+   ],
+   "changedAt": "2026-12-30T12:41-05:00"
   },
   {
    "id": "isaca6cfdfaf15",
@@ -14152,7 +13944,7 @@
     "max": 0,
     "waitlist": 0,
     "full": false,
-    "left": 100,
+    "left": 99,
     "near": false
    },
    "tracks": [],
