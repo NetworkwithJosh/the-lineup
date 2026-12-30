@@ -1,11 +1,11 @@
 {
- "generatedAt": "2026-12-29T13:03-05:00",
+ "generatedAt": "2026-12-29T21:15-05:00",
  "baselineAt": "2026-11-25T12:56-05:00",
  "scraperVersion": "2.6",
  "windowDays": 180,
  "count": 619,
  "changes": {
-  "new": 98,
+  "new": 96,
   "updated": 18,
   "cancelled": 22
  },
@@ -1580,7 +1580,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 26,
+    "going": 30,
     "max": 0,
     "waitlist": 0,
     "full": false
@@ -1619,7 +1619,7 @@
    "rsvp": {
     "going": 10,
     "max": 10,
-    "waitlist": 0,
+    "waitlist": 2,
     "full": true
    },
    "tracks": [
@@ -1804,7 +1804,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 6,
+    "going": 7,
     "max": 0,
     "waitlist": 0,
     "full": false
@@ -2842,7 +2842,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 2,
+    "going": 3,
     "max": 0,
     "waitlist": 0,
     "full": false
@@ -3306,7 +3306,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 3,
+    "going": 4,
     "max": 0,
     "waitlist": 0,
     "full": false
@@ -3425,7 +3425,7 @@
     "max": 0,
     "waitlist": 0,
     "full": false,
-    "left": 30,
+    "left": 14,
     "near": false
    },
    "tracks": [],
@@ -3729,7 +3729,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 10,
+    "going": 13,
     "max": 0,
     "waitlist": 0,
     "full": false
@@ -4091,7 +4091,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 13,
+    "going": 14,
     "max": 40,
     "waitlist": 0,
     "full": false
@@ -4325,7 +4325,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 8,
+    "going": 9,
     "max": 0,
     "waitlist": 0,
     "full": false
@@ -4733,7 +4733,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 8,
+    "going": 9,
     "max": 0,
     "waitlist": 0,
     "full": false
@@ -5445,7 +5445,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 23,
+    "going": 26,
     "max": 85,
     "waitlist": 0,
     "full": false
@@ -5486,7 +5486,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 7,
+    "going": 8,
     "max": 0,
     "waitlist": 0,
     "full": false
@@ -5638,7 +5638,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 16,
+    "going": 17,
     "max": 0,
     "waitlist": 0,
     "full": false
@@ -5746,7 +5746,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 34,
+    "going": 37,
     "max": 0,
     "waitlist": 0,
     "full": false,
@@ -5930,11 +5930,11 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 68,
+    "going": 70,
     "max": 0,
     "waitlist": 0,
     "full": false,
-    "left": 232,
+    "left": 230,
     "near": false
    },
    "tracks": [],
@@ -6190,11 +6190,11 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 96,
+    "going": 98,
     "max": 0,
     "waitlist": 0,
     "full": false,
-    "left": 504,
+    "left": 502,
     "near": false
    },
    "tracks": [],
@@ -6570,7 +6570,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 8,
+    "going": 11,
     "max": 0,
     "waitlist": 0,
     "full": false
@@ -7006,7 +7006,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 19,
+    "going": 20,
     "max": 0,
     "waitlist": 0,
     "full": false
@@ -7781,7 +7781,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 42,
+    "going": 45,
     "max": 0,
     "waitlist": 0,
     "full": false
@@ -8470,13 +8470,13 @@
    "end": "2027-01-19T18:30-08:00",
    "allDay": false,
    "tz": "America/Los_Angeles",
-   "venue": "Location on listing",
-   "online": false,
-   "city": "Seattle",
-   "country": "United States",
-   "metro": "Seattle",
-   "state": "WA",
-   "format": "In person",
+   "venue": "Online",
+   "online": true,
+   "city": "Online",
+   "country": "Online",
+   "metro": "Online",
+   "state": "",
+   "format": "Online",
    "cost": "Check listing",
    "tags": [
     "ai",
@@ -8488,12 +8488,20 @@
    "source": "Seattle Data, AI & Security",
    "status": "listed",
    "cancelReason": null,
+   "rsvp": {
+    "going": 10,
+    "max": 0,
+    "waitlist": 0,
+    "full": false
+   },
    "tracks": [],
    "cpe": 0,
-   "lat": 47.604,
-   "lng": -122.33,
    "firstSeen": "2026-12-24T12:17-05:00",
-   "seq": 0
+   "seq": 1,
+   "changes": [
+    "New venue: Online"
+   ],
+   "changedAt": "2026-12-29T21:15-05:00"
   },
   {
    "id": "b4448ca34e9d",
@@ -8519,6 +8527,12 @@
    "source": "Seattle JS",
    "status": "listed",
    "cancelReason": null,
+   "rsvp": {
+    "going": 1,
+    "max": 0,
+    "waitlist": 0,
+    "full": false
+   },
    "tracks": [
     "red"
    ],
@@ -8553,6 +8567,12 @@
    "source": "ISSA Los Angeles",
    "status": "listed",
    "cancelReason": null,
+   "rsvp": {
+    "going": 6,
+    "max": 0,
+    "waitlist": 0,
+    "full": false
+   },
    "tracks": [
     "cpe"
    ],
@@ -8619,6 +8639,12 @@
    "source": "BlackHack Society Atlanta",
    "status": "listed",
    "cancelReason": null,
+   "rsvp": {
+    "going": 10,
+    "max": 0,
+    "waitlist": 0,
+    "full": false
+   },
    "tracks": [
     "red"
    ],
@@ -8652,6 +8678,12 @@
    "source": "Hack Manhattan",
    "status": "listed",
    "cancelReason": null,
+   "rsvp": {
+    "going": 1,
+    "max": 0,
+    "waitlist": 0,
+    "full": false
+   },
    "tracks": [],
    "cpe": 0,
    "lat": 40.713,
@@ -10449,7 +10481,7 @@
     "max": 0,
     "waitlist": 0,
     "full": false,
-    "left": 991,
+    "left": 988,
     "near": false
    },
    "tracks": [],
@@ -10484,7 +10516,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 27,
+    "going": 28,
     "max": 0,
     "waitlist": 0,
     "full": false,
