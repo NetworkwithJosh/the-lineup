@@ -1,13 +1,13 @@
 {
- "generatedAt": "2026-12-30T12:41-05:00",
+ "generatedAt": "2026-12-30T20:57-05:00",
  "baselineAt": "2026-11-25T12:56-05:00",
  "scraperVersion": "2.6",
  "windowDays": 180,
- "count": 617,
+ "count": 618,
  "changes": {
-  "new": 90,
-  "updated": 17,
-  "cancelled": 19
+  "new": 79,
+  "updated": 11,
+  "cancelled": 20
  },
  "sources": [
   {
@@ -1301,7 +1301,7 @@
   {
    "source": "AI Collective Atlanta",
    "ok": true,
-   "events": 3
+   "events": 4
   },
   {
    "source": "North Jersey Tech Collective",
@@ -1513,7 +1513,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 2,
+    "going": 3,
     "max": 0,
     "waitlist": 0,
     "full": false
@@ -1552,7 +1552,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 4,
+    "going": 5,
     "max": 0,
     "waitlist": 0,
     "full": false
@@ -1660,7 +1660,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 7,
+    "going": 8,
     "max": 0,
     "waitlist": 0,
     "full": false
@@ -2858,7 +2858,7 @@
    "rsvp": {
     "going": 4,
     "max": 4,
-    "waitlist": 5,
+    "waitlist": 4,
     "full": true
    },
    "tracks": [
@@ -2895,7 +2895,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 3,
+    "going": 4,
     "max": 0,
     "waitlist": 0,
     "full": false
@@ -3121,7 +3121,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 5,
+    "going": 6,
     "max": 0,
     "waitlist": 0,
     "full": false
@@ -3132,43 +3132,6 @@
    "lng": -74.006,
    "firstSeen": "2026-12-16T20:55-05:00",
    "seq": 0
-  },
-  {
-   "id": "7b4d6244b36c",
-   "title": "Hack Manhattan Open House",
-   "start": "2027-01-05T19:00-05:00",
-   "end": "2027-01-05T22:00-05:00",
-   "allDay": false,
-   "tz": "America/New_York",
-   "venue": "Location on listing",
-   "online": false,
-   "city": "New York",
-   "country": "United States",
-   "metro": "New York area",
-   "state": "NY",
-   "format": "In person",
-   "cost": "Check listing",
-   "tags": [
-    "cyber"
-   ],
-   "kind": "Meetup",
-   "url": "https://www.meetup.com/hackmanhattan/events/jzzxktykccbhb/",
-   "about": "Hack Manhattan Bring your latest project and connect with local makers, creators, artists and more and learn about starting your own maker journey! Whether it's woodworking or electronics, programming or craftwork, Hack…",
-   "source": "Hack Manhattan",
-   "status": "cancelled",
-   "cancelReason": "No longer listed by the organizer",
-   "rsvp": {
-    "going": 1,
-    "max": 0,
-    "waitlist": 0,
-    "full": false
-   },
-   "tracks": [],
-   "lat": 40.713,
-   "lng": -74.006,
-   "firstSeen": "2026-12-15T02:41-05:00",
-   "seq": 1,
-   "cancelledAt": "2026-12-16T20:55-05:00"
   },
   {
    "id": "8feb3d8c70fe",
@@ -3240,7 +3203,7 @@
     "max": 0,
     "waitlist": 0,
     "full": false,
-    "left": 9,
+    "left": 17,
     "near": false
    },
    "tracks": [],
@@ -3584,7 +3547,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 27,
+    "going": 28,
     "max": 0,
     "waitlist": 0,
     "full": false
@@ -4180,7 +4143,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 1,
+    "going": 2,
     "max": 0,
     "waitlist": 0,
     "full": false
@@ -4548,7 +4511,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 10,
+    "going": 11,
     "max": 0,
     "waitlist": 0,
     "full": false
@@ -4848,7 +4811,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 2,
+    "going": 3,
     "max": 20,
     "waitlist": 0,
     "full": false
@@ -4860,6 +4823,45 @@
    "lat": 40.713,
    "lng": -74.006,
    "firstSeen": "2026-12-28T23:01-05:00",
+   "seq": 0
+  },
+  {
+   "id": "ba3480837b11",
+   "title": "The Seduction of Superintelligence — Beyond Automation: AI Agents That Learn & Decide",
+   "start": "2027-01-09T20:00+00:00",
+   "end": "2027-01-09T22:00+00:00",
+   "allDay": false,
+   "tz": null,
+   "venue": "Buckhead Library",
+   "online": false,
+   "city": "Atlanta",
+   "country": "United States",
+   "metro": "Atlanta",
+   "state": "GA",
+   "format": "In person",
+   "cost": "Check listing",
+   "tags": [
+    "ai"
+   ],
+   "kind": "Meetup",
+   "url": "https://luma.com/jr6fht9q",
+   "about": "Address: Buckhead Library Study Room A, inside Buckhead Library. Atlanta, GA United States",
+   "source": "AI Collective Atlanta",
+   "status": "listed",
+   "cancelReason": null,
+   "rsvp": {
+    "going": 1,
+    "max": 0,
+    "waitlist": 0,
+    "full": false,
+    "left": null,
+    "near": false
+   },
+   "tracks": [],
+   "cpe": 0,
+   "lat": 33.754,
+   "lng": -84.39,
+   "firstSeen": "2026-12-30T20:57-05:00",
    "seq": 0
   },
   {
@@ -5849,7 +5851,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 15,
+    "going": 16,
     "max": 0,
     "waitlist": 0,
     "full": false
@@ -5887,7 +5889,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 8,
+    "going": 10,
     "max": 0,
     "waitlist": 0,
     "full": false
@@ -6005,11 +6007,11 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 98,
+    "going": 104,
     "max": 0,
     "waitlist": 0,
     "full": false,
-    "left": 502,
+    "left": 496,
     "near": false
    },
    "tracks": [],
@@ -6272,11 +6274,7 @@
    ],
    "cpe": 0,
    "firstSeen": "2026-12-15T10:44-05:00",
-   "seq": 1,
-   "changes": [
-    "New venue: Online"
-   ],
-   "changedAt": "2026-12-23T20:55-05:00"
+   "seq": 1
   },
   {
    "id": "eb2411603f78",
@@ -6890,7 +6888,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 55,
+    "going": 57,
     "max": 0,
     "waitlist": 0,
     "full": false
@@ -7083,7 +7081,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 9,
+    "going": 10,
     "max": 120,
     "waitlist": 0,
     "full": false
@@ -7281,7 +7279,7 @@
     "max": 0,
     "waitlist": 0,
     "full": false,
-    "left": 100,
+    "left": 99,
     "near": false
    },
    "tracks": [],
@@ -7551,7 +7549,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 45,
+    "going": 46,
     "max": 0,
     "waitlist": 0,
     "full": false
@@ -8195,11 +8193,7 @@
    "lat": 52.517,
    "lng": 13.395,
    "firstSeen": "2026-11-18T13:52-05:00",
-   "seq": 1,
-   "changes": [
-    "New venue: CIC Berlin"
-   ],
-   "changedAt": "2026-12-23T20:55-05:00"
+   "seq": 1
   },
   {
    "id": "isaca353cfe2ce",
@@ -8254,12 +8248,12 @@
    ],
    "kind": "Meetup",
    "url": "https://www.meetup.com/seattledataaiandsecurity/events/317941255/",
-   "about": "Seattle Data, AI & Security ⚠️⚠️REGISTER HERE: Link⚠️⚠️ AI agents don't just answer questions. They can open files, send messages and take action for you. So who decides what they are allowed to do? Join Seattle Data…",
+   "about": "Seattle Data, AI & Security Someone on your team just gave an AI agent access to their inbox. Did anyone approve it? AI agents don't just answer questions anymore. They open files, send messages and take action for you.…",
    "source": "Seattle Data, AI & Security",
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 10,
+    "going": 11,
     "max": 0,
     "waitlist": 0,
     "full": false
@@ -8272,6 +8266,45 @@
     "New venue: Online"
    ],
    "changedAt": "2026-12-29T21:15-05:00"
+  },
+  {
+   "id": "60a42d0bad92",
+   "title": "Code Katas with Seattle JS Hackers",
+   "start": "2027-01-19T17:30-08:00",
+   "end": "2027-01-19T20:00-08:00",
+   "allDay": false,
+   "tz": "America/Los_Angeles",
+   "venue": "Location on listing",
+   "online": false,
+   "city": "Seattle",
+   "country": "United States",
+   "metro": "Seattle",
+   "state": "WA",
+   "format": "In person",
+   "cost": "Check listing",
+   "tags": [
+    "cyber"
+   ],
+   "kind": "Meetup",
+   "url": "https://www.meetup.com/seattlejs/events/318026473/",
+   "about": "Seattle JS Welcome to Code Katas with Seattle JS Hackers This event will be held in-person, participants will also need to join our Discord to post solutions and get links to Katas. Doors open at 5:30pm and event…",
+   "source": "Seattle JS",
+   "status": "listed",
+   "cancelReason": null,
+   "rsvp": {
+    "going": 1,
+    "max": 0,
+    "waitlist": 0,
+    "full": false
+   },
+   "tracks": [
+    "red"
+   ],
+   "cpe": 0,
+   "lat": 47.604,
+   "lng": -122.33,
+   "firstSeen": "2026-12-30T20:57-05:00",
+   "seq": 0
   },
   {
    "id": "b4448ca34e9d",
@@ -8295,8 +8328,8 @@
    "url": "https://www.meetup.com/seattlejs/events/tzwxvtykccbzb/",
    "about": "Seattle JS Welcome to Code Katas with Seattle JS Hackers This event will be held in-person, participants will also need to join our Discord to post solutions and get links to Katas. Doors open at 5:30pm and event…",
    "source": "Seattle JS",
-   "status": "listed",
-   "cancelReason": null,
+   "status": "cancelled",
+   "cancelReason": "No longer listed by the organizer",
    "rsvp": {
     "going": 1,
     "max": 0,
@@ -8310,7 +8343,8 @@
    "lat": 47.604,
    "lng": -122.33,
    "firstSeen": "2026-12-06T13:44-05:00",
-   "seq": 0
+   "seq": 1,
+   "cancelledAt": "2026-12-30T20:57-05:00"
   },
   {
    "id": "e5d8b695570c",
@@ -8425,6 +8459,43 @@
    "seq": 0
   },
   {
+   "id": "215d5220c5b0",
+   "title": "Hack Manhattan Open House",
+   "start": "2027-01-19T19:00-05:00",
+   "end": "2027-01-19T22:00-05:00",
+   "allDay": false,
+   "tz": "America/New_York",
+   "venue": "Location on listing",
+   "online": false,
+   "city": "New York",
+   "country": "United States",
+   "metro": "New York area",
+   "state": "NY",
+   "format": "In person",
+   "cost": "Check listing",
+   "tags": [
+    "cyber"
+   ],
+   "kind": "Meetup",
+   "url": "https://www.meetup.com/hackmanhattan/events/318024789/",
+   "about": "Hack Manhattan Bring your latest project and connect with local makers, creators, artists and more and learn about starting your own maker journey! Whether it's woodworking or electronics, programming or craftwork, Hack…",
+   "source": "Hack Manhattan",
+   "status": "listed",
+   "cancelReason": null,
+   "rsvp": {
+    "going": 1,
+    "max": 0,
+    "waitlist": 0,
+    "full": false
+   },
+   "tracks": [],
+   "cpe": 0,
+   "lat": 40.713,
+   "lng": -74.006,
+   "firstSeen": "2026-12-30T20:57-05:00",
+   "seq": 0
+  },
+  {
    "id": "a194391c3927",
    "title": "Hack Manhattan Open House",
    "start": "2027-01-19T19:00-05:00",
@@ -8446,8 +8517,8 @@
    "url": "https://www.meetup.com/hackmanhattan/events/jzzxktykccbzb/",
    "about": "Hack Manhattan Bring your latest project and connect with local makers, creators, artists and more and learn about starting your own maker journey! Whether it's woodworking or electronics, programming or craftwork, Hack…",
    "source": "Hack Manhattan",
-   "status": "listed",
-   "cancelReason": null,
+   "status": "cancelled",
+   "cancelReason": "No longer listed by the organizer",
    "rsvp": {
     "going": 1,
     "max": 0,
@@ -8459,7 +8530,8 @@
    "lat": 40.713,
    "lng": -74.006,
    "firstSeen": "2026-12-23T12:20-05:00",
-   "seq": 0
+   "seq": 1,
+   "cancelledAt": "2026-12-30T20:57-05:00"
   },
   {
    "id": "06f0657e3c54",
@@ -8675,6 +8747,12 @@
    "source": "Dallas | Seattle Data AI Security",
    "status": "listed",
    "cancelReason": null,
+   "rsvp": {
+    "going": 9,
+    "max": 0,
+    "waitlist": 0,
+    "full": false
+   },
    "tracks": [
     "grc",
     "ai"
@@ -8822,6 +8900,12 @@
    "source": "NashSec (Nashville)",
    "status": "listed",
    "cancelReason": null,
+   "rsvp": {
+    "going": 3,
+    "max": 0,
+    "waitlist": 0,
+    "full": false
+   },
    "tracks": [
     "red"
    ],
@@ -8855,6 +8939,12 @@
    "source": "Hack Manhattan",
    "status": "listed",
    "cancelReason": null,
+   "rsvp": {
+    "going": 6,
+    "max": 0,
+    "waitlist": 0,
+    "full": false
+   },
    "tracks": [],
    "cpe": 0,
    "lat": 40.713,
@@ -9035,7 +9125,7 @@
     "max": 0,
     "waitlist": 0,
     "full": false,
-    "left": 34,
+    "left": 33,
     "near": false
    },
    "tracks": [],
@@ -9294,37 +9384,6 @@
    "lng": -87.624,
    "firstSeen": "2026-12-16T14:55-05:00",
    "seq": 0
-  },
-  {
-   "id": "7f4f6b8842eb",
-   "title": "BurbSec West - Sponsors Wanted!",
-   "start": "2027-01-21T18:00-06:00",
-   "end": "2027-01-21T21:00-06:00",
-   "allDay": false,
-   "tz": "America/Chicago",
-   "venue": "Location on listing",
-   "online": false,
-   "city": "Chicago",
-   "country": "United States",
-   "metro": "Chicago",
-   "state": "IL",
-   "format": "In person",
-   "cost": "Check listing",
-   "tags": [
-    "cyber"
-   ],
-   "kind": "Meetup",
-   "url": "https://www.meetup.com/burbsec/events/dqqqxtykccbcc/",
-   "about": "BurbSec Chicago: The Midwest's Favorite Cybersecurity Events 🚀🔐 Unlock the Excitement at Burbsec West! 🍻🎉 Are you ready for a night of geeking out, making new friends, and expanding your network in the world of infosec?…",
-   "source": "BurbSec (Chicago)",
-   "status": "cancelled",
-   "cancelReason": "No longer listed by the organizer",
-   "tracks": [],
-   "lat": 41.876,
-   "lng": -87.624,
-   "firstSeen": "2026-12-11T06:10-05:00",
-   "seq": 1,
-   "cancelledAt": "2026-12-16T14:55-05:00"
   },
   {
    "id": "6f52c9fe7821",
@@ -10270,7 +10329,7 @@
     "max": 0,
     "waitlist": 0,
     "full": false,
-    "left": 987,
+    "left": 986,
     "near": false
    },
    "tracks": [],
@@ -11052,7 +11111,7 @@
    "tz": null,
    "venue": "Atlassian",
    "online": false,
-   "city": "Mountain View",
+   "city": "San Francisco",
    "country": "United States",
    "metro": "San Francisco Bay Area",
    "state": "CA",
@@ -11063,14 +11122,14 @@
    ],
    "kind": "Meetup",
    "url": "https://luma.com/genai-collective",
-   "about": "Address: Atlassian Mountain View, California United States",
+   "about": "Address: Atlassian San Francisco, CA United States",
    "source": "The AI Collective",
    "status": "listed",
    "cancelReason": null,
    "tracks": [],
    "cpe": 0,
-   "lat": 37.389,
-   "lng": -122.083,
+   "lat": 37.788,
+   "lng": -122.408,
    "firstSeen": "2026-12-28T23:01-05:00",
    "seq": 2,
    "changes": [
@@ -13952,11 +14011,7 @@
    "lat": 52.517,
    "lng": 13.395,
    "firstSeen": "2026-12-17T11:37-05:00",
-   "seq": 1,
-   "changes": [
-    "New venue: CIC Berlin"
-   ],
-   "changedAt": "2026-12-23T20:55-05:00"
+   "seq": 1
   },
   {
    "id": "ced5830e91fe",
@@ -14294,30 +14349,37 @@
    "end": "2027-02-18T20:00-08:00",
    "allDay": false,
    "tz": "America/Los_Angeles",
-   "venue": "450 110th Ave NE",
+   "venue": "Location on listing",
    "online": false,
-   "city": "Bellevue",
+   "city": "Seattle",
    "country": "United States",
-   "metro": "Bellevue",
+   "metro": "Seattle",
    "state": "WA",
    "format": "In person",
    "cost": "Check listing",
    "tags": [
     "ai",
-    "cyber"
+    "cyber",
+    "it"
    ],
    "kind": "Meetup",
    "url": "https://www.meetup.com/seattledataaiandsecurity/events/317964305/",
-   "about": "Seattle Data, AI & Security ⚠️⚠️Admission requires a confirmed ticket through the SDAIS website. A Meetup RSVP does not grant entry. ⚠️⚠️Get your ticket — Register Here⚠️⚠️ Your AI agent passed the tests. Would you give…",
+   "about": "Seattle Data, AI & Security Your AI agent passed every test. On Monday, it goes live. It will have real access, real data and real users. Are you ready to put your name on it? Three talks follow that agent from \"it…",
    "source": "Seattle Data, AI & Security",
    "status": "listed",
    "cancelReason": null,
-   "tracks": [],
-   "cpe": 0,
-   "lat": 47.614,
-   "lng": -122.192,
+   "tracks": [
+    "cpe"
+   ],
+   "cpe": 3.5,
+   "lat": 47.604,
+   "lng": -122.33,
    "firstSeen": "2026-12-26T11:27-05:00",
-   "seq": 0
+   "seq": 1,
+   "changes": [
+    "New venue: Location on listing"
+   ],
+   "changedAt": "2026-12-30T20:57-05:00"
   },
   {
    "id": "ebae9c279008",
@@ -16482,11 +16544,11 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 6,
+    "going": 7,
     "max": 0,
     "waitlist": 0,
     "full": false,
-    "left": 594,
+    "left": 593,
     "near": false
    },
    "tracks": [],
@@ -17303,11 +17365,7 @@
    "lat": 52.517,
    "lng": 13.395,
    "firstSeen": "2026-12-17T11:37-05:00",
-   "seq": 1,
-   "changes": [
-    "New venue: CIC Berlin"
-   ],
-   "changedAt": "2026-12-23T20:55-05:00"
+   "seq": 1
   },
   {
    "id": "ff4c71c98c9f",
@@ -20360,11 +20418,7 @@
    "lat": 52.517,
    "lng": 13.395,
    "firstSeen": "2026-12-11T22:23-05:00",
-   "seq": 1,
-   "changes": [
-    "New venue: CIC Berlin"
-   ],
-   "changedAt": "2026-12-23T20:55-05:00"
+   "seq": 1
   },
   {
    "id": "dacafabc2500",
@@ -21925,11 +21979,7 @@
    "lat": 52.517,
    "lng": 13.395,
    "firstSeen": "2026-12-11T22:23-05:00",
-   "seq": 1,
-   "changes": [
-    "New venue: CIC Berlin"
-   ],
-   "changedAt": "2026-12-23T20:55-05:00"
+   "seq": 1
   },
   {
    "id": "0bb177099186",

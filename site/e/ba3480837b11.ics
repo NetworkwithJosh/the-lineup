@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Lineup//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ba3480837b11@the-lineup
+DTSTAMP:20261231T015952Z
+SEQUENCE:0
+DTSTART:20270109T200000Z
+DTEND:20270109T220000Z
+SUMMARY:The Seduction of Superintelligence — Beyond Automation: AI Agents That Learn & Decide
+LOCATION:Buckhead Library\, Atlanta\, United States
+DESCRIPTION:Address: Buckhead Library Study Room A\, inside Buckhead Library. Atlanta\, GA United States https://luma.com/jr6fht9q
+STATUS:CONFIRMED
+URL:https://luma.com/jr6fht9q
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Tomorrow
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -5,13 +5,13 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:2f7576be7189@the-lineup
-DTSTAMP:20261230T174354Z
+DTSTAMP:20261231T015952Z
 SEQUENCE:1
 DTSTART:20270120T013000Z
 DTEND:20270120T023000Z
 SUMMARY:AI After Hours: Who Let the Agents In? | Register Link⬇️
 LOCATION:Online
-DESCRIPTION:Seattle Data\, AI & Security ⚠️⚠️REGISTER HERE: Link⚠️⚠️ AI agents don't just answer questions. They can open files\, send messages and take action for you. So who decides what they are allowed to do? Join Seattle Data… https://www.meetup.com/seattledataaiandsecurity/events/317941255/
+DESCRIPTION:Seattle Data\, AI & Security Someone on your team just gave an AI agent access to their inbox. Did anyone approve it? AI agents don't just answer questions anymore. They open files\, send messages and take action for you.… https://www.meetup.com/seattledataaiandsecurity/events/317941255/
 STATUS:CONFIRMED
 URL:https://www.meetup.com/seattledataaiandsecurity/events/317941255/
 BEGIN:VALARM
