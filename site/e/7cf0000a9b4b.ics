@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Lineup//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:7cf0000a9b4b@the-lineup
+DTSTAMP:20261231T175717Z
+SEQUENCE:0
+DTSTART:20270112T033000Z
+DTEND:20270112T053000Z
+SUMMARY:Soldering & Electronics Free Day
+LOCATION:Location on listing\, San Francisco\, United States
+DESCRIPTION:Noisebridge Hackerspace This is a free. We'll have soldering kits for you to do. Or you can finish up your kits from previous classes or work on your own projects. This will be a lot of fun. See you there! https://www.meetup.com/noisebridge/events/vvnncvykccbpb/
+STATUS:CONFIRMED
+URL:https://www.meetup.com/noisebridge/events/vvnncvykccbpb/
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Tomorrow
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Lineup//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:a5c4d65760a0@the-lineup
+DTSTAMP:20261231T175717Z
+SEQUENCE:0
+DTSTART:20270629T223000Z
+DTEND:20270630T033000Z
+SUMMARY:Physical AI | Monthly AI Forum: Talks + AI Agent Workshops
+LOCATION:135 Constitution Dr\, Menlo Park\, United States
+DESCRIPTION:Address: 135 Constitution Dr 8th Floor. Download the arrival guide here at bit.ly/SVAI-Arrival-Guide Menlo Park\, CA United States https://luma.com/equitech-forum-06-29-27
+STATUS:CONFIRMED
+URL:https://luma.com/equitech-forum-06-29-27
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Tomorrow
+END:VALARM
+END:VEVENT
+END:VCALENDAR

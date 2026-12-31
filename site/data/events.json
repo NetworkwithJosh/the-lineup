@@ -1,13 +1,13 @@
 {
- "generatedAt": "2026-12-30T20:57-05:00",
+ "generatedAt": "2026-12-31T12:55-05:00",
  "baselineAt": "2026-11-25T12:56-05:00",
  "scraperVersion": "2.6",
  "windowDays": 180,
- "count": 618,
+ "count": 620,
  "changes": {
-  "new": 79,
-  "updated": 11,
-  "cancelled": 20
+  "new": 85,
+  "updated": 13,
+  "cancelled": 25
  },
  "sources": [
   {
@@ -476,7 +476,7 @@
   {
    "source": "Charleston Infosec Group",
    "ok": true,
-   "events": 1
+   "events": 0
   },
   {
    "source": "TriSecAI Low Country",
@@ -936,7 +936,7 @@
   {
    "source": "Charleston InfoSec Group",
    "ok": true,
-   "events": 1
+   "events": 0
   },
   {
    "source": "Cloud Security Alliance- San Diego",
@@ -1126,7 +1126,7 @@
   {
    "source": "RainSec - PDX Information Security Meetup",
    "ok": true,
-   "events": 5
+   "events": 6
   },
   {
    "source": "Reno Tech and Cybersecurity Social Group",
@@ -1231,7 +1231,7 @@
   {
    "source": "Unallocated Space",
    "ok": true,
-   "events": 1
+   "events": 2
   },
   {
    "source": "Wichita AI Club",
@@ -1296,7 +1296,7 @@
   {
    "source": "TechEquity AI (Silicon Valley)",
    "ok": true,
-   "events": 14
+   "events": 15
   },
   {
    "source": "AI Collective Atlanta",
@@ -1456,117 +1456,6 @@
    "seq": 0
   },
   {
-   "title": "40C3: Chaos Communication Congress",
-   "venue": "Hamburg Messe",
-   "format": "In person + free streams",
-   "cost": "Paid",
-   "tags": [
-    "cyber"
-   ],
-   "kind": "Conference",
-   "url": "https://events.ccc.de/en/category/40c3/",
-   "about": "Europe's biggest hacker congress. Talks stream free.",
-   "online": false,
-   "city": "Hamburg",
-   "country": "Germany",
-   "metro": "Hamburg",
-   "state": "",
-   "id": "72e1a4547ff1",
-   "start": "2026-12-27",
-   "end": "2026-12-30",
-   "allDay": true,
-   "tz": "Europe/Berlin",
-   "source": "Checked by hand",
-   "status": "confirmed",
-   "tracks": [
-    "cpe",
-    "red"
-   ],
-   "cpe": 24.0,
-   "lat": 53.55,
-   "lng": 10.001,
-   "firstSeen": "2026-11-15T12:04-05:00",
-   "seq": 0
-  },
-  {
-   "id": "611d544f0de8",
-   "title": "Last Wednesday Talks on Tap",
-   "start": "2026-12-30T19:00-05:00",
-   "end": "2026-12-30T21:00-05:00",
-   "allDay": false,
-   "tz": "America/New_York",
-   "venue": "Location on listing",
-   "online": false,
-   "city": "Charleston",
-   "country": "United States",
-   "metro": "Charleston",
-   "state": "SC",
-   "format": "In person",
-   "cost": "Free",
-   "tags": [
-    "cyber"
-   ],
-   "kind": "Meetup",
-   "url": "https://www.meetup.com/chsinfosec/events/317853372/",
-   "about": "Charleston InfoSec Group Hey Ninjas! It's that time again for our monthly meet up, the last one of the year just before New Year's Eve. When you arrive at Frothy Beard, we're in the room all the way at the back past the…",
-   "source": "Charleston Infosec Group",
-   "status": "listed",
-   "cancelReason": null,
-   "rsvp": {
-    "going": 3,
-    "max": 0,
-    "waitlist": 0,
-    "full": false
-   },
-   "tracks": [
-    "cpe"
-   ],
-   "cpe": 2.0,
-   "lat": 32.821,
-   "lng": -79.956,
-   "firstSeen": "2026-12-16T20:55-05:00",
-   "seq": 0
-  },
-  {
-   "id": "1781f1242cde",
-   "title": "Gamebridge Game Development Meetup",
-   "start": "2026-12-30T19:00-08:00",
-   "end": "2026-12-30T21:00-08:00",
-   "allDay": false,
-   "tz": "America/Los_Angeles",
-   "venue": "272 Capp St",
-   "online": false,
-   "city": "San Francisco",
-   "country": "United States",
-   "metro": "San Francisco Bay Area",
-   "state": "CA",
-   "format": "In person",
-   "cost": "Free",
-   "tags": [
-    "cyber"
-   ],
-   "kind": "Meetup",
-   "url": "https://www.meetup.com/noisebridge/events/317784799/",
-   "about": "Noisebridge Hackerspace THE MEETUP IS HAPPENING IN PERSON AND ONLINE VIA STREAMING ON OUR DISCORD SERVER. ( IN THE \"Church Classroom\" CHANNEL. Learn to make games, music and art in free beginner-friendly class meetups…",
-   "source": "Noisebridge Hackerspace",
-   "status": "listed",
-   "cancelReason": null,
-   "rsvp": {
-    "going": 5,
-    "max": 0,
-    "waitlist": 0,
-    "full": false
-   },
-   "tracks": [
-    "beginner"
-   ],
-   "cpe": 0,
-   "lat": 37.788,
-   "lng": -122.408,
-   "firstSeen": "2026-12-20T19:44-05:00",
-   "seq": 0
-  },
-  {
    "id": "dc4f20661ece",
    "title": "Calendar link ends Dec 31: the calendar continues in the Smart Calendars app",
    "start": "2026-12-31",
@@ -1660,7 +1549,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 8,
+    "going": 11,
     "max": 0,
     "waitlist": 0,
     "full": false
@@ -1697,7 +1586,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 1,
+    "going": 2,
     "max": 0,
     "waitlist": 0,
     "full": false
@@ -2377,7 +2266,7 @@
    "rsvp": {
     "going": 10,
     "max": 10,
-    "waitlist": 0,
+    "waitlist": 1,
     "full": true
    },
    "tracks": [
@@ -2658,7 +2547,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 7,
+    "going": 8,
     "max": 20,
     "waitlist": 0,
     "full": false
@@ -2895,7 +2784,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 4,
+    "going": 6,
     "max": 0,
     "waitlist": 0,
     "full": false
@@ -2982,6 +2871,43 @@
    ],
    "cpe": 0,
    "firstSeen": "2026-12-15T23:45-05:00",
+   "seq": 0
+  },
+  {
+   "id": "afb5716677d8",
+   "title": "Soldering & Electronics Free Day",
+   "start": "2027-01-04T19:30-08:00",
+   "end": "2027-01-04T21:30-08:00",
+   "allDay": false,
+   "tz": "America/Los_Angeles",
+   "venue": "Location on listing",
+   "online": false,
+   "city": "San Francisco",
+   "country": "United States",
+   "metro": "San Francisco Bay Area",
+   "state": "CA",
+   "format": "In person",
+   "cost": "Free",
+   "tags": [
+    "cyber"
+   ],
+   "kind": "Meetup",
+   "url": "https://www.meetup.com/noisebridge/events/318028814/",
+   "about": "Noisebridge Hackerspace This is a free. We'll have soldering kits for you to do. Or you can finish up your kits from previous classes or work on your own projects. This will be a lot of fun. See you there!",
+   "source": "Noisebridge Hackerspace",
+   "status": "listed",
+   "cancelReason": null,
+   "rsvp": {
+    "going": 2,
+    "max": 0,
+    "waitlist": 0,
+    "full": false
+   },
+   "tracks": [],
+   "cpe": 0,
+   "lat": 37.788,
+   "lng": -122.408,
+   "firstSeen": "2026-12-31T12:55-05:00",
    "seq": 0
   },
   {
@@ -3082,7 +3008,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 4,
+    "going": 3,
     "max": 0,
     "waitlist": 0,
     "full": false
@@ -3203,7 +3129,7 @@
     "max": 0,
     "waitlist": 0,
     "full": false,
-    "left": 17,
+    "left": 16,
     "near": false
    },
    "tracks": [],
@@ -3394,7 +3320,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 4,
+    "going": 5,
     "max": 0,
     "waitlist": 0,
     "full": false
@@ -3587,7 +3513,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 3,
+    "going": 4,
     "max": 0,
     "waitlist": 0,
     "full": false
@@ -4103,7 +4029,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 10,
+    "going": 12,
     "max": 0,
     "waitlist": 0,
     "full": false
@@ -4143,7 +4069,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 2,
+    "going": 1,
     "max": 0,
     "waitlist": 0,
     "full": false
@@ -5188,7 +5114,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 46,
+    "going": 48,
     "max": 200,
     "waitlist": 0,
     "full": false
@@ -5262,7 +5188,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 29,
+    "going": 31,
     "max": 85,
     "waitlist": 0,
     "full": false
@@ -5539,6 +5465,43 @@
    "cancelledAt": "2026-12-21T14:49-05:00"
   },
   {
+   "id": "7cf0000a9b4b",
+   "title": "Soldering & Electronics Free Day",
+   "start": "2027-01-11T19:30-08:00",
+   "end": "2027-01-11T21:30-08:00",
+   "allDay": false,
+   "tz": "America/Los_Angeles",
+   "venue": "Location on listing",
+   "online": false,
+   "city": "San Francisco",
+   "country": "United States",
+   "metro": "San Francisco Bay Area",
+   "state": "CA",
+   "format": "In person",
+   "cost": "Free",
+   "tags": [
+    "cyber"
+   ],
+   "kind": "Meetup",
+   "url": "https://www.meetup.com/noisebridge/events/vvnncvykccbpb/",
+   "about": "Noisebridge Hackerspace This is a free. We'll have soldering kits for you to do. Or you can finish up your kits from previous classes or work on your own projects. This will be a lot of fun. See you there!",
+   "source": "Noisebridge Hackerspace",
+   "status": "listed",
+   "cancelReason": null,
+   "rsvp": {
+    "going": 1,
+    "max": 0,
+    "waitlist": 0,
+    "full": false
+   },
+   "tracks": [],
+   "cpe": 0,
+   "lat": 37.788,
+   "lng": -122.408,
+   "firstSeen": "2026-12-31T12:55-05:00",
+   "seq": 0
+  },
+  {
    "id": "e82b9de95042",
    "title": "Demo Night @ AIT SJ • Jan 11 🛠️🤖",
    "start": "2027-01-12T01:00+00:00",
@@ -5674,7 +5637,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 8,
+    "going": 10,
     "max": 0,
     "waitlist": 0,
     "full": false
@@ -5747,11 +5710,11 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 72,
+    "going": 76,
     "max": 0,
     "waitlist": 0,
     "full": false,
-    "left": 228,
+    "left": 224,
     "near": false
    },
    "tracks": [],
@@ -5851,7 +5814,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 16,
+    "going": 17,
     "max": 0,
     "waitlist": 0,
     "full": false
@@ -6007,11 +5970,11 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 104,
+    "going": 108,
     "max": 0,
     "waitlist": 0,
     "full": false,
-    "left": 496,
+    "left": 492,
     "near": false
    },
    "tracks": [],
@@ -6371,7 +6334,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 14,
+    "going": 16,
     "max": 0,
     "waitlist": 0,
     "full": false
@@ -6446,7 +6409,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 6,
+    "going": 7,
     "max": 0,
     "waitlist": 0,
     "full": false
@@ -6888,7 +6851,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 57,
+    "going": 59,
     "max": 0,
     "waitlist": 0,
     "full": false
@@ -6927,7 +6890,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 5,
+    "going": 6,
     "max": 0,
     "waitlist": 0,
     "full": false
@@ -6964,7 +6927,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 8,
+    "going": 9,
     "max": 0,
     "waitlist": 0,
     "full": false
@@ -7279,7 +7242,7 @@
     "max": 0,
     "waitlist": 0,
     "full": false,
-    "left": 99,
+    "left": 98,
     "near": false
    },
    "tracks": [],
@@ -7454,6 +7417,45 @@
    "seq": 0
   },
   {
+   "id": "33a6bca39b7f",
+   "title": "Cyber Security / DC443 Meetup",
+   "start": "2027-01-15T19:00-05:00",
+   "end": "2027-01-15T21:00-05:00",
+   "allDay": false,
+   "tz": "America/New_York",
+   "venue": "Location on listing",
+   "online": false,
+   "city": "Millersville",
+   "country": "United States",
+   "metro": "Millersville",
+   "state": "MD",
+   "format": "In person",
+   "cost": "Check listing",
+   "tags": [
+    "cyber"
+   ],
+   "kind": "Meetup",
+   "url": "https://www.meetup.com/unallocated-space/events/317971330/",
+   "about": "Unallocated Space SUMMARY: The DEF CON Group 443, also known as DC443, is an interest group designed to discuss general hacking and its culture, information security (InfoSec), and related topics. Our group’s interests…",
+   "source": "Unallocated Space",
+   "status": "listed",
+   "cancelReason": null,
+   "rsvp": {
+    "going": 1,
+    "max": 0,
+    "waitlist": 0,
+    "full": false
+   },
+   "tracks": [
+    "red"
+   ],
+   "cpe": 0,
+   "lat": 39.06,
+   "lng": -76.648,
+   "firstSeen": "2026-12-31T12:55-05:00",
+   "seq": 0
+  },
+  {
    "id": "ebd30d3bc837",
    "title": "Noctis Presents: Cyber Goth Night at PowerSurge Bar Arcade",
    "start": "2027-01-15T21:00:00-05:00",
@@ -7549,7 +7551,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 46,
+    "going": 48,
     "max": 0,
     "waitlist": 0,
     "full": false
@@ -7821,8 +7823,8 @@
    "url": "https://www.meetup.com/noisebridge/events/317984109/",
    "about": "Noisebridge Hackerspace Learn how to be safe while using the laser cutter! We have a 150W, CO2 laser cutter with a 3 x 4 ft bed. This training is required to use the laser cutter because we don't want people setting our…",
    "source": "Noisebridge Hackerspace",
-   "status": "listed",
-   "cancelReason": null,
+   "status": "cancelled",
+   "cancelReason": "No longer listed by the organizer",
    "rsvp": {
     "going": 3,
     "max": 4,
@@ -7836,7 +7838,8 @@
    "lat": 37.788,
    "lng": -122.408,
    "firstSeen": "2026-12-29T13:03-05:00",
-   "seq": 0
+   "seq": 1,
+   "cancelledAt": "2026-12-31T12:55-05:00"
   },
   {
    "id": "04e89be4ec99",
@@ -8185,7 +8188,7 @@
     "max": 0,
     "waitlist": 0,
     "full": false,
-    "left": 85,
+    "left": 80,
     "near": false
    },
    "tracks": [],
@@ -8372,7 +8375,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 6,
+    "going": 7,
     "max": 0,
     "waitlist": 0,
     "full": false
@@ -8444,7 +8447,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 10,
+    "going": 14,
     "max": 0,
     "waitlist": 0,
     "full": false
@@ -9125,7 +9128,7 @@
     "max": 0,
     "waitlist": 0,
     "full": false,
-    "left": 33,
+    "left": 31,
     "near": false
    },
    "tracks": [],
@@ -9759,13 +9762,13 @@
    "end": "2027-01-21T21:00+05:30",
    "allDay": false,
    "tz": "Asia/Kolkata",
-   "venue": "Location on listing",
-   "online": false,
-   "city": "Bangalore",
-   "country": "India",
-   "metro": "Bangalore",
+   "venue": "Online",
+   "online": true,
+   "city": "Online",
+   "country": "Online",
+   "metro": "Online",
    "state": "",
-   "format": "In person",
+   "format": "Online",
    "cost": "Check listing",
    "tags": [
     "ai",
@@ -9777,12 +9780,20 @@
    "source": "Bangalore Cyber Security",
    "status": "listed",
    "cancelReason": null,
+   "rsvp": {
+    "going": 2,
+    "max": 0,
+    "waitlist": 0,
+    "full": false
+   },
    "tracks": [],
    "cpe": 0,
-   "lat": 12.977,
-   "lng": 77.59,
    "firstSeen": "2026-12-02T12:02-05:00",
-   "seq": 0
+   "seq": 1,
+   "changes": [
+    "New venue: Online"
+   ],
+   "changedAt": "2026-12-31T12:55-05:00"
   },
   {
    "id": "8fc7122f3768",
@@ -10329,7 +10340,7 @@
     "max": 0,
     "waitlist": 0,
     "full": false,
-    "left": 986,
+    "left": 984,
     "near": false
    },
    "tracks": [],
@@ -10364,7 +10375,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 28,
+    "going": 30,
     "max": 0,
     "waitlist": 0,
     "full": false,
@@ -12947,6 +12958,37 @@
    "seq": 0
   },
   {
+   "id": "8670ca464824",
+   "title": "Tacos+Tech",
+   "start": "2027-02-08T18:00-07:00",
+   "end": "2027-02-08T19:30-07:00",
+   "allDay": false,
+   "tz": "America/Phoenix",
+   "venue": "Location on listing",
+   "online": false,
+   "city": "Phoenix",
+   "country": "United States",
+   "metro": "Phoenix",
+   "state": "AZ",
+   "format": "In person",
+   "cost": "Check listing",
+   "tags": [
+    "cyber"
+   ],
+   "kind": "Meetup",
+   "url": "https://www.meetup.com/protectphx/events/xzpncvykcdblb/",
+   "about": "PROTECTPHX NO AGENDA JUST TACOS Mostly an excuse to eat tacos — and a good time to network. Don’t wait until you’re job‑hunting or graduating. Build connections early and often. This is cross‑group, multidisciplinary…",
+   "source": "We Protect PHX",
+   "status": "listed",
+   "cancelReason": null,
+   "tracks": [],
+   "cpe": 0,
+   "lat": 33.448,
+   "lng": -112.074,
+   "firstSeen": "2026-12-31T12:55-05:00",
+   "seq": 0
+  },
+  {
    "id": "f193a5397fd8",
    "title": "Tacos+Tech",
    "start": "2027-02-08T18:00-07:00",
@@ -12968,14 +13010,15 @@
    "url": "https://www.meetup.com/protectphx/events/kpjlcvykcdblb/",
    "about": "PROTECTPHX NO AGENDA JUST TACOS Mostly an excuse to eat tacos — and a good time to network. Don’t wait until you’re job‑hunting or graduating. Build connections early and often. This is cross‑group, multidisciplinary…",
    "source": "We Protect PHX",
-   "status": "listed",
-   "cancelReason": null,
+   "status": "cancelled",
+   "cancelReason": "No longer listed by the organizer",
    "tracks": [],
    "cpe": 0,
    "lat": 33.448,
    "lng": -112.074,
    "firstSeen": "2026-12-20T19:44-05:00",
-   "seq": 0
+   "seq": 1,
+   "cancelledAt": "2026-12-31T12:55-05:00"
   },
   {
    "id": "697a2d8567a3",
@@ -16815,6 +16858,37 @@
    "seq": 0
   },
   {
+   "id": "30890d898ac9",
+   "title": "Tacos+Tech",
+   "start": "2027-03-08T18:00-07:00",
+   "end": "2027-03-08T19:30-07:00",
+   "allDay": false,
+   "tz": "America/Phoenix",
+   "venue": "Location on listing",
+   "online": false,
+   "city": "Phoenix",
+   "country": "United States",
+   "metro": "Phoenix",
+   "state": "AZ",
+   "format": "In person",
+   "cost": "Check listing",
+   "tags": [
+    "cyber"
+   ],
+   "kind": "Meetup",
+   "url": "https://www.meetup.com/protectphx/events/xzpncvykcfblb/",
+   "about": "PROTECTPHX NO AGENDA JUST TACOS Mostly an excuse to eat tacos — and a good time to network. Don’t wait until you’re job‑hunting or graduating. Build connections early and often. This is cross‑group, multidisciplinary…",
+   "source": "We Protect PHX",
+   "status": "listed",
+   "cancelReason": null,
+   "tracks": [],
+   "cpe": 0,
+   "lat": 33.448,
+   "lng": -112.074,
+   "firstSeen": "2026-12-31T12:55-05:00",
+   "seq": 0
+  },
+  {
    "id": "7091549fea5c",
    "title": "Tacos+Tech",
    "start": "2027-03-08T18:00-07:00",
@@ -16836,14 +16910,15 @@
    "url": "https://www.meetup.com/protectphx/events/kpjlcvykcfblb/",
    "about": "PROTECTPHX NO AGENDA JUST TACOS Mostly an excuse to eat tacos — and a good time to network. Don’t wait until you’re job‑hunting or graduating. Build connections early and often. This is cross‑group, multidisciplinary…",
    "source": "We Protect PHX",
-   "status": "listed",
-   "cancelReason": null,
+   "status": "cancelled",
+   "cancelReason": "No longer listed by the organizer",
    "tracks": [],
    "cpe": 0,
    "lat": 33.448,
    "lng": -112.074,
    "firstSeen": "2026-12-20T19:44-05:00",
-   "seq": 0
+   "seq": 1,
+   "cancelledAt": "2026-12-31T12:55-05:00"
   },
   {
    "id": "isaca128847d7d",
@@ -19923,6 +19998,37 @@
    "seq": 0
   },
   {
+   "id": "ad80efa1ac27",
+   "title": "Tacos+Tech",
+   "start": "2027-04-12T18:00-07:00",
+   "end": "2027-04-12T19:30-07:00",
+   "allDay": false,
+   "tz": "America/Phoenix",
+   "venue": "Location on listing",
+   "online": false,
+   "city": "Phoenix",
+   "country": "United States",
+   "metro": "Phoenix",
+   "state": "AZ",
+   "format": "In person",
+   "cost": "Check listing",
+   "tags": [
+    "cyber"
+   ],
+   "kind": "Meetup",
+   "url": "https://www.meetup.com/protectphx/events/xzpncvykcgbqb/",
+   "about": "PROTECTPHX NO AGENDA JUST TACOS Mostly an excuse to eat tacos — and a good time to network. Don’t wait until you’re job‑hunting or graduating. Build connections early and often. This is cross‑group, multidisciplinary…",
+   "source": "We Protect PHX",
+   "status": "listed",
+   "cancelReason": null,
+   "tracks": [],
+   "cpe": 0,
+   "lat": 33.448,
+   "lng": -112.074,
+   "firstSeen": "2026-12-31T12:55-05:00",
+   "seq": 0
+  },
+  {
    "id": "8908e2599a9e",
    "title": "Tacos+Tech",
    "start": "2027-04-12T18:00-07:00",
@@ -19944,14 +20050,15 @@
    "url": "https://www.meetup.com/protectphx/events/kpjlcvykcgbqb/",
    "about": "PROTECTPHX NO AGENDA JUST TACOS Mostly an excuse to eat tacos — and a good time to network. Don’t wait until you’re job‑hunting or graduating. Build connections early and often. This is cross‑group, multidisciplinary…",
    "source": "We Protect PHX",
-   "status": "listed",
-   "cancelReason": null,
+   "status": "cancelled",
+   "cancelReason": "No longer listed by the organizer",
    "tracks": [],
    "cpe": 0,
    "lat": 33.448,
    "lng": -112.074,
    "firstSeen": "2026-12-20T19:44-05:00",
-   "seq": 0
+   "seq": 1,
+   "cancelledAt": "2026-12-31T12:55-05:00"
   },
   {
    "id": "761573ad0271",
@@ -21755,6 +21862,37 @@
    "seq": 0
   },
   {
+   "id": "2d480d6918cf",
+   "title": "Tacos+Tech",
+   "start": "2027-05-10T18:00-07:00",
+   "end": "2027-05-10T19:30-07:00",
+   "allDay": false,
+   "tz": "America/Phoenix",
+   "venue": "Location on listing",
+   "online": false,
+   "city": "Phoenix",
+   "country": "United States",
+   "metro": "Phoenix",
+   "state": "AZ",
+   "format": "In person",
+   "cost": "Check listing",
+   "tags": [
+    "cyber"
+   ],
+   "kind": "Meetup",
+   "url": "https://www.meetup.com/protectphx/events/xzpncvykchbnb/",
+   "about": "PROTECTPHX NO AGENDA JUST TACOS Mostly an excuse to eat tacos — and a good time to network. Don’t wait until you’re job‑hunting or graduating. Build connections early and often. This is cross‑group, multidisciplinary…",
+   "source": "We Protect PHX",
+   "status": "listed",
+   "cancelReason": null,
+   "tracks": [],
+   "cpe": 0,
+   "lat": 33.448,
+   "lng": -112.074,
+   "firstSeen": "2026-12-31T12:55-05:00",
+   "seq": 0
+  },
+  {
    "id": "e4d6c639db4a",
    "title": "Tacos+Tech",
    "start": "2027-05-10T18:00-07:00",
@@ -21776,14 +21914,15 @@
    "url": "https://www.meetup.com/protectphx/events/kpjlcvykchbnb/",
    "about": "PROTECTPHX NO AGENDA JUST TACOS Mostly an excuse to eat tacos — and a good time to network. Don’t wait until you’re job‑hunting or graduating. Build connections early and often. This is cross‑group, multidisciplinary…",
    "source": "We Protect PHX",
-   "status": "listed",
-   "cancelReason": null,
+   "status": "cancelled",
+   "cancelReason": "No longer listed by the organizer",
    "tracks": [],
    "cpe": 0,
    "lat": 33.448,
    "lng": -112.074,
    "firstSeen": "2026-12-20T19:44-05:00",
-   "seq": 0
+   "seq": 1,
+   "cancelledAt": "2026-12-31T12:55-05:00"
   },
   {
    "id": "isaca3194e63ae",
@@ -23690,6 +23829,37 @@
    "seq": 0
   },
   {
+   "id": "7d947c6c1e43",
+   "title": "Tacos+Tech",
+   "start": "2027-06-14T18:00-07:00",
+   "end": "2027-06-14T19:30-07:00",
+   "allDay": false,
+   "tz": "America/Phoenix",
+   "venue": "Location on listing",
+   "online": false,
+   "city": "Phoenix",
+   "country": "United States",
+   "metro": "Phoenix",
+   "state": "AZ",
+   "format": "In person",
+   "cost": "Check listing",
+   "tags": [
+    "cyber"
+   ],
+   "kind": "Meetup",
+   "url": "https://www.meetup.com/protectphx/events/xzpncvykcjbsb/",
+   "about": "PROTECTPHX NO AGENDA JUST TACOS Mostly an excuse to eat tacos — and a good time to network. Don’t wait until you’re job‑hunting or graduating. Build connections early and often. This is cross‑group, multidisciplinary…",
+   "source": "We Protect PHX",
+   "status": "listed",
+   "cancelReason": null,
+   "tracks": [],
+   "cpe": 0,
+   "lat": 33.448,
+   "lng": -112.074,
+   "firstSeen": "2026-12-31T12:55-05:00",
+   "seq": 0
+  },
+  {
    "id": "595efbeab9a6",
    "title": "Tacos+Tech",
    "start": "2027-06-14T18:00-07:00",
@@ -23711,14 +23881,15 @@
    "url": "https://www.meetup.com/protectphx/events/kpjlcvykcjbsb/",
    "about": "PROTECTPHX NO AGENDA JUST TACOS Mostly an excuse to eat tacos — and a good time to network. Don’t wait until you’re job‑hunting or graduating. Build connections early and often. This is cross‑group, multidisciplinary…",
    "source": "We Protect PHX",
-   "status": "listed",
-   "cancelReason": null,
+   "status": "cancelled",
+   "cancelReason": "No longer listed by the organizer",
    "tracks": [],
    "cpe": 0,
    "lat": 33.448,
    "lng": -112.074,
    "firstSeen": "2026-12-20T19:44-05:00",
-   "seq": 0
+   "seq": 1,
+   "cancelledAt": "2026-12-31T12:55-05:00"
   },
   {
    "id": "ef07b135fd15",
@@ -24177,6 +24348,106 @@
    "lat": 40.174,
    "lng": -74.09,
    "firstSeen": "2026-12-25T12:15-05:00",
+   "seq": 0
+  },
+  {
+   "id": "e9837535d05d",
+   "title": "Brooklyn NYSEC",
+   "start": "2027-06-29T18:00-04:00",
+   "end": "2027-06-29T21:00-04:00",
+   "allDay": false,
+   "tz": "America/New_York",
+   "venue": "Someday Bar, 364 Atlantic Ave",
+   "online": false,
+   "city": "Brooklyn",
+   "country": "United States",
+   "metro": "New York area",
+   "state": "NY",
+   "format": "In person",
+   "cost": "Free",
+   "tags": [
+    "cyber"
+   ],
+   "kind": "Meetup",
+   "url": "https://securitycalendar.com/jersey-city-nj.html",
+   "about": "The Brooklyn edition of NYSEC, only on fifth Tuesdays.",
+   "source": "Standing meetup",
+   "status": "recurring",
+   "tracks": [],
+   "cpe": 0,
+   "lat": 40.653,
+   "lng": -73.95,
+   "firstSeen": "2026-12-31T12:55-05:00",
+   "seq": 0
+  },
+  {
+   "id": "bfe56bbe60f2",
+   "title": "RainSec - PDX Information Security Meetup",
+   "start": "2027-06-29T18:30-07:00",
+   "end": "2027-06-29T22:00-07:00",
+   "allDay": false,
+   "tz": "America/Los_Angeles",
+   "venue": "Location on listing",
+   "online": false,
+   "city": "Portland",
+   "country": "United States",
+   "metro": "Portland",
+   "state": "OR",
+   "format": "In person",
+   "cost": "Check listing",
+   "tags": [
+    "cyber"
+   ],
+   "kind": "Meetup",
+   "url": "https://www.meetup.com/rainsec/events/gkvtktykcjbmc/",
+   "about": "RainSec - PDX Information Security Meetup RainSec is an informal group of like-minded security professionals who meet to network and discuss topics of interest in a non-work, non-vendor setting. While our target…",
+   "source": "RainSec - PDX Information Security Meetup",
+   "status": "listed",
+   "cancelReason": null,
+   "tracks": [],
+   "cpe": 0,
+   "lat": 45.52,
+   "lng": -122.674,
+   "firstSeen": "2026-12-31T12:55-05:00",
+   "seq": 0
+  },
+  {
+   "id": "a5c4d65760a0",
+   "title": "Physical AI | Monthly AI Forum: Talks + AI Agent Workshops",
+   "start": "2027-06-29T22:30+00:00",
+   "end": "2027-06-30T03:30+00:00",
+   "allDay": false,
+   "tz": null,
+   "venue": "135 Constitution Dr",
+   "online": false,
+   "city": "Menlo Park",
+   "country": "United States",
+   "metro": "San Francisco Bay Area",
+   "state": "CA",
+   "format": "In person",
+   "cost": "Check listing",
+   "tags": [
+    "ai"
+   ],
+   "kind": "Meetup",
+   "url": "https://luma.com/equitech-forum-06-29-27",
+   "about": "Address: 135 Constitution Dr 8th Floor. Download the arrival guide here at bit.ly/SVAI-Arrival-Guide Menlo Park, CA United States",
+   "source": "TechEquity AI (Silicon Valley)",
+   "status": "listed",
+   "cancelReason": null,
+   "rsvp": {
+    "going": 0,
+    "max": 0,
+    "waitlist": 0,
+    "full": false,
+    "left": 1100,
+    "near": false
+   },
+   "tracks": [],
+   "cpe": 0,
+   "lat": 37.452,
+   "lng": -122.178,
+   "firstSeen": "2026-12-31T12:55-05:00",
    "seq": 0
   }
  ]
