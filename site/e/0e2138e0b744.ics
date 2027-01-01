@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Lineup//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:0e2138e0b744@the-lineup
+DTSTAMP:20270101T181638Z
+SEQUENCE:0
+DTSTART:20270116T200000Z
+DTEND:20270116T220000Z
+SUMMARY:HackMiami 2027: Kickoff & Planning Meeting
+LOCATION:Location on listing\, Davie\, United States
+DESCRIPTION:HackMiami %27 New year\, new hacks! Join us for our first HackMiami meetup of 2027 as we shape the year ahead for South Florida's hacker community. On the agenda: HackMiami XIV at Ekoparty Miami 2027 Technical talks… https://www.meetup.com/hackmiami/events/318044460/
+STATUS:CONFIRMED
+URL:https://www.meetup.com/hackmiami/events/318044460/
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Tomorrow
+END:VALARM
+END:VEVENT
+END:VCALENDAR

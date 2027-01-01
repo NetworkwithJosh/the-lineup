@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Lineup//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:6476ccec80ce@the-lineup
+DTSTAMP:20270101T181638Z
+SEQUENCE:0
+DTSTART:20270115T140000Z
+DTEND:20270115T220000Z
+SUMMARY:Power BI Dashboard in a Day | Hands on Workshop
+LOCATION:Online
+DESCRIPTION:New Jersey Business and Tech Meetup 📊 Don't Just Analyze Data. Visualize It! Join our FREE Power BI Dashboard in a Day Workshop and gain practical\, hands-on experience building interactive reports and dashboards with… https://www.meetup.com/new-jersey-business-and-tech-meetup/events/318042562/
+STATUS:CONFIRMED
+URL:https://www.meetup.com/new-jersey-business-and-tech-meetup/events/318042562/
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Tomorrow
+END:VALARM
+END:VEVENT
+END:VCALENDAR

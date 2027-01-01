@@ -1,13 +1,13 @@
 {
- "generatedAt": "2026-12-31T21:09-05:00",
+ "generatedAt": "2027-01-01T13:14-05:00",
  "baselineAt": "2026-11-25T12:56-05:00",
  "scraperVersion": "2.6",
  "windowDays": 180,
- "count": 622,
+ "count": 635,
  "changes": {
-  "new": 85,
-  "updated": 16,
-  "cancelled": 28
+  "new": 94,
+  "updated": 14,
+  "cancelled": 27
  },
  "sources": [
   {
@@ -29,12 +29,12 @@
   {
    "source": "Cybersecurity conference calendar (Smart Calendars)",
    "ok": true,
-   "events": 4
+   "events": 15
   },
   {
    "source": "Major security conferences (Smart Calendars)",
    "ok": true,
-   "events": 1
+   "events": 14
   },
   {
    "source": "InfoSec Conferences (all)",
@@ -114,7 +114,7 @@
   {
    "source": "NJ Business and Tech",
    "ok": true,
-   "events": 7
+   "events": 8
   },
   {
    "source": "DC215 (DEF CON Philly)",
@@ -1021,7 +1021,7 @@
   {
    "source": "HackMiami %27",
    "ok": true,
-   "events": 0
+   "events": 1
   },
   {
    "source": "Houston Area Hackers Anonymous",
@@ -1424,10 +1424,10 @@
    "seq": 0
   },
   {
-   "id": "dc4f20661ece",
-   "title": "Calendar link ends Dec 31: the calendar continues in the Smart Calendars app",
-   "start": "2026-12-31",
-   "end": "2026-12-31",
+   "id": "9490b03047c9",
+   "title": "This calendar has moved: open it in the Smart Calendars app",
+   "start": "2027-01-01",
+   "end": "2027-01-01",
    "allDay": true,
    "tz": null,
    "venue": "Location on listing",
@@ -1443,168 +1443,15 @@
     "cyber"
    ],
    "kind": "Event",
-   "url": "https://www.smartcalendars.ai/en/faq?utm_source=calendar_notice&utm_medium=ics&utm_campaign=link-cut-2026#calendar-link-ends",
-   "about": "This calendar’s subscription link stops updating after December 31, 2026. The calendar itself continues for free in the Smart Calendars app. Der Abo-Link dieses Kalenders wird nach dem 31. Dezember 2026 nicht mehr…",
+   "url": "https://www.smartcalendars.ai/en/faq?utm_source=calendar_notice&utm_medium=ics&utm_campaign=feed_moved_notice#calendar-link-ends",
+   "about": "This calendar’s subscription link is no longer updated, and upcoming dates are no longer shown here. The calendar continues for free in the Smart Calendars app. To keep it, open it in the app. Der Abo-Link dieses…",
    "source": "Cybersecurity conference calendar (Smart Calendars)",
    "status": "listed",
    "cancelReason": null,
    "tracks": [],
    "cpe": 0,
-   "firstSeen": "2026-12-02T12:02-05:00",
+   "firstSeen": "2027-01-01T13:14-05:00",
    "seq": 0
-  },
-  {
-   "id": "324b7660b656",
-   "title": "Open Hack Night",
-   "start": "2026-12-31T18:30-05:00",
-   "end": "2026-12-31T21:00-05:00",
-   "allDay": false,
-   "tz": "America/New_York",
-   "venue": "Location on listing",
-   "online": false,
-   "city": "Pittsburgh",
-   "country": "United States",
-   "metro": "Pittsburgh",
-   "state": "PA",
-   "format": "In person",
-   "cost": "Check listing",
-   "tags": [
-    "cyber"
-   ],
-   "kind": "Meetup",
-   "url": "https://www.meetup.com/hackersguild/events/317794570/",
-   "about": "Hackers Guild Join us to discover how Hackers Guild is the best place in SW PA for tech people to learn, work, and build community! Every Thursday from 6:30 to 9:00 PM, Hackers Guild hosts Open Hack Night, our standing…",
-   "source": "Hackers Guild",
-   "status": "cancelled",
-   "cancelReason": "No longer listed by the organizer",
-   "rsvp": {
-    "going": 4,
-    "max": 0,
-    "waitlist": 0,
-    "full": false
-   },
-   "tracks": [
-    "red"
-   ],
-   "cpe": 0,
-   "lat": 40.441,
-   "lng": -80.003,
-   "firstSeen": "2026-12-11T22:23-05:00",
-   "seq": 1,
-   "cancelledAt": "2026-12-31T21:09-05:00"
-  },
-  {
-   "id": "0db978467a40",
-   "title": "Hack Manhattan Open House",
-   "start": "2026-12-31T19:00-05:00",
-   "end": "2026-12-31T22:00-05:00",
-   "allDay": false,
-   "tz": "America/New_York",
-   "venue": "Location on listing",
-   "online": false,
-   "city": "New York",
-   "country": "United States",
-   "metro": "New York area",
-   "state": "NY",
-   "format": "In person",
-   "cost": "Check listing",
-   "tags": [
-    "cyber"
-   ],
-   "kind": "Meetup",
-   "url": "https://www.meetup.com/hackmanhattan/events/317794850/",
-   "about": "Hack Manhattan Bring your latest project and connect with local makers, creators, artists and more and learn about starting your own maker journey! Whether it's woodworking or electronics, programming or craftwork, Hack…",
-   "source": "Hack Manhattan",
-   "status": "listed",
-   "cancelReason": null,
-   "rsvp": {
-    "going": 12,
-    "max": 0,
-    "waitlist": 0,
-    "full": false
-   },
-   "tracks": [],
-   "cpe": 0,
-   "lat": 40.713,
-   "lng": -74.006,
-   "firstSeen": "2026-12-14T04:42-05:00",
-   "seq": 0
-  },
-  {
-   "id": "99462e140e53",
-   "title": "Hardware Hacking Night",
-   "start": "2026-12-31T19:00-05:00",
-   "end": "2026-12-31T21:00-05:00",
-   "allDay": false,
-   "tz": "America/New_York",
-   "venue": "Location on listing",
-   "online": false,
-   "city": "Washington",
-   "country": "United States",
-   "metro": "Washington DC area",
-   "state": "DC",
-   "format": "In person",
-   "cost": "Free",
-   "tags": [
-    "cyber"
-   ],
-   "kind": "Meetup",
-   "url": "https://www.meetup.com/hac-dc/events/317795213/",
-   "about": "HacDC Want to mess with some electronics? Or perhaps contribute to HacDC's main group project? HacDC's latest event brings hardware projects to the community. We will focus primarily on the main project (Space Blimp!)…",
-   "source": "HacDC",
-   "status": "cancelled",
-   "cancelReason": "No longer listed by the organizer",
-   "rsvp": {
-    "going": 2,
-    "max": 0,
-    "waitlist": 0,
-    "full": false
-   },
-   "tracks": [],
-   "cpe": 0,
-   "lat": 38.895,
-   "lng": -77.036,
-   "firstSeen": "2026-12-11T22:23-05:00",
-   "seq": 1,
-   "cancelledAt": "2026-12-31T21:09-05:00"
-  },
-  {
-   "id": "191a5d546fdc",
-   "title": "Open Hack Night",
-   "start": "2026-12-31T19:30-05:00",
-   "end": "2026-12-31T21:00-05:00",
-   "allDay": false,
-   "tz": "America/New_York",
-   "venue": "Location on listing",
-   "online": false,
-   "city": "North Brunswick",
-   "country": "United States",
-   "metro": "North Brunswick",
-   "state": "NJ",
-   "format": "In person",
-   "cost": "Check listing",
-   "tags": [
-    "cyber"
-   ],
-   "kind": "Meetup",
-   "url": "https://www.meetup.com/fubarlabs/events/317795486/",
-   "about": "FUBAR Labs - Hackerspace in North Brunswick, NJ We are now in our new space at 1510 Jersey Ave. Drop by to see the new space, help out or just to say hi. The first open hack of the month is our monthly member meeting.…",
-   "source": "FUBAR Labs (NJ hackerspace)",
-   "status": "cancelled",
-   "cancelReason": "No longer listed by the organizer",
-   "rsvp": {
-    "going": 2,
-    "max": 0,
-    "waitlist": 0,
-    "full": false
-   },
-   "tracks": [],
-   "cpe": 0,
-   "lat": 40.454,
-   "lng": -74.477,
-   "firstSeen": "2026-12-13T19:36-05:00",
-   "seq": 1,
-   "cancelledAt": "2026-12-31T21:09-05:00"
   },
   {
    "id": "80c0dd8e3835",
@@ -2494,6 +2341,36 @@
    "seq": 0
   },
   {
+   "id": "8facc76faab0",
+   "title": "This calendar has moved: open it in the Smart Calendars app",
+   "start": "2027-01-02",
+   "end": "2027-01-02",
+   "allDay": true,
+   "tz": null,
+   "venue": "Location on listing",
+   "online": false,
+   "city": "Location on listing",
+   "country": "Unknown",
+   "metro": "",
+   "state": "",
+   "format": "In person",
+   "cost": "Free",
+   "tags": [
+    "ai",
+    "cyber"
+   ],
+   "kind": "Event",
+   "url": "https://www.smartcalendars.ai/en/faq?utm_source=calendar_notice&utm_medium=ics&utm_campaign=feed_moved_notice#calendar-link-ends",
+   "about": "This calendar’s subscription link is no longer updated, and upcoming dates are no longer shown here. The calendar continues for free in the Smart Calendars app. To keep it, open it in the app. Der Abo-Link dieses…",
+   "source": "Cybersecurity conference calendar (Smart Calendars)",
+   "status": "listed",
+   "cancelReason": null,
+   "tracks": [],
+   "cpe": 0,
+   "firstSeen": "2027-01-01T13:14-05:00",
+   "seq": 0
+  },
+  {
    "id": "78f4cc74d87b",
    "title": "Designing Interfaces for Musical Devices!",
    "start": "2027-01-02T13:00-08:00",
@@ -2571,6 +2448,36 @@
    "lat": 37.788,
    "lng": -122.408,
    "firstSeen": "2026-12-06T21:53-05:00",
+   "seq": 0
+  },
+  {
+   "id": "a2c3c8600ce0",
+   "title": "This calendar has moved: open it in the Smart Calendars app",
+   "start": "2027-01-03",
+   "end": "2027-01-03",
+   "allDay": true,
+   "tz": null,
+   "venue": "Location on listing",
+   "online": false,
+   "city": "Location on listing",
+   "country": "Unknown",
+   "metro": "",
+   "state": "",
+   "format": "In person",
+   "cost": "Free",
+   "tags": [
+    "ai",
+    "cyber"
+   ],
+   "kind": "Event",
+   "url": "https://www.smartcalendars.ai/en/faq?utm_source=calendar_notice&utm_medium=ics&utm_campaign=feed_moved_notice#calendar-link-ends",
+   "about": "This calendar’s subscription link is no longer updated, and upcoming dates are no longer shown here. The calendar continues for free in the Smart Calendars app. To keep it, open it in the app. Der Abo-Link dieses…",
+   "source": "Cybersecurity conference calendar (Smart Calendars)",
+   "status": "listed",
+   "cancelReason": null,
+   "tracks": [],
+   "cpe": 0,
+   "firstSeen": "2027-01-01T13:14-05:00",
    "seq": 0
   },
   {
@@ -2731,6 +2638,36 @@
    "seq": 0
   },
   {
+   "id": "95adbaf692c4",
+   "title": "This calendar has moved: open it in the Smart Calendars app",
+   "start": "2027-01-04",
+   "end": "2027-01-04",
+   "allDay": true,
+   "tz": null,
+   "venue": "Location on listing",
+   "online": false,
+   "city": "Location on listing",
+   "country": "Unknown",
+   "metro": "",
+   "state": "",
+   "format": "In person",
+   "cost": "Free",
+   "tags": [
+    "ai",
+    "cyber"
+   ],
+   "kind": "Event",
+   "url": "https://www.smartcalendars.ai/en/faq?utm_source=calendar_notice&utm_medium=ics&utm_campaign=feed_moved_notice#calendar-link-ends",
+   "about": "This calendar’s subscription link is no longer updated, and upcoming dates are no longer shown here. The calendar continues for free in the Smart Calendars app. To keep it, open it in the app. Der Abo-Link dieses…",
+   "source": "Cybersecurity conference calendar (Smart Calendars)",
+   "status": "listed",
+   "cancelReason": null,
+   "tracks": [],
+   "cpe": 0,
+   "firstSeen": "2027-01-01T13:14-05:00",
+   "seq": 0
+  },
+  {
    "id": "db1c06901bc7",
    "title": "DC512 January Meetup",
    "start": "2027-01-04T19:00-06:00",
@@ -2882,6 +2819,36 @@
    "seq": 0
   },
   {
+   "id": "34e918c21204",
+   "title": "This calendar has moved: open it in the Smart Calendars app",
+   "start": "2027-01-05",
+   "end": "2027-01-05",
+   "allDay": true,
+   "tz": null,
+   "venue": "Location on listing",
+   "online": false,
+   "city": "Location on listing",
+   "country": "Unknown",
+   "metro": "",
+   "state": "",
+   "format": "In person",
+   "cost": "Free",
+   "tags": [
+    "ai",
+    "cyber"
+   ],
+   "kind": "Event",
+   "url": "https://www.smartcalendars.ai/en/faq?utm_source=calendar_notice&utm_medium=ics&utm_campaign=feed_moved_notice#calendar-link-ends",
+   "about": "This calendar’s subscription link is no longer updated, and upcoming dates are no longer shown here. The calendar continues for free in the Smart Calendars app. To keep it, open it in the app. Der Abo-Link dieses…",
+   "source": "Cybersecurity conference calendar (Smart Calendars)",
+   "status": "listed",
+   "cancelReason": null,
+   "tracks": [],
+   "cpe": 0,
+   "firstSeen": "2027-01-01T13:14-05:00",
+   "seq": 0
+  },
+  {
    "id": "e5d8f12393f1",
    "title": "ISSA-HR Presents: SCADA Brained Managing OT",
    "start": "2027-01-05T17:30-05:00",
@@ -3018,7 +2985,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 6,
+    "going": 7,
     "max": 0,
     "waitlist": 0,
     "full": false
@@ -3149,6 +3116,36 @@
    "firstSeen": "2026-12-27T20:42-05:00",
    "seq": 1,
    "cancelledAt": "2026-12-28T15:50-05:00"
+  },
+  {
+   "id": "cbcf2a89f609",
+   "title": "This calendar has moved: open it in the Smart Calendars app",
+   "start": "2027-01-06",
+   "end": "2027-01-06",
+   "allDay": true,
+   "tz": null,
+   "venue": "Location on listing",
+   "online": false,
+   "city": "Location on listing",
+   "country": "Unknown",
+   "metro": "",
+   "state": "",
+   "format": "In person",
+   "cost": "Free",
+   "tags": [
+    "ai",
+    "cyber"
+   ],
+   "kind": "Event",
+   "url": "https://www.smartcalendars.ai/en/faq?utm_source=calendar_notice&utm_medium=ics&utm_campaign=feed_moved_notice#calendar-link-ends",
+   "about": "This calendar’s subscription link is no longer updated, and upcoming dates are no longer shown here. The calendar continues for free in the Smart Calendars app. To keep it, open it in the app. Der Abo-Link dieses…",
+   "source": "Cybersecurity conference calendar (Smart Calendars)",
+   "status": "listed",
+   "cancelReason": null,
+   "tracks": [],
+   "cpe": 0,
+   "firstSeen": "2027-01-01T13:14-05:00",
+   "seq": 0
   },
   {
    "id": "8e99c3cfdc5d",
@@ -3404,7 +3401,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 14,
+    "going": 15,
     "max": 0,
     "waitlist": 0,
     "full": false
@@ -3496,6 +3493,36 @@
    "lat": 37.788,
    "lng": -122.408,
    "firstSeen": "2026-12-25T12:15-05:00",
+   "seq": 0
+  },
+  {
+   "id": "a08b18c36950",
+   "title": "This calendar has moved: open it in the Smart Calendars app",
+   "start": "2027-01-07",
+   "end": "2027-01-07",
+   "allDay": true,
+   "tz": null,
+   "venue": "Location on listing",
+   "online": false,
+   "city": "Location on listing",
+   "country": "Unknown",
+   "metro": "",
+   "state": "",
+   "format": "In person",
+   "cost": "Free",
+   "tags": [
+    "ai",
+    "cyber"
+   ],
+   "kind": "Event",
+   "url": "https://www.smartcalendars.ai/en/faq?utm_source=calendar_notice&utm_medium=ics&utm_campaign=feed_moved_notice#calendar-link-ends",
+   "about": "This calendar’s subscription link is no longer updated, and upcoming dates are no longer shown here. The calendar continues for free in the Smart Calendars app. To keep it, open it in the app. Der Abo-Link dieses…",
+   "source": "Cybersecurity conference calendar (Smart Calendars)",
+   "status": "listed",
+   "cancelReason": null,
+   "tracks": [],
+   "cpe": 0,
+   "firstSeen": "2027-01-01T13:14-05:00",
    "seq": 0
   },
   {
@@ -3766,7 +3793,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 14,
+    "going": 15,
     "max": 40,
     "waitlist": 0,
     "full": false
@@ -3921,7 +3948,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 2,
+    "going": 3,
     "max": 0,
     "waitlist": 0,
     "full": false
@@ -4000,7 +4027,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 12,
+    "going": 13,
     "max": 0,
     "waitlist": 0,
     "full": false
@@ -4311,6 +4338,36 @@
    "seq": 1
   },
   {
+   "id": "acc4a6f94671",
+   "title": "This calendar has moved: open it in the Smart Calendars app",
+   "start": "2027-01-08",
+   "end": "2027-01-08",
+   "allDay": true,
+   "tz": null,
+   "venue": "Location on listing",
+   "online": false,
+   "city": "Location on listing",
+   "country": "Unknown",
+   "metro": "",
+   "state": "",
+   "format": "In person",
+   "cost": "Free",
+   "tags": [
+    "ai",
+    "cyber"
+   ],
+   "kind": "Event",
+   "url": "https://www.smartcalendars.ai/en/faq?utm_source=calendar_notice&utm_medium=ics&utm_campaign=feed_moved_notice#calendar-link-ends",
+   "about": "This calendar’s subscription link is no longer updated, and upcoming dates are no longer shown here. The calendar continues for free in the Smart Calendars app. To keep it, open it in the app. Der Abo-Link dieses…",
+   "source": "Cybersecurity conference calendar (Smart Calendars)",
+   "status": "listed",
+   "cancelReason": null,
+   "tracks": [],
+   "cpe": 0,
+   "firstSeen": "2027-01-01T13:14-05:00",
+   "seq": 0
+  },
+  {
    "id": "54be137ea7f9",
    "title": "AI Tinkerers Kansas City: Inaugural Meetup",
    "start": "2027-01-08T00:00+00:00",
@@ -4486,11 +4543,11 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 2,
+    "going": 3,
     "max": 0,
     "waitlist": 0,
     "full": false,
-    "left": 48,
+    "left": 47,
     "near": false
    },
    "tracks": [],
@@ -4607,6 +4664,36 @@
    "lat": 27.708,
    "lng": 85.321,
    "firstSeen": "2026-11-15T12:04-05:00",
+   "seq": 0
+  },
+  {
+   "id": "dee9ab92406a",
+   "title": "This calendar has moved: open it in the Smart Calendars app",
+   "start": "2027-01-09",
+   "end": "2027-01-09",
+   "allDay": true,
+   "tz": null,
+   "venue": "Location on listing",
+   "online": false,
+   "city": "Location on listing",
+   "country": "Unknown",
+   "metro": "",
+   "state": "",
+   "format": "In person",
+   "cost": "Free",
+   "tags": [
+    "ai",
+    "cyber"
+   ],
+   "kind": "Event",
+   "url": "https://www.smartcalendars.ai/en/faq?utm_source=calendar_notice&utm_medium=ics&utm_campaign=feed_moved_notice#calendar-link-ends",
+   "about": "This calendar’s subscription link is no longer updated, and upcoming dates are no longer shown here. The calendar continues for free in the Smart Calendars app. To keep it, open it in the app. Der Abo-Link dieses…",
+   "source": "Cybersecurity conference calendar (Smart Calendars)",
+   "status": "listed",
+   "cancelReason": null,
+   "tracks": [],
+   "cpe": 0,
+   "firstSeen": "2027-01-01T13:14-05:00",
    "seq": 0
   },
   {
@@ -4798,6 +4885,36 @@
    "lat": 33.754,
    "lng": -84.39,
    "firstSeen": "2026-12-30T20:57-05:00",
+   "seq": 0
+  },
+  {
+   "id": "81484bb57555",
+   "title": "This calendar has moved: open it in the Smart Calendars app",
+   "start": "2027-01-10",
+   "end": "2027-01-10",
+   "allDay": true,
+   "tz": null,
+   "venue": "Location on listing",
+   "online": false,
+   "city": "Location on listing",
+   "country": "Unknown",
+   "metro": "",
+   "state": "",
+   "format": "In person",
+   "cost": "Free",
+   "tags": [
+    "ai",
+    "cyber"
+   ],
+   "kind": "Event",
+   "url": "https://www.smartcalendars.ai/en/faq?utm_source=calendar_notice&utm_medium=ics&utm_campaign=feed_moved_notice#calendar-link-ends",
+   "about": "This calendar’s subscription link is no longer updated, and upcoming dates are no longer shown here. The calendar continues for free in the Smart Calendars app. To keep it, open it in the app. Der Abo-Link dieses…",
+   "source": "Cybersecurity conference calendar (Smart Calendars)",
+   "status": "listed",
+   "cancelReason": null,
+   "tracks": [],
+   "cpe": 0,
+   "firstSeen": "2027-01-01T13:14-05:00",
    "seq": 0
   },
   {
@@ -5022,7 +5139,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 2,
+    "going": 3,
     "max": 9,
     "waitlist": 0,
     "full": false
@@ -5063,6 +5180,36 @@
    "tracks": [],
    "cpe": 0,
    "firstSeen": "2026-11-16T23:11-05:00",
+   "seq": 0
+  },
+  {
+   "id": "406fa29b50ac",
+   "title": "This calendar has moved: open it in the Smart Calendars app",
+   "start": "2027-01-11",
+   "end": "2027-01-11",
+   "allDay": true,
+   "tz": null,
+   "venue": "Location on listing",
+   "online": false,
+   "city": "Location on listing",
+   "country": "Unknown",
+   "metro": "",
+   "state": "",
+   "format": "In person",
+   "cost": "Free",
+   "tags": [
+    "ai",
+    "cyber"
+   ],
+   "kind": "Event",
+   "url": "https://www.smartcalendars.ai/en/faq?utm_source=calendar_notice&utm_medium=ics&utm_campaign=feed_moved_notice#calendar-link-ends",
+   "about": "This calendar’s subscription link is no longer updated, and upcoming dates are no longer shown here. The calendar continues for free in the Smart Calendars app. To keep it, open it in the app. Der Abo-Link dieses…",
+   "source": "Cybersecurity conference calendar (Smart Calendars)",
+   "status": "listed",
+   "cancelReason": null,
+   "tracks": [],
+   "cpe": 0,
+   "firstSeen": "2027-01-01T13:14-05:00",
    "seq": 0
   },
   {
@@ -5512,6 +5659,36 @@
    "seq": 0
   },
   {
+   "id": "7c60222ea102",
+   "title": "This calendar has moved: open it in the Smart Calendars app",
+   "start": "2027-01-12",
+   "end": "2027-01-12",
+   "allDay": true,
+   "tz": null,
+   "venue": "Location on listing",
+   "online": false,
+   "city": "Location on listing",
+   "country": "Unknown",
+   "metro": "",
+   "state": "",
+   "format": "In person",
+   "cost": "Free",
+   "tags": [
+    "ai",
+    "cyber"
+   ],
+   "kind": "Event",
+   "url": "https://www.smartcalendars.ai/en/faq?utm_source=calendar_notice&utm_medium=ics&utm_campaign=feed_moved_notice#calendar-link-ends",
+   "about": "This calendar’s subscription link is no longer updated, and upcoming dates are no longer shown here. The calendar continues for free in the Smart Calendars app. To keep it, open it in the app. Der Abo-Link dieses…",
+   "source": "Cybersecurity conference calendar (Smart Calendars)",
+   "status": "listed",
+   "cancelReason": null,
+   "tracks": [],
+   "cpe": 0,
+   "firstSeen": "2027-01-01T13:14-05:00",
+   "seq": 0
+  },
+  {
    "id": "e82b9de95042",
    "title": "Demo Night @ AIT SJ • Jan 11 🛠️🤖",
    "start": "2027-01-12T01:00+00:00",
@@ -5720,11 +5897,11 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 76,
+    "going": 77,
     "max": 0,
     "waitlist": 0,
     "full": false,
-    "left": 224,
+    "left": 223,
     "near": false
    },
    "tracks": [],
@@ -5980,11 +6157,11 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 107,
+    "going": 108,
     "max": 0,
     "waitlist": 0,
     "full": false,
-    "left": 493,
+    "left": 492,
     "near": false
    },
    "tracks": [],
@@ -5992,6 +6169,36 @@
    "lat": 37.452,
    "lng": -122.178,
    "firstSeen": "2026-12-10T22:31-05:00",
+   "seq": 0
+  },
+  {
+   "id": "2fadb417193d",
+   "title": "This calendar has moved: open it in the Smart Calendars app",
+   "start": "2027-01-13",
+   "end": "2027-01-13",
+   "allDay": true,
+   "tz": null,
+   "venue": "Location on listing",
+   "online": false,
+   "city": "Location on listing",
+   "country": "Unknown",
+   "metro": "",
+   "state": "",
+   "format": "In person",
+   "cost": "Free",
+   "tags": [
+    "ai",
+    "cyber"
+   ],
+   "kind": "Event",
+   "url": "https://www.smartcalendars.ai/en/faq?utm_source=calendar_notice&utm_medium=ics&utm_campaign=feed_moved_notice#calendar-link-ends",
+   "about": "This calendar’s subscription link is no longer updated, and upcoming dates are no longer shown here. The calendar continues for free in the Smart Calendars app. To keep it, open it in the app. Der Abo-Link dieses…",
+   "source": "Cybersecurity conference calendar (Smart Calendars)",
+   "status": "listed",
+   "cancelReason": null,
+   "tracks": [],
+   "cpe": 0,
+   "firstSeen": "2027-01-01T13:14-05:00",
    "seq": 0
   },
   {
@@ -6471,6 +6678,36 @@
    "seq": 0
   },
   {
+   "id": "85e93d8a4648",
+   "title": "This calendar has moved: open it in the Smart Calendars app",
+   "start": "2027-01-14",
+   "end": "2027-01-14",
+   "allDay": true,
+   "tz": null,
+   "venue": "Location on listing",
+   "online": false,
+   "city": "Location on listing",
+   "country": "Unknown",
+   "metro": "",
+   "state": "",
+   "format": "In person",
+   "cost": "Free",
+   "tags": [
+    "ai",
+    "cyber"
+   ],
+   "kind": "Event",
+   "url": "https://www.smartcalendars.ai/en/faq?utm_source=calendar_notice&utm_medium=ics&utm_campaign=feed_moved_notice#calendar-link-ends",
+   "about": "This calendar’s subscription link is no longer updated, and upcoming dates are no longer shown here. The calendar continues for free in the Smart Calendars app. To keep it, open it in the app. Der Abo-Link dieses…",
+   "source": "Cybersecurity conference calendar (Smart Calendars)",
+   "status": "listed",
+   "cancelReason": null,
+   "tracks": [],
+   "cpe": 0,
+   "firstSeen": "2027-01-01T13:14-05:00",
+   "seq": 0
+  },
+  {
    "id": "f1da159e9b74",
    "title": "re:Invent re:Cap - Virtual Session",
    "start": "2027-01-14T12:00-06:00",
@@ -6821,7 +7058,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 13,
+    "going": 14,
     "max": 0,
     "waitlist": 0,
     "full": false
@@ -6861,7 +7098,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 63,
+    "going": 64,
     "max": 0,
     "waitlist": 0,
     "full": false
@@ -7300,6 +7537,41 @@
    "seq": 1
   },
   {
+   "id": "6476ccec80ce",
+   "title": "Power BI Dashboard in a Day | Hands on Workshop",
+   "start": "2027-01-15T09:00-05:00",
+   "end": "2027-01-15T17:00-05:00",
+   "allDay": false,
+   "tz": "America/New_York",
+   "venue": "Online",
+   "online": true,
+   "city": "Online",
+   "country": "Online",
+   "metro": "Online",
+   "state": "",
+   "format": "Online",
+   "cost": "Free",
+   "tags": [
+    "it"
+   ],
+   "kind": "Meetup",
+   "url": "https://www.meetup.com/new-jersey-business-and-tech-meetup/events/318042562/",
+   "about": "New Jersey Business and Tech Meetup 📊 Don't Just Analyze Data. Visualize It! Join our FREE Power BI Dashboard in a Day Workshop and gain practical, hands-on experience building interactive reports and dashboards with…",
+   "source": "NJ Business and Tech",
+   "status": "listed",
+   "cancelReason": null,
+   "rsvp": {
+    "going": 2,
+    "max": 0,
+    "waitlist": 0,
+    "full": false
+   },
+   "tracks": [],
+   "cpe": 0,
+   "firstSeen": "2027-01-01T13:14-05:00",
+   "seq": 0
+  },
+  {
    "id": "9f2297f435ed",
    "title": "Secure AI Agents with Microsoft Agent 365, Entra & Purview",
    "start": "2027-01-15T10:00-08:00",
@@ -7376,11 +7648,7 @@
    ],
    "cpe": 1.0,
    "firstSeen": "2026-12-15T02:41-05:00",
-   "seq": 1,
-   "changes": [
-    "New venue: Online"
-   ],
-   "changedAt": "2026-12-25T12:15-05:00"
+   "seq": 1
   },
   {
    "id": "38ee61ab7604",
@@ -7417,11 +7685,7 @@
    "tracks": [],
    "cpe": 0,
    "firstSeen": "2026-12-15T02:41-05:00",
-   "seq": 1,
-   "changes": [
-    "New venue: Online"
-   ],
-   "changedAt": "2026-12-25T12:15-05:00"
+   "seq": 1
   },
   {
    "id": "b8b56d31435f",
@@ -7598,7 +7862,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 48,
+    "going": 49,
     "max": 0,
     "waitlist": 0,
     "full": false
@@ -7608,6 +7872,46 @@
    "lat": 40.736,
    "lng": -74.172,
    "firstSeen": "2026-12-13T04:17-05:00",
+   "seq": 0
+  },
+  {
+   "id": "0e2138e0b744",
+   "title": "HackMiami 2027: Kickoff & Planning Meeting",
+   "start": "2027-01-16T15:00-05:00",
+   "end": "2027-01-16T17:00-05:00",
+   "allDay": false,
+   "tz": "America/New_York",
+   "venue": "Location on listing",
+   "online": false,
+   "city": "Davie",
+   "country": "United States",
+   "metro": "Davie",
+   "state": "FL",
+   "format": "In person",
+   "cost": "Check listing",
+   "tags": [
+    "cyber"
+   ],
+   "kind": "Meetup",
+   "url": "https://www.meetup.com/hackmiami/events/318044460/",
+   "about": "HackMiami %27 New year, new hacks! Join us for our first HackMiami meetup of 2027 as we shape the year ahead for South Florida's hacker community. On the agenda: HackMiami XIV at Ekoparty Miami 2027 Technical talks…",
+   "source": "HackMiami %27",
+   "status": "listed",
+   "cancelReason": null,
+   "rsvp": {
+    "going": 5,
+    "max": 0,
+    "waitlist": 0,
+    "full": false
+   },
+   "tracks": [
+    "cpe",
+    "red"
+   ],
+   "cpe": 2.0,
+   "lat": 26.063,
+   "lng": -80.233,
+   "firstSeen": "2027-01-01T13:14-05:00",
    "seq": 0
   },
   {
@@ -7649,6 +7953,49 @@
    "firstSeen": "2026-12-28T23:01-05:00",
    "seq": 1,
    "cancelledAt": "2026-12-29T13:03-05:00"
+  },
+  {
+   "id": "6e66ea908486",
+   "title": "Building with AI - imPROMPTu (w/ The AI Collective)",
+   "start": "2027-01-16T20:30+00:00",
+   "end": "2027-01-17T01:00+00:00",
+   "allDay": false,
+   "tz": null,
+   "venue": "Serendipity Labs - Stamford",
+   "online": false,
+   "city": "Stamford",
+   "country": "United States",
+   "metro": "New York area",
+   "state": "CT",
+   "format": "In person",
+   "cost": "Check listing",
+   "tags": [
+    "ai"
+   ],
+   "kind": "Meetup",
+   "url": "https://luma.com/aic-st-1-20",
+   "about": "Address: Serendipity Labs - Stamford Stamford, CT United States",
+   "source": "The AI Collective",
+   "status": "listed",
+   "cancelReason": null,
+   "rsvp": {
+    "going": 0,
+    "max": 0,
+    "waitlist": 0,
+    "full": false,
+    "left": 60,
+    "near": false
+   },
+   "tracks": [],
+   "cpe": 0,
+   "lat": 41.053,
+   "lng": -73.539,
+   "firstSeen": "2026-12-31T21:09-05:00",
+   "seq": 1,
+   "changes": [
+    "Now Jan 16 at 8:30 PM (was Jan 20 at 8:30 PM)"
+   ],
+   "changedAt": "2027-01-01T13:14-05:00"
   },
   {
    "id": "72e8c687c0e2",
@@ -7750,7 +8097,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 3,
+    "going": 4,
     "max": 0,
     "waitlist": 0,
     "full": false
@@ -9039,37 +9386,6 @@
    "changedAt": "2026-12-29T13:03-05:00"
   },
   {
-   "id": "6e66ea908486",
-   "title": "Building with AI - imPROMPTu (w/ The AI Collective)",
-   "start": "2027-01-20T20:30+00:00",
-   "end": "2027-01-21T01:00+00:00",
-   "allDay": false,
-   "tz": null,
-   "venue": "Serendipity Labs - Stamford",
-   "online": false,
-   "city": "Stamford",
-   "country": "United States",
-   "metro": "New York area",
-   "state": "CT",
-   "format": "In person",
-   "cost": "Check listing",
-   "tags": [
-    "ai"
-   ],
-   "kind": "Meetup",
-   "url": "https://luma.com/genai-collective",
-   "about": "Address: Serendipity Labs - Stamford Stamford, CT United States",
-   "source": "The AI Collective",
-   "status": "listed",
-   "cancelReason": null,
-   "tracks": [],
-   "cpe": 0,
-   "lat": 41.053,
-   "lng": -73.539,
-   "firstSeen": "2026-12-31T21:09-05:00",
-   "seq": 0
-  },
-  {
    "id": "88a2cbe185ec",
    "title": "WiCyS | Executive Leaders Network",
    "start": "2027-01-21",
@@ -9238,7 +9554,7 @@
     "max": 0,
     "waitlist": 0,
     "full": false,
-    "left": 31,
+    "left": 28,
     "near": false
    },
    "tracks": [],
@@ -9424,7 +9740,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 32,
+    "going": 33,
     "max": 0,
     "waitlist": 0,
     "full": false
@@ -10201,6 +10517,39 @@
    "seq": 1
   },
   {
+   "id": "9aa0763c0a16",
+   "title": "NYC Red Team Study Group!",
+   "start": "2027-01-23T18:00-05:00",
+   "end": "2027-01-23T19:00-05:00",
+   "allDay": false,
+   "tz": "America/New_York",
+   "venue": "Location on listing",
+   "online": false,
+   "city": "New York",
+   "country": "United States",
+   "metro": "New York area",
+   "state": "NY",
+   "format": "In person",
+   "cost": "Check listing",
+   "tags": [
+    "cyber"
+   ],
+   "kind": "Meetup",
+   "url": "https://www.meetup.com/hackmanhattan/events/qxbncvykccbfc/",
+   "about": "Hack Manhattan Hey there! We're kicking off a bi-weekly Ethical Red Team Study Group every Saturday for anyone stoked about diving into the world of cybersecurity and red teaming. This is a chill, collaborative space…",
+   "source": "Hack Manhattan",
+   "status": "listed",
+   "cancelReason": null,
+   "tracks": [
+    "red"
+   ],
+   "cpe": 0,
+   "lat": 40.713,
+   "lng": -74.006,
+   "firstSeen": "2027-01-01T13:14-05:00",
+   "seq": 0
+  },
+  {
    "id": "d9d57132f4f0",
    "title": "First Discussion at Cafe Intermezzo (Dunwoody): The Apple FBI iPhone case",
    "start": "2027-01-24T09:30-05:00",
@@ -10854,38 +11203,6 @@
    "lng": -81.379,
    "firstSeen": "2026-12-18T11:15-05:00",
    "seq": 0
-  },
-  {
-   "id": "e0e94a2c01ef",
-   "title": "CitrusSec Meetup",
-   "start": "2027-01-27T19:00-05:00",
-   "end": "2027-01-27T21:00-05:00",
-   "allDay": false,
-   "tz": "America/New_York",
-   "venue": "Location on listing",
-   "online": false,
-   "city": "Orlando",
-   "country": "United States",
-   "metro": "Orlando",
-   "state": "FL",
-   "format": "In person",
-   "cost": "Check listing",
-   "tags": [
-    "cyber"
-   ],
-   "kind": "Meetup",
-   "url": "https://www.meetup.com/centralflcitysec/events/mlhwctykccbkc/",
-   "about": "Central Florida CitySec CitrusSec is a Central Florida CitySec group located in the Orlando area. CitrusSec's goal is to discuss topics of interest in a non-work, non-vendor setting; preferably while drinking.",
-   "source": "Central FL CitySec (CitrusSec / CigarCitySec)",
-   "status": "cancelled",
-   "cancelReason": "No longer listed by the organizer",
-   "tracks": [],
-   "cpe": 0,
-   "lat": 28.542,
-   "lng": -81.379,
-   "firstSeen": "2026-11-15T18:41-05:00",
-   "seq": 1,
-   "cancelledAt": "2026-12-18T11:15-05:00"
   },
   {
    "id": "c01fc97ef019",
@@ -13325,11 +13642,11 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 14,
+    "going": 15,
     "max": 0,
     "waitlist": 0,
     "full": false,
-    "left": 286,
+    "left": 285,
     "near": false
    },
    "tracks": [],
@@ -19705,15 +20022,16 @@
    "url": "https://basconf.org/",
    "about": "OWASP AppSec Days event.",
    "source": "Cybersecurity conference calendar (Smart Calendars)",
-   "status": "listed",
-   "cancelReason": null,
+   "status": "cancelled",
+   "cancelReason": "No longer listed by the organizer",
    "tracks": [
     "cpe",
     "appsec"
    ],
    "cpe": 6.0,
    "firstSeen": "2026-11-15T12:04-05:00",
-   "seq": 0
+   "seq": 1,
+   "cancelledAt": "2027-01-01T13:14-05:00"
   },
   {
    "id": "bc4c61365e5a",
@@ -24397,8 +24715,8 @@
    "url": "https://owasp.org/events/",
    "about": "OWASP Global event.",
    "source": "Cybersecurity conference calendar (Smart Calendars)",
-   "status": "listed",
-   "cancelReason": null,
+   "status": "cancelled",
+   "cancelReason": "No longer listed by the organizer",
    "tracks": [
     "cpe",
     "appsec"
@@ -24407,7 +24725,8 @@
    "lat": 48.208,
    "lng": 16.373,
    "firstSeen": "2026-12-23T12:20-05:00",
-   "seq": 0
+   "seq": 1,
+   "cancelledAt": "2027-01-01T13:14-05:00"
   },
   {
    "id": "f24063440390",
