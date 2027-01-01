@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Lineup//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:6e66ea908486@the-lineup
+DTSTAMP:20270101T021206Z
+SEQUENCE:0
+DTSTART:20270120T203000Z
+DTEND:20270121T010000Z
+SUMMARY:Building with AI - imPROMPTu (w/ The AI Collective)
+LOCATION:Serendipity Labs - Stamford\, Stamford\, United States
+DESCRIPTION:Address: Serendipity Labs - Stamford Stamford\, CT United States https://luma.com/genai-collective
+STATUS:CONFIRMED
+URL:https://luma.com/genai-collective
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Tomorrow
+END:VALARM
+END:VEVENT
+END:VCALENDAR

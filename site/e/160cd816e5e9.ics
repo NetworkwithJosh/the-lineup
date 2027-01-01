@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Lineup//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:160cd816e5e9@the-lineup
+DTSTAMP:20270101T021206Z
+SEQUENCE:0
+DTSTART:20270115T000000Z
+DTEND:20270115T030000Z
+SUMMARY:Burbsec North - Sponsors Welcome
+LOCATION:Location on listing\, Chicago\, United States
+DESCRIPTION:BurbSec Chicago: The Midwest's Favorite Cybersecurity Events BurbSec North is the Northern Suburb offshoot of the famous Chicagoland BurbSec meetups. Information Security enthusiasts of all skill and career levels are… https://www.meetup.com/burbsec/events/317961227/
+STATUS:CONFIRMED
+URL:https://www.meetup.com/burbsec/events/317961227/
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Tomorrow
+END:VALARM
+END:VEVENT
+END:VCALENDAR

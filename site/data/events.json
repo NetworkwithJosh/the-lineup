@@ -1,13 +1,13 @@
 {
- "generatedAt": "2026-12-31T12:55-05:00",
+ "generatedAt": "2026-12-31T21:09-05:00",
  "baselineAt": "2026-11-25T12:56-05:00",
  "scraperVersion": "2.6",
  "windowDays": 180,
- "count": 620,
+ "count": 622,
  "changes": {
   "new": 85,
-  "updated": 13,
-  "cancelled": 25
+  "updated": 16,
+  "cancelled": 28
  },
  "sources": [
   {
@@ -816,7 +816,7 @@
   {
    "source": "FUBAR Labs (NJ hackerspace)",
    "ok": true,
-   "events": 7
+   "events": 6
   },
   {
    "source": "New Jersey Linux User Group",
@@ -1006,7 +1006,7 @@
   {
    "source": "HacDC",
    "ok": true,
-   "events": 1
+   "events": 0
   },
   {
    "source": "Hackers Guild",
@@ -1276,7 +1276,7 @@
   {
    "source": "The AI Collective",
    "ok": true,
-   "events": 7
+   "events": 9
   },
   {
    "source": "NY AI Engineers",
@@ -1346,7 +1346,7 @@
   {
    "source": "ISACA chapters",
    "ok": true,
-   "events": 26
+   "events": 27
   },
   {
    "source": "Eventbrite",
@@ -1356,38 +1356,6 @@
   }
  ],
  "events": [
-  {
-   "id": "7660748c2fa0",
-   "title": "WiCyS | Your Experience Can Help Shape Cybersecurity Standards with ISC2",
-   "start": "2026-11-03",
-   "end": "2026-12-31",
-   "allDay": true,
-   "tz": null,
-   "venue": "Online",
-   "online": true,
-   "city": "Online",
-   "country": "Online",
-   "metro": "Online",
-   "state": "",
-   "format": "Online",
-   "cost": "Check listing",
-   "tags": [
-    "cyber"
-   ],
-   "kind": "Conference",
-   "url": "https://www.wicys.org/event/wicys-your-experience-can-help-shape-cybersecurity-standards-with-isc2/",
-   "about": "Cybersecurity professionals don’t just implement standards. They help shape them. WiCyS has partnered with the ISC2 Standards Development Group to bring together practitioners and stakeholders to contribute to…",
-   "source": "WiCyS events",
-   "status": "listed",
-   "cancelReason": null,
-   "tracks": [
-    "cpe",
-    "women"
-   ],
-   "cpe": 1.0,
-   "firstSeen": "2026-12-27T11:58-05:00",
-   "seq": 0
-  },
   {
    "id": "43f0e1123ba9",
    "title": "WiCyS | Share your Experience to Build a Global Benchmark for Workforce Planning with SANS Survey",
@@ -1507,8 +1475,8 @@
    "url": "https://www.meetup.com/hackersguild/events/317794570/",
    "about": "Hackers Guild Join us to discover how Hackers Guild is the best place in SW PA for tech people to learn, work, and build community! Every Thursday from 6:30 to 9:00 PM, Hackers Guild hosts Open Hack Night, our standing…",
    "source": "Hackers Guild",
-   "status": "listed",
-   "cancelReason": null,
+   "status": "cancelled",
+   "cancelReason": "No longer listed by the organizer",
    "rsvp": {
     "going": 4,
     "max": 0,
@@ -1522,7 +1490,8 @@
    "lat": 40.441,
    "lng": -80.003,
    "firstSeen": "2026-12-11T22:23-05:00",
-   "seq": 0
+   "seq": 1,
+   "cancelledAt": "2026-12-31T21:09-05:00"
   },
   {
    "id": "0db978467a40",
@@ -1549,7 +1518,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 11,
+    "going": 12,
     "max": 0,
     "waitlist": 0,
     "full": false
@@ -1583,8 +1552,8 @@
    "url": "https://www.meetup.com/hac-dc/events/317795213/",
    "about": "HacDC Want to mess with some electronics? Or perhaps contribute to HacDC's main group project? HacDC's latest event brings hardware projects to the community. We will focus primarily on the main project (Space Blimp!)…",
    "source": "HacDC",
-   "status": "listed",
-   "cancelReason": null,
+   "status": "cancelled",
+   "cancelReason": "No longer listed by the organizer",
    "rsvp": {
     "going": 2,
     "max": 0,
@@ -1596,7 +1565,8 @@
    "lat": 38.895,
    "lng": -77.036,
    "firstSeen": "2026-12-11T22:23-05:00",
-   "seq": 0
+   "seq": 1,
+   "cancelledAt": "2026-12-31T21:09-05:00"
   },
   {
    "id": "191a5d546fdc",
@@ -1620,8 +1590,8 @@
    "url": "https://www.meetup.com/fubarlabs/events/317795486/",
    "about": "FUBAR Labs - Hackerspace in North Brunswick, NJ We are now in our new space at 1510 Jersey Ave. Drop by to see the new space, help out or just to say hi. The first open hack of the month is our monthly member meeting.…",
    "source": "FUBAR Labs (NJ hackerspace)",
-   "status": "listed",
-   "cancelReason": null,
+   "status": "cancelled",
+   "cancelReason": "No longer listed by the organizer",
    "rsvp": {
     "going": 2,
     "max": 0,
@@ -1633,7 +1603,8 @@
    "lat": 40.454,
    "lng": -74.477,
    "firstSeen": "2026-12-13T19:36-05:00",
-   "seq": 0
+   "seq": 1,
+   "cancelledAt": "2026-12-31T21:09-05:00"
   },
   {
    "id": "80c0dd8e3835",
@@ -2476,7 +2447,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 2,
+    "going": 3,
     "max": 0,
     "waitlist": 0,
     "full": false
@@ -3241,7 +3212,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 6,
+    "going": 7,
     "max": 0,
     "waitlist": 0,
     "full": false
@@ -3320,7 +3291,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 5,
+    "going": 6,
     "max": 0,
     "waitlist": 0,
     "full": false
@@ -4185,7 +4156,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 11,
+    "going": 12,
     "max": 35,
     "waitlist": 0,
     "full": false
@@ -4340,6 +4311,45 @@
    "seq": 1
   },
   {
+   "id": "54be137ea7f9",
+   "title": "AI Tinkerers Kansas City: Inaugural Meetup",
+   "start": "2027-01-08T00:00+00:00",
+   "end": "2027-01-08T02:00+00:00",
+   "allDay": false,
+   "tz": null,
+   "venue": "Keystone CoLAB",
+   "online": false,
+   "city": "Kansas City",
+   "country": "United States",
+   "metro": "Kansas City",
+   "state": "MO",
+   "format": "In person",
+   "cost": "Check listing",
+   "tags": [
+    "ai"
+   ],
+   "kind": "Meetup",
+   "url": "https://luma.com/AITinkerersKC01",
+   "about": "Address: Keystone CoLAB Kansas City, MO United States",
+   "source": "The AI Collective",
+   "status": "listed",
+   "cancelReason": null,
+   "rsvp": {
+    "going": 0,
+    "max": 0,
+    "waitlist": 0,
+    "full": false,
+    "left": 60,
+    "near": false
+   },
+   "tracks": [],
+   "cpe": 0,
+   "lat": 39.1,
+   "lng": -94.578,
+   "firstSeen": "2026-12-31T21:09-05:00",
+   "seq": 0
+  },
+  {
    "id": "eb88e1606694",
    "title": "Critical Infrastructure Security Summit",
    "start": "2027-01-08T08:00:00-05:00",
@@ -4476,11 +4486,11 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 1,
+    "going": 2,
     "max": 0,
     "waitlist": 0,
     "full": false,
-    "left": 49,
+    "left": 48,
     "near": false
    },
    "tracks": [],
@@ -5267,7 +5277,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 4,
+    "going": 5,
     "max": 0,
     "waitlist": 0,
     "full": false
@@ -5970,11 +5980,11 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 108,
+    "going": 107,
     "max": 0,
     "waitlist": 0,
     "full": false,
-    "left": 492,
+    "left": 493,
     "near": false
    },
    "tracks": [],
@@ -6676,7 +6686,7 @@
   },
   {
    "id": "46212a4edfb0",
-   "title": "BurbSec Southeast - Sponsors Welcome",
+   "title": "BurbSec Southeast - Sponsored by Green Earth Recycling",
    "start": "2027-01-14T17:00-06:00",
    "end": "2027-01-14T20:00-06:00",
    "allDay": false,
@@ -6851,7 +6861,7 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 59,
+    "going": 63,
     "max": 0,
     "waitlist": 0,
     "full": false
@@ -6900,6 +6910,43 @@
    "lat": 41.876,
    "lng": -87.624,
    "firstSeen": "2026-12-10T22:31-05:00",
+   "seq": 0
+  },
+  {
+   "id": "160cd816e5e9",
+   "title": "Burbsec North - Sponsors Welcome",
+   "start": "2027-01-14T18:00-06:00",
+   "end": "2027-01-14T21:00-06:00",
+   "allDay": false,
+   "tz": "America/Chicago",
+   "venue": "Location on listing",
+   "online": false,
+   "city": "Chicago",
+   "country": "United States",
+   "metro": "Chicago",
+   "state": "IL",
+   "format": "In person",
+   "cost": "Check listing",
+   "tags": [
+    "cyber"
+   ],
+   "kind": "Meetup",
+   "url": "https://www.meetup.com/burbsec/events/317961227/",
+   "about": "BurbSec Chicago: The Midwest's Favorite Cybersecurity Events BurbSec North is the Northern Suburb offshoot of the famous Chicagoland BurbSec meetups. Information Security enthusiasts of all skill and career levels are…",
+   "source": "BurbSec (Chicago)",
+   "status": "listed",
+   "cancelReason": null,
+   "rsvp": {
+    "going": 4,
+    "max": 0,
+    "waitlist": 0,
+    "full": false
+   },
+   "tracks": [],
+   "cpe": 0,
+   "lat": 41.876,
+   "lng": -87.624,
+   "firstSeen": "2026-12-31T21:09-05:00",
    "seq": 0
   },
   {
@@ -8687,6 +8734,38 @@
    "changedAt": "2026-12-30T12:41-05:00"
   },
   {
+   "id": "isaca8c8d41f68",
+   "title": "January Virtual CPE Event - Shadow AI: Closing the Gap Between AI Policy and Everyday Practice",
+   "start": "2027-01-20T12:00:00-07:00",
+   "end": "2027-01-20T13:00:00-07:00",
+   "allDay": false,
+   "tz": "America/Denver",
+   "venue": "Online",
+   "online": true,
+   "city": "Online",
+   "country": "Online",
+   "metro": "Online",
+   "state": "",
+   "format": "Online",
+   "cost": "Check listing",
+   "tags": [
+    "cyber"
+   ],
+   "kind": "Meetup",
+   "url": "https://engage.isaca.org/boisechapter/events/eventdescription?CalendarEventKey=46cc614a-43c6-499a-91c8-01a2cdad2605&CommunityKey=23ca1115-2ab8-4dcf-be20-d87000702b73&Home=%2fboisechapter%2fevents%2fcalendar",
+   "about": "ISACA Boise Chapter event. ISACA chapters are where GRC, audit and risk people meet; most offer CPEs.",
+   "source": "ISACA Boise Chapter",
+   "status": "listed",
+   "cancelReason": null,
+   "tracks": [
+    "cpe",
+    "grc"
+   ],
+   "cpe": 1.0,
+   "firstSeen": "2026-12-31T21:09-05:00",
+   "seq": 0
+  },
+  {
    "id": "64e2e822c839",
    "title": "AI Builders Amsterdam - Jan 20",
    "start": "2027-01-20T16:30+00:00",
@@ -8958,6 +9037,37 @@
     "Back on after being cancelled"
    ],
    "changedAt": "2026-12-29T13:03-05:00"
+  },
+  {
+   "id": "6e66ea908486",
+   "title": "Building with AI - imPROMPTu (w/ The AI Collective)",
+   "start": "2027-01-20T20:30+00:00",
+   "end": "2027-01-21T01:00+00:00",
+   "allDay": false,
+   "tz": null,
+   "venue": "Serendipity Labs - Stamford",
+   "online": false,
+   "city": "Stamford",
+   "country": "United States",
+   "metro": "New York area",
+   "state": "CT",
+   "format": "In person",
+   "cost": "Check listing",
+   "tags": [
+    "ai"
+   ],
+   "kind": "Meetup",
+   "url": "https://luma.com/genai-collective",
+   "about": "Address: Serendipity Labs - Stamford Stamford, CT United States",
+   "source": "The AI Collective",
+   "status": "listed",
+   "cancelReason": null,
+   "tracks": [],
+   "cpe": 0,
+   "lat": 41.053,
+   "lng": -73.539,
+   "firstSeen": "2026-12-31T21:09-05:00",
+   "seq": 0
   },
   {
    "id": "88a2cbe185ec",
@@ -9313,6 +9423,12 @@
    "source": "CSA Triangle (NC)",
    "status": "listed",
    "cancelReason": null,
+   "rsvp": {
+    "going": 32,
+    "max": 0,
+    "waitlist": 0,
+    "full": false
+   },
    "tracks": [
     "cpe",
     "cloud"
@@ -9348,6 +9464,12 @@
    "source": "BurbSec (Chicago)",
    "status": "listed",
    "cancelReason": null,
+   "rsvp": {
+    "going": 2,
+    "max": 0,
+    "waitlist": 0,
+    "full": false
+   },
    "tracks": [
     "red"
    ],
@@ -9381,6 +9503,12 @@
    "source": "BurbSec (Chicago)",
    "status": "listed",
    "cancelReason": null,
+   "rsvp": {
+    "going": 5,
+    "max": 0,
+    "waitlist": 0,
+    "full": false
+   },
    "tracks": [],
    "cpe": 0,
    "lat": 41.876,
@@ -9413,6 +9541,12 @@
    "source": "Symbol Crash: Proper Hacker Training",
    "status": "listed",
    "cancelReason": null,
+   "rsvp": {
+    "going": 3,
+    "max": 0,
+    "waitlist": 0,
+    "full": false
+   },
    "tracks": [
     "cpe",
     "red"
@@ -9484,6 +9618,12 @@
    "source": "Sacramento IT Infrastructure & Cybersecurity Community",
    "status": "listed",
    "cancelReason": null,
+   "rsvp": {
+    "going": 4,
+    "max": 10,
+    "waitlist": 0,
+    "full": false
+   },
    "tracks": [],
    "cpe": 0,
    "lat": 38.581,
@@ -9515,6 +9655,12 @@
    "source": "Open Web Application Security Project San Diego (OWASP-SD)",
    "status": "listed",
    "cancelReason": null,
+   "rsvp": {
+    "going": 7,
+    "max": 0,
+    "waitlist": 0,
+    "full": false
+   },
    "tracks": [
     "cpe",
     "appsec"
@@ -9582,6 +9728,12 @@
    "source": "TechLife Cincinnati",
    "status": "listed",
    "cancelReason": null,
+   "rsvp": {
+    "going": 2,
+    "max": 60,
+    "waitlist": 0,
+    "full": false
+   },
    "tracks": [
     "cpe"
    ],
@@ -9615,6 +9767,12 @@
    "source": "Hackers Guild",
    "status": "listed",
    "cancelReason": null,
+   "rsvp": {
+    "going": 1,
+    "max": 0,
+    "waitlist": 0,
+    "full": false
+   },
    "tracks": [
     "red"
    ],
@@ -9648,6 +9806,12 @@
    "source": "ISC2 Boulder Chapter",
    "status": "listed",
    "cancelReason": null,
+   "rsvp": {
+    "going": 7,
+    "max": 0,
+    "waitlist": 0,
+    "full": false
+   },
    "tracks": [
     "cpe",
     "beginner"
@@ -9680,6 +9844,12 @@
    "source": "Hack Manhattan",
    "status": "listed",
    "cancelReason": null,
+   "rsvp": {
+    "going": 1,
+    "max": 0,
+    "waitlist": 0,
+    "full": false
+   },
    "tracks": [],
    "cpe": 0,
    "lat": 40.713,
@@ -9715,6 +9885,12 @@
    "source": "801 LABS",
    "status": "listed",
    "cancelReason": null,
+   "rsvp": {
+    "going": 2,
+    "max": 0,
+    "waitlist": 0,
+    "full": false
+   },
    "tracks": [
     "red"
    ],
@@ -9748,6 +9924,12 @@
    "source": "FUBAR Labs (NJ hackerspace)",
    "status": "listed",
    "cancelReason": null,
+   "rsvp": {
+    "going": 2,
+    "max": 0,
+    "waitlist": 0,
+    "full": false
+   },
    "tracks": [],
    "cpe": 0,
    "lat": 40.454,
@@ -13220,11 +13402,11 @@
    "status": "listed",
    "cancelReason": null,
    "rsvp": {
-    "going": 25,
+    "going": 27,
     "max": 0,
     "waitlist": 0,
     "full": false,
-    "left": 575,
+    "left": 573,
     "near": false
    },
    "tracks": [],
@@ -15308,6 +15490,39 @@
    "firstSeen": "2026-12-22T12:34-05:00",
    "seq": 1,
    "cancelledAt": "2026-12-28T15:50-05:00"
+  },
+  {
+   "id": "9ad59fb94fe5",
+   "title": "Open Hack Night",
+   "start": "2027-02-25T18:30-05:00",
+   "end": "2027-02-25T21:00-05:00",
+   "allDay": false,
+   "tz": "America/New_York",
+   "venue": "Location on listing",
+   "online": false,
+   "city": "Pittsburgh",
+   "country": "United States",
+   "metro": "Pittsburgh",
+   "state": "PA",
+   "format": "In person",
+   "cost": "Check listing",
+   "tags": [
+    "cyber"
+   ],
+   "kind": "Meetup",
+   "url": "https://www.meetup.com/hackersguild/events/gvwzbvykcdbhc/",
+   "about": "Hackers Guild Join us to discover how Hackers Guild is the best place in SW PA for tech people to learn, work, and build community! Every Thursday from 6:30 to 9:00 PM, Hackers Guild hosts Open Hack Night, our standing…",
+   "source": "Hackers Guild",
+   "status": "listed",
+   "cancelReason": null,
+   "tracks": [
+    "red"
+   ],
+   "cpe": 0,
+   "lat": 40.441,
+   "lng": -80.003,
+   "firstSeen": "2026-12-31T21:09-05:00",
+   "seq": 0
   },
   {
    "id": "5cf9ffa51d05",
@@ -17660,8 +17875,8 @@
    "url": "https://www.wicys.org/event/wicys-senior-leaders-network-2-2-2/2027-03-18/",
    "about": "The Executive Leaders Network brings together top cybersecurity leaders to share insights, solve challenges, and build a trusted community of peers. In a field that is constantly changing and where leadership can often…",
    "source": "WiCyS events",
-   "status": "cancelled",
-   "cancelReason": "No longer listed by the organizer",
+   "status": "listed",
+   "cancelReason": null,
    "tracks": [
     "cpe",
     "women",
@@ -17669,8 +17884,11 @@
    ],
    "cpe": 6.0,
    "firstSeen": "2026-12-10T22:31-05:00",
-   "seq": 1,
-   "cancelledAt": "2026-12-23T12:20-05:00"
+   "seq": 2,
+   "changes": [
+    "Back on after being cancelled"
+   ],
+   "changedAt": "2026-12-31T21:09-05:00"
   },
   {
    "id": "a934dc182efe",

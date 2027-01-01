@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Lineup//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:isaca8c8d41f68@the-lineup
+DTSTAMP:20270101T021206Z
+SEQUENCE:0
+DTSTART:20270120T190000Z
+DTEND:20270120T200000Z
+SUMMARY:January Virtual CPE Event - Shadow AI: Closing the Gap Between AI Policy and Everyday Practice
+LOCATION:Online
+DESCRIPTION:ISACA Boise Chapter event. ISACA chapters are where GRC\, audit and risk people meet\; most offer CPEs. https://engage.isaca.org/boisechapter/events/eventdescription?CalendarEventKey=46cc614a-43c6-499a-91c8-01a2cdad2605&CommunityKey=23ca1115-2ab8-4dcf-be20-d87000702b73&Home=%2fboisechapter%2fevents%2fcalendar
+STATUS:CONFIRMED
+URL:https://engage.isaca.org/boisechapter/events/eventdescription?CalendarEventKey=46cc614a-43c6-499a-91c8-01a2cdad2605&CommunityKey=23ca1115-2ab8-4dcf-be20-d87000702b73&Home=%2fboisechapter%2fevents%2fcalendar
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Tomorrow
+END:VALARM
+END:VEVENT
+END:VCALENDAR
