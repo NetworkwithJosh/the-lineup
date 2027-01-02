@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Lineup//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:isaca4d16c386f@the-lineup
+DTSTAMP:20270102T021537Z
+SEQUENCE:0
+DTSTART:20270203T130000Z
+DTEND:20270203T220000Z
+SUMMARY:FutureCon - Your CyberSecurity Conference HQ
+LOCATION:Hilton Orlando Altamonte Springs Hotel\, Altamonte Springs\, United States
+DESCRIPTION:ISACA Central Florida Chapter event. ISACA chapters are where GRC\, audit and risk people meet\; most offer CPEs. https://engage.isaca.org/centralfloridachapter/events/eventdescription?CalendarEventKey=e96920be-e8d7-4190-9fe3-01a29f663d7d&CommunityKey=6fcbbdd0-4b67-4b5b-b235-af5fa53aa404&Home=%2fcentralfloridachapter%2fevents%2fcalendar
+STATUS:CONFIRMED
+URL:https://engage.isaca.org/centralfloridachapter/events/eventdescription?CalendarEventKey=e96920be-e8d7-4190-9fe3-01a29f663d7d&CommunityKey=6fcbbdd0-4b67-4b5b-b235-af5fa53aa404&Home=%2fcentralfloridachapter%2fevents%2fcalendar
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Tomorrow
+END:VALARM
+END:VEVENT
+END:VCALENDAR

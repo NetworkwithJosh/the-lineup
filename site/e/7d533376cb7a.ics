@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Lineup//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:7d533376cb7a@the-lineup
+DTSTAMP:20270102T021537Z
+SEQUENCE:0
+DTSTART:20270127T020000Z
+DTEND:20270127T043000Z
+SUMMARY:Equitech AI x ClawMax.ai Build Night — Build Your First AI Agent Team
+LOCATION:135 Constitution Dr\, Menlo Park\, United States
+DESCRIPTION:Address: 135 Constitution Dr Menlo Park\, CA United States https://luma.com/equitech-workshop-01-26-27
+STATUS:CONFIRMED
+URL:https://luma.com/equitech-workshop-01-26-27
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Tomorrow
+END:VALARM
+END:VEVENT
+END:VCALENDAR
