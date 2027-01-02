@@ -5,15 +5,15 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:6e66ea908486@the-lineup
-DTSTAMP:20270102T021537Z
+DTSTAMP:20270102T165730Z
 SEQUENCE:1
 DTSTART:20270116T203000Z
 DTEND:20270117T010000Z
 SUMMARY:Building with AI - imPROMPTu (w/ The AI Collective)
 LOCATION:Serendipity Labs - Stamford\, Stamford\, United States
-DESCRIPTION:Address: Serendipity Labs - Stamford Stamford\, CT United States https://luma.com/aic-st-1-20
+DESCRIPTION:Address: Serendipity Labs - Stamford Stamford\, CT United States https://luma.com/aic-st-1-16
 STATUS:CONFIRMED
-URL:https://luma.com/aic-st-1-20
+URL:https://luma.com/aic-st-1-16
 BEGIN:VALARM
 TRIGGER:-P1D
 ACTION:DISPLAY

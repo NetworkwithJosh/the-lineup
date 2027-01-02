@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Lineup//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:0ff1e67dfef6@the-lineup
+DTSTAMP:20270102T165730Z
+SEQUENCE:0
+DTSTART:20270318T220000Z
+DTEND:20270319T000000Z
+SUMMARY:Monthly Meeting March 2027
+LOCATION:Location on listing\, Fort Lauderdale\, United States
+DESCRIPTION:South Florida ISSA Chapter Save the date: this ISSA South Florida chapter monthly meeting is scheduled for the third Thursday of the month\, from 6 to 8 PM. The location and speakers will be shared here as soon as they… https://www.meetup.com/south-florida-issa-chapter/events/318054255/
+STATUS:CONFIRMED
+URL:https://www.meetup.com/south-florida-issa-chapter/events/318054255/
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Tomorrow
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Lineup//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:6fe80f712622@the-lineup
+DTSTAMP:20270102T165730Z
+SEQUENCE:0
+DTSTART:20270206T143000Z
+DTEND:20270206T173000Z
+SUMMARY:RVAsec SecFun - CI/CD Pipeline Security
+LOCATION:Location on listing\, Richmond\, United States
+DESCRIPTION:RVAsec Security Community Please join the RVASec Discord for more information: RVAsec Discord Topic: Please see Discord Server for more information. Schedule: 9:30am - 9:45am: arrival and general socializing 9:45am … https://www.meetup.com/rvasec/events/318056246/
+STATUS:CONFIRMED
+URL:https://www.meetup.com/rvasec/events/318056246/
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Tomorrow
+END:VALARM
+END:VEVENT
+END:VCALENDAR

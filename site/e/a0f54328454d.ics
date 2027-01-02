@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Lineup//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:a0f54328454d@the-lineup
+DTSTAMP:20270102T165730Z
+SEQUENCE:0
+DTSTART:20270121T230000Z
+DTEND:20270122T010000Z
+SUMMARY:Monthly Meeting January 2027
+LOCATION:Location on listing\, Fort Lauderdale\, United States
+DESCRIPTION:South Florida ISSA Chapter Join us for the first ISSA South Florida chapter monthly meeting of 2027\, on Thursday\, January 21\, from 6 to 8 PM\, at the Alvin Sherman Library at Nova Southeastern University\, Room MR 4024.… https://www.meetup.com/south-florida-issa-chapter/events/318054281/
+STATUS:CONFIRMED
+URL:https://www.meetup.com/south-florida-issa-chapter/events/318054281/
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Tomorrow
+END:VALARM
+END:VEVENT
+END:VCALENDAR

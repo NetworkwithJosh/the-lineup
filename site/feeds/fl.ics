@@ -8,7 +8,7 @@ REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
 UID:9ccaf608e2df@the-lineup
-DTSTAMP:20270102T021537Z
+DTSTAMP:20270102T165730Z
 SEQUENCE:0
 DTSTART:20270113T233000Z
 DTEND:20270114T013000Z
@@ -20,7 +20,7 @@ URL:https://www.meetup.com/spacecoastsec/events/317762369/
 END:VEVENT
 BEGIN:VEVENT
 UID:35a22d30ef5d@the-lineup
-DTSTAMP:20270102T021537Z
+DTSTAMP:20270102T165730Z
 SEQUENCE:0
 DTSTART:20270114T150000Z
 DTEND:20270114T233000Z
@@ -32,7 +32,7 @@ URL:https://luma.com/mia-jan14-hday
 END:VEVENT
 BEGIN:VEVENT
 UID:0e2138e0b744@the-lineup
-DTSTAMP:20270102T021537Z
+DTSTAMP:20270102T165730Z
 SEQUENCE:0
 DTSTART:20270116T200000Z
 DTEND:20270116T220000Z
@@ -43,8 +43,20 @@ STATUS:CONFIRMED
 URL:https://www.meetup.com/hackmiami/events/318044460/
 END:VEVENT
 BEGIN:VEVENT
+UID:a0f54328454d@the-lineup
+DTSTAMP:20270102T165730Z
+SEQUENCE:0
+DTSTART:20270121T230000Z
+DTEND:20270122T010000Z
+SUMMARY:Monthly Meeting January 2027
+LOCATION:Location on listing\, Fort Lauderdale\, United States
+DESCRIPTION:South Florida ISSA Chapter Join us for the first ISSA South Florida chapter monthly meeting of 2027\, on Thursday\, January 21\, from 6 to 8 PM\, at the Alvin Sherman Library at Nova Southeastern University\, Room MR 4024.… https://www.meetup.com/south-florida-issa-chapter/events/318054281/
+STATUS:CONFIRMED
+URL:https://www.meetup.com/south-florida-issa-chapter/events/318054281/
+END:VEVENT
+BEGIN:VEVENT
 UID:171f7abafef1@the-lineup
-DTSTAMP:20270102T021537Z
+DTSTAMP:20270102T165730Z
 SEQUENCE:1
 DTSTART:20270122T230000Z
 DTEND:20270123T020000Z
@@ -56,7 +68,7 @@ URL:https://luma.com/mia-jan22
 END:VEVENT
 BEGIN:VEVENT
 UID:c7caa4beaa36@the-lineup
-DTSTAMP:20270102T021537Z
+DTSTAMP:20270102T165730Z
 SEQUENCE:0
 DTSTART:20270126T150000Z
 DTEND:20270126T160000Z
@@ -68,7 +80,7 @@ URL:https://www.meetup.com/tampa-cybersecurity-training/events/317778436/
 END:VEVENT
 BEGIN:VEVENT
 UID:8bd270215658@the-lineup
-DTSTAMP:20270102T021537Z
+DTSTAMP:20270102T165730Z
 SEQUENCE:0
 DTSTART:20270127T233000Z
 DTEND:20270128T013000Z
@@ -80,7 +92,7 @@ URL:https://www.meetup.com/ai-security-engineers-miami/events/317705420/
 END:VEVENT
 BEGIN:VEVENT
 UID:7e812954c201@the-lineup
-DTSTAMP:20270102T021537Z
+DTSTAMP:20270102T165730Z
 SEQUENCE:0
 DTSTART:20270128T000000Z
 DTEND:20270128T020000Z
@@ -92,7 +104,7 @@ URL:https://www.meetup.com/centralflcitysec/events/317869873/
 END:VEVENT
 BEGIN:VEVENT
 UID:isaca6cfdfaf15@the-lineup
-DTSTAMP:20270102T021537Z
+DTSTAMP:20270102T165730Z
 SEQUENCE:0
 DTSTART:20270130T000000Z
 DTEND:20270130T040000Z
@@ -104,7 +116,7 @@ URL:https://engage.isaca.org/southfloridachapter/events/eventdescription?Calenda
 END:VEVENT
 BEGIN:VEVENT
 UID:7e483dac3ec2@the-lineup
-DTSTAMP:20270102T021537Z
+DTSTAMP:20270102T165730Z
 SEQUENCE:1
 DTSTART:20270203T000000Z
 DTEND:20270203T030000Z
@@ -116,7 +128,7 @@ URL:https://www.meetup.com/miami-startup-pitch-and-networking-group/events/31731
 END:VEVENT
 BEGIN:VEVENT
 UID:isaca4d16c386f@the-lineup
-DTSTAMP:20270102T021537Z
+DTSTAMP:20270102T165730Z
 SEQUENCE:0
 DTSTART:20270203T130000Z
 DTEND:20270203T220000Z
@@ -128,7 +140,7 @@ URL:https://engage.isaca.org/centralfloridachapter/events/eventdescription?Calen
 END:VEVENT
 BEGIN:VEVENT
 UID:a730a9ce5484@the-lineup
-DTSTAMP:20270102T021537Z
+DTSTAMP:20270102T165730Z
 SEQUENCE:0
 DTSTART;VALUE=DATE:20270205
 DTEND;VALUE=DATE:20270211
@@ -140,7 +152,7 @@ URL:https://www.wicys.org/event/wicys-cruisecon-2027/
 END:VEVENT
 BEGIN:VEVENT
 UID:03acdbd2b8fd@the-lineup
-DTSTAMP:20270102T021537Z
+DTSTAMP:20270102T165730Z
 SEQUENCE:0
 DTSTART:20270210T233000Z
 DTEND:20270211T013000Z
@@ -152,7 +164,7 @@ URL:https://www.meetup.com/spacecoastsec/events/317831502/
 END:VEVENT
 BEGIN:VEVENT
 UID:15551dca0682@the-lineup
-DTSTAMP:20270102T021537Z
+DTSTAMP:20270102T165730Z
 SEQUENCE:0
 DTSTART;VALUE=DATE:20270217
 DTEND;VALUE=DATE:20270220
@@ -163,8 +175,20 @@ STATUS:CONFIRMED
 URL:https://infosec-conferences.com/event/20270217-zero-trust-world-2027/
 END:VEVENT
 BEGIN:VEVENT
+UID:ae41f010c779@the-lineup
+DTSTAMP:20270102T165730Z
+SEQUENCE:0
+DTSTART:20270218T230000Z
+DTEND:20270219T010000Z
+SUMMARY:Monthly Meeting February 2027
+LOCATION:Location on listing\, Fort Lauderdale\, United States
+DESCRIPTION:South Florida ISSA Chapter Save the date: this ISSA South Florida chapter monthly meeting is scheduled for the third Thursday of the month\, from 6 to 8 PM. The location and speakers will be shared here as soon as they… https://www.meetup.com/south-florida-issa-chapter/events/318054253/
+STATUS:CONFIRMED
+URL:https://www.meetup.com/south-florida-issa-chapter/events/318054253/
+END:VEVENT
+BEGIN:VEVENT
 UID:91021f1da338@the-lineup
-DTSTAMP:20270102T021537Z
+DTSTAMP:20270102T165730Z
 SEQUENCE:0
 DTSTART:20270218T230000Z
 DTEND:20270219T020000Z
@@ -176,7 +200,7 @@ URL:https://luma.com/ai-builders
 END:VEVENT
 BEGIN:VEVENT
 UID:bfd0eaf2215e@the-lineup
-DTSTAMP:20270102T021537Z
+DTSTAMP:20270102T165730Z
 SEQUENCE:0
 DTSTART:20270225T000000Z
 DTEND:20270225T020000Z
@@ -187,8 +211,20 @@ STATUS:CONFIRMED
 URL:https://www.meetup.com/centralflcitysec/events/mlhwctykcdbgc/
 END:VEVENT
 BEGIN:VEVENT
+UID:0ff1e67dfef6@the-lineup
+DTSTAMP:20270102T165730Z
+SEQUENCE:0
+DTSTART:20270318T220000Z
+DTEND:20270319T000000Z
+SUMMARY:Monthly Meeting March 2027
+LOCATION:Location on listing\, Fort Lauderdale\, United States
+DESCRIPTION:South Florida ISSA Chapter Save the date: this ISSA South Florida chapter monthly meeting is scheduled for the third Thursday of the month\, from 6 to 8 PM. The location and speakers will be shared here as soon as they… https://www.meetup.com/south-florida-issa-chapter/events/318054255/
+STATUS:CONFIRMED
+URL:https://www.meetup.com/south-florida-issa-chapter/events/318054255/
+END:VEVENT
+BEGIN:VEVENT
 UID:f5f779fa21ee@the-lineup
-DTSTAMP:20270102T021537Z
+DTSTAMP:20270102T165730Z
 SEQUENCE:0
 DTSTART:20270324T230000Z
 DTEND:20270325T010000Z
@@ -199,8 +235,20 @@ STATUS:CONFIRMED
 URL:https://www.meetup.com/centralflcitysec/events/mlhwctykcfbgc/
 END:VEVENT
 BEGIN:VEVENT
+UID:9dd1ccd3f082@the-lineup
+DTSTAMP:20270102T165730Z
+SEQUENCE:0
+DTSTART:20270415T220000Z
+DTEND:20270416T000000Z
+SUMMARY:Monthly Meeting April 2027
+LOCATION:Location on listing\, Fort Lauderdale\, United States
+DESCRIPTION:South Florida ISSA Chapter Save the date: this ISSA South Florida chapter monthly meeting is scheduled for the third Thursday of the month\, from 6 to 8 PM. The location and speakers will be shared here as soon as they… https://www.meetup.com/south-florida-issa-chapter/events/318054256/
+STATUS:CONFIRMED
+URL:https://www.meetup.com/south-florida-issa-chapter/events/318054256/
+END:VEVENT
+BEGIN:VEVENT
 UID:b1d68d361b0c@the-lineup
-DTSTAMP:20270102T021537Z
+DTSTAMP:20270102T165730Z
 SEQUENCE:0
 DTSTART:20270428T230000Z
 DTEND:20270429T010000Z
@@ -211,8 +259,20 @@ STATUS:CONFIRMED
 URL:https://www.meetup.com/centralflcitysec/events/mlhwctykcgblc/
 END:VEVENT
 BEGIN:VEVENT
+UID:7e540fed7b1d@the-lineup
+DTSTAMP:20270102T165730Z
+SEQUENCE:0
+DTSTART:20270520T220000Z
+DTEND:20270521T000000Z
+SUMMARY:Monthly Meeting May 2027
+LOCATION:Location on listing\, Fort Lauderdale\, United States
+DESCRIPTION:South Florida ISSA Chapter Save the date: this ISSA South Florida chapter monthly meeting is scheduled for the third Thursday of the month\, from 6 to 8 PM. The location and speakers will be shared here as soon as they… https://www.meetup.com/south-florida-issa-chapter/events/318054259/
+STATUS:CONFIRMED
+URL:https://www.meetup.com/south-florida-issa-chapter/events/318054259/
+END:VEVENT
+BEGIN:VEVENT
 UID:e63945c10e85@the-lineup
-DTSTAMP:20270102T021537Z
+DTSTAMP:20270102T165730Z
 SEQUENCE:0
 DTSTART:20270526T230000Z
 DTEND:20270527T010000Z
@@ -223,8 +283,20 @@ STATUS:CONFIRMED
 URL:https://www.meetup.com/centralflcitysec/events/mlhwctykchbjc/
 END:VEVENT
 BEGIN:VEVENT
+UID:dfe671966b90@the-lineup
+DTSTAMP:20270102T165730Z
+SEQUENCE:0
+DTSTART:20270617T220000Z
+DTEND:20270618T000000Z
+SUMMARY:Monthly Meeting June 2027
+LOCATION:Location on listing\, Fort Lauderdale\, United States
+DESCRIPTION:South Florida ISSA Chapter Save the date: this ISSA South Florida chapter monthly meeting is scheduled for the third Thursday of the month\, from 6 to 8 PM. The location and speakers will be shared here as soon as they… https://www.meetup.com/south-florida-issa-chapter/events/318054262/
+STATUS:CONFIRMED
+URL:https://www.meetup.com/south-florida-issa-chapter/events/318054262/
+END:VEVENT
+BEGIN:VEVENT
 UID:a8d5c7f05ff9@the-lineup
-DTSTAMP:20270102T021537Z
+DTSTAMP:20270102T165730Z
 SEQUENCE:0
 DTSTART:20270623T230000Z
 DTEND:20270624T010000Z
